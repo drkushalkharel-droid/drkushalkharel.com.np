@@ -17,6 +17,9 @@ import RelatedContent from "../../components/RelatedContent";
 import { conditionTitle, metaFor } from "../../lib/seoText";
 import { clusters } from "../../data/contentClusters";
 
+// Crisis pages send people to emergency care, so they get no clinic promotion block.
+const crisisCategories = new Set(["Psychiatric Emergencies", "Suicide Prevention and Crisis Support"]);
+
 // Conditions that have a "treatment in Kathmandu" page of their own (contentClusters.ts).
 const referencePages = new Set(clusters.flatMap((cluster) => cluster.reference));
 
@@ -124,6 +127,10 @@ export default async function ConditionPage({
   }
 
   const pageUrl = `${siteUrl}/conditions/${condition.slug}`;
+  const shortName = condition.title.replace(/\s*\([^)]*\)\s*$/, "");
+  const treatmentPage = clusters.find((cluster) =>
+    cluster.reference.includes(`/conditions/${condition.slug}/`),
+  )?.primary;
   const relatedConditions = conditions.filter(
     (item) => item.category === condition.category && item.slug !== condition.slug,
   );
@@ -352,6 +359,28 @@ export default async function ConditionPage({
             </h2>
             <p className="mt-3 leading-7 text-stone-700">{condition.doctorsApproach}</p>
           </section>
+
+          {!crisisCategories.has(condition.category) && (
+            <section id="treatment-center" className="rounded-lg border border-stone-200 bg-white p-6 leading-7 shadow-sm md:p-8">
+              <h2 className="text-2xl font-bold text-sage-950">
+                {shortName} Treatment Center in Kathmandu, Nepal
+              </h2>
+              <p className="mt-3 text-stone-700">
+                Dr. Kushal Kharel, MD Psychiatry (Nepal Medical Council No. 27199), assesses and
+                treats {shortName} at the clinic in Kalanki, Kathmandu, near Kalanki Bhatbhateni.
+                Online video consultation in Nepali or English is available for people elsewhere in
+                Nepal and for Nepalis living abroad.
+              </p>
+              <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 font-semibold text-sage-700">
+                <Link href="/appointment/" className="underline">Book an appointment</Link>
+                {treatmentPage && (
+                  <Link href={treatmentPage.href} className="underline">{treatmentPage.anchor}</Link>
+                )}
+                <Link href="/" className="underline">Psychiatrist in Kathmandu</Link>
+                <Link href="/nepalese-abroad/" className="underline">Psychiatrist in Nepal for Nepalis abroad</Link>
+              </div>
+            </section>
+          )}
 
           <Section id="definition" title="Definition">
             <p>{condition.definition}</p>

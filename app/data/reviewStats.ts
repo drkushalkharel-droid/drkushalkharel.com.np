@@ -8,8 +8,8 @@
 export const reviewStats = {
   ratingValue: "5",
   bestRating: "5",
-  reviewCount: "64",
-  asOf: "2026-08-26",
+  reviewCount: "75",
+  asOf: "2026-12-10",
 } as const;
 
 export const responseTimeClaim =
