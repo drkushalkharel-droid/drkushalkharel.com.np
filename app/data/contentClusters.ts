@@ -128,7 +128,7 @@ export const clusters: Cluster[] = [
     primary: { href: "/addiction-treatment-kathmandu/", anchor: "addiction treatment in Kathmandu" },
     reference: c("alcohol-use-disorder", "opioid-use-disorder", "cannabis-use-disorder", "nicotine-dependence", "gambling-disorder"),
     nepali: k("alcohol-dependence-syndrome", "alcohol-effects-body-brain-nepal", "morning-drinking-alcohol-nepal"),
-    subtopics: b("alcohol-addiction-treatment-nepal", "alcohol-drug-rehab-referral-collaboration-nepal", "gambling-addiction-treatment-nepal", "gambling-addiction-nepalese-abroad"),
+    subtopics: b("alcohol-addiction-treatment-nepal", "father-drinks-too-much-help-nepal", "tramadol-addiction-treatment-nepal", "alcohol-drug-rehab-referral-collaboration-nepal", "gambling-addiction-treatment-nepal", "gambling-addiction-nepalese-abroad"),
     aids: [...s("alcohol-use"), ...r("alcohol-use-disorder-leaflet", "alcohol-use-disorder-family-guide")],
   },
 ];

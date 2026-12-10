@@ -6,9 +6,11 @@
 // `reviewed` is optional: set it only if the doctor reviews an article without
 // editing it; otherwise the last-reviewed date is taken to be `modified`.
 export const articleDates: Record<string, { published: string; modified: string; reviewed?: string }> = {
+  "father-drinks-too-much-help-nepal": { published: "2026-12-10", modified: "2026-12-10" },
+  "tramadol-addiction-treatment-nepal": { published: "2026-12-10", modified: "2026-12-10" },
   "adult-adhd-nepal": { published: "2026-07-29", modified: "2026-07-29" },
   "adult-autism-late-diagnosis-nepal": { published: "2026-08-06", modified: "2026-08-06" },
-  "alcohol-addiction-treatment-nepal": { published: "2026-07-29", modified: "2026-09-23" },
+  "alcohol-addiction-treatment-nepal": { published: "2026-07-29", modified: "2026-12-10" },
   "alcohol-drug-rehab-referral-collaboration-nepal": { published: "2026-08-06", modified: "2026-08-06" },
   "andropause-male-midlife-mental-health-nepal": { published: "2026-08-07", modified: "2026-08-07" },
   "anger-management-irritability-treatment-nepal": { published: "2026-08-05", modified: "2026-08-06" },
@@ -86,7 +88,7 @@ export const articleDates: Record<string, { published: string; modified: string;
   "signs-you-should-see-a-psychiatrist": { published: "2026-07-29", modified: "2026-07-29" },
   "sleep-apnea-mental-health-nepal": { published: "2026-08-07", modified: "2026-08-07" },
   "sleep-problems-and-mental-health": { published: "2026-07-29", modified: "2026-09-27" },
-  "smoking-cessation-quit-smoking-nepal": { published: "2026-08-06", modified: "2026-08-06" },
+  "smoking-cessation-quit-smoking-nepal": { published: "2026-08-06", modified: "2026-12-10" },
   "social-anxiety-treatment-nepal": { published: "2026-07-29", modified: "2026-07-29" },
   "social-media-body-image-mental-health-nepal": { published: "2026-08-06", modified: "2026-08-06" },
   "somatic-symptom-disorder-treatment-nepal": { published: "2026-08-06", modified: "2026-08-06" },
@@ -99,7 +101,7 @@ export const articleDates: Record<string, { published: string; modified: string;
   "borderline-personality-disorder-nepal": { published: "2026-08-18", modified: "2026-08-18" },
   "erectile-dysfunction-treatment-nepal": { published: "2026-08-18", modified: "2026-08-18" },
   "narcissistic-personality-disorder-nepal": { published: "2026-08-18", modified: "2026-08-18" },
-  "opioid-heroin-brown-sugar-addiction-treatment-nepal": { published: "2026-08-18", modified: "2026-08-18" },
+  "opioid-heroin-brown-sugar-addiction-treatment-nepal": { published: "2026-08-18", modified: "2026-12-10" },
   "separation-anxiety-school-refusal-children-nepal": { published: "2026-08-18", modified: "2026-08-18" },
   "specific-learning-disorder-dyslexia-children-nepal": { published: "2026-08-18", modified: "2026-08-18" },
   "anxiety-vs-depression-difference-nepal": { published: "2026-08-31", modified: "2026-08-31" },

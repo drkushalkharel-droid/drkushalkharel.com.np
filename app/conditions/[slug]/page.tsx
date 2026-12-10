@@ -14,6 +14,7 @@ import {
   buildSpeakableSpec,
 } from "../../lib/schema";
 import RelatedContent from "../../components/RelatedContent";
+import WhyDrKharel from "../../components/WhyDrKharel";
 import { conditionTitle, metaFor } from "../../lib/seoText";
 import { clusters } from "../../data/contentClusters";
 
@@ -381,6 +382,8 @@ export default async function ConditionPage({
               </div>
             </section>
           )}
+
+          {!crisisCategories.has(condition.category) && <WhyDrKharel topic={shortName} />}
 
           <Section id="definition" title="Definition">
             <p>{condition.definition}</p>

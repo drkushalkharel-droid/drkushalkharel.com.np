@@ -6,6 +6,7 @@ import { screeningTools } from "../data/screening";
 import { getPageDates } from "../data/pageDates";
 import { formatIsoDate } from "./ArticleReviewCard";
 import RelatedContent from "./RelatedContent";
+import WhyDrKharel from "./WhyDrKharel";
 
 const siteUrl = "https://drkushalkharel.com.np";
 
@@ -267,6 +268,12 @@ export default function AudienceLandingPage({
           </div>
         </div>
       </section>
+
+      {/treatment|erp-therapy/.test(page.slug) && (
+        <div className="mx-auto max-w-5xl px-6 py-10 lg:px-8">
+          <WhyDrKharel />
+        </div>
+      )}
 
       <section className="bg-white">
         <div className="mx-auto max-w-5xl px-6 pb-14 lg:px-8">
