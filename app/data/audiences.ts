@@ -2256,6 +2256,7 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "sleep-problems-treatment-nepal",
     guideSections: [
+      {"heading": "Sleep clinic in Kathmandu: how Dr. Kharel treats sleep problems", "body": "Dr. Kushal Kharel runs sleep consultations at his psychiatry clinic in Kalanki, Kathmandu, and online. In simple words, this is what happens:\n\n1. Understand your nights: when you go to bed, how long you lie awake, when you wake, snoring, naps, tea, coffee, alcohol and phone use. A two-week sleep diary helps.\n\n2. Find the cause: worry, low mood, shift work, pain, medicines, alcohol or a separate sleep disorder.\n\n3. Fix the sleep habit with CBT for insomnia (CBT-I): a fixed wake-up time, using the bed only for sleep, and ways to calm a racing mind. This is the first-choice treatment for long-term insomnia.\n\n4. Use medicine only when it helps, usually for a short time, with a plan to stop. If you already depend on sleeping tablets, they are reduced slowly. Do not stop them suddenly on your own.\n\n5. Refer when needed: loud snoring with pauses in breathing may be sleep apnea, which needs a sleep study or an ENT or chest specialist.\n\n6. Follow up to see what has improved and adjust the plan."},
       {
         heading: "What should I actually do about my sleep problem?",
         body:
@@ -2346,6 +2347,8 @@ export const audiencePages: AudiencePage[] = [
     practicalNote:
       "Video consultations for sleep problems are held on Google Meet, and sessions are arranged in your own time zone. Before the first call, note roughly when you go to bed and wake up, how long it takes to fall asleep, how often you wake, and your caffeine, alcohol and any medicines. If you snore loudly, stop breathing in your sleep or fall asleep without meaning to in the day, mention it — that may need a separate physical sleep assessment. If poor sleep comes with thoughts of self-harm, confusion or hallucinations, seek urgent help rather than waiting for a scheduled appointment.",
     searchTerms: [
+      "Sleep clinic in Kathmandu",
+      "Sleep clinic Nepal",
       "Sleep problems treatment Nepal",
       "Insomnia treatment Kathmandu",
       "Sleep difficulty psychiatrist Nepal",
@@ -2361,6 +2364,7 @@ export const audiencePages: AudiencePage[] = [
       caption: "Sleep follows the body's circadian rhythm — which is why consistent timing and habits are central to treating insomnia, alongside CBT-I.",
     },
     faqs: [
+      {"question": "Is there a sleep clinic in Kathmandu?", "answer": "Yes. Dr. Kushal Kharel offers sleep consultations for insomnia and other sleep problems at his psychiatry clinic in Kalanki, Kathmandu, and by online video. If you need an overnight sleep study, for example for suspected sleep apnea, you will be referred for it."},
       {
         question: "What counts as a sleep problem?",
         answer:

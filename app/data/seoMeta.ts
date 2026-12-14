@@ -274,9 +274,9 @@ export const seoMeta: Record<string, SeoEntry> = {
       "13 free, confidential self-rated screening tools for depression, anxiety, OCD, PTSD, ADHD, alcohol use, insomnia and more. Book in-person or online.",
   },
   "/sleep-problems-treatment-nepal/": {
-    title: "Insomnia & Sleep Problems Treatment, Nepal",
+    title: "Sleep Clinic in Kathmandu: Insomnia Treatment",
     description:
-      "Help for trouble falling asleep or waking at night or too early, in Kathmandu or online by Google Meet from anywhere. Book in-person or online.",
+      "Sleep clinic in Kalanki, Kathmandu: Dr. Kushal Kharel treats insomnia and other sleep problems with CBT-I and careful medication. Book in-person or online.",
   },
   "/stress-anger-management-kathmandu/": {
     title: "Stress & Anger Management in Kathmandu",
