@@ -204,6 +204,11 @@ export default function NepaleseAbroadHubPage() {
             intrusive thoughts, sleep problems and depression, and every
             session is confidential.
           </p>
+          <p className="mt-3 leading-7 text-stone-600">
+            <Link href="/online-psychiatrist-nepal/" className="font-semibold text-sage-800 underline">
+              Online consultation: how a video session works
+            </Link>
+          </p>
           <TreatedList />
           <div className="mt-8 flex flex-wrap gap-4">
             <a

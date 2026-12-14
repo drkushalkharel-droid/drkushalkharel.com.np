@@ -25,7 +25,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/anxiety/": {
     "published": "2026-07-06",
-    "modified": "2026-09-27"
+    "modified": "2026-12-14"
   },
   "/anxiety/np/": {
     "published": "2026-07-06",
@@ -33,7 +33,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/appointment/": {
     "published": "2026-08-03",
-    "modified": "2026-10-31"
+    "modified": "2026-12-14"
   },
   "/best-psychiatrist-nepal/": {
     "published": "2026-07-20",
@@ -49,7 +49,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/blog/": {
     "published": "2026-07-29",
-    "modified": "2026-12-10"
+    "modified": "2026-12-14"
   },
   "/blog/adult-adhd-nepal/": {
     "published": "2026-07-29",
@@ -469,7 +469,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/book/": {
     "published": "2026-10-25",
-    "modified": "2026-10-28"
+    "modified": "2026-12-14"
   },
   "/calm-now/": {
     "published": "2026-10-31",
@@ -569,7 +569,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/conditions/": {
     "published": "2026-07-07",
-    "modified": "2026-10-27"
+    "modified": "2026-12-14"
   },
   "/conditions/acute-agitation-behavioral-emergency/": {
     "published": "2026-07-08",
@@ -581,7 +581,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/conditions/adhd/": {
     "published": "2026-07-07",
-    "modified": "2026-09-26"
+    "modified": "2026-12-14"
   },
   "/conditions/agoraphobia/": {
     "published": "2026-07-07",
@@ -697,7 +697,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/conditions/generalized-anxiety-disorder/": {
     "published": "2026-07-07",
-    "modified": "2026-09-26"
+    "modified": "2026-12-14"
   },
   "/conditions/hoarding-disorder/": {
     "published": "2026-07-07",
@@ -725,7 +725,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/conditions/major-depressive-disorder/": {
     "published": "2026-07-07",
-    "modified": "2026-09-26"
+    "modified": "2026-12-14"
   },
   "/conditions/major-neurocognitive-disorder-dementia/": {
     "published": "2026-08-07",
@@ -757,7 +757,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/conditions/ocd/": {
     "published": "2026-07-07",
-    "modified": "2026-09-26"
+    "modified": "2026-12-14"
   },
   "/conditions/opioid-use-disorder/": {
     "published": "2026-07-07",
@@ -849,7 +849,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/contact/": {
     "published": "2026-07-29",
-    "modified": "2026-09-27"
+    "modified": "2026-12-14"
   },
   "/corporate-mental-health-partner-nepal/": {
     "published": "2026-08-14",
@@ -1301,11 +1301,11 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/ne/bideshma-nepali/": {
     "published": "2026-10-21",
-    "modified": "2026-10-21"
+    "modified": "2026-12-14"
   },
   "/nepalese-abroad/": {
     "published": "2026-07-08",
-    "modified": "2026-09-27"
+    "modified": "2026-12-14"
   },
   "/nepalese-abroad/australia-new-zealand/": {
     "published": "2026-09-27",
@@ -1349,7 +1349,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/online-psychiatrist-nepal/": {
     "published": "2026-07-20",
-    "modified": "2026-09-27"
+    "modified": "2026-12-14"
   },
   "/panic-attack-treatment-kathmandu/": {
     "published": "2026-08-21",
@@ -1357,7 +1357,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/patient-testimonials/": {
     "published": "2026-08-19",
-    "modified": "2026-10-28"
+    "modified": "2026-12-14"
   },
   "/privacy-policy/": {
     "published": "2026-07-08",
@@ -1389,7 +1389,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/psychiatry-clinic-kathmandu/": {
     "published": "2026-08-12",
-    "modified": "2026-09-27"
+    "modified": "2026-12-14"
   },
   "/psychology-internship-nepal/": {
     "published": "2026-08-06",
@@ -1405,7 +1405,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/resources/": {
     "published": "2026-07-09",
-    "modified": "2026-10-27"
+    "modified": "2026-12-14"
   },
   "/resources/adhd-leaflet/": {
     "published": "2026-07-09",
@@ -1513,7 +1513,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/screening/": {
     "published": "2026-07-06",
-    "modified": "2026-10-27"
+    "modified": "2026-12-14"
   },
   "/screening/adult-adhd/": {
     "published": "2026-07-09",

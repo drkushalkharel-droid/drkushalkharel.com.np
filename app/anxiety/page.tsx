@@ -65,6 +65,7 @@ const anxietyFaqs: [string, string][] = [
 ];
 
 const anxietyLinks: [string, string][] = [
+  ["Book an online consultation for anxiety", "/online-psychiatrist-nepal/"],
   ["Panic attack treatment in Kathmandu", "/panic-attack-treatment-kathmandu/"],
   ["Social anxiety treatment", "/blog/social-anxiety-treatment-nepal/"],
   ["Social anxiety disorder", "/conditions/social-anxiety-disorder/"],

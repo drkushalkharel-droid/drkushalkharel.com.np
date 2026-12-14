@@ -189,9 +189,9 @@ export const seoMeta: Record<string, SeoEntry> = {
       "Online therapy and psychiatric care for Nepalis abroad by video, with session times converted to your local time zone. Book online from anywhere.",
   },
   "/online-psychiatrist-nepal/": {
-    title: "Online Psychiatrist: Video Consultation Nepal",
+    title: "Online Psychiatrist in Nepal | Video Consultation",
     description:
-      "Video consultation with a Kathmandu psychiatrist, online from home or abroad, for anxiety, depression, OCD, sleep and follow-up. Book by WhatsApp or call.",
+      "Video consultation with a psychiatrist for people in Nepal and Nepalis abroad. Book on our booking page or WhatsApp +977 9861800547.",
   },
   "/panic-attack-treatment-kathmandu/": {
     title: "Panic Attack Treatment in Kathmandu, Nepal",

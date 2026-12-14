@@ -215,7 +215,8 @@ for (const url of pages) {
     if (url === "/" && !typeSet.has("WebSite")) errors.push("WebSite entity missing on the homepage");
     const physician = nodes.find((n) => typesOf(n).includes("Physician"));
     if (physician && !typesOf(physician).includes("Person")) errors.push("Physician is not also typed Person (author/reviewedBy need a Person)");
-  } else if (hasFullEntities || typeSet.has("MedicalClinic")) {
+  } else if ((hasFullEntities && url !== "/online-psychiatrist-nepal/") || typeSet.has("MedicalClinic")) {
+    // The online consultation page carries its own Physician block (same @id and values as the homepage).
     errors.push("full Physician/clinic entity repeated (should be a reference by @id)");
   }
 

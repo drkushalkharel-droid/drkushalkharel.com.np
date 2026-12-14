@@ -26,6 +26,14 @@ const referencePages = new Set(clusters.flatMap((cluster) => cluster.reference))
 
 const siteUrl = "https://drkushalkharel.com.np";
 
+// Condition pages that carry a contextual link to the online consultation page.
+const onlineBookingLabels: Record<string, string> = {
+  "generalized-anxiety-disorder": "anxiety",
+  "major-depressive-disorder": "depression",
+  adhd: "ADHD",
+  ocd: "OCD",
+};
+
 const baseToc = [
   { id: "overview", label: "Overview" },
   { id: "doctors-approach", label: "How Dr. Kharel Approaches This" },
@@ -445,6 +453,13 @@ export default async function ConditionPage({
 
           <Section id="treatment" title={`How is ${condition.title} treated?`}>
             <p>{condition.treatmentOverview}</p>
+            {onlineBookingLabels[condition.slug] && (
+              <p>
+                <Link href="/online-psychiatrist-nepal/" className="font-semibold text-sage-800 underline">
+                  Book an online consultation for {onlineBookingLabels[condition.slug]}
+                </Link>
+              </p>
+            )}
             {onlineApproach && (
               <div className="rounded-lg border border-sage-200 bg-sage-50 p-5 text-base leading-7 text-sage-950">
                 <h3 className="text-xl font-bold">{onlineApproach.heading}</h3>

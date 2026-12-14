@@ -324,6 +324,14 @@ export default async function KnowledgeArticlePage({
             </div>
           )}
 
+          {article.slug === "online-psychiatrist-nepal-video-consultation-kasari" && (
+            <p lang="ne">
+              <Link href="/online-psychiatrist-nepal/" className="font-semibold text-sage-800 underline">
+                अनलाइन भिडियो परामर्श: कसरी काम गर्छ र कसरी बुक गर्ने
+              </Link>
+            </p>
+          )}
+
           {article.sections.map((section, index) => (
             <Fragment key={section.heading}>
               <section

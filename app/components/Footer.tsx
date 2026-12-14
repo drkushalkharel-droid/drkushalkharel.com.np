@@ -136,7 +136,7 @@ export default function Footer() {
             </Link>
 
             <Link href="/online-psychiatrist-nepal/" className="block hover:text-white transition">
-              Online Psychiatrist Consultation
+              Online consultation
             </Link>
 
             <Link href="/home-visit-psychiatrist-nepal/" className="block hover:text-white transition">

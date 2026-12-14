@@ -29,7 +29,7 @@ const toolsLinks: NavLink[] = [
 const findCareLinks: NavLink[] = [
   { href: "/psychiatry-clinic-kathmandu", label: "Psychiatrist in Kathmandu" },
   { href: "/best-psychiatrist-nepal", label: "Best Psychiatrist in Kathmandu" },
-  { href: "/online-psychiatrist-nepal", label: "Online Psychiatrist" },
+  { href: "/online-psychiatrist-nepal", label: "Online consultation" },
   { href: "/#cities", label: "Cities We Serve" },
   { href: "/nepalese-abroad", label: "Nepalese Abroad" },
   { href: "/expatriates-in-nepal", label: "For Expatriates in Nepal" },
@@ -39,7 +39,7 @@ const findCareLinks: NavLink[] = [
 ];
 
 const mobileGroups: { label: string; links: NavLink[] }[] = [
-  { label: "", links: [{ href: "/", label: "Home" }] },
+  { label: "", links: [{ href: "/", label: "Home" }, { href: "/online-psychiatrist-nepal", label: "Online consultation" }] },
   { label: "About", links: aboutLinks },
   { label: "Conditions", links: conditionsLinks },
   { label: "Tools", links: toolsLinks },
@@ -176,6 +176,10 @@ export default function Navbar() {
             <NavDropdown label="Conditions" links={conditionsLinks} />
             <NavDropdown label="Tools" links={toolsLinks} />
             <NavDropdown label="Find Care" links={findCareLinks} />
+
+            <Link href="/online-psychiatrist-nepal/" className="whitespace-nowrap font-medium text-gray-700 hover:text-sage-700 transition">
+              Online consultation
+            </Link>
 
           </nav>
 
