@@ -25,7 +25,7 @@ const OUT_DIR = path.resolve("out");
 const SITE = "https://drkushalkharel.com.np";
 const SITE_IDS = new Set([`${SITE}#clinic`, `${SITE}#psychiatrist`, `${SITE}#website`]);
 const DOCTOR_ID = `${SITE}#psychiatrist`;
-const ENTITY_PAGES = new Set(["/", "/about/"]);
+const ENTITY_PAGES = new Set(["/", "/about/", "/psychiatry-clinic-kathmandu/"]);
 const REPRESENTATIVE = [
   "/", // homepage: full entities + WebSite
   "/about/", // profile: full entities

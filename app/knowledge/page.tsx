@@ -8,6 +8,7 @@ import {
 } from "../data/articles";
 import { docArticles } from "../data/docArticles";
 import { metaFor } from "../lib/seoText";
+import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
 
 const meta = metaFor("/knowledge/", { title: "Mental Health Articles & Patient Guides | Dr. Kushal Kharel", description: "Mental health articles and patient guides by Dr. Kushal Kharel on anxiety, depression, addiction, sleep, teen mental health and evidence-based psychiatric care in Nepal." });
 
@@ -95,6 +96,7 @@ export default function KnowledgePage() {
 
   return (
     <main className="min-h-screen bg-stone-50 text-stone-900">
+      <BreadcrumbJsonLd trail={[["Knowledge", "/knowledge/"]]} />
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-6 pb-16 pt-28 lg:px-8 lg:pt-32">
           <p className="text-sm font-semibold uppercase tracking-[3px] text-sage-700">

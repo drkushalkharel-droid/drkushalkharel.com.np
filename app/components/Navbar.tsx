@@ -15,6 +15,7 @@ const aboutLinks: NavLink[] = [
 ];
 
 const conditionsLinks: NavLink[] = [
+  { href: "/anxiety", label: "Anxiety Treatment" },
   { href: "/conditions", label: "Conditions Library (A-Z)" },
   { href: "/knowledge", label: "Nepali Patient Articles" },
 ];
@@ -26,6 +27,7 @@ const toolsLinks: NavLink[] = [
 ];
 
 const findCareLinks: NavLink[] = [
+  { href: "/psychiatry-clinic-kathmandu", label: "Psychiatrist in Kathmandu" },
   { href: "/best-psychiatrist-nepal", label: "Best Psychiatrist in Kathmandu" },
   { href: "/online-psychiatrist-nepal", label: "Online Psychiatrist" },
   { href: "/#cities", label: "Cities We Serve" },

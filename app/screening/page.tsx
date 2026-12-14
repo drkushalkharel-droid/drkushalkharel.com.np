@@ -4,6 +4,7 @@ import ScreeningPlatform from "./ScreeningPlatform";
 import { screeningTools } from "../data/screening";
 import { buildHowToJsonLd, buildSpeakableSpec } from "../lib/schema";
 import { seoDescription, seoTitle } from "../lib/seoText";
+import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
 
 const title = seoTitle("/screening/", "Mental Health Screening Nepal | 13 Free Self-Rated Tools");
 const description =
@@ -82,6 +83,7 @@ export default function ScreeningPage() {
 
   return (
     <main className="min-h-screen bg-stone-50 text-stone-900">
+      <BreadcrumbJsonLd trail={[["Mental health screening", "/screening/"]]} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

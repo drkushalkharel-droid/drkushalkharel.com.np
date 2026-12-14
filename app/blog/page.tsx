@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getSupportingArticlesByCategory } from "../data/supportingArticles";
 import BlogIndex from "../components/BlogIndex";
 import { metaFor } from "../lib/seoText";
+import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
 
 const siteUrl = "https://drkushalkharel.com.np";
 
@@ -36,6 +37,7 @@ export default function BlogPage() {
 
   return (
     <main className="min-h-screen bg-stone-50 text-stone-900">
+      <BreadcrumbJsonLd trail={[["Blog", "/blog/"]]} />
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-6 pb-14 pt-28 lg:px-8 lg:pt-32">
           <p className="text-sm font-semibold uppercase tracking-[3px] text-sage-700">Mental Health Articles</p>

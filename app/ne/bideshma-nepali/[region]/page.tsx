@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import BreadcrumbJsonLd from "../../../components/BreadcrumbJsonLd";
 import NepaliAbroadPage from "../../../components/NepaliAbroadPage";
 import { regions } from "../../../data/abroadRegions";
 import { languageMetadata } from "../../../lib/language";
@@ -30,5 +31,5 @@ export default async function Page({ params }: { params: Promise<{ region: strin
   if (!region) notFound();
   const url = `https://drkushalkharel.com.np/ne/bideshma-nepali/${slug}`;
   const data = { "@context": "https://schema.org", "@type": "MedicalWebPage", name: region.nepaliHeading, description: region.nepaliText, url, inLanguage: "ne", reviewedBy: { "@id": "https://drkushalkharel.com.np#psychiatrist" }, provider: { "@id": "https://drkushalkharel.com.np#psychiatrist" } };
-  return <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} /><NepaliAbroadPage region={region} /></>;
+  return <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} /><BreadcrumbJsonLd trail={[["विदेशमा रहेका नेपाली", "/ne/bideshma-nepali/"], [region.nepaliHeading, `/ne/bideshma-nepali/${slug}/`]]} /><NepaliAbroadPage region={region} /></>;
 }

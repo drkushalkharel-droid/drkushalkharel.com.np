@@ -25,6 +25,9 @@ import fs from "node:fs";
 import path from "node:path";
 
 // ---------------------------------------------------------------- CLI args
+// Intentional cross-page canonicals, read from the same file the site uses.
+const canonicalOverrides = [...fs.readFileSync(new URL("../app/data/canonicalOverrides.ts", import.meta.url), "utf8").matchAll(/"([^"]+)":\s*"(\/[^"]*)"/g)].map((m) => [m[1], m[2]]);
+
 const args = process.argv.slice(2);
 function flag(name) {
   return args.includes(`--${name}`);
@@ -383,7 +386,8 @@ const rows = [...pages.values()]
       h1Count: page.h1Count,
       h1: page.h1Text,
       canonical: page.canonical,
-      canonicalOk: page.canonical === canonicalExpected,
+      // Posts listed in app/data/canonicalOverrides.ts point at a primary page on purpose.
+      canonicalOk: page.canonical === canonicalExpected || canonicalOverrides.some(([from, to]) => canonicalExpected.endsWith(`/blog/${from}/`) && page.canonical?.endsWith(to)),
       hreflang: page.hreflang,
       hasXDefault: hreflangLangs.includes("x-default"),
       jsonLdTypes: types,

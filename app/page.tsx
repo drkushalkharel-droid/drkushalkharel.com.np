@@ -21,7 +21,7 @@ import { metaFor } from "./lib/seoText";
 const meta = metaFor("/", { title: "Dr. Kushal Kharel, MD — Consultant Psychiatrist, Kathmandu", description: "Dr. Kushal Kharel, MD — Consultant Psychiatrist in Kathmandu. Evidence-based care for anxiety, depression, OCD, ADHD & more. Book online today." });
 
 export const metadata: Metadata = {
-  title: { absolute: `${meta.title} | Dr. Kushal Kharel` },
+  title: { absolute: meta.title },
   description: meta.description,
   alternates: {
     canonical: "/",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     "Best Psychiatrist in Nepalgunj",
   ],
   openGraph: {
-    title: `${meta.title} | Dr. Kushal Kharel`,
+    title: meta.title,
     description:
       "Consultant psychiatric care in Kathmandu and online for anxiety, depression, OCD, ADHD, addiction and more.",
     url: "/",
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${meta.title} | Dr. Kushal Kharel`,
+    title: meta.title,
     description:
       "Consultant psychiatric care in Kathmandu and online across Nepal.",
     images: ["/images/doctor.png"],
@@ -89,7 +89,7 @@ export default function Home() {
   const webPageJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Dr. Kushal Kharel | Psychiatrist in Kathmandu, Nepal",
+    name: "Dr. Kushal Kharel, Psychiatrist",
     url: siteUrl,
     isPartOf: { "@id": `${siteUrl}#website` },
     about: [

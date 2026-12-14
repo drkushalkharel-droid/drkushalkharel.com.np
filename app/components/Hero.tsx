@@ -21,8 +21,8 @@ export default function Hero() {
           </p>
 
           <h1 className="my-6 text-[clamp(2.4rem,4.6vw,4.1rem)] leading-[1.02] tracking-[-.04em] text-[#1f2927]">
-            <span className="block">Psychiatrist in Kathmandu, Nepal:</span>{" "}
-            <em className="block">Dr. Kushal Kharel</em>
+            <span className="block">Dr. Kushal Kharel,</span>{" "}
+            <em className="block">Psychiatrist</em>
           </h1>
 
           <h2 className="font-sans text-lg font-medium leading-snug text-sage-700">
@@ -30,7 +30,7 @@ export default function Hero() {
           </h2>
 
           <p id="hero-quick-answer" className="mt-4 max-w-[480px] text-base leading-7 text-[#5a635e]">
-            Searching for the best psychiatrist near you in Kathmandu? Dr. Kharel sees patients in person at Kalanki and
+            Dr. Kharel sees patients in person at Kalanki, Kathmandu, and
             online across Nepal, offering confidential assessment, psychotherapy, medication management, addiction
             treatment and secure online consultation.
           </p>

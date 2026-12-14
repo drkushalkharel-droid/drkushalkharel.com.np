@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Stethoscope } from "lucide-react";
 import { getAudiencePage } from "../data/audiences";
 import AudienceLandingPage from "../components/AudienceLandingPage";
+import SiteEntitySchema from "../components/SiteEntitySchema";
 import { metaFor } from "../lib/seoText";
 
 const siteUrl = "https://drkushalkharel.com.np";
@@ -27,5 +28,10 @@ export const metadata: Metadata = {
 };
 
 export default function PsychiatryClinicKathmanduPage() {
-  return <AudienceLandingPage page={page} icon={Stethoscope} />;
+  return (
+    <>
+      <SiteEntitySchema />
+      <AudienceLandingPage page={page} icon={Stethoscope} />
+    </>
+  );
 }

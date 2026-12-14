@@ -55,6 +55,25 @@ export const metadata: Metadata = {
   },
 };
 
+// Shown on the page and included in its FAQPage schema.
+const anxietyFaqs: [string, string][] = [
+  ["Can anxiety be cured?", "Most people improve significantly with the right treatment. Some recover fully, while others learn to manage symptoms well and prevent relapse."],
+  ["Will I need medicine forever?", "Usually not. Duration depends on severity, recurrence and response. Medication decisions should be reviewed with a psychiatrist."],
+  ["Can I consult online?", "Yes. Dr. Kushal Kharel is a Consultant Psychiatrist and certified CBT therapist. Counselling is included in every case; structured CBT and medication for anxiety are considered when clinically appropriate. Online consultations are available through Google Meet in Nepali or English, including for Nepalis living abroad."],
+  ["Who treats anxiety in Kathmandu?", "Dr. Kushal Kharel, a Consultant Psychiatrist in Kathmandu, treats anxiety disorders including generalized anxiety disorder, panic disorder, social anxiety and phobias, using evidence-based CBT and medication when appropriate, in person or online."],
+  ["Who is the best psychiatrist for anxiety in Kathmandu?", "There is no single certified 'best' psychiatrist — look for a registered specialist with relevant experience. Dr. Kushal Kharel is a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu who treats anxiety disorders using evidence-based CBT and medication, in person or online."],
+];
+
+const anxietyLinks: [string, string][] = [
+  ["Panic attack treatment in Kathmandu", "/panic-attack-treatment-kathmandu/"],
+  ["Social anxiety treatment", "/blog/social-anxiety-treatment-nepal/"],
+  ["Social anxiety disorder", "/conditions/social-anxiety-disorder/"],
+  ["Generalized anxiety disorder", "/conditions/generalized-anxiety-disorder/"],
+  ["Specific phobias", "/conditions/specific-phobias/"],
+  ["Agoraphobia", "/conditions/agoraphobia/"],
+  ["Health anxiety", "/blog/health-anxiety-treatment-nepal/"],
+];
+
 export default function AnxietyPage() {
   const articleJsonLd = {
     "@context": "https://schema.org",
@@ -75,64 +94,13 @@ export default function AnxietyPage() {
     },
   };
 
-  const faqJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Can anxiety be cured?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Most people improve significantly with the right treatment. Some recover fully, while others learn to manage symptoms well and prevent relapse.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Will I need medicine forever?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Usually not. Duration depends on severity, recurrence and response. Medication decisions should be reviewed with a psychiatrist.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Can I consult online?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. Dr. Kushal Kharel is a Consultant Psychiatrist and certified CBT therapist. Counselling is included in every case; structured CBT and medication for anxiety are considered when clinically appropriate. Online consultations are available through Google Meet in Nepali or English, including for Nepalis living abroad.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Who treats anxiety in Kathmandu?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Dr. Kushal Kharel, a Consultant Psychiatrist in Kathmandu, treats anxiety disorders including generalized anxiety disorder, panic disorder, social anxiety and phobias, using evidence-based CBT and medication when appropriate, in person or online.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Who is the best psychiatrist for anxiety in Kathmandu?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "There is no single certified 'best' psychiatrist — look for a registered specialist with relevant experience. Dr. Kushal Kharel is a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu who treats anxiety disorders using evidence-based CBT and medication, in person or online.",
-        },
-      },
-    ],
-  };
-
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-      />
-      <PillarArticle pillar={getPillar("anxiety")!} extraSections={anxietyExtraSectionsEn} />
+      <PillarArticle pillar={getPillar("anxiety")!} extraSections={anxietyExtraSectionsEn} pageFaqs={anxietyFaqs} topicLinks={anxietyLinks} />
     </>
   );
 }

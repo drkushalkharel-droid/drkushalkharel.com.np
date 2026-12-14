@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Pill } from "lucide-react";
 import { medications } from "../data/medications";
 import { metaFor } from "../lib/seoText";
+import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
 
 const siteUrl = "https://drkushalkharel.com.np";
 
@@ -41,6 +42,7 @@ const medicationGuides = [
 export default function MedicationsIndexPage() {
   return (
     <main className="min-h-screen bg-stone-50 text-stone-900">
+      <BreadcrumbJsonLd trail={[["Medications", "/medications/"]]} />
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-6 pb-14 pt-28 lg:px-8 lg:pt-32">
           <p className="text-sm font-semibold uppercase tracking-[3px] text-sage-700">Medication Information</p>

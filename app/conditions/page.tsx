@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { conditions, getConditionsByCategory } from "../data/conditions";
 import { metaFor } from "../lib/seoText";
+import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
 
 const siteUrl = "https://drkushalkharel.com.np";
 
@@ -38,6 +39,7 @@ export default function ConditionsLibraryPage() {
 
   return (
     <main className="min-h-screen bg-stone-50 text-stone-900">
+      <BreadcrumbJsonLd trail={[["Conditions", "/conditions/"]]} />
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-6 pb-16 pt-28 lg:px-8 lg:pt-32">
           <p className="text-sm font-semibold uppercase tracking-[3px] text-sage-700">

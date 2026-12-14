@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Mail, MessageCircle, Phone, Quote, Star } from "lucide-react";
 import { googleReviews } from "../data/googleReviews";
 import { seoDescription, seoTitle } from "../lib/seoText";
+import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
 
 const siteUrl = "https://drkushalkharel.com.np";
 const pageUrl = `${siteUrl}/patient-testimonials`;
@@ -74,6 +75,7 @@ const Stars = () => (
 export default function PatientTestimonialsPage() {
   return (
     <main id="main" className="min-h-screen bg-[#f5f4ef] pb-20 text-[#1f2927]">
+      <BreadcrumbJsonLd trail={[["Patient testimonials", "/patient-testimonials/"]]} />
       <section className="bg-sage-800 px-6 pb-16 pt-28 text-white">
         <div className="mx-auto max-w-5xl">
           <p className="text-[13px] font-bold uppercase tracking-[.12em] text-[#e6b579]">Patient testimonials</p>

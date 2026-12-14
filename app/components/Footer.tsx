@@ -131,6 +131,10 @@ export default function Footer() {
 
           <div className="space-y-0 text-gray-300 [&>a]:py-2.5">
 
+            <Link href="/psychiatry-clinic-kathmandu/" className="block hover:text-white transition">
+              Psychiatrist in Kathmandu
+            </Link>
+
             <Link href="/online-psychiatrist-nepal/" className="block hover:text-white transition">
               Online Psychiatrist Consultation
             </Link>

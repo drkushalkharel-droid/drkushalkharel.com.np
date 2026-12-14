@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getResourcesByCategory } from "../data/resources";
 import { seoDescription, seoTitle } from "../lib/seoText";
+import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
 
 const siteUrl = "https://drkushalkharel.com.np";
 const title = seoTitle("/resources/", "Downloadable Patient Resources | Leaflets, Guides & Handouts");
@@ -38,6 +39,7 @@ export default function ResourcesPage() {
 
   return (
     <main className="min-h-screen bg-stone-50 text-stone-900">
+      <BreadcrumbJsonLd trail={[["Patient resources", "/resources/"]]} />
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-6 pb-16 pt-28 lg:px-8 lg:pt-32">
           <Link href="/" className="font-semibold text-sage-700">

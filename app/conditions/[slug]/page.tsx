@@ -377,7 +377,7 @@ export default async function ConditionPage({
                 {treatmentPage && (
                   <Link href={treatmentPage.href} className="underline">{treatmentPage.anchor}</Link>
                 )}
-                <Link href="/" className="underline">Psychiatrist in Kathmandu</Link>
+                <Link href="/psychiatry-clinic-kathmandu/" className="underline">Psychiatrist in Kathmandu</Link>
                 <Link href="/nepalese-abroad/" className="underline">Psychiatrist in Nepal for Nepalis abroad</Link>
               </div>
             </section>

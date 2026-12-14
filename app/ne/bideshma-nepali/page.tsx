@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BreadcrumbJsonLd from "../../components/BreadcrumbJsonLd";
 import NepaliAbroadPage from "../../components/NepaliAbroadPage";
 import { languageMetadata } from "../../lib/language";
 import { hreflangAlternates } from "../../data/translationPairs";
@@ -18,5 +19,5 @@ export const metadata: Metadata = {
 
 export default function Page() {
   const data = { "@context": "https://schema.org", "@type": "MedicalWebPage", name: title, description, url, inLanguage: "ne", about: "विदेशमा रहेका नेपालीका लागि अनलाइन मानसिक स्वास्थ्य परामर्श", reviewedBy: { "@id": "https://drkushalkharel.com.np#psychiatrist" }, provider: { "@id": "https://drkushalkharel.com.np#psychiatrist" } };
-  return <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} /><NepaliAbroadPage /></>;
+  return <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} /><BreadcrumbJsonLd trail={[["विदेशमा रहेका नेपाली", "/ne/bideshma-nepali/"]]} /><NepaliAbroadPage /></>;
 }

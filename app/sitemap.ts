@@ -10,6 +10,7 @@ import { resources } from "./data/resources";
 import { supportingArticles } from "./data/supportingArticles";
 import { articleDates } from "./data/articleDates";
 import { medications } from "./data/medications";
+import { blogCanonicalOverrides } from "./data/canonicalOverrides";
 import { hreflangAlternatesAbsolute } from "./data/translationPairs";
 import { getPageDates } from "./data/pageDates";
 
@@ -283,7 +284,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
-  const blogRoutes: MetadataRoute.Sitemap = supportingArticles.map((article) => ({
+  const blogRoutes: MetadataRoute.Sitemap = supportingArticles.filter((article) => !blogCanonicalOverrides[article.slug]).map((article) => ({
     url: `${siteUrl}/blog/${article.slug}`,
     lastModified: articleDates[article.slug]?.modified ?? new Date("2026-08-05"),
     changeFrequency: "monthly",

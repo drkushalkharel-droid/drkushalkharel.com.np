@@ -140,7 +140,7 @@ export const pendingMerges: Record<string, string> = {};
 
 // Natural-language link text for service and hub pages (used as anchor text).
 export const pageLabels: Record<string, string> = {
-  "/psychiatry-clinic-kathmandu/": "psychiatric clinic in Kathmandu",
+  "/psychiatry-clinic-kathmandu/": "Psychiatrist in Kathmandu",
   "/best-psychiatrist-nepal/": "psychiatrist in Nepal",
   "/online-psychiatrist-nepal/": "online psychiatrist in Nepal",
   "/psychiatrist-fee-nepal/": "psychiatrist fee in Nepal",

@@ -1263,12 +1263,12 @@ export const audiencePages: AudiencePage[] = [
     slug: "psychiatry-clinic-kathmandu",
     doctorsApproach:
       "This is my own clinic in Kalanki, not a franchise or a rotating roster of doctors — you see me, and I'm the one reviewing your file at every follow-up, so the plan actually builds on what we discussed last time instead of starting over. I run it the same way whether you're there in person or joining by Google Meet.",
-    title: "Psychiatry Clinic in Kathmandu, Nepal",
-    headline: "Dr. Kushal Kharel's psychiatry clinic in Kalanki, Kathmandu",
+    title: "Psychiatrist in Kathmandu",
+    headline: "Psychiatrist in Kathmandu: Dr. Kushal Kharel's clinic in Kalanki",
     shortDescription:
       "Location, hours, what to expect on your first visit, and how to reach Dr. Kushal Kharel's outpatient psychiatry clinic in Kalanki, Kathmandu, in person or online.",
     intro:
-      "Dr. Kushal Kharel's psychiatry clinic is an outpatient practice in Kalanki, Kathmandu — near Malpot Road and Kalanki Bhatbhateni Supermarket — offering psychiatric assessment, diagnosis, medication management and psychotherapy for children, adolescents, adults and older adults. It is a clinic, not a hospital: there's no inpatient admission or 24-hour emergency service, so it suits scheduled assessment and ongoing care rather than emergencies. Online consultation is available for patients elsewhere in Nepal or abroad who can't visit in person.",
+      "Looking for a psychiatrist in Kathmandu? Dr. Kushal Kharel's psychiatry clinic is an outpatient practice in Kalanki, Kathmandu — near Malpot Road and Kalanki Bhatbhateni Supermarket — offering psychiatric assessment, diagnosis, medication management and psychotherapy for children, adolescents, adults and older adults. It is a clinic, not a hospital: there's no inpatient admission or 24-hour emergency service, so it suits scheduled assessment and ongoing care rather than emergencies. Online consultation is available for patients elsewhere in Nepal or abroad who can't visit in person.",
     whoThisIsFor: [
       "Anyone looking for a psychiatry clinic they can visit in person in Kathmandu",
       "Patients wanting to know exactly where the clinic is and how to get there",
@@ -1286,7 +1286,15 @@ export const audiencePages: AudiencePage[] = [
     ],
     practicalNote:
       "The clinic is at Kalanki-14, Near Malpot Road, near Kalanki Bhatbhateni Supermarket, Kathmandu 44600, with roadside parking available nearby. Hours are Sunday–Friday 8:00 AM–10:00 PM and Saturday 10:00 AM–4:00 PM. Call or WhatsApp +977 9861800547 to book; for a psychiatric or medical emergency, go to the nearest hospital emergency department rather than waiting for a clinic appointment.",
+    guideSections: [
+      {
+        heading: "Clinic location",
+        body: "Kalanki-14, Near Malpot Road, near Kalanki Bhatbhateni Supermarket, Kathmandu 44600. Roadside parking is available nearby.",
+        link: { href: "https://maps.app.goo.gl/2t5B2EqgDKYMRLE48", label: "Get directions on Google Maps" },
+      },
+    ],
     searchTerms: [
+      "Psychiatrist in Kathmandu",
       "Psychiatry clinic in Kathmandu",
       "Psychiatric clinic Kathmandu",
       "Psychiatrist clinic Kalanki",

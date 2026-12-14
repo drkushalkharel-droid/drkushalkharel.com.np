@@ -49,7 +49,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/blog/": {
     "published": "2026-07-29",
-    "modified": "2026-10-31"
+    "modified": "2026-12-10"
   },
   "/blog/adult-adhd-nepal/": {
     "published": "2026-07-29",
@@ -61,7 +61,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/blog/alcohol-addiction-treatment-nepal/": {
     "published": "2026-07-29",
-    "modified": "2026-09-23"
+    "modified": "2026-12-10"
   },
   "/blog/alcohol-drug-rehab-referral-collaboration-nepal/": {
     "published": "2026-08-06",
@@ -162,6 +162,10 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   "/blog/exam-stress-see-board-exams-nepal/": {
     "published": "2026-08-05",
     "modified": "2026-08-06"
+  },
+  "/blog/father-drinks-too-much-help-nepal/": {
+    "published": "2026-12-10",
+    "modified": "2026-12-10"
   },
   "/blog/festival-alcohol-use-dashain-nepal/": {
     "published": "2026-08-06",
@@ -297,7 +301,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/blog/opioid-heroin-brown-sugar-addiction-treatment-nepal/": {
     "published": "2026-08-18",
-    "modified": "2026-08-18"
+    "modified": "2026-12-10"
   },
   "/blog/oppositional-defiant-disorder-parenting-nepal/": {
     "published": "2026-08-07",
@@ -413,7 +417,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/blog/smoking-cessation-quit-smoking-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-10"
   },
   "/blog/social-anxiety-treatment-nepal/": {
     "published": "2026-07-29",
@@ -450,6 +454,10 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   "/blog/suicide-warning-signs-how-to-help-nepal/": {
     "published": "2026-08-05",
     "modified": "2026-10-16"
+  },
+  "/blog/tramadol-addiction-treatment-nepal/": {
+    "published": "2026-12-10",
+    "modified": "2026-12-10"
   },
   "/blog/whatsapp-support-between-sessions-nepal/": {
     "published": "2026-08-31",

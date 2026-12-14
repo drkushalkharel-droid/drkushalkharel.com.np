@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Phone, MessageCircle } from "lucide-react";
 import CrisisBar from "./CrisisBar";
+import BreadcrumbJsonLd from "../BreadcrumbJsonLd";
 
 export const calmTools = [
   { href: "/calm-now/breathing-exercise/", title: "Breathing exercise", ne: "सास फेर्ने अभ्यास", note: "For panic, racing heart, tight chest" },
@@ -29,6 +30,7 @@ export default function CalmShell({
   const others = calmTools.filter((t) => t.href !== current);
   return (
     <main className="min-h-screen bg-stone-50 pb-20 pt-20 text-stone-900">
+      <BreadcrumbJsonLd trail={current ? [["Calm Now", "/calm-now/"], [title, current]] : [["Calm Now", "/calm-now/"]]} />
       <CrisisBar />
       <div className="mx-auto max-w-4xl px-6 pt-8 lg:px-8">
         <nav aria-label="Breadcrumb" className="text-sm text-stone-600">

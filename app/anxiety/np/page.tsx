@@ -4,6 +4,7 @@ import { anxietyExtraSectionsNp } from "../../data/anxietyExtraSections";
 import { hreflangAlternates } from "../../data/translationPairs";
 import { languageMetadata } from "../../lib/language";
 import { seoDescription, seoTitle } from "../../lib/seoText";
+import BreadcrumbJsonLd from "../../components/BreadcrumbJsonLd";
 
 const pageUrl = "https://drkushalkharel.com.np/anxiety/np";
 const title = seoTitle("/anxiety/np/", "चिन्ता विकार उपचार काठमाडौं | लक्षण, कारण र समाधान");
@@ -118,6 +119,7 @@ export default function AnxietyNepaliPage() {
 
   return (
     <>
+      <BreadcrumbJsonLd trail={[["Anxiety", "/anxiety/"], ["चिन्ता विकार", "/anxiety/np/"]]} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
