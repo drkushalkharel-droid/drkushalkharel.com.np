@@ -11,6 +11,9 @@ export type DocArticle = {
   sourceFile: string;
   description: string;
   sections: DocArticleSection[];
+  // Article-specific FAQs, shown on the page and emitted as FAQPage JSON-LD. Without this,
+  // the knowledge page falls back to a short generic English set.
+  faqs?: { question: string; answer: string }[];
   // Short, clean English condition name (e.g. "dementia", "PTSD") used to
   // build SEO/AEO-friendly section headings for articles that still use
   // generic clinical section labels ("Causes", "Diagnosis", etc.) instead

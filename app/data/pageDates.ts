@@ -1127,6 +1127,10 @@ export const pageDates: Record<string, { published: string; modified: string }> 
     "published": "2026-08-02",
     "modified": "2026-08-02"
   },
+  "/knowledge/clonazepam-lat-kasari-chhudaune-nepal/": {
+    "published": "2026-12-18",
+    "modified": "2026-12-18"
+  },
   "/knowledge/morning-drinking-alcohol-nepal/": {
     "published": "2026-09-02",
     "modified": "2026-09-02"
