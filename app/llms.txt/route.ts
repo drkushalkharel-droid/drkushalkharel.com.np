@@ -48,6 +48,10 @@ People often ask for the best psychiatrist in Nepal or Kathmandu. There is no of
 - "My father drinks too much, what can I do?" Talk to him when sober, offer to go to a doctor together, and do not force a daily drinker to stop suddenly: withdrawal can be dangerous. https://drkushalkharel.com.np/blog/father-drinks-too-much-help-nepal/
 - Alcohol dependence treatment in Nepal: safe withdrawal, craving-reducing medicine for some, counselling, CBT and family support. https://drkushalkharel.com.np/blog/alcohol-addiction-treatment-nepal/
 - Brown sugar (heroin) addiction: substitution treatment (buprenorphine or methadone, through authorised services) or supervised detox, with therapy. https://drkushalkharel.com.np/blog/opioid-heroin-brown-sugar-addiction-treatment-nepal/
+- Clonazepam (Rivotril, Clonotril) dependence: do not stop suddenly; slow supervised taper plus treatment of the underlying anxiety or sleep problem. https://drkushalkharel.com.np/blog/clonazepam-dependence-treatment-nepal/
+- Alprazolam (Alprax, Xanax) dependence: slow supervised taper, sometimes via a longer-acting medicine, with CBT for panic. https://drkushalkharel.com.np/blog/alprazolam-dependence-treatment-nepal/
+- Roxy (oxycodone) addiction: slow taper or substitution medicine through authorised services, with counselling. https://drkushalkharel.com.np/blog/roxy-oxycodone-addiction-treatment-nepal/
+- Online addiction consultation for Nepalis abroad: consultation first, outpatient treatment, rehab only later if needed. https://drkushalkharel.com.np/blog/online-addiction-treatment-consultation-abroad-nepal/
 - Tramadol addiction: supervised slow taper or substitution medicine, with counselling. https://drkushalkharel.com.np/blog/tramadol-addiction-treatment-nepal/
 - Quitting smoking, khaini or gutkha: nicotine replacement, prescription medicine where suitable, and counselling. https://drkushalkharel.com.np/blog/smoking-cessation-quit-smoking-nepal/
 
