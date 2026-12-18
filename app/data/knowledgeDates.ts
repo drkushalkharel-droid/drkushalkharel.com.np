@@ -22,6 +22,8 @@ export const knowledgeDates: Record<string, { published: string; modified: strin
   "psychiatric-medication-right-or-wrong-nepal": { published: "2026-09-02", modified: "2026-09-02" },
   "non-restorative-sleep-nepal": { published: "2026-09-02", modified: "2026-09-02" },
   "clonazepam-lat-kasari-chhudaune-nepal": { published: "2026-12-18", modified: "2026-12-18" },
+  "alprazolam-lat-kasari-chhudaune-nepal": { published: "2026-12-18", modified: "2026-12-18" },
+  "roxy-oxycodone-lat-kasari-chhudaune-nepal": { published: "2026-12-18", modified: "2026-12-18" },
   "morning-drinking-alcohol-nepal": { published: "2026-09-02", modified: "2026-09-02" },
   "overthinking-kasari-niko-parne-nepal": { published: "2026-09-02", modified: "2026-09-02" },
   "internet-ma-lakshan-search-garne-nepal": { published: "2026-09-02", modified: "2026-09-02" },

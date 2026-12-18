@@ -22,6 +22,8 @@ export const translationPairs: TranslationPair[] = [
     ne: `/ne/bideshma-nepali/${slug}/`,
   })),
   { en: "/blog/clonazepam-dependence-treatment-nepal/", ne: "/knowledge/clonazepam-lat-kasari-chhudaune-nepal/" },
+  { en: "/blog/alprazolam-dependence-treatment-nepal/", ne: "/knowledge/alprazolam-lat-kasari-chhudaune-nepal/" },
+  { en: "/blog/roxy-oxycodone-addiction-treatment-nepal/", ne: "/knowledge/roxy-oxycodone-lat-kasari-chhudaune-nepal/" },
   { en: "/anxiety/", ne: "/anxiety/np/" },
   { en: "/help-relative-abroad-see-psychiatrist/", ne: "/knowledge/help-relative-abroad-psychiatrist-nepal/" },
   { en: "/home-visit-psychiatrist-nepal/", ne: "/knowledge/home-visit-psychiatric-assessment-nepal/" },
