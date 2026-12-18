@@ -66,6 +66,53 @@ function displayHeading(heading: string, topic?: string) {
   return topic ? build(topic) : genericHeadingFallback[heading];
 }
 
+const nepaliFaqQuestions: Record<string, (topic: string) => string> = {
+  "Clinical Definition": (topic) => `${topic} भनेको के हो?`,
+  "Signs and Symptoms": (topic) => `${topic} का लक्षण के-के हुन्?`,
+  "Symptoms": (topic) => `${topic} का लक्षण के-के हुन्?`,
+  "Causes": (topic) => `${topic} किन हुन्छ?`,
+  "Risk Factors": (topic) => `${topic} को जोखिम कारक के-के हुन्?`,
+  "Transmission": (topic) => `${topic} सर्छ वा वंशाणुगत हुन्छ?`,
+  "Diagnosis": (topic) => `${topic} को निदान कसरी गरिन्छ?`,
+  "Types": (topic) => `${topic} का प्रकार के-के हुन्?`,
+  "Treatment": (topic) => `${topic} को उपचार कसरी गरिन्छ?`,
+};
+
+// FAQ pairs for the page, shown visibly and emitted as FAQPage JSON-LD (the two must match).
+// Uses the article's own FAQs when it has them. Otherwise they are derived from the article's
+// own question-style sections: the heading becomes the question and the section's opening
+// complete sentences become the answer, so nothing is written that the page does not already say.
+function deriveFaqs(article: NonNullable<ReturnType<typeof getArticle>>, lang: string): { question: string; answer: string }[] {
+  if (article.faqs) return article.faqs;
+  const out: { question: string; answer: string }[] = [];
+  for (const section of article.sections) {
+    let question =
+      lang === "ne" && article.topic && nepaliFaqQuestions[section.heading]
+        ? nepaliFaqQuestions[section.heading](article.topic)
+        : displayHeading(section.heading, article.topic);
+    const parts = question.split(" | ");
+    if (parts.length > 1) {
+      const ne = parts.find((p) => /[\u0900-\u097F]/.test(p));
+      const en = parts.find((p) => !/[\u0900-\u097F]/.test(p));
+      question = (lang === "ne" ? ne : en) ?? parts[0];
+    }
+    question = question.trim();
+    if (!/[?？]$/.test(question)) continue;
+    const firstParagraph = section.body.split("\n").find((line) => line.trim())?.trim() ?? "";
+    const sentences = firstParagraph.split(/(?<=।)\s*|(?<=[.!?])\s+/).filter(Boolean);
+    let answer = "";
+    for (const sentence of sentences) {
+      if ((answer + " " + sentence).trim().length > 380) break;
+      answer = (answer + " " + sentence).trim();
+      if (answer.length >= 140) break;
+    }
+    if (answer.length < 60) continue;
+    out.push({ question, answer });
+    if (out.length === 6) break;
+  }
+  return out.length >= 3 ? out : [];
+}
+
 export function generateStaticParams() {
   return docArticles.map((article) => ({ slug: article.slug }));
 }
@@ -186,24 +233,8 @@ export default async function KnowledgeArticlePage({
       ? seoTitleFor(`/knowledge/${article.slug}/`, article.title)
       : article.title;
 
-  const faqs: string[][] = article.faqs ? article.faqs.map((f) => [f.question, f.answer]) : [
-    [
-      "When should I see a psychiatrist for this issue?",
-      "Seek a psychiatric assessment when symptoms persist, interfere with daily life, or involve safety concerns. Early review can make treatment more effective."
-    ],
-    [
-      "Is online consultation available?",
-      "Yes. Online consultation can be appropriate for selected follow-up appointments, medication reviews and psychoeducation, but urgent safety concerns should be managed in person."
-    ],
-    [
-      "Will I definitely need medication?",
-      "Not always. Treatment is individualised and may include therapy, lifestyle support or medication depending on the person’s symptoms and needs."
-    ],
-    [
-      "Can this condition be treated in Nepal?",
-      "Many people benefit from evidence-based psychiatric care in Nepal. Treatment options include therapy, medication and practical support tailored to local needs."
-    ],
-  ];
+  const faqItems = deriveFaqs(article, pageLang);
+  const faqs: string[][] = faqItems.map((f) => [f.question, f.answer]);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -222,17 +253,21 @@ export default async function KnowledgeArticlePage({
         // author + reviewedBy (Person @id), datePublished, dateModified, lastReviewed
         ...(dates ? buildArticleProvenance(dates) : { reviewedBy: doctorRef }),
       },
-      {
-        "@type": "FAQPage",
-        mainEntity: faqs.map(([question, answer]) => ({
-          "@type": "Question",
-          name: question,
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: answer,
-          },
-        })),
-      },
+      ...(faqs.length > 0
+        ? [
+            {
+              "@type": "FAQPage",
+              mainEntity: faqs.map(([question, answer]) => ({
+                "@type": "Question",
+                name: question,
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: answer,
+                },
+              })),
+            },
+          ]
+        : []),
     ],
   };
 
@@ -373,11 +408,11 @@ export default async function KnowledgeArticlePage({
             </Fragment>
           ))}
 
-          {article.faqs && (
+          {faqItems.length > 0 && (
             <section id="faq" className="rounded-lg border border-stone-200 bg-white p-6 shadow-sm md:p-8">
-              <h2 className="text-3xl font-bold text-sage-950">धेरै सोधिने प्रश्नहरू</h2>
+              <h2 className="text-3xl font-bold text-sage-950">{pageLang === "ne" ? "धेरै सोधिने प्रश्नहरू" : "Frequently asked questions"}</h2>
               <div className="mt-5 space-y-5">
-                {article.faqs.map((faq) => (
+                {faqItems.map((faq) => (
                   <div key={faq.question}>
                     <h3 className="text-xl font-bold text-stone-950">{faq.question}</h3>
                     <p className="mt-2 text-lg leading-9 text-stone-700">{faq.answer}</p>
