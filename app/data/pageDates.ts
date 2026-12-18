@@ -17,7 +17,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/adhd-treatment-kathmandu/": {
     "published": "2026-08-21",
-    "modified": "2026-09-27"
+    "modified": "2026-12-18"
   },
   "/adhd/": {
     "published": "2026-08-26",
