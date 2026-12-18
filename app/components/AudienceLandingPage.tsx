@@ -225,6 +225,17 @@ export default function AudienceLandingPage({
                     {paragraph}
                   </p>
                 ))}
+                {section.links && (
+                  <ul className="mt-4 list-disc space-y-2 pl-6">
+                    {section.links.map((l) => (
+                      <li key={l.href}>
+                        <Link href={l.href} className="font-semibold text-sage-700 underline">
+                          {l.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 {section.link && (
                   <p className="mt-4">
                     <Link href={section.link.href} className="font-semibold text-sage-700 underline">

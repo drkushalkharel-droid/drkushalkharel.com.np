@@ -6,8 +6,12 @@
 // `reviewed` is optional: set it only if the doctor reviews an article without
 // editing it; otherwise the last-reviewed date is taken to be `modified`.
 export const articleDates: Record<string, { published: string; modified: string; reviewed?: string }> = {
+  "clonazepam-dependence-treatment-nepal": { published: "2026-12-18", modified: "2026-12-18" },
+  "alprazolam-dependence-treatment-nepal": { published: "2026-12-18", modified: "2026-12-18" },
+  "roxy-oxycodone-addiction-treatment-nepal": { published: "2026-12-18", modified: "2026-12-18" },
+  "online-addiction-treatment-consultation-abroad-nepal": { published: "2026-12-18", modified: "2026-12-18" },
   "father-drinks-too-much-help-nepal": { published: "2026-12-10", modified: "2026-12-10" },
-  "tramadol-addiction-treatment-nepal": { published: "2026-12-10", modified: "2026-12-10" },
+  "tramadol-addiction-treatment-nepal": { published: "2026-12-10", modified: "2026-12-18" },
   "adult-adhd-nepal": { published: "2026-07-29", modified: "2026-07-29" },
   "adult-autism-late-diagnosis-nepal": { published: "2026-08-06", modified: "2026-08-06" },
   "alcohol-addiction-treatment-nepal": { published: "2026-07-29", modified: "2026-12-10" },

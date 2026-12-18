@@ -21,7 +21,7 @@ export type AudiencePage = {
   diagram?: { src: string; alt: string; caption: string };
   // Longer clinical sections shown between "Common concerns" and the FAQ. Used where a
   // separate article on the same topic was merged into this page.
-  guideSections?: { heading: string; body: string; link?: { href: string; label: string } }[];
+  guideSections?: { heading: string; body: string; link?: { href: string; label: string }; links?: { href: string; label: string }[] }[];
   // Nepali-language sections (rendered as lang="ne") merged in from a Nepali guide on the same topic.
   nepaliSections?: { heading: string; body: string }[];
   // A short table of facts shown in the first screen (used for prices). Only put confirmed facts here.
@@ -818,6 +818,31 @@ export const audiencePages: AudiencePage[] = [
       "Alcohol rehab referral Nepal",
       "Addiction treatment doctor Kathmandu",
       "Addiction recovery specialist Nepal",
+    ],
+    guideSections: [
+      {
+        heading: "Common addictions in Nepal and how each is treated",
+        body:
+          "The substances people most often seek help for in Nepal are alcohol, tobacco and gutkha, cannabis, brown sugar (heroin), and prescription tablets that began as medicine: sleeping and anxiety tablets such as clonazepam (Rivotril, Clonotril) and alprazolam (Alprax, Xanax), and strong painkillers such as tramadol and Roxy (oxycodone). Gambling and mobile or gaming overuse are also rising. Each needs a different approach to stopping safely, so each has its own guide.\n\nClonazepam and alprazolam must not be stopped suddenly because of seizure risk, and are reduced slowly. Tramadol, Roxy and brown sugar are opioids, and are treated with a slow taper or a substitution medicine plus counselling. Alcohol withdrawal can also be dangerous and needs medical guidance.",
+      },
+      {
+        heading: "Treatment by phone or video, including from abroad",
+        body:
+          "You do not need to be in Nepal. People abroad, and families calling on their behalf, can have a confidential phone, WhatsApp or video consultation. Care starts with the consultation and moves straight into outpatient treatment: a safe taper or substitution where suitable, treatment of anxiety, sleep or mood, counselling and family guidance. This is not rehabilitation. Rehab is recommended later, gradually, only if outpatient care is not enough or it is unsafe.",
+        link: { href: "/blog/online-addiction-treatment-consultation-abroad-nepal/", label: "How online addiction treatment works" },
+      },
+      {
+        heading: "Guides by substance",
+        body: "Open the guide for the substance you are concerned about.",
+        links: [
+          { href: "/blog/clonazepam-dependence-treatment-nepal/", label: "Clonazepam (Rivotril, Clonotril) dependence" },
+          { href: "/blog/alprazolam-dependence-treatment-nepal/", label: "Alprazolam (Alprax, Xanax) dependence" },
+          { href: "/blog/roxy-oxycodone-addiction-treatment-nepal/", label: "Roxy (oxycodone) addiction" },
+          { href: "/blog/opioid-heroin-brown-sugar-addiction-treatment-nepal/", label: "Brown sugar and opioid addiction" },
+          { href: "/blog/tramadol-addiction-treatment-nepal/", label: "Tramadol addiction" },
+          { href: "/blog/alcohol-addiction-treatment-nepal/", label: "Alcohol addiction" },
+        ],
+      },
     ],
     diagram: {
       src: "/images/diagrams/addiction-craving-cycle.webp",

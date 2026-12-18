@@ -455,9 +455,25 @@ export const pageDates: Record<string, { published: string; modified: string }> 
     "published": "2026-08-05",
     "modified": "2026-10-16"
   },
+  "/blog/clonazepam-dependence-treatment-nepal/": {
+    "published": "2026-12-18",
+    "modified": "2026-12-18"
+  },
+  "/blog/alprazolam-dependence-treatment-nepal/": {
+    "published": "2026-12-18",
+    "modified": "2026-12-18"
+  },
+  "/blog/roxy-oxycodone-addiction-treatment-nepal/": {
+    "published": "2026-12-18",
+    "modified": "2026-12-18"
+  },
+  "/blog/online-addiction-treatment-consultation-abroad-nepal/": {
+    "published": "2026-12-18",
+    "modified": "2026-12-18"
+  },
   "/blog/tramadol-addiction-treatment-nepal/": {
     "published": "2026-12-10",
-    "modified": "2026-12-10"
+    "modified": "2026-12-18"
   },
   "/blog/whatsapp-support-between-sessions-nepal/": {
     "published": "2026-08-31",
