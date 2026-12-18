@@ -186,7 +186,7 @@ export default async function KnowledgeArticlePage({
       ? seoTitleFor(`/knowledge/${article.slug}/`, article.title)
       : article.title;
 
-  const faqs = [
+  const faqs: string[][] = article.faqs ? article.faqs.map((f) => [f.question, f.answer]) : [
     [
       "When should I see a psychiatrist for this issue?",
       "Seek a psychiatric assessment when symptoms persist, interfere with daily life, or involve safety concerns. Early review can make treatment more effective."
@@ -372,6 +372,20 @@ export default async function KnowledgeArticlePage({
               )}
             </Fragment>
           ))}
+
+          {article.faqs && (
+            <section id="faq" className="rounded-lg border border-stone-200 bg-white p-6 shadow-sm md:p-8">
+              <h2 className="text-3xl font-bold text-sage-950">धेरै सोधिने प्रश्नहरू</h2>
+              <div className="mt-5 space-y-5">
+                {article.faqs.map((faq) => (
+                  <div key={faq.question}>
+                    <h3 className="text-xl font-bold text-stone-950">{faq.question}</h3>
+                    <p className="mt-2 text-lg leading-9 text-stone-700">{faq.answer}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
 
           <RelatedContent
             path={`/knowledge/${article.slug}/`}
