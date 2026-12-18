@@ -953,11 +953,11 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/alcohol-dependence-syndrome/": {
     "published": "2026-07-06",
-    "modified": "2026-07-06"
+    "modified": "2026-12-18"
   },
   "/knowledge/alcohol-effects-body-brain-nepal/": {
     "published": "2026-09-02",
-    "modified": "2026-09-02"
+    "modified": "2026-12-18"
   },
   "/knowledge/alcohol-substance-use-suicide-risk-nepal/": {
     "published": "2026-08-06",
@@ -1141,7 +1141,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/morning-drinking-alcohol-nepal/": {
     "published": "2026-09-02",
-    "modified": "2026-09-02"
+    "modified": "2026-12-18"
   },
   "/knowledge/motor-disorder/": {
     "published": "2026-07-06",
