@@ -1947,6 +1947,27 @@ export const audiencePages: AudiencePage[] = [
         body:
           "Treatment is individualised. It may include stimulant or non-stimulant medication, behavioral strategies, or both, depending on symptom severity, age and personal preference. Medication is one option, not a default. For adults, practical strategies for work or study routines usually go alongside it; for children, parent guidance and school-based support may be added. The plan is adjusted at follow-up based on what is actually helping.\n\nIf a school or an employer needs documentation, Dr. Kharel writes a report based on the genuine clinical findings.",
       },
+      {
+        heading: "How does Dr. Kharel assess ADHD, step by step?",
+        body:
+          "Step 1 is a detailed interview about attention, restlessness, impulsivity and organisation, and how they show up at home, school or work. Step 2 is the developmental history: ADHD starts in childhood, so for adults I ask about school reports, early difficulties and what family members remember. Step 3 is a standard rating scale, such as the ASRS for adults, together with family history. Step 4 is checking for other causes or companions of the same symptoms, including anxiety, depression, poor sleep, trauma, thyroid or other medical problems, and substance use, because these can look like ADHD or sit alongside it. Step 5 is a diagnosis and plan explained in plain words. Where the picture is unclear, psychometric testing with a psychologist is added.\n\nA diagnosis is made only when the pattern is genuinely there, so some people are told they do not have ADHD and are helped with what is actually causing the problem.",
+      },
+      {
+        heading: "Can I have an online ADHD assessment?",
+        body:
+          "Yes. The clinical interview, history, rating scales and treatment planning can be done by video or phone, so people anywhere in Nepal, and Nepalis abroad, do not have to travel to Kathmandu. Family members can join with your agreement, and school or work records can be shared by email or WhatsApp. If formal psychometric testing is needed, that part is done in person with a psychologist. Follow-up reviews can also be online.",
+        link: { href: "/online-psychiatrist-nepal/", label: "Online psychiatrist consultation in Nepal" },
+      },
+      {
+        heading: "Can Dr. Kharel provide a letter for extra time and accommodations?",
+        body:
+          "When it is clinically justified, yes. After a proper assessment, Dr. Kharel can issue a signed report or letter stating the diagnosis, how it affects attention, working speed or organisation, and the supports he recommends, such as extra time in exams, a separate or quiet room, breaks, instructions given in writing, or flexibility with deadlines and workload. These can be addressed to a school, college, university, examining body or employer in Nepal, or to an institution abroad.\n\nThe letter reflects the real findings. It is not issued without an assessment, and it cannot be written to order. Whether and what accommodations are granted is decided by the institution or examining body, so it is wise to ask them which format and details they need before the appointment, and to bring or send their form if they have one. Letters for students and exams are best requested well ahead of the deadline.",
+      },
+      {
+        heading: "Patients are referred from across Nepal",
+        body:
+          "Dr. Kharel is regularly referred patients with suspected ADHD by families, teachers, counsellors and other doctors from across Nepal, not only from Kathmandu. Online assessment means a referral from Pokhara, Biratnagar, Butwal or any other district can be seen without a long journey. Referring clinicians are welcome to send a brief note with the concern and any school or medical records, and a written summary is provided back with the patient's consent.",
+      },
     ],
     doctorsApproach:
       "With adult ADHD especially, I spend real time on the childhood history, because the diagnosis needs that pattern to have been there early even if it was never named at the time. Treatment is rarely medication alone in my practice — practical strategies for work or study routines usually go alongside it, and I adjust based on what's actually helping at follow-up.",
@@ -1991,6 +2012,26 @@ export const audiencePages: AudiencePage[] = [
       caption: "ADHD affects the brain's executive function system — attention, organization, and impulse control — not just \"focus.\"",
     },
     faqs: [
+      {
+        question: "Can I get an ADHD assessment online in Nepal?",
+        answer:
+          "Yes. The interview, history, rating scales and treatment plan can be done by video or phone from anywhere in Nepal or abroad. If formal psychometric testing is needed, that part is done in person with a psychologist.",
+      },
+      {
+        question: "Can Dr. Kharel write a letter for extra exam time or school accommodations?",
+        answer:
+          "Yes, when it is clinically justified after a full assessment. The letter states the diagnosis, how it affects the student and the recommended supports. It is based on real findings and cannot be written without assessment. The institution or examining body decides what it grants.",
+      },
+      {
+        question: "Can I get an ADHD letter for my workplace?",
+        answer:
+          "Yes, after assessment, a report can describe the diagnosis and reasonable workplace adjustments such as written instructions, flexible deadlines or a quieter space, for an employer in Nepal or abroad.",
+      },
+      {
+        question: "Do you accept referrals for ADHD from other districts and doctors?",
+        answer:
+          "Yes. Families, teachers, counsellors and doctors from across Nepal refer patients, and online assessment avoids the need to travel. With consent, a written summary is sent back to the referrer.",
+      },
       {
         question: "How is ADHD diagnosed in Kathmandu?",
         answer:
