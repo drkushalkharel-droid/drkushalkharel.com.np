@@ -989,15 +989,15 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/boost-mental-health/": {
     "published": "2026-07-18",
-    "modified": "2026-07-18"
+    "modified": "2026-12-19"
   },
   "/knowledge/building-resilience/": {
     "published": "2026-08-02",
-    "modified": "2026-08-02"
+    "modified": "2026-12-19"
   },
   "/knowledge/burnout-at-work/": {
     "published": "2026-08-02",
-    "modified": "2026-08-02"
+    "modified": "2026-12-19"
   },
   "/knowledge/chatgpt-ma-mansik-samasya-sodhnu-psychiatrist-kahile-nepal/": {
     "published": "2026-10-28",
@@ -1021,7 +1021,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/coping-with-anxiety/": {
     "published": "2026-08-02",
-    "modified": "2026-08-02"
+    "modified": "2026-12-19"
   },
   "/knowledge/counselling-services-nepal/": {
     "published": "2026-09-01",
@@ -1065,7 +1065,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/grief-and-loss/": {
     "published": "2026-08-05",
-    "modified": "2026-08-05"
+    "modified": "2026-12-19"
   },
   "/knowledge/help-relative-abroad-psychiatrist-nepal/": {
     "published": "2026-08-27",
@@ -1073,7 +1073,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/helping-your-child-everyday-mental-wellbeing-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/home-visit-psychiatric-assessment-nepal/": {
     "published": "2026-08-24",
@@ -1093,7 +1093,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/low-sexual-desire-arousal-problems-men-women-nepal/": {
     "published": "2026-10-31",
-    "modified": "2026-10-31"
+    "modified": "2026-12-19"
   },
   "/knowledge/managing-depression/": {
     "published": "2026-09-23",
@@ -1113,19 +1113,19 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/mental-health-insurance-coverage-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/mental-health-myths-and-facts-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/mental-health-stigma/": {
     "published": "2026-08-02",
-    "modified": "2026-08-02"
+    "modified": "2026-12-19"
   },
   "/knowledge/mindfulness-for-beginners/": {
     "published": "2026-08-02",
-    "modified": "2026-08-02"
+    "modified": "2026-12-19"
   },
   "/knowledge/clonazepam-lat-kasari-chhudaune-nepal/": {
     "published": "2026-12-18",
@@ -1153,11 +1153,11 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/nutrition-diet-mental-health-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/obsessive-compulsive-disorder/": {
     "published": "2026-08-05",
-    "modified": "2026-08-05"
+    "modified": "2026-12-19"
   },
   "/knowledge/ocd-lakshan-upchar-nepali-guide/": {
     "published": "2026-10-28",
@@ -1181,7 +1181,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/panic-attacks-what-to-do/": {
     "published": "2026-08-02",
-    "modified": "2026-08-02"
+    "modified": "2026-12-19"
   },
   "/knowledge/pesticide-self-poisoning-prevention-nepal/": {
     "published": "2026-08-06",
@@ -1189,7 +1189,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/premature-ejaculation-shighra-skhalan-treatment-nepal/": {
     "published": "2026-10-31",
-    "modified": "2026-10-31"
+    "modified": "2026-12-19"
   },
   "/knowledge/psychiatric-medication-right-or-wrong-nepal/": {
     "published": "2026-09-02",
@@ -1213,15 +1213,15 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/self-care-caregivers/": {
     "published": "2026-08-02",
-    "modified": "2026-08-02"
+    "modified": "2026-12-19"
   },
   "/knowledge/sexual-health-performance-anxiety-intimacy-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/sexual-performance-anxiety-treatment-nepal/": {
     "published": "2026-10-31",
-    "modified": "2026-10-31"
+    "modified": "2026-12-19"
   },
   "/knowledge/sleep-and-mental-health/": {
     "published": "2026-09-27",
@@ -1237,7 +1237,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/social-media-mental-health/": {
     "published": "2026-08-02",
-    "modified": "2026-08-02"
+    "modified": "2026-12-19"
   },
   "/knowledge/substance-use-disorder/": {
     "published": "2026-08-05",
@@ -1265,15 +1265,15 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/teen-mental-health-parents/": {
     "published": "2026-08-02",
-    "modified": "2026-08-02"
+    "modified": "2026-12-19"
   },
   "/knowledge/therapy-types-explained/": {
     "published": "2026-08-02",
-    "modified": "2026-08-02"
+    "modified": "2026-12-19"
   },
   "/knowledge/therapy-vs-medication-which-is-right-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/udasi-ra-depression-ko-pharak-nepal/": {
     "published": "2026-10-28",
@@ -1281,7 +1281,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/when-do-you-need-counselling/": {
     "published": "2026-09-02",
-    "modified": "2026-09-02"
+    "modified": "2026-12-19"
   },
   "/knowledge/yati-sano-kurama/": {
     "published": "2026-07-14",

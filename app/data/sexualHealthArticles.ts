@@ -20,6 +20,12 @@ const NOTE = [
 export const sexualHealthArticles: DocArticle[] = [
   {
     slug: "sexual-performance-anxiety-treatment-nepal",
+    faqs: [
+      {"question": "What is sexual performance anxiety?", "answer": "Persistent worry before or during sex about whether your body will respond, whether you will satisfy your partner, or whether you will fail. It affects men and women."},
+      {"question": "How does worry make the problem worse?", "answer": "Anxiety switches on the body's stress response, which works against arousal. One difficult experience leads to fear of the next, and watching yourself during sex makes the problem more likely."},
+      {"question": "How is sexual performance anxiety treated?", "answer": "After assessing symptoms, relationship, sleep, mood, substance use and medical conditions, the main treatment is talking therapy, especially CBT and sex-therapy-style exercises that reduce pressure."},
+      {"question": "What can I try myself?", "answer": "Talk openly with your partner, shift focus from performance to closeness and touch, reduce pornography use, limit alcohol before sex, protect sleep and practise slow breathing."},
+    ],
     title: "Sexual Performance Anxiety Treatment in Nepal",
     category: "Sexual Health",
     language: "Bilingual",
@@ -136,6 +142,12 @@ export const sexualHealthArticles: DocArticle[] = [
   },
   {
     slug: "premature-ejaculation-shighra-skhalan-treatment-nepal",
+    faqs: [
+      {"question": "What is premature ejaculation?", "answer": "Ejaculating sooner than you or your partner would like, with little control, causing distress. In the usual medical definition, lifelong PE happens within about a minute of penetration."},
+      {"question": "What causes premature ejaculation?", "answer": "Lifelong PE may involve sensitivity of the ejaculation reflex and sometimes runs in families. Acquired PE is often linked to anxiety, stress, relationship difficulty, erectile problems, prostate or thyroid conditions or substance use."},
+      {"question": "How is premature ejaculation treated?", "answer": "Behavioural techniques such as start-stop and squeeze, pelvic-floor exercises, CBT and couple counselling, and treatment of coexisting erectile difficulty, depression or anxiety. Medicines may be considered after assessment."},
+      {"question": "Does masturbation cause premature ejaculation?", "answer": "No. It is not caused by masturbation in itself, not a sign of weak character, and not a loss of vital fluid that needs herbal or street remedies. It is common and treatable."},
+    ],
     title: "Premature Ejaculation Treatment in Nepal | शीघ्रपतन: कारण र उपचार",
     category: "Sexual Health",
     language: "Bilingual",
@@ -187,6 +199,12 @@ export const sexualHealthArticles: DocArticle[] = [
   },
   {
     slug: "low-sexual-desire-arousal-problems-men-women-nepal",
+    faqs: [
+      {"question": "What are desire and arousal problems?", "answer": "Little interest in sex, difficulty becoming aroused, or arousal that fades. They are common in both men and women and may come and go with life stages."},
+      {"question": "What causes low sexual desire?", "answer": "Stress and exhaustion, depression and anxiety, poor sleep, relationship conflict, past trauma, body-image worries, alcohol or drug use, and some medicines such as certain antidepressants and blood-pressure tablets."},
+      {"question": "How is low sexual desire treated?", "answer": "Treatment targets the cause: treating depression or anxiety, adjusting medicines with the prescribing doctor (never stop one on your own), improving sleep and stress, therapy such as CBT or couple counselling, and gradual exercises."},
+      {"question": "Is a difference in desire between partners a disorder?", "answer": "Not by itself. A mismatch in desire is common and is assessed together with mood, health and the relationship."},
+    ],
     title: "Low Sexual Desire Treatment in Nepal",
     category: "Sexual Health",
     language: "Bilingual",

@@ -36,6 +36,12 @@ import { sexualHealthArticles } from "./sexualHealthArticles";
 const baseDocArticles = [
   {
     "slug": "boost-mental-health",
+    "faqs": [
+      {"question": "What are simple daily habits that improve mental health?", "answer": "Protect your sleep with a consistent schedule, move your body regularly, stay connected with someone you trust, make stress manageable by breaking tasks into small steps, and be careful with alcohol, tobacco and drugs. Small, repeatable habits work best."},
+      {"question": "Does good mental health mean being happy all the time?", "answer": "No. Mental health means having enough emotional balance, energy and support to cope with daily life, work, study and setbacks, not feeling happy every moment."},
+      {"question": "When should I see a psychiatrist instead of relying on self-help?", "answer": "Seek a professional assessment if sadness, worry, panic, anger, sleep problems, substance use or loss of interest lasts two weeks or more, gets worse, or affects work, study, relationships or self-care."},
+      {"question": "What should I do if I am thinking of harming myself?", "answer": "Seek urgent help now: tell a trusted person, go to the nearest emergency department, or contact local emergency services. Do not stay alone."},
+    ],
     "title": "How to Boost Mental Health: Practical Daily Habits | मानसिक स्वास्थ्य कसरी सुधार्ने",
     "category": "Mental Wellness",
     "language": "Bilingual",
@@ -945,6 +951,12 @@ const baseDocArticles = [
   },
   {
     "slug": "when-do-you-need-counselling",
+    "faqs": [
+      {"question": "Do I really need counselling or am I overreacting?", "answer": "There is no minimum threshold of suffering. Counselling is often most useful when a difficulty is still manageable but starting to wear you down."},
+      {"question": "What situations bring people to counselling?", "answer": "Ongoing stress at work or study, relationship or family conflict, grief, adjusting to a big change such as migration or a new job, and persistent low mood or worry that has not reached a clinical level."},
+      {"question": "What are signs I should not wait any longer?", "answer": "Noticeable changes in sleep or appetite, withdrawing from people, small tasks feeling overwhelming, or relying more on alcohol or other substances."},
+      {"question": "When do I need a psychiatrist instead of counselling?", "answer": "When symptoms are severe or long-lasting, involve major changes in sleep, energy, thinking or perception, or include thoughts of self-harm. Counselling does not include medical diagnosis or medication."},
+    ],
     "title": "When Do You Need Counselling? Signs and Situations | कस्तो अवस्थामा काउन्सिलिङ चाहिन्छ?",
     "category": "Getting Treatment",
     "language": "Bilingual",
@@ -1017,6 +1029,12 @@ const baseDocArticles = [
   },
   {
     "slug": "coping-with-anxiety",
+    "faqs": [
+      {"question": "What are common symptoms of anxiety?", "answer": "Racing thoughts, restlessness, tense muscles, heart palpitations, sleep problems and avoidance. Noticing your triggers and the time of day they occur helps target strategies."},
+      {"question": "What can I do in the moment to reduce anxiety quickly?", "answer": "Grounding (5-4-3-2-1), slow diaphragmatic breathing (about 4 counts in and 6 out), progressive muscle relaxation and brief mindful observation can reduce acute symptoms within minutes."},
+      {"question": "What daily habits lower anxiety?", "answer": "Regular sleep, moderate exercise, limiting caffeine and alcohol, structured routines and social connection. Small consistent changes build up over weeks."},
+      {"question": "When should I seek professional help for anxiety?", "answer": "If anxiety severely limits daily life, causes panic attacks, or comes with substance use or suicidal thoughts. Effective treatments include CBT, medication and combined approaches."},
+    ],
     "title": "Coping with Anxiety: 12 Evidence-Based Strategies",
     "category": "Anxiety",
     "language": "Bilingual",
@@ -1033,6 +1051,12 @@ const baseDocArticles = [
   },
   {
     "slug": "burnout-at-work",
+    "faqs": [
+      {"question": "What are the signs of burnout?", "answer": "Burnout has three core components: exhaustion that rest does not fix, cynicism or detachment from work, and a reduced sense of accomplishment."},
+      {"question": "How is burnout different from ordinary tiredness or depression?", "answer": "Ordinary tiredness improves with rest or a break and usually lacks the cynicism and reduced accomplishment of burnout. Burnout is tied to a work or caregiving context, while depression affects mood across all areas of life."},
+      {"question": "How do I recover from burnout?", "answer": "Recovery usually needs more than a holiday: clearer boundaries around working hours, a direct conversation with a manager about workload where possible, delegating tasks, and rest. Lasting prevention depends on structural changes such as manageable workload and some autonomy."},
+      {"question": "When does burnout need professional mental health support?", "answer": "When exhaustion, cynicism and reduced functioning persist despite rest and practical changes, when mood problems spread into home life, when sleep or appetite change significantly, or when there are thoughts of hopelessness or self-harm."},
+    ],
     "title": "Burnout at Work: How to Recognize It and Recover",
     "category": "Workplace",
     "language": "Bilingual",
@@ -1050,6 +1074,12 @@ const baseDocArticles = [
   },
   {
     "slug": "mindfulness-for-beginners",
+    "faqs": [
+      {"question": "What is mindfulness?", "answer": "Mindfulness means deliberately paying attention to the present moment, what you sense, think or feel, without judging it. It is not about clearing your mind or reaching total calm."},
+      {"question": "How do I start a simple breathing exercise?", "answer": "Sit comfortably, breathe in slowly through the nose for a count of four, hold for two, and breathe out slowly through the mouth for six, making the out-breath longer than the in-breath."},
+      {"question": "My mind keeps wandering during mindfulness. Am I doing it wrong?", "answer": "No. A wandering mind is the normal experience for everyone, including long-term practitioners. Noticing it and returning your attention is the practice."},
+      {"question": "Can mindfulness replace therapy or medication?", "answer": "No. It can complement treatment and support recovery from anxiety, depression and stress, but it is not a replacement for diagnosis or treatment of a clinical condition."},
+    ],
     "title": "Mindfulness & Meditation for Beginners: A Simple Guide",
     "category": "Wellness",
     "language": "Bilingual",
@@ -1067,6 +1097,12 @@ const baseDocArticles = [
   },
   {
     "slug": "teen-mental-health-parents",
+    "faqs": [
+      {"question": "What are normal teen mood swings versus warning signs?", "answer": "Mood swings, irritability and wanting privacy are normal. Warning signs include a low or irritable mood lasting most of the day for weeks, a sustained drop in grades, skipping school, losing interest in friends, and isolation."},
+      {"question": "How can parents start a conversation with a teenager?", "answer": "Use low-pressure settings such as a car ride or walk, ask open questions, and listen without interrogating or lecturing."},
+      {"question": "What are signs of self-harm parents should know?", "answer": "Unexplained cuts, scratches or burns, long sleeves in warm weather, secrecy around bathroom or bedroom time, and sharp objects found among belongings. Any talk of suicide needs an urgent assessment."},
+      {"question": "When should I involve a psychiatrist?", "answer": "If warning signs persist for two weeks or more, worsen, affect school or friendships significantly, or involve self-harm or talk of suicide."},
+    ],
     "title": "Teen Mental Health: How Parents Can Help",
     "category": "Parenting",
     "language": "Bilingual",
@@ -1084,6 +1120,12 @@ const baseDocArticles = [
   },
   {
     "slug": "social-media-mental-health",
+    "faqs": [
+      {"question": "How does social media affect mental health?", "answer": "Through social comparison with curated highlights, sleep disruption from late-night scrolling, and fear of missing out, which can worsen mood and anxiety."},
+      {"question": "Who is most vulnerable?", "answer": "Adolescents and young adults are particularly vulnerable to social comparison and FOMO."},
+      {"question": "How can I use social media in a healthier way?", "answer": "Mute or unfollow accounts that leave you feeling worse, turn off non-essential notifications so checking is a deliberate choice, and keep the pre-sleep hour screen-free."},
+      {"question": "What are warning signs that use has become a problem?", "answer": "Being unable to cut down despite wanting to, using it to escape distressing feelings and feeling worse afterwards, significant sleep loss, or neglecting responsibilities."},
+    ],
     "title": "Social Media and Mental Health: Protect Your Wellbeing",
     "category": "Digital Wellbeing",
     "language": "Bilingual",
@@ -1100,6 +1142,12 @@ const baseDocArticles = [
   },
   {
     "slug": "building-resilience",
+    "faqs": [
+      {"question": "What is resilience?", "answer": "Resilience is the capacity to bend under stress without breaking and to recover functioning after a setback. It does not mean never feeling overwhelmed or simply toughing it out."},
+      {"question": "What helps build resilience?", "answer": "Having one or two people you can be honest with, a sense of purpose, regular sleep, movement and stable eating, and breaking overwhelming problems into manageable steps."},
+      {"question": "How do I start building resilience?", "answer": "Begin gradually: in the first week, protect sleep and reconnect with one person, then add one small, valued activity at a time rather than trying to change everything at once."},
+      {"question": "Is resilience-building enough if I have depression or anxiety?", "answer": "No. Self-directed habits help with everyday stress but are not a substitute for treatment of a diagnosable condition such as depression, an anxiety disorder or PTSD."},
+    ],
     "title": "Building Resilience: Habits That Make You More Mentally Strong",
     "category": "Resilience",
     "language": "Bilingual",
@@ -1117,6 +1165,12 @@ const baseDocArticles = [
   },
   {
     "slug": "panic-attacks-what-to-do",
+    "faqs": [
+      {"question": "What should I do during a panic attack?", "answer": "Slow your breathing (in for four, out for six), use grounding techniques, and let the wave of sensations rise and fall rather than fighting it. Most panic attacks pass within minutes."},
+      {"question": "What is happening in the body during a panic attack?", "answer": "The fight-or-flight alarm activates intensely without real danger, causing a surge of adrenaline that speeds the heart and breathing."},
+      {"question": "How can I tell a panic attack from a medical emergency?", "answer": "Chest pain spreading to the arm or jaw, one-sided weakness, slurred speech, fainting, or breathlessness that does not fit a panic pattern needs urgent medical care, particularly in someone with heart risk."},
+      {"question": "When should I seek help for panic attacks?", "answer": "If attacks recur, or you fear future attacks and avoid places or situations. CBT and other treatments work well."},
+    ],
     "title": "Panic Attacks: What to Do When One Happens",
     "category": "Anxiety",
     "language": "Bilingual",
@@ -1135,6 +1189,12 @@ const baseDocArticles = [
   },
   {
     "slug": "therapy-types-explained",
+    "faqs": [
+      {"question": "What is CBT?", "answer": "Cognitive behavioural therapy works on the idea that thoughts, feelings and behaviours influence each other. It is a first-line treatment for depression, anxiety disorders, OCD and other conditions."},
+      {"question": "What is DBT used for?", "answer": "Dialectical behaviour therapy was developed for chronic suicidality and borderline personality disorder, and is also used for severe emotion dysregulation and self-harm. It teaches mindfulness, distress tolerance, emotion regulation and interpersonal skills."},
+      {"question": "What is EMDR?", "answer": "EMDR is a structured therapy mainly for post-traumatic stress, in which a distressing memory is recalled in a controlled way while following guided bilateral stimulation such as eye movements."},
+      {"question": "How do I choose the right therapy?", "answer": "It depends on the diagnosis, severity, whether symptoms are trauma-related, how much structure and time you can commit to, and what is available. A psychiatrist can help decide."},
+    ],
     "title": "Therapy Types Explained: CBT, DBT, EMDR, and More",
     "category": "Therapy",
     "language": "Bilingual",
@@ -1154,6 +1214,12 @@ const baseDocArticles = [
   },
   {
     "slug": "mental-health-stigma",
+    "faqs": [
+      {"question": "Why is mental health stigma so strong in Nepal and South Asia?", "answer": "Mental illness is often hidden because families fear a diagnosis will affect marriage prospects, reputation in the community, or standing at work or school."},
+      {"question": "What are the real costs of stigma?", "answer": "People delay seeking help until symptoms are severe, sometimes only in crisis, and may stop medication early, hide appointments or refuse treatment."},
+      {"question": "How can language reduce stigma?", "answer": "Avoid using words like 'pagal' as an insult and prefer person-first language, such as 'a person living with depression' rather than 'a depressed person'."},
+      {"question": "What can families and workplaces do?", "answer": "Families can treat a mental health diagnosis like any other medical condition, supporting appointments and avoiding blame or secrecy. Workplaces can offer basic awareness and flexible support."},
+    ],
     "title": "Mental Health Stigma: How to Recognize and Reduce It",
     "category": "Public Health",
     "language": "Bilingual",
@@ -1171,6 +1237,12 @@ const baseDocArticles = [
   },
   {
     "slug": "self-care-caregivers",
+    "faqs": [
+      {"question": "What is caregiver burnout?", "answer": "Persistent physical and emotional exhaustion that does not improve with sleep, growing irritability toward the person you care for, and dread before caregiving tasks."},
+      {"question": "What is compassion fatigue?", "answer": "A related but distinct state of emotional depletion from repeatedly absorbing another person's suffering."},
+      {"question": "What realistic self-care can caregivers do?", "answer": "Protect small non-negotiable blocks of time, even fifteen minutes, share tasks with other family members, be specific about the help you need, and set boundaries without guilt."},
+      {"question": "When should a caregiver see a professional?", "answer": "If exhaustion, irritability, low mood or anxiety persist for weeks, sleep or appetite has changed significantly, you have lost interest in things you enjoyed, or you rely on alcohol or medication to cope."},
+    ],
     "title": "Self-Care for Caregivers: Preventing Compassion Fatigue",
     "category": "Caregiving",
     "language": "Bilingual",
@@ -1207,6 +1279,12 @@ const baseDocArticles = [
   },
   {
     "slug": "obsessive-compulsive-disorder",
+    "faqs": [
+      {"question": "What is OCD?", "answer": "OCD is a treatable psychiatric condition marked by unwanted repeated thoughts (obsessions) and behaviours (compulsions) done to reduce anxiety. Rituals can take hours and interfere with normal life."},
+      {"question": "What are common obsessions and compulsions?", "answer": "Obsessions include fear of contamination, doubts, intrusive images and need for exactness. Compulsions include handwashing, checking, counting, repeating or arranging until it feels right."},
+      {"question": "Why do rituals make OCD worse?", "answer": "A thought triggers anxiety, the compulsion brings quick relief, and the brain learns the compulsion 'worked', strengthening the cycle over time."},
+      {"question": "How is OCD treated?", "answer": "First-line treatment is CBT with exposure and response prevention (ERP), which gradually exposes a person to triggers while helping them resist the compulsion. Medication may also be used."},
+    ],
     "title": "Obsessive-Compulsive Disorder (OCD)",
     "topic": "obsessive-compulsive disorder (OCD)",
     "category": "Psychiatry",
@@ -1264,6 +1342,12 @@ const baseDocArticles = [
   },
   {
     "slug": "grief-and-loss",
+    "faqs": [
+      {"question": "What is grief?", "answer": "Grief is the natural human response to losing someone or something that mattered, including death, the end of a relationship, a major illness, a miscarriage, or loss of a role, home or way of life. There is no single right way to grieve."},
+      {"question": "What are common grief reactions?", "answer": "Disrupted sleep, changes in appetite, difficulty concentrating or making decisions, and waves of tearfulness. Some people feel they are searching for the person they lost or hear their voice."},
+      {"question": "How long does grief last?", "answer": "There is no fixed timeline. Most grief eases gradually, though healing is rarely a straight line."},
+      {"question": "When does grief need extra support?", "answer": "When someone feels stuck in intense yearning or disbelief many months after the loss, or cannot resume basic daily function. A psychiatrist or counsellor can help."},
+    ],
     "title": "Grief and Loss",
     "category": "Mental Wellness",
     "language": "Bilingual",
@@ -1549,6 +1633,12 @@ const baseDocArticles = [
   },
   {
     "slug": "mental-health-myths-and-facts-nepal",
+    "faqs": [
+      {"question": "Is mental illness caused by black magic or curses?", "answer": "No. Mental illness arises from a combination of biological, psychological and social factors. Believing otherwise often delays effective treatment."},
+      {"question": "Does seeing a psychiatrist mean you are crazy?", "answer": "No. Most people who see a psychiatrist are dealing with ordinary difficulties such as persistent worry, low mood, sleep problems or stress, not a severe disabling illness."},
+      {"question": "Do children and teenagers get depression and anxiety?", "answer": "Yes. Children and adolescents can have clinically significant depression and anxiety, not just temporary moodiness. Persistent sadness or loss of interest should be assessed."},
+      {"question": "Will I be on psychiatric medication forever?", "answer": "Not necessarily. Many conditions are treated for a defined period, and the length depends on the condition, severity and response. A psychiatrist reviews this regularly."},
+    ],
     "title": "Mental Health Myths and Facts in Nepal: What's True and What's Not | मानसिक स्वास्थ्य सम्बन्धी भ्रम र तथ्य",
     "category": "Mental Wellness",
     "language": "Bilingual",
@@ -1568,6 +1658,12 @@ const baseDocArticles = [
   },
   {
     "slug": "nutrition-diet-mental-health-nepal",
+    "faqs": [
+      {"question": "Can diet affect mood and anxiety?", "answer": "Yes. The gut and brain communicate constantly, and meal patterns, blood sugar swings, caffeine, alcohol and nutrient deficiencies can affect mood, energy and anxiety."},
+      {"question": "Which nutrients are linked to mood?", "answer": "Omega-3 fatty acids, vitamin D, B12, iron and folate. Deficiencies in iron, B12 and vitamin D are common in Nepal and can mimic or worsen depressive symptoms, and can be checked with a blood test."},
+      {"question": "What dietary changes can help?", "answer": "Eat three regular meals, include protein at each meal, add omega-3 sources a few times a week where accessible, get daily sunlight, and limit caffeine, tea and alcohol, particularly if you have anxiety or poor sleep. These are a support, not a cure."},
+      {"question": "When is diet not enough?", "answer": "If low mood, anxiety, poor concentration or fatigue persist despite good nutrition, sleep and routine, or are moderate to severe, a psychiatric assessment is the next step."},
+    ],
     "title": "Nutrition, Diet and Mental Health: What You Eat and How You Feel | खानपान र मानसिक स्वास्थ्य",
     "category": "Wellness",
     "language": "Bilingual",
@@ -1587,6 +1683,12 @@ const baseDocArticles = [
   },
   {
     "slug": "sexual-health-performance-anxiety-intimacy-nepal",
+    "faqs": [
+      {"question": "Are sexual difficulties common?", "answer": "Yes, far more common than the silence around the topic suggests, and psychological factors are involved in many cases."},
+      {"question": "What is performance anxiety?", "answer": "A cycle in which worry about sexual performance itself interferes with relaxing enough for the body to respond, which feeds more worry."},
+      {"question": "Can depression, anxiety or psychiatric medication affect sexual function?", "answer": "Yes. Depression and anxiety can reduce desire and satisfaction, and some medications, particularly some SSRIs, can affect desire, arousal or climax. Never stop a medicine on your own; discuss it with your doctor."},
+      {"question": "What does a psychiatric assessment for sexual difficulties involve?", "answer": "A private, non-judgemental discussion of the difficulty, its duration, current mood and anxiety, relationship context, physical health and current medications."},
+    ],
     "title": "Sexual Health and Performance Anxiety: When to See a Psychiatrist | यौन स्वास्थ्य र मानसिक कारण",
     "category": "Sexual Health",
     "language": "Bilingual",
@@ -1606,6 +1708,12 @@ const baseDocArticles = [
   },
   {
     "slug": "helping-your-child-everyday-mental-wellbeing-nepal",
+    "faqs": [
+      {"question": "How can parents support a child's mental wellbeing day to day?", "answer": "Listen without immediately lecturing, help children name their feelings, protect sleep even during exams, keep predictable routines and screen boundaries, and model healthy coping yourself."},
+      {"question": "Why does naming feelings matter for children?", "answer": "Many children struggle to describe feelings beyond 'fine' or 'bad', which makes it harder to process difficult emotions or ask for help. Naming feelings out loud in everyday moments builds that vocabulary."},
+      {"question": "How should parents balance academic pressure with rest?", "answer": "Ambition for a child's future is a loving instinct, but consistently putting study ahead of sleep, play and rest is associated with higher rates of anxiety and burnout in children."},
+      {"question": "When is everyday support not enough?", "answer": "When a child shows persistent low mood, marked anxiety, behaviour change, withdrawal, or sleep or appetite disruption lasting more than two weeks. A professional assessment is advised."},
+    ],
     "title": "Everyday Ways to Support Your Child's Mental Wellbeing in Nepal | बालबालिकाको दैनिक मानसिक स्वास्थ्य स्याहार",
     "category": "Parenting",
     "language": "Bilingual",
@@ -1625,6 +1733,12 @@ const baseDocArticles = [
   },
   {
     "slug": "therapy-vs-medication-which-is-right-nepal",
+    "faqs": [
+      {"question": "Is therapy or medication better?", "answer": "There is no single answer. It depends on the condition, its severity, your preference, past response and practical factors such as time and cost."},
+      {"question": "When is therapy alone often enough?", "answer": "For mild to moderate anxiety, mild depression, adjustment difficulties after a stressful event and many relationship or behavioural concerns, structured therapy such as CBT is often effective without medication."},
+      {"question": "When is medication usually recommended?", "answer": "For moderate to severe depression, significantly impairing anxiety disorders, bipolar disorder, psychosis, and when symptoms are too severe to engage with therapy."},
+      {"question": "Does combining therapy and medication work better?", "answer": "For many moderate to severe conditions, research shows the combination gives better outcomes than either alone, because medication can lower symptom intensity enough to engage with therapy."},
+    ],
     "title": "Therapy vs. Medication: Which Is Right for You? | थेरापी कि औषधि?",
     "category": "Therapy",
     "language": "Bilingual",
@@ -1644,6 +1758,12 @@ const baseDocArticles = [
   },
   {
     "slug": "mental-health-insurance-coverage-nepal",
+    "faqs": [
+      {"question": "Does health insurance cover psychiatric treatment in Nepal?", "answer": "Coverage exists but is inconsistent. Nepal's National Social Health Insurance scheme nominally includes mental health care, but in practice not every hospital or clinic provides it, and private policies may not cover mental health treatment fully."},
+      {"question": "What is more commonly covered by insurance?", "answer": "Inpatient psychiatric admission for a severe crisis is more likely to be covered, and some policies include a limited number of outpatient consultations. Ongoing follow-up, psychotherapy and counselling are less often covered."},
+      {"question": "What should I ask my insurer before starting treatment?", "answer": "Whether outpatient psychiatric consultations are covered and at which facilities, whether psychotherapy is included and how many sessions a year, and whether prescribed psychiatric medication is covered."},
+      {"question": "What are the options if insurance does not cover enough?", "answer": "Government hospitals generally offer psychiatric services at lower cost, usually with longer waits, and some helplines and NGO programmes offer free or low-cost support. Ask a clinic about fees and likely follow-up frequency upfront."},
+    ],
     "title": "Does Health Insurance Cover Psychiatric Treatment in Nepal? | बीमाले मानसिक उपचार धान्छ कि धान्दैन?",
     "category": "Getting Treatment",
     "language": "Bilingual",
