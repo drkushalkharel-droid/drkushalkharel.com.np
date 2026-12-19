@@ -1139,6 +1139,14 @@ export const pageDates: Record<string, { published: string; modified: string }> 
     "published": "2026-12-18",
     "modified": "2026-12-18"
   },
+  "/knowledge/tramadol-lat-kasari-chhudaune-nepal/": {
+    "published": "2026-12-19",
+    "modified": "2026-12-19"
+  },
+  "/knowledge/brown-sugar-lat-kasari-chhudaune-nepal/": {
+    "published": "2026-12-19",
+    "modified": "2026-12-19"
+  },
   "/knowledge/morning-drinking-alcohol-nepal/": {
     "published": "2026-09-02",
     "modified": "2026-12-18"
