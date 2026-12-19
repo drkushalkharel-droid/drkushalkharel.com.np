@@ -941,7 +941,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/after-suicide-attempt-recovery-follow-up-care-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/aithan-sleep-paralysis-nepal/": {
     "published": "2026-09-02",
@@ -961,7 +961,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/alcohol-substance-use-suicide-risk-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/anxiety-depression-treatment-options-nepal/": {
     "published": "2026-09-23",
@@ -1105,11 +1105,11 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/means-restriction-lethal-means-safety-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/media-werther-effect-samuhik-jimmewari/": {
     "published": "2026-07-14",
-    "modified": "2026-07-14"
+    "modified": "2026-12-19"
   },
   "/knowledge/mental-health-insurance-coverage-nepal/": {
     "published": "2026-08-06",
@@ -1185,7 +1185,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/pesticide-self-poisoning-prevention-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/premature-ejaculation-shighra-skhalan-treatment-nepal/": {
     "published": "2026-10-31",
@@ -1245,23 +1245,23 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/suicide-crisis-helplines-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/suicide-in-nepal-facts-myths-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/suicide-loss-postvention-grief-support-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/suicide-risk-nepali-migrant-workers-abroad/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/suicide-safety-plan-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/knowledge/teen-mental-health-parents/": {
     "published": "2026-08-02",
@@ -1289,7 +1289,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/youth-suicide-prevention-gatekeeper-guide-parents-teachers-nepal/": {
     "published": "2026-08-06",
-    "modified": "2026-08-06"
+    "modified": "2026-12-19"
   },
   "/medical-disclaimer/": {
     "published": "2026-07-08",

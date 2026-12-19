@@ -841,6 +841,14 @@ const baseDocArticles = [
   },
   {
     "slug": "media-werther-effect-samuhik-jimmewari",
+    "faqs": [
+      {"question": "सञ्चारमाध्यमले आत्महत्याको खबर कसरी लेख्नुपर्छ?", "answer": "सनसनीपूर्ण, विस्तृत वा महिमामण्डित प्रस्तुतिबाट बच्नुपर्छ, तरिकाको विवरण दिनुहुँदैन, र तथ्यमा आधारित सम्वेदनशील भाषा प्रयोग गर्नुपर्छ। WHO ले यसका लागि सुरक्षित रिपोर्टिङ मार्गदर्शन तयार गरेको छ।"},
+      {"question": "वेर्थर इफेक्ट भनेको के हो?", "answer": "आत्महत्यासम्बन्धी घटनाको सनसनीपूर्ण, विस्तृत वा महिमामण्डित प्रस्तुतिले संवेदनशील व्यक्तिमा नक्कल गर्ने प्रवृत्ति बढाउन सक्ने प्रभावलाई वेर्थर इफेक्ट भनिन्छ।"},
+      {"question": "पापागेनो इफेक्ट भनेको के हो?", "answer": "सञ्चारमाध्यमले संकटबाट पार पाएका व्यक्तिका कथा, सहयोग खोज्ने तरिका र आशाका पक्षहरू जिम्मेवारीपूर्वक प्रस्तुत गर्दा आत्महत्या रोक्न मद्दत गर्ने प्रभावलाई पापागेनो इफेक्ट भनिन्छ।"},
+      {"question": "आत्महत्या एउटै कारणले हुन्छ?", "answer": "हुँदैन। आर्थिक संकट, प्रणालीगत बेवास्ता, पारिवारिक र भावनात्मक कारणहरू मिलेर संचित हुन सक्छन्।"},
+      {"question": "पाठक र लेखकले के गर्न सक्छन्?", "answer": "भावनात्मक भाषाभन्दा तथ्यमा आधारित भाषा प्रयोग गर्ने, आत्महत्यालाई कमजोरी होइन उपचारयोग्य र रोक्न सकिने स्वास्थ्य समस्या ठान्ने, र वरपर कोही संकटमा देखिए सोध्न नडराई निर्णय नगरी सुन्ने।"},
+      {"question": "सहयोग कहाँ पाइन्छ?", "answer": "राष्ट्रिय आत्महत्या रोकथाम हेल्पलाइन 1166 (निःशुल्क, गोप्य, बिहान ८ देखि साँझ ८ बजेसम्म, नेपाल टेलिकम नेटवर्कबाट) मा सम्पर्क गर्नुहोस् वा नजिकको अस्पताल जानुहोस्।"},
+    ],
     "title": "मानिस किन आत्महत्याको बाटो रोज्छ? मिडिया, वेर्थर इफेक्ट र हाम्रो सामूहिक जिम्मेवारी",
     "category": "Suicide Prevention",
     "language": "Nepali",
@@ -1364,6 +1372,12 @@ const baseDocArticles = [
   },
   {
     "slug": "suicide-safety-plan-nepal",
+    "faqs": [
+      {"question": "What is a suicide safety plan?", "answer": "A short, personal, written plan prepared in advance, ideally with a psychiatrist, counsellor or trusted person, with a pre-decided sequence of steps to follow when distress becomes overwhelming. It is not a promise or a form of control."},
+      {"question": "What goes in a safety plan?", "answer": "Your personal warning signs, coping steps you can do alone, people and places that help, named people you can contact directly, making your environment safer, and when to go straight to emergency care."},
+      {"question": "Why is making the environment safer part of the plan?", "answer": "Suicidal crises are often short-lived, and a trusted family member temporarily holding items that could be used for self-harm can give time for the crisis to pass."},
+      {"question": "When should I stop coping alone and go to hospital?", "answer": "If you have a specific plan, have already taken a step to harm yourself, the coping steps are not helping, or you feel unable to keep yourself safe. Call Nepal's National Suicide Prevention Helpline at 1166 (free and confidential, 8:00 AM to 8:00 PM on the Nepal Telecom network), or go to the nearest hospital emergency department if there is any immediate danger."},
+    ],
     "title": "How to Make a Suicide Safety Plan: A Step-by-Step Guide for Nepal | सुरक्षा योजना कसरी बनाउने",
     "category": "Suicide Prevention",
     "language": "Bilingual",
@@ -1383,6 +1397,14 @@ const baseDocArticles = [
   },
   {
     "slug": "means-restriction-lethal-means-safety-nepal",
+    "faqs": [
+      {"question": "What is means restriction?", "answer": "Making items that could be used for self-harm harder to reach during a period of high risk, so a person in crisis has time for the urge to pass."},
+      {"question": "Why does it help?", "answer": "Suicidal crises are often intense but short-lived. Even a small delay or barrier between a person in crisis and a harmful means can get them safely through the highest-risk moment."},
+      {"question": "What does it look like at home?", "answer": "A trusted family member temporarily holds medication beyond a few days' supply, secures or removes sharp objects, and stores agricultural chemicals out of reach, ideally in a locked place."},
+      {"question": "Should I tell the person I am doing this?", "answer": "Where it is safe, yes. Explaining that you are holding these items for a while because you care tends to preserve trust better than secret removal."},
+      {"question": "Is means restriction permanent?", "answer": "No. It is a temporary act of care during a defined period of risk and should be reviewed with a treating clinician as safety improves."},
+      {"question": "Where can I get help right now?", "answer": "Call Nepal's National Suicide Prevention Helpline at 1166 (free and confidential, 8:00 AM to 8:00 PM on the Nepal Telecom network), or go to the nearest hospital emergency department if there is any immediate danger."},
+    ],
     "title": "Means Restriction: Making Your Home Safer During a Mental Health Crisis | जोखिमपूर्ण सामग्री हटाउने तरिका",
     "category": "Suicide Prevention",
     "language": "Bilingual",
@@ -1485,6 +1507,13 @@ const baseDocArticles = [
   },
   {
     "slug": "pesticide-self-poisoning-prevention-nepal",
+    "faqs": [
+      {"question": "Why is pesticide safety a suicide-prevention priority in Nepal?", "answer": "In farming communities, pesticide self-poisoning is among the most common methods in suicide deaths because these chemicals are inexpensive, widely available and often stored casually near the home."},
+      {"question": "How should farming households store pesticides safely?", "answer": "In original, clearly labelled containers, never repurposed food or drink bottles, in a separate lockable structure away from living areas, and buy only what the current season needs."},
+      {"question": "What are signs that a farming household is under strain?", "answer": "Financial stress from crop failure, debt, weather and land disputes, and isolation, often carried silently, particularly by men who feel unable to discuss financial failure."},
+      {"question": "What should I do if someone may have swallowed a pesticide?", "answer": "This is a medical emergency. Get the person to the nearest hospital or health post immediately, do not wait for symptoms and do not use home remedies. Bring the container if it is safe to do so."},
+      {"question": "Where can I find support?", "answer": "Call Nepal's National Suicide Prevention Helpline at 1166 (free and confidential, 8:00 AM to 8:00 PM on the Nepal Telecom network)."},
+    ],
     "title": "Pesticide Self-Poisoning in Nepal: A Preventable Cause of Suicide | विषादी सेवनबाट हुने आत्महत्या रोकथाम",
     "category": "Suicide Prevention",
     "language": "Bilingual",
@@ -1503,6 +1532,13 @@ const baseDocArticles = [
   },
   {
     "slug": "suicide-risk-nepali-migrant-workers-abroad",
+    "faqs": [
+      {"question": "Why are Nepali migrant workers at risk?", "answer": "Years of isolation far from family, demanding jobs, debt from recruitment fees and shame about admitting difficulty can create a heavy and often hidden mental health burden."},
+      {"question": "Why is it hard for families back home to see warning signs?", "answer": "They usually see only what the worker shares in brief calls, and many hide distress to avoid worrying the family or admitting migration has not gone as hoped."},
+      {"question": "How can I check in without adding pressure?", "answer": "Ask open questions such as 'how are you feeling, really', not only whether the salary is coming. If someone expresses hopelessness, take it seriously and encourage them to speak to someone."},
+      {"question": "Where can a worker get help while abroad?", "answer": "Nepal's diplomatic missions and labour attaché offices in major destination countries can help with welfare concerns, including support or emergency return, and some countries have their own crisis helplines."},
+      {"question": "Can families in Nepal get support?", "answer": "Yes. Families can call Nepal's National Suicide Prevention Helpline at 1166, and Dr. Kushal Kharel offers online consultations for people abroad and for their families."},
+    ],
     "title": "Suicide Risk Among Nepali Migrant Workers Abroad: Warning Signs for Families | वैदेशिक रोजगारीमा आत्महत्याको जोखिम",
     "category": "Suicide Prevention",
     "language": "Bilingual",
@@ -1521,6 +1557,13 @@ const baseDocArticles = [
   },
   {
     "slug": "suicide-loss-postvention-grief-support-nepal",
+    "faqs": [
+      {"question": "Why does grief after a suicide loss feel different?", "answer": "It often brings shock, guilt, anger, confusion and, in many communities including in Nepal, social stigma, all at once. Postvention is the support offered to family, friends and communities afterwards."},
+      {"question": "Is it my fault?", "answer": "Guilt is extremely common as people replay the days before the death, but it is rarely an accurate reflection of what could have been known or controlled at the time."},
+      {"question": "How should I talk to children about a family member's suicide?", "answer": "Honestly and in simple, age-appropriate language. Children usually cope better with truthful information than with a secret cause of death they often sense anyway."},
+      {"question": "Are surviving family members at higher risk?", "answer": "Yes. Losing a family member to suicide is a recognised risk factor for suicidal thoughts in those left behind, particularly in the first year. Call Nepal's National Suicide Prevention Helpline at 1166 (free and confidential, 8:00 AM to 8:00 PM on the Nepal Telecom network), or go to the nearest hospital emergency department if there is any immediate danger."},
+      {"question": "When should I seek professional grief support?", "answer": "If grief feels stuck or overwhelming many months after the loss, daily functioning has not gradually improved, guilt or shame feels unmanageable, or you notice warning signs of suicidal thinking in yourself or another family member."},
+    ],
     "title": "Coping After Suicide Loss: A Grief Support Guide for Nepali Families (Postvention) | आत्महत्याबाट परिवार गुमाउँदा",
     "category": "Suicide Prevention",
     "language": "Bilingual",
@@ -1540,6 +1583,13 @@ const baseDocArticles = [
   },
   {
     "slug": "youth-suicide-prevention-gatekeeper-guide-parents-teachers-nepal",
+    "faqs": [
+      {"question": "What is a suicide prevention gatekeeper?", "answer": "Anyone positioned to notice when a young person is struggling and respond, such as a parent, teacher, hostel warden, coach, elder sibling or youth leader. You do not need to be a professional."},
+      {"question": "How do I ask a young person about suicide?", "answer": "Ask directly and calmly, for example: 'Are you having thoughts of ending your life?' Research shows that asking directly does not plant the idea and often brings relief."},
+      {"question": "What should I do if they say yes?", "answer": "Stay calm, thank them for being honest, take it seriously, and tell them you want to help and will not leave them alone with it. Then help them contact a psychiatrist, counsellor or the helpline."},
+      {"question": "What warning signs are specific to school and hostel settings?", "answer": "A sudden unexplained drop in grades, increased absence, conflict or bullying, and comments about being a burden to a family paying for education."},
+      {"question": "Where can I get urgent help?", "answer": "Call Nepal's National Suicide Prevention Helpline at 1166 (free and confidential, 8:00 AM to 8:00 PM on the Nepal Telecom network), or go to the nearest hospital emergency department if there is any immediate danger."},
+    ],
     "title": "Preventing Youth Suicide in Nepal: A Gatekeeper Guide for Parents and Teachers | विद्यार्थी आत्महत्या रोकथाम",
     "category": "Suicide Prevention",
     "language": "Bilingual",
@@ -1558,6 +1608,13 @@ const baseDocArticles = [
   },
   {
     "slug": "suicide-in-nepal-facts-myths-nepal",
+    "faqs": [
+      {"question": "Does asking someone about suicide put the idea in their head?", "answer": "No. Research shows that asking directly does not increase risk. For many people already having these thoughts, being asked plainly brings relief."},
+      {"question": "Are people who talk about suicide just seeking attention?", "answer": "No. Many people who die by suicide communicated their intent beforehand in some way. Every statement about wanting to die should be taken seriously."},
+      {"question": "Does suicide only happen to people with a diagnosed mental illness?", "answer": "No. Conditions such as depression raise risk, but suicide can also occur in an acute crisis in someone with no prior diagnosis, after a sudden loss, humiliation or financial catastrophe."},
+      {"question": "Can suicide be prevented?", "answer": "Yes. Most suicidal crises are intensely painful but time-limited, and most people who survive a serious attempt go on to live and say they are glad they did, especially with follow-up support."},
+      {"question": "Where can I get help for myself or someone else?", "answer": "Call Nepal's National Suicide Prevention Helpline at 1166 (free and confidential, 8:00 AM to 8:00 PM on the Nepal Telecom network), or go to the nearest hospital emergency department if there is any immediate danger."},
+    ],
     "title": "Suicide in Nepal: Common Myths and Facts Everyone Should Know | आत्महत्या सम्बन्धी भ्रम र तथ्य",
     "category": "Suicide Prevention",
     "language": "Bilingual",
@@ -1577,6 +1634,13 @@ const baseDocArticles = [
   },
   {
     "slug": "after-suicide-attempt-recovery-follow-up-care-nepal",
+    "faqs": [
+      {"question": "Why is the time after a suicide attempt so high-risk?", "answer": "The days and weeks after an attempt are one of the highest-risk periods for a repeat attempt, so what happens next matters as much as the initial medical treatment. Structured follow-up contact helps."},
+      {"question": "What care should happen before someone leaves hospital?", "answer": "A psychiatric assessment of current risk, the circumstances, any underlying condition such as depression, and available support at home, leading to a concrete follow-up plan with a specific next appointment."},
+      {"question": "How can families help after an attempt?", "answer": "Respond with warmth, patience and continued involvement in follow-up care. Anger, blame or constant surveillance can increase shame and push a person to hide future struggles. Making hazardous items at home inaccessible for a period is also advised."},
+      {"question": "Why is it risky to stop treatment when someone feels better?", "answer": "Improvement in the days after an attempt can be mistaken for full recovery. Stopping therapy, medication or follow-up before the underlying condition is treated increases risk."},
+      {"question": "What should I do if someone is in danger right now?", "answer": "Call Nepal's National Suicide Prevention Helpline at 1166 (free and confidential, 8:00 AM to 8:00 PM on the Nepal Telecom network), or go to the nearest hospital emergency department if there is any immediate danger."},
+    ],
     "title": "After a Suicide Attempt: Recovery, Follow-up Care and Reducing Future Risk in Nepal | आत्महत्या प्रयासपछिको हेरचाह",
     "category": "Suicide Prevention",
     "language": "Bilingual",
@@ -1596,6 +1660,13 @@ const baseDocArticles = [
   },
   {
     "slug": "suicide-crisis-helplines-nepal",
+    "faqs": [
+      {"question": "What is Nepal's suicide prevention helpline number?", "answer": "1166. It is free and confidential, runs from 8:00 AM to 8:00 PM on the Nepal Telecom network, and is based at the Mental Hospital, Lagankhel."},
+      {"question": "What should I do if it is outside helpline hours or there is immediate danger?", "answer": "Go to the nearest hospital emergency department. Do not wait for a helpline or a scheduled appointment."},
+      {"question": "What happens when I call a helpline?", "answer": "Trained staff listen without judgement, assess how urgent things are and help with a next step, such as talking through the moment, connecting you with local psychiatric services or guiding you to emergency care. You do not need to justify why you are calling."},
+      {"question": "How can I help a friend or family member reach support?", "answer": "Offer to stay on the phone while they call 1166, or call together, and offer to go with them to a hospital or appointment. Save the numbers in your own phone before a crisis."},
+      {"question": "What happens after the immediate crisis?", "answer": "A helpline call or emergency visit is usually the first step. Ongoing psychiatric care, therapy and follow-up appointments reduce the risk of a future crisis. Dr. Kushal Kharel offers urgent assessment and follow-up in Kalanki, Kathmandu, and online."},
+    ],
     "title": "Suicide Prevention Helplines and Crisis Contacts in Nepal | आत्महत्या रोकथाम हेल्पलाइन नम्बरहरू",
     "category": "Suicide Prevention",
     "language": "Bilingual",
@@ -1614,6 +1685,13 @@ const baseDocArticles = [
   },
   {
     "slug": "alcohol-substance-use-suicide-risk-nepal",
+    "faqs": [
+      {"question": "Why do alcohol and drugs raise suicide risk?", "answer": "They lower inhibition, increase impulsivity and impair judgement, and they worsen low mood, hopelessness and sleep problems, so a passing thought can turn into action more easily."},
+      {"question": "Is a suicidal statement made while drunk serious?", "answer": "Yes. Intoxication is a distinct, time-limited high-risk window, and any suicidal statement made while intoxicated should be taken as seriously as one made sober."},
+      {"question": "Can stopping alcohol suddenly raise the risk?", "answer": "Risk can rise during withdrawal, when mood, sleep and anxiety are at their worst. Heavy, long-term drinking should not be stopped abruptly without medical supervision."},
+      {"question": "How should depression and substance use be treated?", "answer": "Together. Each can worsen the other, so effective treatment addresses both rather than treating one and ignoring the other."},
+      {"question": "What should I do if someone I know is drinking heavily and has talked about suicide?", "answer": "Avoid leaving them alone while intoxicated and encourage them to seek help. Call Nepal's National Suicide Prevention Helpline at 1166 (free and confidential, 8:00 AM to 8:00 PM on the Nepal Telecom network), or go to the nearest hospital emergency department if there is any immediate danger."},
+    ],
     "title": "Alcohol, Substance Use and Suicide Risk in Nepal | रक्सी, लागूपदार्थ र आत्महत्याको जोखिम",
     "category": "Suicide Prevention",
     "language": "Bilingual",
