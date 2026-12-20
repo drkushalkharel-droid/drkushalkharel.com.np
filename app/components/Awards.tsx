@@ -87,6 +87,45 @@ export default function Awards() {
           </figure>
         </div>
 
+        <div className="mt-6 grid items-center gap-6 border border-white/10 bg-white/5 p-6 md:grid-cols-2 md:p-8">
+          <div className="relative aspect-[1400/990] w-full overflow-hidden bg-white">
+            <Image
+              src="/images/top-rated-2026-nagarjun.jpg"
+              alt="Top Rated 2026 Certificate of Excellence from Top-Rated.online: Dr. Kushal Kharel Psychiatrist Clinic, ranked number 1 in Nagarjun, Kathmandu, 5.0 rating from 73 reviews"
+              fill
+              quality={85}
+              loading="lazy"
+              unoptimized={true}
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="object-contain"
+            />
+          </div>
+          <div>
+            <div className="flex items-center gap-3 text-clay-200">
+              <Award size={22} aria-hidden="true" />
+              <h3 className="text-2xl font-bold text-white">Top Rated 2026: #1 in Nagarjun, Kathmandu</h3>
+            </div>
+            <p className="mt-3 leading-7 text-stone-300">
+              Dr. Kushal Kharel Psychiatrist Clinic in Kalanki (Nagarjun area), Kathmandu was awarded a
+              Certificate of Excellence and ranked #1 in Nagarjun by Top-Rated.online, an independent
+              online directory, with a 5.0 rating from 73 reviews (issued October 2026).
+            </p>
+            <p className="mt-3 text-sm leading-6 text-stone-400">
+              This is recognition from a third-party directory based on patient reviews, not an official
+              government or medical-council ranking.
+            </p>
+            <a
+              href="https://top-rated.online/ct/8c9c1326-db33-424c-9beb-b92567cd915e/verify"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-white/20 px-5 py-3 font-bold text-white transition hover:border-clay-200 hover:text-clay-200"
+            >
+              Verify this certificate
+              <ExternalLink size={18} aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+
         <div className="mt-6 border border-white/10 bg-white/5 p-6 md:p-8">
           <div className="flex flex-col justify-between gap-5 md:flex-row md:items-center">
             <div className="flex items-start gap-4">

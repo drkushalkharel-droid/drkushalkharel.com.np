@@ -164,6 +164,7 @@ export function buildPhysicianJsonLd() {
     address,
     geo,
     hasMap,
+    award: "Top Rated 2026, ranked #1 in Nagarjun, Kathmandu (Top-Rated.online, independent review directory)",
     hasCredential: [
       {
         "@type": "EducationalOccupationalCredential",
