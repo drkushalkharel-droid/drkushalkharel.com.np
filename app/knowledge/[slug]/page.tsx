@@ -303,7 +303,7 @@ export default async function KnowledgeArticlePage({
           <h1 className="mt-5 text-4xl font-bold leading-tight text-stone-950 md:text-6xl">
             {heading}
           </h1>
-          {meaning && <MeaningInNepali definition={meaning.definition} />}
+          {meaning && <MeaningInNepali definition={meaning.definition} words={meaning.words} />}
           <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-600">
             {article.description}
           </p>
