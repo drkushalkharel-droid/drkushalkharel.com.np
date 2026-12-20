@@ -18,7 +18,7 @@ import SiteEntitySchema from "./components/SiteEntitySchema";
 import { buildSpeakableSpec } from "./lib/schema";
 import { metaFor } from "./lib/seoText";
 
-const meta = metaFor("/", { title: "Dr. Kushal Kharel, MD — Consultant Psychiatrist, Kathmandu", description: "Dr. Kushal Kharel, MD — Consultant Psychiatrist in Kathmandu. Evidence-based care for anxiety, depression, OCD, ADHD & more. Book online today." });
+const meta = metaFor("/", { title: "Psychiatrist in Kathmandu, Nepal | Dr. Kushal Kharel, MD", description: "Consultant psychiatrist Dr. Kushal Kharel, MD in Kalanki, Kathmandu. Anxiety, depression, OCD, ADHD and addiction care, in clinic or online. Book now." });
 
 export const metadata: Metadata = {
   title: { absolute: meta.title },
