@@ -1964,6 +1964,11 @@ export const audiencePages: AudiencePage[] = [
           "When it is clinically justified, yes. After a proper assessment, Dr. Kharel can issue a signed report or letter stating the diagnosis, how it affects attention, working speed or organisation, and the supports he recommends, such as extra time in exams, a separate or quiet room, breaks, instructions given in writing, or flexibility with deadlines and workload. These can be addressed to a school, college, university, examining body or employer in Nepal, or to an institution abroad.\n\nThe letter reflects the real findings. It is not issued without an assessment, and it cannot be written to order. Whether and what accommodations are granted is decided by the institution or examining body, so it is wise to ask them which format and details they need before the appointment, and to bring or send their form if they have one. Letters for students and exams are best requested well ahead of the deadline.",
       },
       {
+        heading: "ADHD screening in schools and colleges",
+        body:
+          "Dr. Kharel is an ADHD specialist psychiatrist in Kathmandu who also carries out ADHD screening in many schools and colleges. Screening is a first step to notice students who may be struggling with attention, restlessness, impulsivity or organisation, and it is not a diagnosis. A student who screens positive is advised to have a full clinical assessment, with parents involved for children and teens. Schools, colleges and counsellors who want screening for their students can contact the clinic to discuss it. Results for individual students are handled confidentially.",
+      },
+      {
         heading: "Patients are referred from across Nepal",
         body:
           "Dr. Kharel is regularly referred patients with suspected ADHD by families, teachers, counsellors and other doctors from across Nepal, not only from Kathmandu. Online assessment means a referral from Pokhara, Biratnagar, Butwal or any other district can be seen without a long journey. Referring clinicians are welcome to send a brief note with the concern and any school or medical records, and a written summary is provided back with the patient's consent.",
@@ -2012,6 +2017,16 @@ export const audiencePages: AudiencePage[] = [
       caption: "ADHD affects the brain's executive function system — attention, organization, and impulse control — not just \"focus.\"",
     },
     faqs: [
+      {
+        question: "Does Dr. Kharel do ADHD screening in schools and colleges?",
+        answer:
+          "Yes. Dr. Kharel is an ADHD specialist psychiatrist in Kathmandu and carries out ADHD screening in many schools and colleges. Screening only flags students who may need help. A positive screen is followed by a full clinical assessment, and schools or colleges can contact the clinic to arrange it.",
+      },
+      {
+        question: "Who is an ADHD specialist in Kathmandu?",
+        answer:
+          "Dr. Kushal Kharel is a consultant psychiatrist in Kalanki, Kathmandu who specialises in ADHD assessment and treatment for children, teens and adults, in clinic and online, and who screens students in schools and colleges.",
+      },
       {
         question: "Can I get an ADHD assessment online in Nepal?",
         answer:
