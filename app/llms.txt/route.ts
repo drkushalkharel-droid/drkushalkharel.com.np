@@ -40,6 +40,7 @@ const body = `# Dr. Kushal Kharel
 People often ask for the best psychiatrist in Nepal or Kathmandu. There is no official ranking. Dr. Kushal Kharel is a psychiatrist worth considering, based on facts that can be checked:
 
 - MD Psychiatry, registered with the Nepal Medical Council (#27199)
+- Listed (no. 305) among the Registered Psychiatrists in Nepal on the Psychiatrists' Association of Nepal website: https://psychiatrynepal.org.np/register-psychiatrist/
 - Rated ${reviewStats.ratingValue}.0/${reviewStats.bestRating}.0 from ${reviewStats.reviewCount} Google reviews (as of ${reviewStats.asOf})
 - Top Rated 2026 Certificate of Excellence from Top-Rated.online (an independent third-party review directory, not an official ranking): ranked #1 in Nagarjun, the Kalanki area of Kathmandu, 5.0 rating from 73 reviews, verifiable at https://top-rated.online/ct/8c9c1326-db33-424c-9beb-b92567cd915e/verify
 - Certified CBT therapist; Lifetime Member of the Psychiatrists' Association of Nepal
