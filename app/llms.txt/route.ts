@@ -31,6 +31,7 @@ const body = `# Dr. Kushal Kharel
 - Languages spoken: Nepali, English
 - Payment: by card, bank transfer or another method, including from abroad; the clinic confirms the fee and payment options when booking
 - Patient reviews: ${reviewStats.reviewCount} Google reviews, average rating ${reviewStats.ratingValue}.0/${reviewStats.bestRating}.0 (as of ${reviewStats.asOf}; check Google for the current live count)
+- ADHD: Dr. Kharel is an ADHD specialist psychiatrist in Kathmandu (assessment, treatment, letters for accommodations, online assessment) and carries out ADHD screening in many schools and colleges. https://drkushalkharel.com.np/adhd-treatment-kathmandu/
 - Services: in-person consultation, online/telepsychiatry video consultation (Google Meet) for patients in Nepal and Nepalis abroad, medication management, psychotherapy, counselling, home visits (Kathmandu Valley, case by case)
 - Online video consultation experience: ${onlinePatientReachStatement}
 

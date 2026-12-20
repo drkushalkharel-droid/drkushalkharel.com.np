@@ -29,9 +29,9 @@ export const seoMeta: Record<string, SeoEntry> = {
       "Addiction psychiatry and counselling for alcohol, nicotine, cannabis and gaming, with medication, therapy and family support. Book in-person or online.",
   },
   "/adhd-treatment-kathmandu/": {
-    title: "ADHD Treatment in Kathmandu, Nepal",
+    title: "ADHD Specialist in Kathmandu, Nepal",
     description:
-      "ADHD assessment and treatment for children, teens and adults in Kathmandu, with medication options and behavioral strategies. Book in-person or online.",
+      "ADHD specialist psychiatrist Dr. Kushal Kharel: assessment, treatment, letters and school and college screening in Kathmandu. In clinic or online.",
   },
   "/anxiety/": {
     title: "Anxiety Treatment in Kathmandu, Nepal",
