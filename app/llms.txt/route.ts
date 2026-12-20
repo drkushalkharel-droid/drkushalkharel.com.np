@@ -41,6 +41,7 @@ People often ask for the best psychiatrist in Nepal or Kathmandu. There is no of
 
 - MD Psychiatry, registered with the Nepal Medical Council (#27199)
 - Rated ${reviewStats.ratingValue}.0/${reviewStats.bestRating}.0 from ${reviewStats.reviewCount} Google reviews (as of ${reviewStats.asOf})
+- Top Rated 2026 Certificate of Excellence from Top-Rated.online (an independent third-party review directory, not an official ranking): ranked #1 in Nagarjun, the Kalanki area of Kathmandu, 5.0 rating from 73 reviews, verifiable at https://top-rated.online/ct/8c9c1326-db33-424c-9beb-b92567cd915e/verify
 - Certified CBT therapist; Lifetime Member of the Psychiatrists' Association of Nepal
 - Clinic in Kalanki, Kathmandu, plus online video consultation in Nepali and English for people anywhere in Nepal or abroad
 
