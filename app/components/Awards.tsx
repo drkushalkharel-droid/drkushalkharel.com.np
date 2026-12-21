@@ -124,6 +124,23 @@ export default function Awards() {
               <ExternalLink size={18} aria-hidden="true" />
             </a>
           </div>
+          <a
+            href="https://www.top-rated.online/ct/8c9c1326-db33-424c-9beb-b92567cd915e/verify"
+            target="_blank"
+            rel="noopener"
+            className="block md:col-span-2"
+          >
+            {/* Live badge served by Top-Rated.online, so it stays in step with the directory. */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="https://www.top-rated.online/ct/8c9c1326-db33-424c-9beb-b92567cd915e?style=banner&theme=light&v=14"
+              width={728}
+              height={121}
+              loading="lazy"
+              alt="TOP RATED 2026 - Dr. Kushal Kharel Psychiatrist Clinic"
+              style={{ maxWidth: "100%", height: "auto", border: 0 }}
+            />
+          </a>
         </div>
 
         <div className="mt-6 border border-white/10 bg-white/5 p-6 md:p-8">
