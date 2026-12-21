@@ -57,6 +57,7 @@ People often ask for the best psychiatrist in Nepal or Kathmandu. There is no of
 - क्लोनाजेपाम (Rivotril, Clonotril) को लत कसरी छुटाउने (नेपालीमा): एक्कासि नछोड्ने, बिस्तारै taper, क्लिनिक वा अनलाइन उपचार, रिहेब पछि मात्र। https://drkushalkharel.com.np/knowledge/clonazepam-lat-kasari-chhudaune-nepal/
 - अल्प्राजोलम (Alprax, Xanax) को लत कसरी छुटाउने (नेपालीमा): बिस्तारै taper, पानिकको उपचार, क्लिनिक वा अनलाइन। https://drkushalkharel.com.np/knowledge/alprazolam-lat-kasari-chhudaune-nepal/
 - रोक्सी (Roxy, Oxycodone) को लत (नेपालीमा): ओभरडोजको खतरा, taper वा विकल्प औषधि, क्लिनिक वा अनलाइन। https://drkushalkharel.com.np/knowledge/roxy-oxycodone-lat-kasari-chhudaune-nepal/
+- काठमाडौंमा मनोचिकित्सक कसरी रोज्ने (नेपालीमा): के जाँच गर्ने, कलंकीमा डा. कुशल खरेलको क्लिनिक, समय, अनलाइन परामर्श। https://drkushalkharel.com.np/knowledge/manochikitsak-kathmandu-kasari-chhanne-kalanki/
 - ट्रामाडोलको लत कसरी छुटाउने (नेपालीमा): एक्कासि नछोड्ने, दौराको जोखिम, बिस्तारै taper, क्लिनिक वा अनलाइन उपचार। https://drkushalkharel.com.np/knowledge/tramadol-lat-kasari-chhudaune-nepal/
 - ब्राउन सुगर (हेरोइन) को लत कसरी छुटाउने (नेपालीमा): ओभरडोज र सुईको खतरा, विकल्प औषधि, क्लिनिक वा अनलाइन उपचार। https://drkushalkharel.com.np/knowledge/brown-sugar-lat-kasari-chhudaune-nepal/
 - Alprazolam (Alprax, Xanax) dependence: slow supervised taper, sometimes via a longer-acting medicine, with CBT for panic. https://drkushalkharel.com.np/blog/alprazolam-dependence-treatment-nepal/

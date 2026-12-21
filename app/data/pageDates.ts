@@ -1143,6 +1143,10 @@ export const pageDates: Record<string, { published: string; modified: string }> 
     "published": "2026-12-19",
     "modified": "2026-12-19"
   },
+  "/knowledge/manochikitsak-kathmandu-kasari-chhanne-kalanki/": {
+    "published": "2026-12-22",
+    "modified": "2026-12-22"
+  },
   "/knowledge/brown-sugar-lat-kasari-chhudaune-nepal/": {
     "published": "2026-12-19",
     "modified": "2026-12-19"
