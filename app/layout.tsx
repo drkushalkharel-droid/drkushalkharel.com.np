@@ -30,43 +30,6 @@ export const metadata: Metadata = {
   description:
     "Dr. Kushal Kharel is a Consultant Psychiatrist in Kalanki, Kathmandu. NMC-licensed, offering evidence-based in-person and online psychiatric care for anxiety, depression, mood and psychotic disorders, and addiction.",
 
-  keywords: [
-    "Best Psychiatrist in Nepal",
-    "Top Psychiatrist in Nepal",
-    "Best Psychiatrist in Kathmandu",
-    "Top Psychiatrist in Kathmandu",
-    "Psychiatrist Kathmandu",
-    "Psychiatrist Nepal",
-    "Mental Health Doctor Nepal",
-    "Mental Health Doctor Kathmandu",
-    "Consultant Psychiatrist Nepal",
-    "Consultant Psychiatrist Kathmandu",
-    "Depression Treatment",
-    "Depression Treatment Nepal",
-    "Depression Treatment Kathmandu",
-    "Anxiety Treatment",
-    "Anxiety Treatment Nepal",
-    "Anxiety Treatment Kathmandu",
-    "OCD",
-    "OCD Treatment Nepal",
-    "ADHD",
-    "ADHD Treatment Nepal",
-    "Bipolar Disorder",
-    "Schizophrenia",
-    "Addiction Treatment",
-    "De-addiction Treatment Nepal",
-    "Alcohol Addiction Treatment Nepal",
-    "Online Psychiatrist Nepal",
-    "Telepsychiatry Nepal",
-    "Mental Health Counseling",
-    "Mental Health Nepal",
-    "Dr Kushal Kharel",
-    "Psychotherapy Nepal",
-    "Corporate Mental Health Screening Nepal",
-    "Workplace Stress Management Nepal",
-    "Employee Wellness Program Nepal",
-  ],
-
   authors: [{ name: "Dr. Kushal Kharel" }],
 
   applicationName: "Dr. Kushal Kharel Psychiatry",
@@ -75,7 +38,7 @@ export const metadata: Metadata = {
   category: "healthcare",
 
   openGraph: {
-    title: "Dr. Kushal Kharel | Best Psychiatrist in Kathmandu, Nepal",
+    title: "Dr. Kushal Kharel | Psychiatrist in Kathmandu, Nepal",
     description:
       "Consultant Psychiatrist in Kalanki, Kathmandu. NMC-licensed, offering in-person and online psychiatric consultation. Call +977 9861800547",
     url: siteUrl,

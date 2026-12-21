@@ -47,7 +47,7 @@ export default function SearchIntentSection() {
               Call +977 9861800547
             </a>
             <a
-              href="https://maps.app.goo.gl/6xPZkgtVphdXZAhK6"
+              href="https://maps.app.goo.gl/2t5B2EqgDKYMRLE48"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 rounded-lg border border-stone-300 px-6 py-3 font-bold text-stone-800 transition hover:border-sage-700 hover:text-sage-700"

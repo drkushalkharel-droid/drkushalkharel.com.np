@@ -58,11 +58,8 @@ export function buildClinicJsonLd() {
   return {
     "@type": ["MedicalBusiness", "MedicalClinic"],
     "@id": ids.clinic,
-    name: "Kathmandu Mental Health Clinic",
-    alternateName: [
-      "Dr. Kushal Kharel - Consultant Psychiatrist",
-      "Dr Kushal Kharel Psychiatry Clinic",
-    ],
+    name: "Dr. Kushal Kharel Psychiatrist",
+    alternateName: "Dr. Kushal Kharel - Consultant Psychiatrist",
     description: doctorDescription,
     url: siteUrl,
     telephone: "+9779861800547",
@@ -119,7 +116,6 @@ export function buildClinicJsonLd() {
       ],
     },
     image: `${siteUrl}${doctorImage}`,
-    priceRange: "$$",
     paymentAccepted: "Card, bank transfer",
     openingHoursSpecification: [
       {
