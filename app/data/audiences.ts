@@ -1285,6 +1285,94 @@ export const audiencePages: AudiencePage[] = [
     ],
   },
   {
+    slug: "psychiatrist-kalanki-nagarjun-kathmandu",
+    doctorsApproach:
+      "People from the west side of Kathmandu often tell me they put off seeing a psychiatrist because the trip to the centre of the city felt like one more thing to manage. I keep the clinic in Kalanki so that help is close to where you live, and I keep the visit unhurried: a real conversation first, a plain explanation of what I think is going on, and a plan you can follow.",
+    title: "Psychiatrist in Kalanki, Nagarjun Area, Kathmandu",
+    headline: "Psychiatrist in Kalanki and the Nagarjun area, Kathmandu",
+    shortDescription:
+      "Psychiatrist near Kalanki and the Nagarjun area of west Kathmandu: Dr. Kushal Kharel, MD, with a clinic at Kalanki-14 near Malpot Road. Hours, location and online option.",
+    intro:
+      "If you live in or near Kalanki or the Nagarjun area of west Kathmandu and are looking for a psychiatrist close to home, Dr. Kushal Kharel's outpatient clinic is at Kalanki-14, near Malpot Road and the Kalanki Bhatbhateni Supermarket. Dr. Kharel is a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, #27199) and certified CBT therapist who assesses and treats anxiety, depression, OCD, ADHD, sleep problems, bipolar disorder and addiction, in person or by video. In October 2026 the independent Top-Rated.online directory ranked the clinic #1 in Nagarjun; this is directory recognition based on patient reviews, not an official ranking.",
+    whoThisIsFor: [
+      "People living in or near Kalanki and the Nagarjun area who want a psychiatrist nearby",
+      "Residents of nearby parts of west Kathmandu who would rather not travel into the city centre",
+      "Families looking for a psychiatrist for a parent, partner, teenager or child",
+      "People who want to see a doctor in person first and move to online follow-up later",
+      "Anyone searching for a psychiatrist near me in Kathmandu who wants to check the exact location first",
+    ],
+    commonConcerns: [
+      "Where the clinic is and how to find it from Kalanki",
+      "Opening hours, including evenings and Saturday",
+      "Whether the doctor is registered and qualified",
+      "Anxiety, depression, sleep problems and panic attacks",
+      "ADHD in children, students and adults",
+      "Alcohol, clonazepam, alprazolam, tramadol or other addiction, treated first as an outpatient",
+    ],
+    practicalNote:
+      "The clinic is at Kalanki-14, Near Malpot Road, near Kalanki Bhatbhateni Supermarket, Kathmandu 44600, with roadside parking available nearby. Hours are Sunday–Friday 8:00 AM–10:00 PM and Saturday 10:00 AM–4:00 PM. Call or WhatsApp +977 9861800547 to book.",
+    guideSections: [
+      {
+        heading: "Clinic location in Kalanki",
+        body: "Kalanki-14, Near Malpot Road, near Kalanki Bhatbhateni Supermarket, Kathmandu 44600. Roadside parking is available nearby. Patients also come from other parts of west Kathmandu, and those who cannot travel can have a video consultation.",
+        link: { href: "https://maps.app.goo.gl/2t5B2EqgDKYMRLE48", label: "Get directions on Google Maps" },
+      },
+      {
+        heading: "How to check a psychiatrist before you book",
+        body: "There is no official ranking of psychiatrists in Nepal, so check what can be verified: Nepal Medical Council registration, an MD in Psychiatry, a listing on the Psychiatrists' Association of Nepal register, and patient reviews. Dr. Kharel is registered with the Nepal Medical Council (#27199) and is listed on the Association's register of psychiatrists.",
+        links: [
+          { href: "/best-psychiatrist-nepal/", label: "How to choose a psychiatrist in Nepal" },
+          { href: "/about/", label: "About Dr. Kushal Kharel" },
+        ],
+      },
+      {
+        heading: "In person or online?",
+        body: "A first visit in person works well for a full assessment. Follow-up visits, or a first visit if you cannot travel, can be by phone, WhatsApp or Google Meet, in Nepali or English. Treatment for addiction and ADHD also begins with a consultation and can be done online.",
+        links: [
+          { href: "/online-psychiatrist-nepal/", label: "Online psychiatrist in Nepal" },
+          { href: "/adhd-treatment-kathmandu/", label: "ADHD assessment and treatment" },
+          { href: "/addiction-treatment-kathmandu/", label: "Addiction treatment" },
+          { href: "/psychiatrist-fee-nepal/", label: "Consultation fees" },
+        ],
+      },
+    ],
+    searchTerms: [
+      "Psychiatrist in Kalanki",
+      "Psychiatrist Nagarjun Kathmandu",
+      "Psychiatrist near Kalanki",
+      "Psychiatrist near me Kathmandu",
+      "Psychiatrist west Kathmandu",
+      "Psychiatrist clinic Kalanki",
+    ],
+    faqs: [
+      {
+        question: "Is there a psychiatrist in Kalanki, Kathmandu?",
+        answer:
+          "Yes. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, #27199), has an outpatient clinic at Kalanki-14, near Malpot Road and Kalanki Bhatbhateni Supermarket, Kathmandu 44600.",
+      },
+      {
+        question: "What are the clinic hours?",
+        answer:
+          "Sunday to Friday, 8:00 AM to 10:00 PM, and Saturday, 10:00 AM to 4:00 PM. It is an appointment-based outpatient clinic, not an emergency service, so call or WhatsApp +977 9861800547 first.",
+      },
+      {
+        question: "Is the clinic ranked first in Nagarjun?",
+        answer:
+          "In October 2026 the independent Top-Rated.online directory gave the clinic a Top Rated 2026 certificate and ranked it #1 in Nagarjun, with a 5.0 rating from 73 reviews. This is third-party directory recognition based on reviews, not an official or medical-council ranking.",
+      },
+      {
+        question: "Can I see the psychiatrist online instead of travelling?",
+        answer:
+          "Yes. Consultations by phone, WhatsApp or Google Meet are available in Nepali and English, for people in Nepal and Nepalis abroad. Some situations, such as a first complex assessment or a safety concern, are better seen in person.",
+      },
+      {
+        question: "Does the clinic treat ADHD and addiction?",
+        answer:
+          "Yes. Dr. Kharel assesses and treats ADHD in children, teens and adults, and treats addiction to alcohol and to medicines such as clonazepam, alprazolam and tramadol, first as an outpatient. Rehab is suggested later only if it is needed.",
+      },
+    ],
+  },
+  {
     slug: "psychiatry-clinic-kathmandu",
     doctorsApproach:
       "This is my own clinic in Kalanki, not a franchise or a rotating roster of doctors — you see me, and I'm the one reviewing your file at every follow-up, so the plan actually builds on what we discussed last time instead of starting over. I run it the same way whether you're there in person or joining by Google Meet.",

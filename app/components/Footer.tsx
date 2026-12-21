@@ -136,6 +136,10 @@ export default function Footer() {
               Psychiatrist in Kathmandu
             </Link>
 
+            <Link href="/psychiatrist-kalanki-nagarjun-kathmandu/" className="block hover:text-white transition">
+              Psychiatrist in Kalanki, Nagarjun
+            </Link>
+
             <Link href="/online-psychiatrist-nepal/" className="block hover:text-white transition">
               Online consultation
             </Link>

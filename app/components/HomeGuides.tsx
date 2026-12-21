@@ -10,6 +10,7 @@ const guides = [
   { href: "/online-psychiatrist-nepal/", title: "Online consultation", text: "Care from anywhere in Nepal, by video." },
   { href: "/psychiatrist-fee-nepal/", title: "Consultation fees", text: "What a visit costs in Kathmandu." },
   { href: "/psychiatry-clinic-kathmandu/", title: "The Kalanki clinic", text: "Location, hours and your first visit." },
+  { href: "/psychiatrist-kalanki-nagarjun-kathmandu/", title: "Psychiatrist near Kalanki", text: "For Kalanki, Nagarjun and west Kathmandu." },
   { href: "/faq/", title: "All questions answered", text: "Booking, confidentiality, medication and more." },
 ];
 

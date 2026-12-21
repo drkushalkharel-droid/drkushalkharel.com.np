@@ -141,6 +141,7 @@ export const pendingMerges: Record<string, string> = {};
 // Natural-language link text for service and hub pages (used as anchor text).
 export const pageLabels: Record<string, string> = {
   "/psychiatry-clinic-kathmandu/": "Psychiatrist in Kathmandu",
+  "/psychiatrist-kalanki-nagarjun-kathmandu/": "Psychiatrist in Kalanki and Nagarjun",
   "/best-psychiatrist-nepal/": "psychiatrist in Nepal",
   "/online-psychiatrist-nepal/": "online psychiatrist in Nepal",
   "/psychiatrist-fee-nepal/": "psychiatrist fee in Nepal",
@@ -200,7 +201,7 @@ export const pageLabels: Record<string, string> = {
 // several others in context, not only from the footer.
 export const serviceRelations: Record<string, string[]> = {
   "/resources/caregiver-support-resource/": ["/psychiatric-care-for-family-in-nepal/", "/help-relative-abroad-see-psychiatrist/", "/blog/caregiver-burnout-mental-illness-dementia-nepal/", "/resources/", "/counselling-in-nepal/"],
-  "/about/": ["/best-psychiatrist-nepal/", "/psychiatry-clinic-kathmandu/", "/patient-testimonials/", "/conditions/"],
+  "/about/": ["/best-psychiatrist-nepal/", "/psychiatry-clinic-kathmandu/", "/psychiatrist-kalanki-nagarjun-kathmandu/", "/patient-testimonials/", "/conditions/"],
   "/faq/": ["/appointment/", "/psychiatrist-fee-nepal/", "/online-psychiatrist-nepal/", "/psychiatry-clinic-kathmandu/", "/about/"],
   "/psychiatry-clinic-kathmandu/": ["/best-psychiatrist-nepal/", "/online-psychiatrist-nepal/", "/psychiatrist-fee-nepal/", "/psychiatric-hospital-vs-clinic-kathmandu/", "/medical-fitness-certificate/", "/psychiatric-medication-side-effects/"],
   "/best-psychiatrist-nepal/": ["/psychiatry-clinic-kathmandu/", "/psychiatrist-fee-nepal/", "/english-speaking-psychiatrist/", "/about/", "/medical-fitness-certificate/", "/faq/"],
