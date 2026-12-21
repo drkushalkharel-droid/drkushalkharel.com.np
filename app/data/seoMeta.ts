@@ -238,6 +238,11 @@ export const seoMeta: Record<string, SeoEntry> = {
     description:
       "Psychiatrist in Kathmandu: Dr. Kushal Kharel's clinic in Kalanki. Address, opening hours and what to expect at your first visit. Book in-person.",
   },
+  "/psychiatrist-kalanki-nagarjun-kathmandu/": {
+    title: "Psychiatrist in Kalanki, Nagarjun, Kathmandu",
+    description:
+      "Psychiatrist in Kalanki and the Nagarjun area: Dr. Kushal Kharel, MD. Clinic near Malpot Road, hours, ADHD and addiction care, in person or online.",
+  },
   "/psychology-internship-nepal/": {
     title: "Psychology Internship in Kathmandu, Nepal",
     description:

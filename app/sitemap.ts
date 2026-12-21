@@ -195,6 +195,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/stress-anger-management-kathmandu`, lastModified: new Date("2026-08-07"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${siteUrl}/how-to-control-your-mind-nepal`, lastModified: new Date("2026-08-07"), changeFrequency: "monthly", priority: 0.75 },
     { url: `${siteUrl}/psychiatry-clinic-kathmandu`, lastModified: new Date("2026-08-07"), changeFrequency: "monthly", priority: 0.85 },
+    { url: `${siteUrl}/psychiatrist-kalanki-nagarjun-kathmandu`, lastModified: new Date("2026-12-22"), changeFrequency: "monthly", priority: 0.85 },
     { url: `${siteUrl}/medications`, lastModified: new Date("2026-08-07"), changeFrequency: "monthly", priority: 0.75 },
     { url: `${siteUrl}/about`, lastModified: new Date("2026-08-07"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${siteUrl}/medication-review-second-opinion-nepal`, lastModified: new Date("2026-08-14"), changeFrequency: "monthly", priority: 0.8 },

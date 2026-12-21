@@ -1427,6 +1427,10 @@ export const pageDates: Record<string, { published: string; modified: string }> 
     "published": "2026-08-12",
     "modified": "2026-12-14"
   },
+  "/psychiatrist-kalanki-nagarjun-kathmandu/": {
+    "published": "2026-12-22",
+    "modified": "2026-12-22"
+  },
   "/psychology-internship-nepal/": {
     "published": "2026-08-06",
     "modified": "2026-10-28"
