@@ -30,7 +30,7 @@ export default function Hero() {
           </h2>
 
           <p id="hero-quick-answer" className="mt-4 max-w-[480px] text-base leading-7 text-[#5a635e]">
-            Dr. Kharel sees patients in person at Kalanki, Kathmandu, and
+            Dr. Kharel sees patients in person at <Link href="/psychiatrist-kalanki-nagarjun-kathmandu/" className="underline">Kalanki, Kathmandu</Link>, and
             <Link href="/online-psychiatrist-nepal/" className="underline">online across Nepal and abroad</Link>, offering confidential assessment, psychotherapy, medication management, addiction
             treatment and secure video consultation.
           </p>
