@@ -21,8 +21,8 @@ export default function Hero() {
           </p>
 
           <h1 className="my-6 text-[clamp(2.4rem,4.6vw,4.1rem)] leading-[1.02] tracking-[-.04em] text-[#1f2927]">
-            <span className="block">Dr. Kushal Kharel,</span>{" "}
-            <em className="block">Psychiatrist</em>
+            <span className="block">Psychiatrist in Kathmandu,</span>{" "}
+            <em className="block">Dr. Kushal Kharel</em>
           </h1>
 
           <h2 className="font-sans text-lg font-medium leading-snug text-sage-700">
@@ -31,8 +31,8 @@ export default function Hero() {
 
           <p id="hero-quick-answer" className="mt-4 max-w-[480px] text-base leading-7 text-[#5a635e]">
             Dr. Kharel sees patients in person at Kalanki, Kathmandu, and
-            online across Nepal, offering confidential assessment, psychotherapy, medication management, addiction
-            treatment and secure online consultation.
+            <Link href="/online-psychiatrist-nepal/" className="underline">online across Nepal and abroad</Link>, offering confidential assessment, psychotherapy, medication management, addiction
+            treatment and secure video consultation.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-6">

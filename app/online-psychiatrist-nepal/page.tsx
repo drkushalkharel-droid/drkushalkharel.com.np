@@ -7,11 +7,12 @@ import RelatedContent from "../components/RelatedContent";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { seoDescription, seoTitle } from "../lib/seoText";
+import { reviewStats } from "../data/reviewStats";
 import { onlinePatientReachStatement, onlineTreatmentStatement, paymentStatement, prescriptionAbroadStatement, publishedClinicHours, timeZoneBookingStatement } from "../data/onlineCare";
 
 const siteUrl = "https://drkushalkharel.com.np";
 const pageUrl = `${siteUrl}/online-psychiatrist-nepal/`;
-const heading = "Online Psychiatrist in Nepal: Video Consultation";
+const heading = "Online Psychiatrist in Nepal: Video Consultation with Dr. Kushal Kharel";
 const title = seoTitle("/online-psychiatrist-nepal/", "Online Psychiatrist in Nepal | Video Consultation");
 const description = seoDescription("/online-psychiatrist-nepal/", "Video consultation with a psychiatrist for people in Nepal and Nepalis abroad. Book on our booking page or WhatsApp +977 9861800547.");
 
@@ -73,6 +74,14 @@ const faqs = [
   {
     question: "Can prescriptions from Nepal be used overseas?",
     answer: prescriptionAbroadStatement,
+  },
+  {
+    question: "Who is a good online psychiatrist in Nepal?",
+    answer: "There is no official ranking of psychiatrists in Nepal, so check facts you can verify. Dr. Kushal Kharel is a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, #27199), is listed among the registered psychiatrists on the Psychiatrists' Association of Nepal website, has a 5.0 Google rating from " + reviewStats.reviewCount + " reviews, and consults by video in Nepali and English for people in Nepal and abroad.",
+  },
+  {
+    question: "Can I get ADHD or addiction treatment online?",
+    answer: "Yes, for most people. ADHD assessment and addiction treatment (for example clonazepam, alprazolam, tramadol, brown sugar or alcohol) both begin with a consultation, which can be by video or phone, including from abroad. Treatment is outpatient first, and rehab is suggested later only if it is needed.",
   },
   {
     question: "What should I prepare for an online psychiatric appointment?",
@@ -157,6 +166,16 @@ export default function OnlinePsychiatristNepalPage() {
             <li><strong>Attend the session.</strong> Join from a private, quiet place. The first consultation is an assessment and an agreed plan.</li>
             <li><strong>Follow up.</strong> Later visits review symptoms, sleep, daily functioning and any medicine. Some people continue online; others move to an in-person visit in Kathmandu.</li>
           </ol>
+        </Section>
+
+        <Section title="Why people choose Dr. Kushal Kharel for online care">
+          <ul className="list-disc space-y-2 pl-5">
+            <li>Nepal Medical Council-registered Consultant Psychiatrist, MD Psychiatry (#27199), and certified CBT therapist.</li>
+            <li>Listed among the <a href="https://psychiatrynepal.org.np/register-psychiatrist/" target="_blank" rel="noopener noreferrer" className="underline">registered psychiatrists on the Psychiatrists&apos; Association of Nepal website</a>.</li>
+            <li>5.0 Google rating from {reviewStats.reviewCount} patient reviews, and Top Rated 2026 (#1 in Nagarjun, Kathmandu) on the independent Top-Rated.online directory. Neither is an official ranking.</li>
+            <li>Consultations in Nepali and English, by phone, WhatsApp or Google Meet, for people anywhere in Nepal and for Nepalis abroad.</li>
+            <li>Online <Link href="/adhd-treatment-kathmandu/" className="underline">ADHD assessment</Link> and <Link href="/blog/online-addiction-treatment-consultation-abroad-nepal/" className="underline">addiction treatment from abroad</Link>, with a clinic in Kalanki, Kathmandu if you later want to be seen in person.</li>
+          </ul>
         </Section>
 
         <Section title="Who online consultation is for">

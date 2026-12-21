@@ -189,9 +189,9 @@ export const seoMeta: Record<string, SeoEntry> = {
       "Online therapy and psychiatric care for Nepalis abroad by video, with session times converted to your local time zone. Book online from anywhere.",
   },
   "/online-psychiatrist-nepal/": {
-    title: "Online Psychiatrist in Nepal | Video Consultation",
+    title: "Online Psychiatrist in Nepal | Dr. Kushal Kharel",
     description:
-      "Video consultation with a psychiatrist for people in Nepal and Nepalis abroad. Book on our booking page or WhatsApp +977 9861800547.",
+      "Video consultation with Dr. Kushal Kharel, MD, for people in Nepal and Nepalis abroad: anxiety, depression, ADHD, addiction. Book or WhatsApp +977 9861800547.",
   },
   "/panic-attack-treatment-kathmandu/": {
     title: "Panic Attack Treatment in Kathmandu, Nepal",
