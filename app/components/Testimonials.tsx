@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { googleReviewUrl } from "../data/googleReview";
 import { ExternalLink, Quote, Star } from "lucide-react";
 
 const testimonials = [
@@ -68,7 +69,7 @@ export default function Testimonials() {
             complete and up to date.
           </p>
           <a
-            href="https://maps.app.goo.gl/6xPZkgtVphdXZAhK6"
+            href={googleReviewUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-lg bg-sage-700 px-8 py-4 font-semibold text-white transition hover:bg-sage-800"

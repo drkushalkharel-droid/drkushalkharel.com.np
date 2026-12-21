@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { googleReviewUrl } from "../data/googleReview";
 import Link from "next/link";
 import { Mail, MessageCircle, Phone, Quote, Star } from "lucide-react";
 import { googleReviews } from "../data/googleReviews";
@@ -61,8 +62,7 @@ const reviewCards = [
   },
 ];
 
-const googleUrl =
-  "https://www.google.com/maps/place/Dr.+Kushal+Kharel+Psychiatrist+Clinic/@27.6914272,85.280723,17z/data=!3m1!4b1!4m6!3m5!1s0x39eb193a5fc66e35:0x4e7103ea23778ac9!8m2!3d27.6914272!4d85.280723!16s%2Fg%2F11thgbq6yl";
+const googleUrl = googleReviewUrl;
 
 const Stars = () => (
   <div className="flex gap-1 text-clay-500" aria-label="5 out of 5 stars" role="img">

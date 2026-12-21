@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Laptop, Mail, MapPin, Phone } from "lucide-react";
+import { Laptop, Mail, MapPin, Phone, Star } from "lucide-react";
+import { googleReviewUrl } from "../data/googleReview";
 import { FaFacebook, FaInstagram, FaTwitter, FaTiktok, FaThreads, FaYoutube } from "react-icons/fa6";
 
 const googleMapsUrl = "https://maps.app.goo.gl/2t5B2EqgDKYMRLE48";
@@ -411,6 +412,16 @@ export default function Footer() {
               >
                 <MapPin size={16} aria-hidden="true" />
                 Get Directions
+              </a>
+
+              <a
+                href={googleReviewUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 flex items-center gap-2 font-semibold text-sage-400 hover:text-white transition"
+              >
+                <Star size={16} aria-hidden="true" />
+                Review us on Google
               </a>
             </address>
 
