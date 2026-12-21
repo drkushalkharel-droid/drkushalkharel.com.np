@@ -25,6 +25,7 @@ export const knowledgeDates: Record<string, { published: string; modified: strin
   "alprazolam-lat-kasari-chhudaune-nepal": { published: "2026-12-18", modified: "2026-12-18" },
   "roxy-oxycodone-lat-kasari-chhudaune-nepal": { published: "2026-12-18", modified: "2026-12-18" },
   "tramadol-lat-kasari-chhudaune-nepal": { published: "2026-12-19", modified: "2026-12-19" },
+  "manochikitsak-kathmandu-kasari-chhanne-kalanki": { published: "2026-12-22", modified: "2026-12-22" },
   "brown-sugar-lat-kasari-chhudaune-nepal": { published: "2026-12-19", modified: "2026-12-19" },
   "morning-drinking-alcohol-nepal": { published: "2026-09-02", modified: "2026-12-18" },
   "overthinking-kasari-niko-parne-nepal": { published: "2026-09-02", modified: "2026-09-02" },
