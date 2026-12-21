@@ -236,6 +236,10 @@ export function buildPhysicianJsonLd() {
       "https://about.me/dr.kushalkharelpsychiatrist",
       "https://yandex.com/maps/org/dr_kushal_kharel/209638868435/reviews/",
       "https://www.quora.com/profile/Dr-Kushal-Kharel",
+      "https://mymedisage.com/profile/dr-kushal-kharel-psychiatry",
+      "https://www.whatclinic.com/psychiatrists/nepal/dr-kushal-kharel-psychiatrist",
+      "https://nepal.zmedhealth.com/d-26806998/Dr.-Kushal-Kharel",
+      "https://orcid.org/0009-0003-3107-4985",
     ],
   };
 }
