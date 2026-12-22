@@ -50,7 +50,6 @@ const reasons = [
 
 const gallery = [
   { src: "/images/opd-consultation-room.jpg", alt: "The consultation room at the Kalanki clinic", caption: "The consultation room", tall: true },
-  { src: "/images/speaker.jpg", alt: "Dr. Kushal Kharel speaking at a mental health event", caption: "Speaking on mental health", tall: true },
   { src: "/images/award.jpg", alt: "Dr. Kushal Kharel receiving an award", caption: "Recognised for community work", tall: true },
   { src: "/images/community/cbt-conference.jpg", alt: "Dr. Kushal Kharel at a CBT conference", caption: "CBT training and conferences" },
   { src: "/images/community/community-health-camp.jpg", alt: "A community mental health camp", caption: "Community health camps" },
