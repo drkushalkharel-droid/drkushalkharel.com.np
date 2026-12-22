@@ -104,10 +104,10 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-6xl gap-12 px-6 pb-14 pt-28 lg:grid-cols-[0.9fr_1.1fr] lg:px-8 lg:pt-32">
           <div className="self-start overflow-hidden rounded-2xl shadow-xl">
             <Image
-              src="/images/speaker.jpg"
+              src="/images/dr-kushal-headshot.jpg"
               alt="Dr. Kushal Kharel, Consultant Psychiatrist in Kathmandu, Nepal"
-              width={700}
-              height={900}
+              width={1000}
+              height={1000}
               quality={85}
               sizes="(max-width: 1024px) 100vw, 45vw"
               className="w-full object-cover"

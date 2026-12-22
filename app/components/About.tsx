@@ -16,10 +16,10 @@ export default function About() {
             <div className="overflow-hidden shadow-xl">
 
               <Image
-                src="/images/speaker.jpg"
+                src="/images/dr-kushal-headshot.jpg"
                 alt="Dr. Kushal Kharel - Consultant Psychiatrist in Nepal"
-                width={700}
-                height={900}
+                width={1000}
+                height={1000}
                 quality={85}
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="w-full object-cover"

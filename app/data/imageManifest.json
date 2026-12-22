@@ -437,11 +437,12 @@
     ]
   },
   "/images/dr-kushal-headshot.jpg": {
-    "width": 600,
-    "height": 600,
+    "width": 1000,
+    "height": 1000,
     "widths": [
       480,
-      600
+      800,
+      1000
     ]
   },
   "/images/opd-consultation-room.jpg": {
