@@ -44,6 +44,7 @@ import { nepaliTwinArticles9 } from "./nepaliTwinArticles9";
 import { nepaliTwinArticles10 } from "./nepaliTwinArticles10";
 import { nepaliTwinArticles11 } from "./nepaliTwinArticles11";
 import { nepaliTwinArticles12 } from "./nepaliTwinArticles12";
+import { nepaliTwinArticles13 } from "./nepaliTwinArticles13";
 
 const baseDocArticles = [
   {
@@ -2044,4 +2045,4 @@ const baseDocArticles = [
   }
 ] as DocArticle[];
 
-export const docArticles: DocArticle[] = [...baseDocArticles, ...aiNepaliArticles, ...nepaliTwinArticles, ...nepaliTwinArticles2, ...nepaliTwinArticles3, ...nepaliTwinArticles4, ...nepaliTwinArticles5, ...nepaliTwinArticles6, ...nepaliTwinArticles7, ...nepaliTwinArticles8, ...nepaliTwinArticles9, ...nepaliTwinArticles10, ...nepaliTwinArticles11, ...nepaliTwinArticles12, ...sexualHealthArticles];
+export const docArticles: DocArticle[] = [...baseDocArticles, ...aiNepaliArticles, ...nepaliTwinArticles, ...nepaliTwinArticles2, ...nepaliTwinArticles3, ...nepaliTwinArticles4, ...nepaliTwinArticles5, ...nepaliTwinArticles6, ...nepaliTwinArticles7, ...nepaliTwinArticles8, ...nepaliTwinArticles9, ...nepaliTwinArticles10, ...nepaliTwinArticles11, ...nepaliTwinArticles12, ...nepaliTwinArticles13, ...sexualHealthArticles];
