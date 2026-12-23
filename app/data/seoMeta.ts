@@ -19,7 +19,7 @@ export const seoMeta: Record<string, SeoEntry> = {
       "Consultant psychiatrist Dr. Kushal Kharel, MD in Kalanki, Kathmandu. Anxiety, depression, OCD, ADHD and addiction care, in clinic or online. Book now.",
   },
   "/about/": {
-    title: "About Dr. Kushal Kharel, Consultant Psychiatrist in Kathmandu",
+    title: "About Dr. Kushal Kharel, Psychiatrist in Kathmandu",
     description:
       "Dr. Kushal Kharel's background: MD Psychiatry, Nepal Medical Council registration #27199, clinical experience and areas of focus. Book in-person or online.",
   },
