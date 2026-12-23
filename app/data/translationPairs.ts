@@ -71,6 +71,13 @@ export const translationPairs: TranslationPair[] = [
   { en: "/blog/andropause-male-midlife-mental-health-nepal/", ne: "/knowledge/purush-ma-madhya-umer-andropause-mansik-swasthya-nepal/" },
   { en: "/blog/erectile-dysfunction-treatment-nepal/", ne: "/knowledge/erectile-dysfunction-psychological-causes-nepal-guide/" },
   { en: "/blog/premature-ejaculation-treatment-nepal/", ne: "/knowledge/premature-ejaculation-shighra-skhalan-treatment-nepal/" },
+  { en: "/blog/adult-adhd-nepal/", ne: "/knowledge/waskaharu-ma-adhd-lakshan-nidan-upchar-nepal/" },
+  { en: "/blog/adult-autism-late-diagnosis-nepal/", ne: "/knowledge/waskaharu-ma-autism-deri-nidan-lakshan-nepal/" },
+  { en: "/blog/ptsd-treatment-nepal/", ne: "/knowledge/ptsd-trauma-pachhiko-tanab-upchar-nepal/" },
+  { en: "/blog/schizophrenia-early-warning-signs/", ne: "/knowledge/schizophrenia-psychosis-shuruwati-sanket-nepal/" },
+  { en: "/blog/borderline-personality-disorder-nepal/", ne: "/knowledge/borderline-personality-disorder-lakshan-upchar-nepal/" },
+  { en: "/blog/early-signs-of-dementia-vs-normal-aging-nepal/", ne: "/knowledge/dementia-ko-shuruwati-sanket-sadharan-budhyauli-farak-nepal/" },
+  { en: "/blog/self-harm-in-teenagers-nepal/", ne: "/knowledge/kishor-kishori-ma-aafulai-hani-garne-self-harm-nepal/" },
   { en: "/help-relative-abroad-see-psychiatrist/", ne: "/knowledge/help-relative-abroad-psychiatrist-nepal/" },
   { en: "/home-visit-psychiatrist-nepal/", ne: "/knowledge/home-visit-psychiatric-assessment-nepal/" },
 ];
