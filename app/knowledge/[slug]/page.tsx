@@ -7,7 +7,7 @@ import { docArticles } from "../../data/docArticles";
 import ArticleReviewCard from "../../components/ArticleReviewCard";
 import RelatedContent from "../../components/RelatedContent";
 import { knowledgeDates } from "../../data/knowledgeDates";
-import { hreflangAlternates } from "../../data/translationPairs";
+import { counterpartOf, hreflangAlternates } from "../../data/translationPairs";
 import { buildArticleProvenance, doctorRef } from "../../lib/siteSchema";
 import { metaFor, seoTitle as seoTitleFor } from "../../lib/seoText";
 import MeaningInNepali from "../../components/MeaningInNepali";
@@ -209,6 +209,19 @@ export async function generateMetadata({
   };
 }
 
+// A short, self-contained answer for the top of a Nepali guide: the first two sentences
+// of the opening section. Search and AI answer engines quote this block; it is also marked
+// as speakable in the page's structured data.
+function quickAnswer(body: string): string {
+  const sentences = body.split("\n")[0].split(/(?<=[।?!])\s+/).filter(Boolean);
+  let out = "";
+  for (const sentence of sentences.slice(0, 2)) {
+    if ((out + " " + sentence).trim().length > 340) break;
+    out = (out + " " + sentence).trim();
+  }
+  return out || sentences[0] || "";
+}
+
 export default async function KnowledgeArticlePage({
   params,
 }: {
@@ -236,6 +249,9 @@ export default async function KnowledgeArticlePage({
   const faqItems = deriveFaqs(article, pageLang);
   const faqs: string[][] = faqItems.map((f) => [f.question, f.answer]);
 
+  const counterpart = counterpartOf(`/knowledge/${article.slug}/`);
+  const summary = pageLang === "ne" && article.sections[0] ? quickAnswer(article.sections[0].body) : "";
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -250,6 +266,15 @@ export default async function KnowledgeArticlePage({
           name: article.title,
         },
         medicalAudience: ["Patient", "Caregiver"],
+        mainEntityOfPage: `${siteUrl}/knowledge/${article.slug}`,
+        ...(summary
+          ? { speakable: { "@type": "SpeakableSpecification", cssSelector: ["#quick-answer", "h1"] } }
+          : {}),
+        ...(counterpart?.lang === "en"
+          ? { translationOfWork: { "@type": "WebPage", url: `${siteUrl}${counterpart.href}`, inLanguage: "en" } }
+          : counterpart
+            ? { workTranslation: { "@type": "WebPage", url: `${siteUrl}${counterpart.href}`, inLanguage: "ne" } }
+            : {}),
         // author + reviewedBy (Person @id), datePublished, dateModified, lastReviewed
         ...(dates ? buildArticleProvenance(dates) : { reviewedBy: doctorRef }),
       },
@@ -365,6 +390,16 @@ export default async function KnowledgeArticlePage({
                 अनलाइन भिडियो परामर्श: कसरी काम गर्छ र कसरी बुक गर्ने
               </Link>
             </p>
+          )}
+
+          {summary && (
+            <aside
+              id="quick-answer"
+              className="rounded-lg border border-sage-200 bg-sage-50 p-5 text-lg leading-9 text-sage-950"
+            >
+              <p className="text-sm font-bold uppercase tracking-[2px] text-sage-700">संक्षिप्तमा</p>
+              <p className="mt-2">{summary}</p>
+            </aside>
           )}
 
           {article.sections.map((section, index) => (

@@ -1,9 +1,22 @@
 import { reviewStats, responseTimeClaim } from "../data/reviewStats";
+import { docArticles } from "../data/docArticles";
+import { counterpartOf } from "../data/translationPairs";
 import { abroadGuides } from "../data/abroad";
 import { regions } from "../data/abroadRegions";
 import { abroadFaqs, conditionsTreated, googleMeetStatement, onlinePatientReachStatement, onlineTreatmentStatement, onlineTreatments, timeZoneBookingStatement } from "../data/onlineCare";
 
 export const dynamic = "force-static";
+
+// Every Nepali-language patient guide, with its English counterpart when one exists, so an
+// assistant answering in Nepali can cite the Nepali page and find the matching English one.
+const nepaliGuides = docArticles
+  .filter((a) => a.language === "Nepali" && a.sourceFile === "website-seo-content")
+  .map((a) => {
+    const other = counterpartOf(`/knowledge/${a.slug}/`);
+    const en = other?.lang === "en" ? ` (English: https://drkushalkharel.com.np${other.href})` : "";
+    return `- [${a.title}](https://drkushalkharel.com.np/knowledge/${a.slug}/): ${a.description}${en}`;
+  })
+  .join("\n");
 
 const body = `# Dr. Kushal Kharel
 
@@ -144,6 +157,12 @@ ${regions.map((region) => `- [Nepalis in ${region.shortName}](https://drkushalkh
 - [Appointment booking](https://drkushalkharel.com.np/appointment/): how to book a consultation
 - [Contact](https://drkushalkharel.com.np/contact/): clinic address, phone, hours
 - [Full sitemap](https://drkushalkharel.com.np/sitemap.xml): complete, current list of every page on the site
+
+## Nepali patient guides (नेपाली मार्गदर्शन)
+
+Plain-Nepali guides written and medically reviewed by Dr. Kushal Kharel. Each opens with a short answer, then symptoms, causes, assessment, treatment, a FAQ and safety and contact details. Where an English version exists it is linked at the end of the line.
+
+${nepaliGuides}
 
 ## Notes
 
