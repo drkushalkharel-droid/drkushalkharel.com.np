@@ -27,7 +27,7 @@ export const knowledgeDates: Record<string, { published: string; modified: strin
   "dashain-tihar-ma-ekalopan-udasi-nepal": { published: "2026-12-23", modified: "2026-12-23" },
   "career-ra-pariwar-ko-apeksha-ko-dwanda-mansik-swasthya": { published: "2026-12-23", modified: "2026-12-23" },
   "khana-sambandhi-bikar-eating-disorder-lakshan-nepal": { published: "2026-12-23", modified: "2026-12-23" },
-  "social-media-ra-sharir-ko-chhabi-body-image-mental-health-nepal": { published: "2026-12-23", modified: "2026-12-23" },
+  "social-media-ra-sharir-ko-chhabi-body-image-mansik-swasthya-nepal": { published: "2026-12-23", modified: "2026-12-23" },
   "muscle-dysmorphia-purush-ma-sharir-ko-chhabi-samasya-nepal": { published: "2026-12-23", modified: "2026-12-23" },
   "purush-ma-madhya-umer-andropause-mansik-swasthya-nepal": { published: "2026-12-23", modified: "2026-12-23" },
   "waskaharu-ma-adhd-lakshan-nidan-upchar-nepal": { published: "2026-12-23", modified: "2026-12-23" },

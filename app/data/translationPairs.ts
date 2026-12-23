@@ -66,7 +66,7 @@ export const translationPairs: TranslationPair[] = [
   { en: "/blog/dashain-tihar-festival-loneliness-depression/", ne: "/knowledge/dashain-tihar-ma-ekalopan-udasi-nepal/" },
   { en: "/blog/career-vs-family-expectations-mental-health-nepal/", ne: "/knowledge/career-ra-pariwar-ko-apeksha-ko-dwanda-mansik-swasthya/" },
   { en: "/blog/eating-disorders-warning-signs-nepal/", ne: "/knowledge/khana-sambandhi-bikar-eating-disorder-lakshan-nepal/" },
-  { en: "/blog/social-media-body-image-mental-health-nepal/", ne: "/knowledge/social-media-ra-sharir-ko-chhabi-body-image-mental-health-nepal/" },
+  { en: "/blog/social-media-body-image-mental-health-nepal/", ne: "/knowledge/social-media-ra-sharir-ko-chhabi-body-image-mansik-swasthya-nepal/" },
   { en: "/blog/muscle-dysmorphia-body-image-men-nepal/", ne: "/knowledge/muscle-dysmorphia-purush-ma-sharir-ko-chhabi-samasya-nepal/" },
   { en: "/blog/andropause-male-midlife-mental-health-nepal/", ne: "/knowledge/purush-ma-madhya-umer-andropause-mansik-swasthya-nepal/" },
   { en: "/blog/erectile-dysfunction-treatment-nepal/", ne: "/knowledge/erectile-dysfunction-psychological-causes-nepal-guide/" },
