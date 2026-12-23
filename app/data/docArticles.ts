@@ -34,6 +34,7 @@ import { aiNepaliArticles } from "./aiNepaliArticles";
 import { sexualHealthArticles } from "./sexualHealthArticles";
 import { nepaliTwinArticles } from "./nepaliTwinArticles";
 import { nepaliTwinArticles2 } from "./nepaliTwinArticles2";
+import { nepaliTwinArticles3 } from "./nepaliTwinArticles3";
 
 const baseDocArticles = [
   {
@@ -2034,4 +2035,4 @@ const baseDocArticles = [
   }
 ] as DocArticle[];
 
-export const docArticles: DocArticle[] = [...baseDocArticles, ...aiNepaliArticles, ...nepaliTwinArticles, ...nepaliTwinArticles2, ...sexualHealthArticles];
+export const docArticles: DocArticle[] = [...baseDocArticles, ...aiNepaliArticles, ...nepaliTwinArticles, ...nepaliTwinArticles2, ...nepaliTwinArticles3, ...sexualHealthArticles];
