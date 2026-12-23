@@ -32,6 +32,7 @@ export type DocArticle = {
 
 import { aiNepaliArticles } from "./aiNepaliArticles";
 import { sexualHealthArticles } from "./sexualHealthArticles";
+import { nepaliTwinArticles } from "./nepaliTwinArticles";
 
 const baseDocArticles = [
   {
@@ -2032,4 +2033,4 @@ const baseDocArticles = [
   }
 ] as DocArticle[];
 
-export const docArticles: DocArticle[] = [...baseDocArticles, ...aiNepaliArticles, ...sexualHealthArticles];
+export const docArticles: DocArticle[] = [...baseDocArticles, ...aiNepaliArticles, ...nepaliTwinArticles, ...sexualHealthArticles];

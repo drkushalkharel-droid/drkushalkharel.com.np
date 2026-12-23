@@ -8,10 +8,10 @@ import type { DocArticle } from "./docArticles";
 // TODO(Dr. Kharel): review each article before it is relied on, and correct anything that does
 // not match how you practise.
 
-const CONTACT =
+export const CONTACT =
   "सम्पर्कका लागि +977 9861800547 (कल वा WhatsApp)। क्लिनिकमा प्रत्यक्ष वा अनलाइन भिडियो परामर्शका लागि drkushalkharel.com.np/book मा अनुरोध पठाउन सकिन्छ। यो जानकारी सामान्य शिक्षाका लागि हो र व्यक्तिगत निदान वा उपचारको विकल्प होइन।";
 
-const SAFETY =
+export const SAFETY =
   "आफूलाई हानि पुर्‍याउने सोच आएमा वा सुरक्षित रहन नसक्ने लागेमा परामर्शको पर्खाइ नगरी नजिकको अस्पतालको आकस्मिक सेवामा जानुहोस् वा राष्ट्रिय आत्महत्या रोकथाम हेल्पलाइन 1166 मा सम्पर्क गर्नुहोस्।";
 
 export const aiNepaliArticles: DocArticle[] = [
