@@ -454,25 +454,6 @@
       960
     ]
   },
-  "/images/speaker-1600.jpg": {
-    "width": 1200,
-    "height": 1600,
-    "widths": [
-      480,
-      800,
-      1200
-    ]
-  },
-  "/images/speaker.jpg": {
-    "width": 3024,
-    "height": 4032,
-    "widths": [
-      480,
-      800,
-      1200,
-      1600
-    ]
-  },
   "/images/top-rated-2026-nagarjun.jpg": {
     "width": 1400,
     "height": 989,

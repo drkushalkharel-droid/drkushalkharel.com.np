@@ -1,5 +1,5 @@
 import Image from "./OptimizedImage";
-import { Award, ChevronDown, ExternalLink, FileBadge, Mic2, Newspaper, Phone } from "lucide-react";
+import { Award, ChevronDown, ExternalLink, FileBadge, Newspaper, Phone } from "lucide-react";
 
 const certificates = [
   "/certificates/cert1.JPG",
@@ -29,7 +29,7 @@ export default function Awards() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
+        <div className="mx-auto mt-10 max-w-md">
           <figure className="overflow-hidden border border-white/10 bg-white/5 shadow-2xl hover-lift">
             <div className="relative mx-auto aspect-[3/4] w-full bg-sage-900">
               <Image
@@ -58,33 +58,6 @@ export default function Awards() {
             </figcaption>
           </figure>
 
-          <figure className="overflow-hidden border border-white/10 bg-white/5 shadow-2xl hover-lift">
-            <div className="relative mx-auto aspect-[3/4] w-full bg-sage-900">
-              <Image
-                src="/images/speaker-1600.jpg"
-                alt="Dr. Kushal Kharel speaking at a professional program"
-                fill
-                priority={false}
-                quality={85}
-                loading="lazy"
-                unoptimized={true}
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover"
-              />
-            </div>
-            <figcaption className="p-6">
-              <div className="flex items-center gap-3 text-clay-200">
-                <Mic2 size={22} aria-hidden="true" />
-                <h3 className="text-2xl font-bold text-white">
-                  Speaker & Educator
-                </h3>
-              </div>
-              <p className="mt-3 leading-7 text-stone-300">
-                Public education and professional speaking on psychiatry,
-                addiction and mental wellbeing.
-              </p>
-            </figcaption>
-          </figure>
         </div>
 
         <div className="mt-6 grid items-center gap-6 border border-white/10 bg-white/5 p-6 md:grid-cols-2 md:p-8">
