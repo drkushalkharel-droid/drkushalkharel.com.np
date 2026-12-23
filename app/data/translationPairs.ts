@@ -39,6 +39,12 @@ export const translationPairs: TranslationPair[] = [
   { en: "/blog/postpartum-depression-in-fathers-nepal/", ne: "/knowledge/buba-ma-sutkeri-pachhiko-depression-nepal/" },
   { en: "/blog/postpartum-psychosis-nepal/", ne: "/knowledge/sutkeri-pachhiko-psychosis-aakasmik-awastha-nepal/" },
   { en: "/blog/depression-vs-normal-sadness/", ne: "/knowledge/udasi-ra-depression-ko-pharak-nepal/" },
+  { en: "/blog/internet-gaming-addiction-nepal/", ne: "/knowledge/game-internet-lat-gaming-addiction-nepal/" },
+  { en: "/blog/gutkha-tobacco-addiction-treatment-nepal/", ne: "/knowledge/gutkha-khaini-surti-lat-kasari-chhudaune-nepal/" },
+  { en: "/blog/smoking-cessation-quit-smoking-nepal/", ne: "/knowledge/churot-dhumrapan-kasari-chhudaune-nepal/" },
+  { en: "/blog/gambling-addiction-treatment-nepal/", ne: "/knowledge/juwa-gambling-addiction-lat-upchar-nepal/" },
+  { en: "/blog/cannabis-substance-induced-psychosis-nepal/", ne: "/knowledge/ganja-lagu-padarth-psychosis-lakshan-nepal/" },
+  { en: "/blog/father-drinks-too-much-help-nepal/", ne: "/knowledge/buba-dherai-rakshi-khancha-pariwarle-ke-garne-nepal/" },
   { en: "/help-relative-abroad-see-psychiatrist/", ne: "/knowledge/help-relative-abroad-psychiatrist-nepal/" },
   { en: "/home-visit-psychiatrist-nepal/", ne: "/knowledge/home-visit-psychiatric-assessment-nepal/" },
 ];
