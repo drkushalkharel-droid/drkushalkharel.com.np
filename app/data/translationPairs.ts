@@ -58,6 +58,13 @@ export const translationPairs: TranslationPair[] = [
   { en: "/blog/infertility-mental-health-emotional-toll-nepal/", ne: "/knowledge/santan-nahunu-infertility-mansik-swasthya-nepal/" },
   { en: "/blog/domestic-violence-mental-health-impact-nepal/", ne: "/knowledge/gharelu-hinsa-mansik-swasthya-asar-nepal/" },
   { en: "/blog/help-family-member-with-depression-nepal/", ne: "/knowledge/pariwarko-sadasya-lai-depression-bhayo-kasari-sahayog-garne-nepal/" },
+  { en: "/blog/mental-health-nepali-migrant-workers/", ne: "/knowledge/bidesh-ma-kaam-garne-nepali-mansik-swasthya/" },
+  { en: "/blog/mental-health-nepali-students-abroad/", ne: "/knowledge/bidesh-ma-padhne-nepali-bidyarthi-mansik-swasthya/" },
+  { en: "/blog/elderly-loneliness-late-life-depression-nepal/", ne: "/knowledge/briddha-aamabuwa-ekalopan-late-life-depression-nepal/" },
+  { en: "/blog/lgbtq-mental-health-support-nepal/", ne: "/knowledge/lgbtq-plus-mansik-swasthya-sahayog-nepal/" },
+  { en: "/blog/menopause-mental-health-nepal/", ne: "/knowledge/rajonibritti-menopause-mansik-swasthya-nepal/" },
+  { en: "/blog/dashain-tihar-festival-loneliness-depression/", ne: "/knowledge/dashain-tihar-ma-ekalopan-udasi-nepal/" },
+  { en: "/blog/career-vs-family-expectations-mental-health-nepal/", ne: "/knowledge/career-ra-pariwar-ko-apeksha-ko-dwanda-mansik-swasthya/" },
   { en: "/help-relative-abroad-see-psychiatrist/", ne: "/knowledge/help-relative-abroad-psychiatrist-nepal/" },
   { en: "/home-visit-psychiatrist-nepal/", ne: "/knowledge/home-visit-psychiatric-assessment-nepal/" },
 ];
