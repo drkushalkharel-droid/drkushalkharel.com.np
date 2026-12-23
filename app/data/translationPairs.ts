@@ -27,6 +27,12 @@ export const translationPairs: TranslationPair[] = [
   { en: "/blog/tramadol-addiction-treatment-nepal/", ne: "/knowledge/tramadol-lat-kasari-chhudaune-nepal/" },
   { en: "/blog/opioid-heroin-brown-sugar-addiction-treatment-nepal/", ne: "/knowledge/brown-sugar-lat-kasari-chhudaune-nepal/" },
   { en: "/anxiety/", ne: "/anxiety/np/" },
+  { en: "/blog/social-anxiety-treatment-nepal/", ne: "/knowledge/samajik-chinta-social-anxiety-lakshan-upchar-nepal/" },
+  { en: "/blog/panic-attack-vs-heart-attack/", ne: "/knowledge/panic-attack-ki-heart-attack-pharak-nepal/" },
+  { en: "/blog/generalized-anxiety-disorder-nepal/", ne: "/knowledge/samanyikrit-chinta-rog-gad-lakshan-upchar-nepal/" },
+  { en: "/blog/overthinking-treatment-nepal/", ne: "/knowledge/dherai-sochne-overthinking-upchar-nepal/" },
+  { en: "/blog/health-anxiety-treatment-nepal/", ne: "/knowledge/swasthya-chinta-health-anxiety-upchar-nepal/" },
+  { en: "/blog/specific-phobias-treatment-nepal/", ne: "/knowledge/dar-phobia-lakshan-upchar-nepal/" },
   { en: "/help-relative-abroad-see-psychiatrist/", ne: "/knowledge/help-relative-abroad-psychiatrist-nepal/" },
   { en: "/home-visit-psychiatrist-nepal/", ne: "/knowledge/home-visit-psychiatric-assessment-nepal/" },
 ];
