@@ -2054,7 +2054,23 @@ export const audiencePages: AudiencePage[] = [
       {
         heading: "ADHD screening in schools and colleges",
         body:
-          "Dr. Kharel is an ADHD specialist psychiatrist in Kathmandu who also carries out ADHD screening in many schools and colleges. Screening is a first step to notice students who may be struggling with attention, restlessness, impulsivity or organisation, and it is not a diagnosis. A student who screens positive is advised to have a full clinical assessment, with parents involved for children and teens. Schools, colleges and counsellors who want screening for their students can contact the clinic to discuss it. Results for individual students are handled confidentially.",
+          "Dr. Kharel is an ADHD specialist psychiatrist in Kathmandu who has carried out ADHD screening in schools and colleges for about four years, typically visiting four to five schools or colleges every month. Several well-established schools and colleges in Nepal recommend his screening to their families; their names are kept confidential out of respect for the institutions and their students. Screening is a first step to notice students who may be struggling with attention, restlessness, impulsivity or organisation, and it is not a diagnosis. A student who screens positive is advised to have a full clinical assessment, with parents involved for children and teens. Schools, colleges and counsellors who want screening for their students can contact the clinic to discuss it. Results for individual students are handled confidentially.",
+      },
+      {
+        heading: "What ADHD assessment patients say",
+        body:
+          "Feedback from ADHD assessment patients, shared anonymously with their consent and quoted in their own words. It is a selection, not a rating.\n\n“I had been struggling with concentration and procrastination for years. I always thought I was lazy. The ADHD assessment helped me understand my difficulties much better.” — Anonymous patient\n\n“Very professional assessment. Dr. Kushal Kharel listened patiently to my concerns and explained the symptoms of adult ADHD in a way I could understand.” — Anonymous patient\n\n“I appreciated the detailed evaluation. Instead of immediately labelling my symptoms as ADHD, the doctor explored my history and other possible explanations.” — Anonymous patient\n\n“The doctor explained the difference between ADHD symptoms, anxiety and concentration difficulties. This helped me understand my situation better.” — Anonymous patient\n\n“Professional and understanding approach. I particularly appreciated that the assessment considered my sleep, emotional health and concentration problems.” — Anonymous patient\n\n“I had suspected ADHD for a long time but didn’t know where to seek help in Kathmandu. The consultation was informative and reassuring.” — Anonymous patient\n\n“The assessment was comprehensive. I learned that concentration problems can have several causes and require proper clinical evaluation.” — Anonymous patient\n\n“I had been experiencing difficulties with organisation and completing everyday responsibilities. I appreciated the systematic assessment.” — Anonymous patient",
+      },
+      {
+        heading: "ADHD care for Nepalis anywhere in the world, online",
+        body:
+          "ADHD assessment and follow-up can be done fully online, in Nepali or English, so you do not need to be in Kathmandu. Nepalis in the Gulf, Malaysia, Japan, Australia, the UK, the USA and Europe, and families whose child or young adult is studying abroad, can book a video or phone consultation. Please check before the first visit whether any medicine can be prescribed or posted to the country where you live, because rules differ between countries. If formal psychometric testing is needed, that part is done in person with a psychologist at the Kalanki clinic.",
+        link: { href: "/psychiatrist-for-nepalis-abroad/", label: "Psychiatrist for Nepalis abroad" },
+      },
+      {
+        heading: "Dr. Kharel's continuing education in ADHD",
+        body:
+          "Dr. Kharel's basis for ADHD practice is his MD in Psychiatry and his clinical work, and he keeps up to date with continuing professional development. On 23 December 2026 he completed two online knowledge-based awareness courses from Care Learning (carelearning.org.uk): ADHD Awareness (passed with 90%, 0.9 CPD hours, verification ID CL-WNED-MDVQ-4G3M) and ADHD in Girls and Women (passed with 100%, 1 CPD hour, verification ID CL-P7E8-2PK5-Z55P). The second is relevant because ADHD is often missed in girls and women, whose symptoms tend to be inattentive, internal and hidden by masking. These are short awareness courses and CPD records, not a qualification or licence to practise, and they add to rather than replace his psychiatric training. They can be checked at carelearning.org.uk/verify.",
       },
       {
         heading: "Patients are referred from across Nepal",
@@ -2069,7 +2085,7 @@ export const audiencePages: AudiencePage[] = [
     shortDescription:
       "Psychiatric assessment and treatment for ADHD in children, adolescents and adults in Kathmandu, including stimulant and non-stimulant medication options and behavioral strategies.",
     intro:
-      "ADHD (Attention-Deficit/Hyperactivity Disorder) affects children, adolescents and adults, and often goes unrecognised in adults who were never assessed as children, showing up instead as chronic disorganisation, procrastination or underachievement relative to ability. Dr. Kushal Kharel provides ADHD assessment and treatment in Kathmandu — a full clinical evaluation, followed by an individualised plan that may include stimulant or non-stimulant medication, behavioral strategies, or, where testing would clarify the picture further, referral for formal psychometric assessment.",
+      "ADHD (Attention-Deficit/Hyperactivity Disorder) affects children, adolescents and adults, and often goes unrecognised in adults who were never assessed as children, showing up instead as chronic disorganisation, procrastination or underachievement relative to ability. Dr. Kushal Kharel, an ADHD psychiatrist in Kathmandu, provides adult ADHD assessment and ADHD evaluation for students, as well as ADHD consultation and ADHD treatment in Nepal, in clinic or online — a full clinical evaluation, followed by an individualised plan that may include stimulant or non-stimulant medication, behavioral strategies, or, where testing would clarify the picture further, referral for formal psychometric assessment.",
     whoThisIsFor: [
       "Parents concerned about a child's inattention, hyperactivity or impulsivity",
       "Adults who suspect they have ADHD but were never assessed as children",
@@ -2098,6 +2114,13 @@ export const audiencePages: AudiencePage[] = [
       "Adult ADHD diagnosis Nepal",
       "ADHD medication Kathmandu",
       "ADHD psychiatrist Nepal",
+      "ADHD assessment in Kathmandu",
+      "Adult ADHD assessment Nepal",
+      "ADHD psychiatrist in Kathmandu",
+      "ADHD diagnosis for adults Nepal",
+      "ADHD evaluation for students",
+      "ADHD consultation Kathmandu",
+      "ADHD treatment in Nepal",
     ],
     diagram: {
       src: "/images/diagrams/adhd-executive-function.webp",
