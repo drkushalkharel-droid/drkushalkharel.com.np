@@ -2057,6 +2057,17 @@ export const audiencePages: AudiencePage[] = [
           "Dr. Kharel is an ADHD specialist psychiatrist in Kathmandu who also carries out ADHD screening in many schools and colleges. Screening is a first step to notice students who may be struggling with attention, restlessness, impulsivity or organisation, and it is not a diagnosis. A student who screens positive is advised to have a full clinical assessment, with parents involved for children and teens. Schools, colleges and counsellors who want screening for their students can contact the clinic to discuss it. Results for individual students are handled confidentially.",
       },
       {
+        heading: "ADHD care for Nepalis anywhere in the world, online",
+        body:
+          "ADHD assessment and follow-up can be done fully online, in Nepali or English, so you do not need to be in Kathmandu. Nepalis in the Gulf, Malaysia, Japan, Australia, the UK, the USA and Europe, and families whose child or young adult is studying abroad, can book a video or phone consultation. Please check before the first visit whether any medicine can be prescribed or posted to the country where you live, because rules differ between countries. If formal psychometric testing is needed, that part is done in person with a psychologist at the Kalanki clinic.",
+        link: { href: "/psychiatrist-for-nepalis-abroad/", label: "Psychiatrist for Nepalis abroad" },
+      },
+      {
+        heading: "Dr. Kharel's continuing education in ADHD",
+        body:
+          "Dr. Kharel's basis for ADHD practice is his MD in Psychiatry and his clinical work, and he keeps up to date with continuing professional development. On 23 December 2026 he completed two online knowledge-based awareness courses from Care Learning (carelearning.org.uk): ADHD Awareness (passed with 90%, 0.9 CPD hours, verification ID CL-WNED-MDVQ-4G3M) and ADHD in Girls and Women (passed with 100%, 1 CPD hour, verification ID CL-P7E8-2PK5-Z55P). The second is relevant because ADHD is often missed in girls and women, whose symptoms tend to be inattentive, internal and hidden by masking. These are short awareness courses and CPD records, not a qualification or licence to practise, and they add to rather than replace his psychiatric training. They can be checked at carelearning.org.uk/verify.",
+      },
+      {
         heading: "Patients are referred from across Nepal",
         body:
           "Dr. Kharel is regularly referred patients with suspected ADHD by families, teachers, counsellors and other doctors from across Nepal, not only from Kathmandu. Online assessment means a referral from Pokhara, Biratnagar, Butwal or any other district can be seen without a long journey. Referring clinicians are welcome to send a brief note with the concern and any school or medical records, and a written summary is provided back with the patient's consent.",
