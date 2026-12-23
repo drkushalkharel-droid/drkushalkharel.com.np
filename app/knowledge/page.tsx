@@ -62,7 +62,9 @@ function ArticleCard({ article }: { article: ArticleLink }) {
       <h3 className="mt-4 text-2xl font-bold leading-snug text-stone-950">
         {article.title}
       </h3>
-      <p className="mt-3 leading-7 text-stone-600">{article.description}</p>
+      {article.language !== "Nepali" && (
+        <p className="mt-3 leading-7 text-stone-600">{article.description}</p>
+      )}
       <p className="mt-5 font-semibold text-sage-700">
         {article.isExternal ? "Read published article" : "Read guide"}
       </p>
