@@ -45,6 +45,13 @@ export const translationPairs: TranslationPair[] = [
   { en: "/blog/gambling-addiction-treatment-nepal/", ne: "/knowledge/juwa-gambling-addiction-lat-upchar-nepal/" },
   { en: "/blog/cannabis-substance-induced-psychosis-nepal/", ne: "/knowledge/ganja-lagu-padarth-psychosis-lakshan-nepal/" },
   { en: "/blog/father-drinks-too-much-help-nepal/", ne: "/knowledge/buba-dherai-rakshi-khancha-pariwarle-ke-garne-nepal/" },
+  { en: "/blog/sleep-problems-and-mental-health/", ne: "/knowledge/nidra-samasya-ra-mansik-swasthya-nepal/" },
+  { en: "/blog/insomnia-cbt-treatment-without-medication-nepal/", ne: "/knowledge/anidra-insomnia-cbt-i-aushadhi-bina-upchar-nepal/" },
+  { en: "/blog/sleep-apnea-mental-health-nepal/", ne: "/knowledge/sleep-apnea-nidra-ma-sas-rokine-mansik-swasthya-nepal/" },
+  { en: "/blog/stress-management-professionals-nepal/", ne: "/knowledge/kaam-ko-tanab-professional-stress-burnout-nepal/" },
+  { en: "/blog/exam-stress-see-board-exams-nepal/", ne: "/knowledge/pariksha-ko-tanab-see-board-exam-chinta-nepal/" },
+  { en: "/blog/stress-management-therapy-counseling-nepal/", ne: "/knowledge/tanab-vyavasthapan-counselling-therapy-nepal/" },
+  { en: "/blog/workaholism-overwork-burnout-nepal/", ne: "/knowledge/kaam-ko-lat-workaholism-adhik-kaam-mansik-samasya-nepal/" },
   { en: "/help-relative-abroad-see-psychiatrist/", ne: "/knowledge/help-relative-abroad-psychiatrist-nepal/" },
   { en: "/home-visit-psychiatrist-nepal/", ne: "/knowledge/home-visit-psychiatric-assessment-nepal/" },
 ];
