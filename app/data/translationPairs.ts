@@ -52,6 +52,12 @@ export const translationPairs: TranslationPair[] = [
   { en: "/blog/exam-stress-see-board-exams-nepal/", ne: "/knowledge/pariksha-ko-tanab-see-board-exam-chinta-nepal/" },
   { en: "/blog/stress-management-therapy-counseling-nepal/", ne: "/knowledge/tanab-vyavasthapan-counselling-therapy-nepal/" },
   { en: "/blog/workaholism-overwork-burnout-nepal/", ne: "/knowledge/kaam-ko-lat-workaholism-adhik-kaam-mansik-samasya-nepal/" },
+  { en: "/blog/marriage-pressure-mental-health-nepal/", ne: "/knowledge/bibaha-ko-dabab-mansik-swasthya-nepal/" },
+  { en: "/blog/joint-family-in-law-conflict-mental-health-nepal/", ne: "/knowledge/sanyukta-pariwar-sasu-sasura-dwanda-mansik-swasthya-nepal/" },
+  { en: "/blog/divorce-separation-mental-health-impact-nepal/", ne: "/knowledge/sambandha-biccheda-divorce-mansik-swasthya-nepal/" },
+  { en: "/blog/infertility-mental-health-emotional-toll-nepal/", ne: "/knowledge/santan-nahunu-infertility-mansik-swasthya-nepal/" },
+  { en: "/blog/domestic-violence-mental-health-impact-nepal/", ne: "/knowledge/gharelu-hinsa-mansik-swasthya-asar-nepal/" },
+  { en: "/blog/help-family-member-with-depression-nepal/", ne: "/knowledge/pariwarko-sadasya-lai-depression-bhayo-kasari-sahayog-garne-nepal/" },
   { en: "/help-relative-abroad-see-psychiatrist/", ne: "/knowledge/help-relative-abroad-psychiatrist-nepal/" },
   { en: "/home-visit-psychiatrist-nepal/", ne: "/knowledge/home-visit-psychiatric-assessment-nepal/" },
 ];
