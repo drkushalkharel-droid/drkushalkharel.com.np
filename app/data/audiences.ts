@@ -2085,7 +2085,7 @@ export const audiencePages: AudiencePage[] = [
     shortDescription:
       "Psychiatric assessment and treatment for ADHD in children, adolescents and adults in Kathmandu, including stimulant and non-stimulant medication options and behavioral strategies.",
     intro:
-      "ADHD (Attention-Deficit/Hyperactivity Disorder) affects children, adolescents and adults, and often goes unrecognised in adults who were never assessed as children, showing up instead as chronic disorganisation, procrastination or underachievement relative to ability. Dr. Kushal Kharel provides ADHD assessment and treatment in Kathmandu — a full clinical evaluation, followed by an individualised plan that may include stimulant or non-stimulant medication, behavioral strategies, or, where testing would clarify the picture further, referral for formal psychometric assessment.",
+      "ADHD (Attention-Deficit/Hyperactivity Disorder) affects children, adolescents and adults, and often goes unrecognised in adults who were never assessed as children, showing up instead as chronic disorganisation, procrastination or underachievement relative to ability. Dr. Kushal Kharel, an ADHD psychiatrist in Kathmandu, provides adult ADHD assessment and ADHD evaluation for students, as well as ADHD consultation and ADHD treatment in Nepal, in clinic or online — a full clinical evaluation, followed by an individualised plan that may include stimulant or non-stimulant medication, behavioral strategies, or, where testing would clarify the picture further, referral for formal psychometric assessment.",
     whoThisIsFor: [
       "Parents concerned about a child's inattention, hyperactivity or impulsivity",
       "Adults who suspect they have ADHD but were never assessed as children",
@@ -2114,6 +2114,13 @@ export const audiencePages: AudiencePage[] = [
       "Adult ADHD diagnosis Nepal",
       "ADHD medication Kathmandu",
       "ADHD psychiatrist Nepal",
+      "ADHD assessment in Kathmandu",
+      "Adult ADHD assessment Nepal",
+      "ADHD psychiatrist in Kathmandu",
+      "ADHD diagnosis for adults Nepal",
+      "ADHD evaluation for students",
+      "ADHD consultation Kathmandu",
+      "ADHD treatment in Nepal",
     ],
     diagram: {
       src: "/images/diagrams/adhd-executive-function.webp",
