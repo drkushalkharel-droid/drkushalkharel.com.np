@@ -2054,7 +2054,7 @@ export const audiencePages: AudiencePage[] = [
       {
         heading: "ADHD screening in schools and colleges",
         body:
-          "Dr. Kharel is an ADHD specialist psychiatrist in Kathmandu who also carries out ADHD screening in many schools and colleges. Screening is a first step to notice students who may be struggling with attention, restlessness, impulsivity or organisation, and it is not a diagnosis. A student who screens positive is advised to have a full clinical assessment, with parents involved for children and teens. Schools, colleges and counsellors who want screening for their students can contact the clinic to discuss it. Results for individual students are handled confidentially.",
+          "Dr. Kharel is an ADHD specialist psychiatrist in Kathmandu who has carried out ADHD screening in schools and colleges for about four years, typically visiting four to five schools or colleges every month. Several well-established schools and colleges in Nepal recommend his screening to their families; their names are kept confidential out of respect for the institutions and their students. Screening is a first step to notice students who may be struggling with attention, restlessness, impulsivity or organisation, and it is not a diagnosis. A student who screens positive is advised to have a full clinical assessment, with parents involved for children and teens. Schools, colleges and counsellors who want screening for their students can contact the clinic to discuss it. Results for individual students are handled confidentially.",
       },
       {
         heading: "ADHD care for Nepalis anywhere in the world, online",
