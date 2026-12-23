@@ -6,6 +6,11 @@
 // `reviewed` is optional: set it only if the doctor reviews an article without
 // editing it; otherwise the last-reviewed date is taken to be `modified`.
 export const knowledgeDates: Record<string, { published: string; modified: string; reviewed?: string }> = {
+  "sutkeri-pachhiko-depression-postpartum-nepal": { published: "2026-12-23", modified: "2026-12-23" },
+  "bipolar-rog-ra-depression-ko-pharak-nepal": { published: "2026-12-23", modified: "2026-12-23" },
+  "pmdd-pms-ko-pharak-masik-chakra-mood-nepal": { published: "2026-12-23", modified: "2026-12-23" },
+  "buba-ma-sutkeri-pachhiko-depression-nepal": { published: "2026-12-23", modified: "2026-12-23" },
+  "sutkeri-pachhiko-psychosis-aakasmik-awastha-nepal": { published: "2026-12-23", modified: "2026-12-23" },
   "samajik-chinta-social-anxiety-lakshan-upchar-nepal": { published: "2026-12-23", modified: "2026-12-23" },
   "panic-attack-ki-heart-attack-pharak-nepal": { published: "2026-12-23", modified: "2026-12-23" },
   "samanyikrit-chinta-rog-gad-lakshan-upchar-nepal": { published: "2026-12-23", modified: "2026-12-23" },

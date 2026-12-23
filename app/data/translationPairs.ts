@@ -33,6 +33,12 @@ export const translationPairs: TranslationPair[] = [
   { en: "/blog/overthinking-treatment-nepal/", ne: "/knowledge/dherai-sochne-overthinking-upchar-nepal/" },
   { en: "/blog/health-anxiety-treatment-nepal/", ne: "/knowledge/swasthya-chinta-health-anxiety-upchar-nepal/" },
   { en: "/blog/specific-phobias-treatment-nepal/", ne: "/knowledge/dar-phobia-lakshan-upchar-nepal/" },
+  { en: "/blog/postpartum-depression-nepal/", ne: "/knowledge/sutkeri-pachhiko-depression-postpartum-nepal/" },
+  { en: "/blog/bipolar-disorder-vs-depression/", ne: "/knowledge/bipolar-rog-ra-depression-ko-pharak-nepal/" },
+  { en: "/blog/premenstrual-dysphoric-disorder-pmdd-nepal/", ne: "/knowledge/pmdd-pms-ko-pharak-masik-chakra-mood-nepal/" },
+  { en: "/blog/postpartum-depression-in-fathers-nepal/", ne: "/knowledge/buba-ma-sutkeri-pachhiko-depression-nepal/" },
+  { en: "/blog/postpartum-psychosis-nepal/", ne: "/knowledge/sutkeri-pachhiko-psychosis-aakasmik-awastha-nepal/" },
+  { en: "/blog/depression-vs-normal-sadness/", ne: "/knowledge/udasi-ra-depression-ko-pharak-nepal/" },
   { en: "/help-relative-abroad-see-psychiatrist/", ne: "/knowledge/help-relative-abroad-psychiatrist-nepal/" },
   { en: "/home-visit-psychiatrist-nepal/", ne: "/knowledge/home-visit-psychiatric-assessment-nepal/" },
 ];
