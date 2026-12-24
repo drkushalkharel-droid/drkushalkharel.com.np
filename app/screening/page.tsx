@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { hreflangAlternates } from "../data/translationPairs";
 import ScreeningPlatform from "./ScreeningPlatform";
 import { screeningTools } from "../data/screening";
 import { buildHowToJsonLd, buildSpeakableSpec } from "../lib/schema";
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
   description,
   alternates: {
     canonical: "/screening/",
+    languages: hreflangAlternates("/screening/"),
   },
   keywords: [
     "Mental Health Screening Nepal",
@@ -101,6 +103,7 @@ export default function ScreeningPage() {
           <p className="mt-8 text-sm font-semibold uppercase tracking-[3px] text-sage-700">
             Screening Tools
           </p>
+          <p className="mt-3"><Link href="/ne/screening/" lang="ne" hrefLang="ne" className="font-semibold text-sage-700 hover:underline">नेपालीमा जाँच गर्नुहोस् &rarr;</Link></p>
           <h1 className="mt-5 text-4xl font-bold leading-tight text-stone-950 md:text-6xl">
             13 free self-rated mental health screening tools
           </h1>

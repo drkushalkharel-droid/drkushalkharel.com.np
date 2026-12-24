@@ -19,7 +19,25 @@ function getInterpretation(tool: ScreeningTool, score: number) {
   );
 }
 
-export default function SingleScreeningTool({ tool }: { tool: ScreeningTool }) {
+const uiText = {
+  en: {
+    result: "Result", safetyTitle: "Safety concern noted",
+    safetyBody: "Any self-harm or suicide thought needs immediate support. Contact a trusted person, local emergency service or nearby hospital now if there is danger. You can also call Dr. Kushal Kharel for guidance.",
+    reset: "Reset", interpretation: "Interpretation",
+    notDiagnosis: "Screening results are not a diagnosis. A clinical interview is needed to understand causes, severity, safety, medical factors and the best treatment plan.",
+    call: "Call +977 9861800547", more: "Learn more about this condition",
+  },
+  ne: {
+    result: "नतिजा", safetyTitle: "सुरक्षाको चिन्ता देखियो",
+    safetyBody: "आफूलाई चोट पुर्‍याउने वा आत्महत्याको कुनै पनि विचारलाई तुरुन्तै सहयोग चाहिन्छ। खतरा भए अहिल्यै विश्वासिलो व्यक्ति, आपत्कालीन सेवा वा नजिकको अस्पताल सम्पर्क गर्नुहोस्; हेल्पलाइन 1166। मार्गदर्शनका लागि डा. कुशल खरेललाई पनि फोन गर्न सक्नुहुन्छ।",
+    reset: "रिसेट", interpretation: "व्याख्या",
+    notDiagnosis: "यो जाँचको नतिजा निदान होइन। कारण, गम्भीरता, सुरक्षा, शारीरिक कारक र उपयुक्त उपचार योजना बुझ्न क्लिनिकल जाँच (अन्तर्वार्ता) आवश्यक हुन्छ।",
+    call: "फोन +977 9861800547", more: "यो रोगबारे थप जान्नुहोस्",
+  },
+} as const;
+
+export default function SingleScreeningTool({ tool, lang = "en", conditionHref }: { tool: ScreeningTool; lang?: "en" | "ne"; conditionHref?: string }) {
+  const ui = uiText[lang];
   const [scores, setScores] = useState<Scores>(() => initialScores(tool));
 
   const totalScore = Object.values(scores).reduce((sum, value) => sum + value, 0);
@@ -44,7 +62,7 @@ export default function SingleScreeningTool({ tool }: { tool: ScreeningTool }) {
             <p className="text-sm leading-6 text-stone-500">{tool.sourceNote}</p>
           </div>
           <div className="rounded-lg bg-sage-50 p-4 text-sage-950">
-            <p className="text-sm font-semibold uppercase tracking-[2px]">Result</p>
+            <p className="text-sm font-semibold uppercase tracking-[2px]">{ui.result}</p>
             <p className="mt-1 text-3xl font-bold">
               {totalScore}
               <span className="text-base text-sage-800">/{tool.maxScore}</span>
@@ -57,13 +75,8 @@ export default function SingleScreeningTool({ tool }: { tool: ScreeningTool }) {
             <div className="flex gap-3">
               <AlertTriangle className="mt-1 shrink-0" size={22} aria-hidden="true" />
               <div>
-                <h3 className="font-bold">Safety concern noted</h3>
-                <p className="mt-2 leading-7">
-                  Any self-harm or suicide thought needs immediate support.
-                  Contact a trusted person, local emergency service or nearby
-                  hospital now if there is danger. You can also call Dr.
-                  Kushal Kharel for guidance.
-                </p>
+                <h3 className="font-bold">{ui.safetyTitle}</h3>
+                <p className="mt-2 leading-7">{ui.safetyBody}</p>
               </div>
             </div>
           </div>
@@ -108,13 +121,13 @@ export default function SingleScreeningTool({ tool }: { tool: ScreeningTool }) {
           className="mt-6 inline-flex items-center justify-center gap-2 rounded-lg border border-stone-300 px-4 py-3 font-bold text-stone-800 transition hover:border-sage-700 hover:text-sage-700"
         >
           <RotateCcw size={18} aria-hidden="true" />
-          Reset
+          {ui.reset}
         </button>
 
         <div className="mt-8 rounded-lg bg-sage-950 p-6 text-white">
-          <h3 className="text-2xl font-bold">Interpretation: {interpretation.label}</h3>
+          <h3 className="text-2xl font-bold">{ui.interpretation}: {interpretation.label}</h3>
           <p className="mt-3 leading-8 text-sage-100">
-            {`${interpretation.guidance} Screening results are not a diagnosis. A clinical interview is needed to understand causes, severity, safety, medical factors and the best treatment plan.`}
+            {`${interpretation.guidance} ${ui.notDiagnosis}`}
           </p>
           <div className="mt-6 flex flex-wrap gap-4">
             <a
@@ -122,7 +135,7 @@ export default function SingleScreeningTool({ tool }: { tool: ScreeningTool }) {
               className="inline-flex items-center gap-3 rounded-lg bg-white px-6 py-3 font-bold text-sage-950"
             >
               <Phone size={20} aria-hidden="true" />
-              Call +977 9861800547
+              {ui.call}
             </a>
             <a
               href="https://wa.me/9779861800547"
@@ -139,10 +152,10 @@ export default function SingleScreeningTool({ tool }: { tool: ScreeningTool }) {
         {tool.relatedConditionSlug && (
           <div className="mt-6 text-center">
             <Link
-              href={`/conditions/${tool.relatedConditionSlug}/`}
+              href={conditionHref ?? `/conditions/${tool.relatedConditionSlug}/`}
               className="font-semibold text-sage-700 hover:underline"
             >
-              Learn more about this condition &rarr;
+              {ui.more} &rarr;
             </Link>
           </div>
         )}

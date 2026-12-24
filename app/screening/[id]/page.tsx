@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { hreflangAlternates } from "../../data/translationPairs";
 import { notFound } from "next/navigation";
 import { getCondition } from "../../data/conditions";
 import { screeningTools, getScreeningTool } from "../../data/screening";
@@ -35,6 +36,7 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical: `/screening/${tool.id}/`,
+      languages: hreflangAlternates(`/screening/${tool.id}/`),
     },
     keywords: tool.keywords,
     openGraph: {
@@ -139,6 +141,7 @@ export default async function ScreeningToolPage({
           <p className="mt-8 text-sm font-semibold uppercase tracking-[3px] text-sage-700">
             Free Self-Rated Screening
           </p>
+          <p className="mt-3"><Link href={`/ne/screening/${tool.id}/`} lang="ne" hrefLang="ne" className="font-semibold text-sage-700 hover:underline">नेपालीमा जाँच गर्नुहोस् &rarr;</Link></p>
           <h1 className="mt-5 text-4xl font-bold leading-tight text-stone-950 md:text-5xl">
             {tool.searchQuestion}
           </h1>

@@ -11,6 +11,7 @@ import { nepaliResources } from "./data/nepaliResources";
 import { nepaliConditions } from "./data/nepaliConditions";
 import { nepaliServices } from "./data/nepaliServices";
 import { localAreas } from "./data/localAreas";
+import { screeningTools as screeningToolList } from "./data/screening";
 import { supportingArticles } from "./data/supportingArticles";
 import { articleDates } from "./data/articleDates";
 import { medications } from "./data/medications";
@@ -324,6 +325,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...localAreas.map((a) => ({ url: `${siteUrl}/psychiatrist-near/${a.slug}`, lastModified, changeFrequency: "monthly" as const, priority: 0.7 })),
   ];
 
+  const nepaliScreeningRoutes: MetadataRoute.Sitemap = [
+    { url: `${siteUrl}/ne/screening`, lastModified, changeFrequency: "monthly", priority: 0.8 },
+    ...screeningToolList.map((t) => ({ url: `${siteUrl}/ne/screening/${t.id}`, lastModified, changeFrequency: "monthly" as const, priority: 0.7 })),
+  ];
+
   const blogRoutes: MetadataRoute.Sitemap = supportingArticles.filter((article) => !blogCanonicalOverrides[article.slug]).map((article) => ({
     url: `${siteUrl}/blog/${article.slug}`,
     lastModified: articleDates[article.slug]?.modified ?? new Date("2026-08-05"),
@@ -351,6 +357,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...nepaliConditionRoutes,
     ...nepaliServiceRoutes,
     ...localAreaRoutes,
+    ...nepaliScreeningRoutes,
     ...blogRoutes,
     ...medicationRoutes,
   ];
