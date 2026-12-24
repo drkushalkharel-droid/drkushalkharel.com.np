@@ -8,6 +8,7 @@ import { buildSpeakableSpec } from "../../lib/schema";
 import PrintButton from "../PrintButton";
 import RelatedContent from "../../components/RelatedContent";
 import { metaFor } from "../../lib/seoText";
+import { hreflangAlternates } from "../../data/translationPairs";
 import ResourceAbout from "../../components/ResourceAbout";
 
 const siteUrl = "https://drkushalkharel.com.np";
@@ -38,6 +39,7 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical: `/resources/${resource.slug}/`,
+      languages: hreflangAlternates(`/resources/${resource.slug}/`),
     },
     keywords: [resource.title, resource.category, "Dr Kushal Kharel", "Psychiatrist Kathmandu"],
     openGraph: {
