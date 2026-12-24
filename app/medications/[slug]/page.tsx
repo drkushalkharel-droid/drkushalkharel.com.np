@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { nepaliMedicationGuide } from "../../data/medicationNepaliLinks";
 import { notFound } from "next/navigation";
 import { medications, getMedication } from "../../data/medications";
 import RelatedContent from "../../components/RelatedContent";
@@ -95,6 +96,11 @@ export default async function MedicationPage({
           <p className="mt-8 text-sm font-semibold uppercase tracking-[3px] text-sage-700">{med.category}</p>
           <h1 className="mt-5 text-4xl font-bold leading-tight text-stone-950 md:text-6xl">{med.name}</h1>
           <p id="med-quick-answer" className="mt-6 max-w-3xl text-lg leading-8 text-stone-600">{med.shortDescription}</p>
+          {nepaliMedicationGuide[med.slug] && (
+            <p className="mt-4">
+              <Link href={`/ne/resources/${nepaliMedicationGuide[med.slug]}/`} lang="ne" hrefLang="ne" className="font-semibold text-sage-700 hover:underline">यो औषधिबारे नेपालीमा पढ्नुहोस् &rarr;</Link>
+            </p>
+          )}
         </div>
       </section>
 
