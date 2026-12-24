@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { hreflangAlternates } from "../data/translationPairs";
 import { conditions, getConditionsByCategory } from "../data/conditions";
 import { metaFor } from "../lib/seoText";
 import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
@@ -22,6 +23,7 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: "/conditions/",
+    languages: hreflangAlternates("/conditions/"),
   },
   openGraph: {
     title: "Psychiatric Conditions Library A-Z | Dr. Kushal Kharel",
@@ -58,6 +60,9 @@ export default function ConditionsLibraryPage() {
             <a href="tel:+9779861800547" className="rounded-lg bg-sage-700 px-6 py-3 font-semibold text-white transition hover:bg-sage-800">
               Book Appointment
             </a>
+            <Link href="/ne/conditions/" lang="ne" hrefLang="ne" className="rounded-lg border border-sage-700 px-6 py-3 font-semibold text-sage-700 transition hover:bg-sage-700 hover:text-white">
+              नेपालीमा पढ्नुहोस्
+            </Link>
             <Link href="/knowledge/" className="rounded-lg border border-sage-700 px-6 py-3 font-semibold text-sage-700 transition hover:bg-sage-700 hover:text-white">
               Nepali Patient Guides
             </Link>

@@ -8,6 +8,7 @@ import { knowledgeDates } from "./data/knowledgeDates";
 import { screeningTools } from "./data/screening";
 import { resources } from "./data/resources";
 import { nepaliResources } from "./data/nepaliResources";
+import { nepaliConditions } from "./data/nepaliConditions";
 import { supportingArticles } from "./data/supportingArticles";
 import { articleDates } from "./data/articleDates";
 import { medications } from "./data/medications";
@@ -295,6 +296,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
+  const nepaliConditionRoutes: MetadataRoute.Sitemap = [
+    { url: `${siteUrl}/ne/conditions`, lastModified, changeFrequency: "monthly", priority: 0.8 },
+    ...nepaliConditions.map((c) => ({
+      url: `${siteUrl}/ne/conditions/${c.slug}`,
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+  ];
+
   const blogRoutes: MetadataRoute.Sitemap = supportingArticles.filter((article) => !blogCanonicalOverrides[article.slug]).map((article) => ({
     url: `${siteUrl}/blog/${article.slug}`,
     lastModified: articleDates[article.slug]?.modified ?? new Date("2026-08-05"),
@@ -319,6 +330,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...screeningRoutes,
     ...resourceRoutes,
     ...nepaliResourceRoutes,
+    ...nepaliConditionRoutes,
     ...blogRoutes,
     ...medicationRoutes,
   ];
