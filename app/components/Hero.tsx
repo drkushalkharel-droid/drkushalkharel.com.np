@@ -14,7 +14,7 @@ export default function Hero() {
     <section className="relative overflow-hidden bg-[#f5f4ef]">
       <div className="mx-auto grid max-w-[1240px] items-center gap-12 px-6 pb-16 pt-28 lg:grid-cols-[1.05fr_.95fr] lg:gap-16 lg:px-8 lg:pb-20 lg:pt-32">
         {/* LEFT */}
-        <div className="min-w-0 motion-safe:animate-fade-up">
+        <div className="min-w-0 ">
           <p className="flex items-center gap-2 text-[13px] font-bold uppercase tracking-[.1em] text-sage-800">
             <span className="h-[7px] w-[7px] rounded-full bg-clay-500" aria-hidden="true" />
             Consultant Psychiatrist in Kathmandu, Nepal
@@ -59,7 +59,7 @@ export default function Hero() {
         </div>
 
         {/* RIGHT */}
-        <div className="relative mx-auto w-full max-w-[460px] min-w-0 motion-safe:animate-fade-up animation-delay-150">
+        <div className="relative mx-auto w-full max-w-[460px] min-w-0">
           <div className="relative aspect-[4/5] overflow-hidden bg-sage-300">
             <div className="absolute right-[10%] top-[7%] h-[22%] w-[28%] rounded-full bg-[#eabf7d]" aria-hidden="true" />
             <div className="absolute inset-x-[12%] bottom-0 top-[18%] overflow-hidden rounded-t-full bg-sage-800">

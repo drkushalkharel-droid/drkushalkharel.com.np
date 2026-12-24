@@ -1,4 +1,4 @@
-import { Brain, Building2, ClipboardCheck, HeartHandshake, HeartPulse, Laptop, Leaf, MessageCircle, MessageSquareText, Phone, Pill, Users } from "lucide-react";
+import { Brain, Building2, ClipboardCheck, HeartHandshake, HeartPulse, Laptop, Leaf, MessageSquareText, Pill, Users } from "lucide-react";
 
 export default function Services() {
   const services = [
@@ -97,16 +97,10 @@ export default function Services() {
 
             <div
               key={service.title}
-              className="bg-white rounded-2xl p-6 shadow-md transition-all duration-300 border border-gray-100 hover-lift"
+              className="bg-white rounded-lg p-6 border border-stone-200"
             >
 
-              <div className="w-12 h-12 rounded-xl bg-sage-100 flex items-center justify-center text-sage-800">
-
-                <service.icon size={24} aria-hidden="true" />
-
-              </div>
-
-              <h3 className="mt-4 text-xl font-bold text-sage-900">
+              <h3 className="text-xl font-bold text-sage-900">
 
                 {service.title}
 
@@ -126,40 +120,28 @@ export default function Services() {
 
         {/* Bottom CTA */}
 
-        <div className="mt-12 bg-gradient-to-r from-sage-900 to-sage-700 rounded-2xl p-8 md:p-12 text-center text-white">
+        <div className="mt-12 bg-sage-900 rounded-lg p-8 md:p-10 text-center text-white">
 
-          <h3 className="text-4xl font-bold">
+          <h3 className="text-3xl font-bold">Book a consultation</h3>
 
-            Need Professional Mental Health Care?
-
-          </h3>
-
-          <p className="mt-5 text-lg text-sage-100 max-w-3xl mx-auto">
-
-            Whether you are experiencing anxiety, depression, stress,
-            addiction or any other mental health concern, we are here to
-            provide personalized, confidential and evidence-based care.
-
-          </p>
+          <p className="mt-4 text-lg text-sage-100 max-w-2xl mx-auto">In person at the Kalanki clinic or by video, in Nepali or English.</p>
 
           <div className="flex flex-wrap justify-center gap-5 mt-10">
 
             <a
               href="tel:+9779861800547"
-              className="inline-flex items-center gap-3 bg-white text-sage-900 px-8 py-4 rounded-xl font-semibold hover:scale-105 transition call-pulse"
+              className="inline-flex items-center gap-3 bg-white text-sage-900 px-8 py-4 rounded-lg font-semibold hover:bg-sage-100 transition"
             >
-              <Phone size={22} aria-hidden="true" />
-              Call Now: +977 9861800547
+                            Call +977 9861800547
             </a>
 
             <a
               href="https://wa.me/9779861800547"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 border-2 border-white px-8 py-4 rounded-xl hover:bg-white hover:text-sage-900 transition"
+              className="inline-flex items-center gap-3 border border-white px-8 py-4 rounded-lg hover:bg-white hover:text-sage-900 transition"
             >
-              <MessageCircle size={22} aria-hidden="true" />
-              WhatsApp Consultation
+                            WhatsApp
             </a>
 
           </div>

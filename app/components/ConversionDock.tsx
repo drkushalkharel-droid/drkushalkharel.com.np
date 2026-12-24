@@ -9,7 +9,7 @@ export default function ConversionDock() {
           aria-label="Call Dr. Kushal Kharel"
           className="group flex h-14 w-14 items-center justify-center overflow-hidden rounded-full bg-sage-700 font-bold text-white shadow-2xl shadow-sage-900/25 transition-all hover:w-auto hover:gap-3 hover:px-5"
         >
-          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/15 call-pulse">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/15">
             <Phone size={20} aria-hidden="true" />
           </span>
           <span className="hidden whitespace-nowrap group-hover:inline">

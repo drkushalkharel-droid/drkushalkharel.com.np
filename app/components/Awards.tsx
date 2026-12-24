@@ -15,7 +15,7 @@ export default function Awards() {
   return (
     <section id="awards" className="bg-sage-950 py-14 md:py-16 text-white">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <div className="mx-auto max-w-3xl text-center animate-fade-up">
+        <div className="mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[3px] text-clay-200">
             <Award size={18} aria-hidden="true" />
             Awards & Professional Presence
@@ -30,7 +30,7 @@ export default function Awards() {
         </div>
 
         <div className="mx-auto mt-10 max-w-md">
-          <figure className="overflow-hidden border border-white/10 bg-white/5 shadow-2xl hover-lift">
+          <figure className="overflow-hidden border border-white/10 bg-white/5 shadow-2xl">
             <div className="relative mx-auto aspect-[3/4] w-full bg-sage-900">
               <Image
                 src="/images/award-1600.jpg"

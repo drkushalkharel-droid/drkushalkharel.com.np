@@ -208,7 +208,7 @@ export default function BookPage() {
         <div className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-3">
           {gallery.map((g) => (
             <figure key={g.src} className={`group relative overflow-hidden bg-[#c4d2c5] ${g.tall ? "aspect-[3/4]" : "aspect-[4/3]"}`}>
-              <Image src={g.src} alt={g.alt} fill sizes="(max-width: 768px) 50vw, 300px" className="object-cover transition duration-500 group-hover:scale-105" />
+              <Image src={g.src} alt={g.alt} fill sizes="(max-width: 768px) 50vw, 300px" className="object-cover" />
               <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1f2927]/85 to-transparent px-4 pb-3 pt-10 text-xs font-medium text-white">{g.caption}</figcaption>
             </figure>
           ))}
