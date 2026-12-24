@@ -67,7 +67,7 @@ export const prescriptionAbroadStatement =
 // 2026-12-24: he (1) coordinates with the patient's GP in their country,
 // (2) writes a comprehensive psychiatric assessment for an overseas psychiatrist
 // when necessary, (3) coordinates with family in Nepal if needed, (4) coordinates
-// with family abroad when needed, (5) arranges a free 15-minute introductory
+// with family abroad when needed, (5) arranges a free 15-minute briefing
 // call, and (6) arranges medicines by parcel or courier as per country rules.
 // Shown on every abroad page, the online-consultation page and the FAQs.
 export type CareCoordinationItem = { id: string; title: string; detail: string };
@@ -75,9 +75,9 @@ export type CareCoordinationItem = { id: string; title: string; detail: string }
 export const careCoordination: CareCoordinationItem[] = [
   {
     id: "free-intro-call",
-    title: "A free 15-minute introductory call",
+    title: "A free 15-minute briefing call",
     detail:
-      "Before you commit to a consultation, the clinic arranges a free 15-minute introductory call so you can say what is happening, ask how online care works and decide whether it suits you.",
+      "Before you commit to a consultation, the clinic arranges a free 15-minute briefing call so you can say what is happening, ask how online care works and decide whether it suits you.",
   },
   {
     id: "gp-coordination",
@@ -114,7 +114,7 @@ export const careCoordination: CareCoordinationItem[] = [
 export const careCoordinationHeading = "How Dr. Kushal coordinates your care from Nepal";
 
 export const careCoordinationSummary =
-  "Dr. Kushal Kharel does not just hold a video call and stop there. He coordinates with your GP in your country, writes a comprehensive psychiatric assessment for an overseas psychiatrist when necessary, coordinates with your family in Nepal or abroad when needed, arranges a free 15-minute introductory call, and arranges for medicines to be sent by parcel or courier as per your country's rules.";
+  "Dr. Kushal Kharel does not just hold a video call and stop there. He coordinates with your GP in your country, writes a comprehensive psychiatric assessment for an overseas psychiatrist when necessary, coordinates with your family in Nepal or abroad when needed, arranges a free 15-minute briefing call, and arranges for medicines to be sent by parcel or courier as per your country's rules.";
 
 // Extra FAQs on coordination, worded for a country when one is given.
 export function buildCoordinationFaqs(country?: string): OnlineFaq[] {
@@ -122,9 +122,9 @@ export function buildCoordinationFaqs(country?: string): OnlineFaq[] {
   const here = country ? withArticle(country) : "your country";
   return [
     {
-      question: "Is there a free introductory call before I book?",
+      question: "Is there a free briefing call before I book?",
       answer:
-        "Yes. The clinic arranges a free 15-minute introductory call. You can explain your situation, ask how online care works and decide whether to go ahead, with no obligation to book a full consultation.",
+        "Yes. The clinic arranges a free 15-minute briefing call. You can explain your situation, ask how online care works and decide whether to go ahead, with no obligation to book a full consultation.",
     },
     {
       question: `Does Dr. Kushal coordinate with my GP ${where}?`,
