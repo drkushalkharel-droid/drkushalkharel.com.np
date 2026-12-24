@@ -2,7 +2,7 @@ import Link from "next/link";
 import { MessageCircle, Phone, Quote } from "lucide-react";
 import { abroadGuides, getAbroadGuide } from "../data/abroad";
 import { abroadMeta } from "../data/abroadMeta";
-import { buildAbroadFaqs, googleMeetStatement, prescriptionAbroadStatement, treatedSummary, withArticle } from "../data/onlineCare";
+import { buildAbroadFaqs, buildCoordinationFaqs, googleMeetStatement, prescriptionAbroadStatement, treatedSummary, withArticle } from "../data/onlineCare";
 import { regions, type Region } from "../data/abroadRegions";
 import { getPageDates } from "../data/pageDates";
 import {
@@ -36,7 +36,8 @@ export default function RegionHubPage({ region }: { region: Region }) {
   const guides = region.countrySlugs
     .map((slug) => getAbroadGuide(slug))
     .filter((guide): guide is NonNullable<typeof guide> => Boolean(guide));
-  const faqs = [...buildAbroadFaqs(), ...region.faqs];
+  // The general questions plus the three most asked on coordination; the full set is on /psychiatrist-for-nepalis-abroad/.
+  const faqs = [...buildAbroadFaqs().slice(0, 13), ...buildCoordinationFaqs(undefined, true), ...region.faqs];
   const otherRegions = regions.filter((r) => r.slug !== region.slug);
   const dates = getPageDates(`/nepalese-abroad/${region.slug}/`);
   // Group headings (Europe only) are shown above the first country of each group.
