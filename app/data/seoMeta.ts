@@ -228,11 +228,6 @@ export const seoMeta: Record<string, SeoEntry> = {
     description:
       "Consultation fees: NPR 800–1,500 for an initial assessment, one free follow-up within a week, NPR 800 for later visits. Book in-person or online.",
   },
-  "/psychiatrist-for-nepalis-abroad/": {
-    title: "Psychiatrist for Nepalis Living Abroad",
-    description:
-      "Video consultation with a Nepali consultant psychiatrist, online from anywhere, for constant worry, intrusive thoughts and sleep problems. Book by WhatsApp.",
-  },
   "/psychiatry-clinic-kathmandu/": {
     title: "Psychiatrist in Kathmandu: Clinic in Kalanki",
     description:

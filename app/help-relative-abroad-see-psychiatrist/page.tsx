@@ -289,7 +289,7 @@ export default function HelpRelativeAbroadPage() {
             </h2>
             <p className="mt-4 leading-7 text-stone-700">
               An{" "}
-              <Link href="/psychiatrist-for-nepalis-abroad/" className="font-semibold text-sage-700 underline">
+              <Link href="/nepalese-abroad/" className="font-semibold text-sage-700 underline">
                 online consultation
               </Link>{" "}
               with Dr. Kharel, in Nepali or English, can be a genuinely
@@ -355,7 +355,7 @@ export default function HelpRelativeAbroadPage() {
           <p className="mt-8 text-sage-200">
             <Link href="/nepalese-abroad/" className="underline">Nepalese abroad guides</Link>
             {" · "}
-            <Link href="/psychiatrist-for-nepalis-abroad/" className="underline">Online consultation for Nepalis abroad</Link>
+            <Link href="/nepalese-abroad/" className="underline">Online consultation for Nepalis abroad</Link>
             {" · "}
             <Link href="/psychiatric-care-for-family-in-nepal/" className="underline">Family in Nepal, arranged from abroad</Link>
           </p>

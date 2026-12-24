@@ -21,7 +21,7 @@ const siteUrl = "https://drkushalkharel.com.np";
 // The guides every country page used to link to. Kept on the regional pages so those
 // guides do not lose their links when the country pages are merged.
 const relatedReading = [
-  { href: "/psychiatrist-for-nepalis-abroad", label: "How online psychiatry for Nepalis abroad works" },
+  { href: "/nepalese-abroad", label: "How online psychiatry for Nepalis abroad works" },
   { href: "/sleep-problems-treatment-nepal", label: "Sleep problems and insomnia treatment" },
   { href: "/blog/mental-health-nepali-migrant-workers", label: "Mental health support for Nepali migrant workers abroad" },
   { href: "/blog/mental-health-nepali-students-abroad", label: "Mental health support for Nepali students abroad" },
@@ -36,7 +36,7 @@ export default function RegionHubPage({ region }: { region: Region }) {
   const guides = region.countrySlugs
     .map((slug) => getAbroadGuide(slug))
     .filter((guide): guide is NonNullable<typeof guide> => Boolean(guide));
-  // The general questions plus the three most asked on coordination; the full set is on /psychiatrist-for-nepalis-abroad/.
+  // The general questions plus the three most asked on coordination; the full set is on /nepalese-abroad/.
   const faqs = [...buildAbroadFaqs().slice(0, 13), ...buildCoordinationFaqs(undefined, true), ...region.faqs];
   const otherRegions = regions.filter((r) => r.slug !== region.slug);
   const dates = getPageDates(`/nepalese-abroad/${region.slug}/`);

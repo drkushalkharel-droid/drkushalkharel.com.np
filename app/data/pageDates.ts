@@ -1423,10 +1423,6 @@ export const pageDates: Record<string, { published: string; modified: string }> 
     "published": "2026-08-07",
     "modified": "2026-09-27"
   },
-  "/psychiatrist-for-nepalis-abroad/": {
-    "published": "2026-07-29",
-    "modified": "2026-10-27"
-  },
   "/psychiatry-clinic-kathmandu/": {
     "published": "2026-08-12",
     "modified": "2026-12-14"

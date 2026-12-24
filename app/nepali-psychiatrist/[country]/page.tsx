@@ -362,7 +362,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
         <nav aria-label="Related pages" className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
           {region && <Link href={`/nepalese-abroad/${region.slug}/`} className="font-semibold text-sage-800 underline">All of {region.shortName}</Link>}
           <Link href="/nepalese-abroad/" className="font-semibold text-sage-800 underline">All countries</Link>
-          <Link href="/psychiatrist-for-nepalis-abroad/" className="font-semibold text-sage-800 underline">Psychiatrist for Nepalis abroad</Link>
+          <Link href="/nepalese-abroad/" className="font-semibold text-sage-800 underline">Psychiatrist for Nepalis abroad</Link>
           <Link href="/online-psychiatrist-nepal/" className="font-semibold text-sage-800 underline">Online psychiatrist</Link>
         </nav>
         {neighbours.length > 0 && (
