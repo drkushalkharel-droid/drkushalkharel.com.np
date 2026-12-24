@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { hreflangAlternates } from "../data/translationPairs";
 import Image from "../components/OptimizedImage";
 import Link from "next/link";
 import { ExternalLink, Phone } from "lucide-react";
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
   // Full title with no brand suffix, so it stays close to 60 characters.
   title: { absolute: title },
   description,
-  alternates: { canonical: "/about/" },
+  alternates: { canonical: "/about/", languages: hreflangAlternates("/about/") },
   openGraph: {
     title,
     description,

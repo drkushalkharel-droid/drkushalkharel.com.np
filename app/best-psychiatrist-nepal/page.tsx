@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { hreflangAlternates } from "../data/translationPairs";
 import { googleReviewUrl } from "../data/googleReview";
 import Link from "next/link";
 import { MessageCircle, Phone } from "lucide-react";
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
   // Full title with no brand suffix, so it stays close to 60 characters.
   title: { absolute: title },
   description,
-  alternates: { canonical: "/best-psychiatrist-nepal/" },
+  alternates: { canonical: "/best-psychiatrist-nepal/", languages: hreflangAlternates("/best-psychiatrist-nepal/") },
   openGraph: {
     title,
     description,

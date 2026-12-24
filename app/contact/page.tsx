@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { hreflangAlternates } from "../data/translationPairs";
 import Image from "../components/OptimizedImage";
 import Link from "next/link";
 import { MapPin, Phone } from "lucide-react";
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   title: meta.title,
   description:
     meta.description,
-  alternates: { canonical: "/contact/" },
+  alternates: { canonical: "/contact/", languages: hreflangAlternates("/contact/") },
 };
 
 export default function ContactPage() {

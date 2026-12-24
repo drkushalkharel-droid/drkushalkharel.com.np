@@ -6,6 +6,7 @@ import { screeningTools } from "../data/screening";
 import { getPageDates } from "../data/pageDates";
 import { formatIsoDate } from "./ArticleReviewCard";
 import RelatedContent from "./RelatedContent";
+import { counterpartOf } from "../data/translationPairs";
 import WhyDrKharel from "./WhyDrKharel";
 
 const siteUrl = "https://drkushalkharel.com.np";
@@ -82,6 +83,11 @@ export default function AudienceLandingPage({
           {dates && (
             <p className="mt-4 text-sm text-stone-500">
               Page last updated: <time dateTime={dates.modified}>{formatIsoDate(dates.modified)}</time>
+            </p>
+          )}
+          {counterpartOf(`/${page.slug}/`) && (
+            <p className="mt-4">
+              <Link href={counterpartOf(`/${page.slug}/`)!.href} lang="ne" hrefLang="ne" className="font-semibold text-sage-700 hover:underline">नेपालीमा छोटो जानकारी पढ्नुहोस् &rarr;</Link>
             </p>
           )}
           <div className="mt-8 flex flex-wrap gap-4">

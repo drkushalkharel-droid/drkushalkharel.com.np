@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { hreflangAlternates } from "../data/translationPairs";
 import Link from "next/link";
 import { MessageCircle, Phone } from "lucide-react";
 import { buildSpeakableSpec } from "../lib/schema";
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: {
-    canonical: "/counselling-in-nepal/",
+    canonical: "/counselling-in-nepal/", languages: hreflangAlternates("/counselling-in-nepal/"),
   },
   keywords: [
     "counselling in Nepal",

@@ -63,7 +63,6 @@ export default async function NepaliConditionPage({ params }: { params: Promise<
       inLanguage: "ne",
       medicalAudience: ["Patient", "Caregiver"],
       about: { "@id": `${siteUrl}/conditions/${c.enSlug}#condition` },
-      reviewedBy: { "@id": `${siteUrl}#psychiatrist` },
       author: { "@id": `${siteUrl}#psychiatrist` },
       dateModified: "2026-12-24",
       translationOfWork: { "@type": "WebPage", url: `${siteUrl}/conditions/${c.enSlug}/`, inLanguage: "en" },
@@ -97,7 +96,7 @@ export default async function NepaliConditionPage({ params }: { params: Promise<
           <p className="text-sm font-bold text-sage-800">संक्षिप्तमा</p>
           <p className="mt-1">{c.quick}</p>
         </aside>
-        <p className="mt-3 text-sm text-stone-600">चिकित्सकीय समीक्षा: डा. कुशल खरेल, कन्सल्टेन्ट मनोचिकित्सक · अन्तिम अद्यावधिक: २०२६-१२-२४</p>
+        <p className="mt-3 text-sm text-stone-600">अन्तिम अद्यावधिक: २०२६-१२-२४</p>
 
         {en?.diagram && (
           <figure className="mt-8">
