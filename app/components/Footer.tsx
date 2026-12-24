@@ -140,6 +140,14 @@ export default function Footer() {
               Psychiatrist in Kalanki, Nagarjun
             </Link>
 
+            <Link href="/psychiatrist-near/" className="block hover:text-white transition">
+              Psychiatrist near you (west Kathmandu)
+            </Link>
+
+            <Link href="/how-to-reach-dr-kharel-clinic/" className="block hover:text-white transition">
+              How to reach the clinic
+            </Link>
+
             <Link href="/online-psychiatrist-nepal/" className="block hover:text-white transition">
               Online consultation
             </Link>
