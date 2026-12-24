@@ -194,20 +194,10 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
       <section className="bg-sage-100 py-14">
         <div className="mx-auto max-w-5xl px-6">
           <h2 className="text-3xl md:text-4xl">How an online session works from {place}</h2>
-          <ol className="mt-8 grid gap-5 md:grid-cols-4">
-            {[
-              ["Send your times", `Book on the website or WhatsApp the clinic two or three times that suit you in ${guide.country} time.`],
-              ["Clinic confirms", "The clinic converts the time to Nepal time, checks the schedule and confirms. Fee and payment are explained then."],
-              ["Join by video", "Open the Google Meet or WhatsApp video link on your phone or laptop from a quiet, private spot."],
-              ["Plan and follow-up", "Dr. Kharel explains the assessment, options and next steps in plain Nepali or English, with follow-up as needed."],
-            ].map(([t, text], i) => (
-              <li key={t} className="bg-white p-6">
-                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-clay-700 font-bold text-white">{i + 1}</span>
-                <h3 className="mt-4 text-lg">{t}</h3>
-                <p className="mt-2 text-sm leading-6 text-[#3d4743]">{text}</p>
-              </li>
-            ))}
-          </ol>
+          <p className="mt-5 max-w-3xl leading-8 text-[#3d4743]">
+            Book on the website or WhatsApp the clinic two or three times that suit you in {guide.country} time. The clinic converts them to Nepal time and
+            confirms, then sends a Google Meet or WhatsApp video link. Dr. Kharel explains the assessment and next steps in Nepali or English.
+          </p>
 
           <h3 className="mt-12 text-2xl">{guide.country} time and Nepal time</h3>
           <p className="mt-3 max-w-3xl leading-8 text-[#3d4743]">
@@ -348,7 +338,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
 
       <section className="mx-auto max-w-4xl px-6 py-14">
         <div className="bg-sage-900 p-9 text-center text-white">
-          <h2 className="text-3xl">Take the first step from wherever you are in {place}</h2>
+          <h2 className="text-3xl">Book an online session from {place}</h2>
           <p className="mt-3 text-sage-100">Choose a time in {guide.country} time and send your request. The clinic replies to confirm.</p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <Link href="/book/" className="bg-clay-700 px-6 py-3.5 text-sm font-semibold text-white hover:bg-clay-800">Book an online session</Link>
@@ -362,7 +352,6 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
         <nav aria-label="Related pages" className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
           {region && <Link href={`/nepalese-abroad/${region.slug}/`} className="font-semibold text-sage-800 underline">All of {region.shortName}</Link>}
           <Link href="/nepalese-abroad/" className="font-semibold text-sage-800 underline">All countries</Link>
-          <Link href="/nepalese-abroad/" className="font-semibold text-sage-800 underline">Psychiatrist for Nepalis abroad</Link>
           <Link href="/online-psychiatrist-nepal/" className="font-semibold text-sage-800 underline">Online psychiatrist</Link>
         </nav>
         {neighbours.length > 0 && (

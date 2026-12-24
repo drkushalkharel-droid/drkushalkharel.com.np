@@ -548,7 +548,7 @@ export default function NepaliPsychiatristJapanPage() {
       {/* CTA */}
       <section className="mx-auto max-w-4xl px-6 pb-14">
         <div className="bg-sage-900 p-9 text-center text-white">
-          <h2 className="text-3xl">Take the first step from wherever you are in Japan</h2>
+          <h2 className="text-3xl">Book an online session from Japan</h2>
           <p className="mt-3 text-sage-100">Choose a time in Japan time and send your request. The clinic replies to confirm.</p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <Link href="/book/" className="bg-clay-700 px-6 py-3.5 text-sm font-semibold text-white hover:bg-clay-800">Book an online session</Link>
