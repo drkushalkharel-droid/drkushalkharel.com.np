@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { hreflangAlternates } from "../data/translationPairs";
 import { Stethoscope } from "lucide-react";
 import { getAudiencePage } from "../data/audiences";
 import AudienceLandingPage from "../components/AudienceLandingPage";
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   title: meta.title,
   description: meta.description,
   alternates: {
-    canonical: "/psychiatry-clinic-kathmandu/",
+    canonical: "/psychiatry-clinic-kathmandu/", languages: hreflangAlternates("/psychiatry-clinic-kathmandu/"),
   },
   keywords: page.searchTerms,
   openGraph: {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { hreflangAlternates } from "../data/translationPairs";
 import Link from "next/link";
 import { CalendarCheck, MessageCircle, Phone } from "lucide-react";
 import { buildSpeakableSpec, serializeJsonLd } from "../lib/schema";
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   // Absolute: the site suffix would push this title past 60 characters.
   title: { absolute: title },
   description,
-  alternates: { canonical: "/online-psychiatrist-nepal/" },
+  alternates: { canonical: "/online-psychiatrist-nepal/", languages: hreflangAlternates("/online-psychiatrist-nepal/") },
   openGraph: {
     title,
     description,

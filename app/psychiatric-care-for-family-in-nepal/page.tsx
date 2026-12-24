@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { hreflangAlternates } from "../data/translationPairs";
 import Link from "next/link";
 import { Mail, MessageCircle, Phone } from "lucide-react";
 import { buildHowToJsonLd } from "../lib/schema";
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: {
-    canonical: "/psychiatric-care-for-family-in-nepal/",
+    canonical: "/psychiatric-care-for-family-in-nepal/", languages: hreflangAlternates("/psychiatric-care-for-family-in-nepal/"),
   },
   keywords: [
     "Psychiatric care for parents in Nepal",

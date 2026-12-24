@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { hreflangAlternates } from "../data/translationPairs";
 import Link from "next/link";
 import { GraduationCap, Mail, MessageCircle, Phone } from "lucide-react";
 import RelatedContent from "../components/RelatedContent";
@@ -13,7 +14,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: "/psychology-internship-nepal/" },
+  alternates: { canonical: "/psychology-internship-nepal/", languages: hreflangAlternates("/psychology-internship-nepal/") },
   keywords: [
     "Psychology internship Nepal",
     "Social work internship Kathmandu",

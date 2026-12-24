@@ -13,6 +13,7 @@
 
 import { nepaliResources } from "./nepaliResources";
 import { nepaliConditions } from "./nepaliConditions";
+import { nepaliServices } from "./nepaliServices";
 
 const siteUrl = "https://drkushalkharel.com.np";
 
@@ -134,6 +135,7 @@ export const translationPairs: TranslationPair[] = [
   { en: "/home-visit-psychiatrist-nepal/", ne: "/knowledge/home-visit-psychiatric-assessment-nepal/" },
   { en: "/resources/", ne: "/ne/resources/" },
   ...nepaliResources.map((r) => ({ en: `/resources/${r.enSlug}/`, ne: `/ne/resources/${r.slug}/` })),
+  ...nepaliServices.map((x) => ({ en: x.enPath, ne: `/ne/services/${x.slug}/` })),
   { en: "/conditions/", ne: "/ne/conditions/" },
   ...nepaliConditions.map((c) => ({ en: `/conditions/${c.enSlug}/`, ne: `/ne/conditions/${c.slug}/` })),
 ];

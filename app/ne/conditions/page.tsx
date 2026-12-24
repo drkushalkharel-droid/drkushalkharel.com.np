@@ -70,7 +70,7 @@ export default function NepaliConditionsPage() {
             <p className="text-sm font-bold text-sage-800">संक्षिप्तमा</p>
             <p className="mt-1">यहाँ {nepaliConditions.length} वटा मानसिक रोगको छोटो, सरल जानकारी छ: लक्षण, कहिले डाक्टर देखाउने र उपचार। आफ्नो अवस्था रोज्नुहोस्।</p>
           </aside>
-          <p className="mt-3 text-sm text-stone-600">चिकित्सकीय समीक्षा: डा. कुशल खरेल, कन्सल्टेन्ट मनोचिकित्सक · <Link href="/conditions/" lang="en" hrefLang="en" className="font-semibold text-sage-700 hover:underline">English version</Link></p>
+          <p className="mt-3 text-sm text-stone-600"><Link href="/conditions/" lang="en" hrefLang="en" className="font-semibold text-sage-700 hover:underline">English version</Link></p>
           <div className="mt-6 rounded-lg border border-red-200 bg-red-50 p-4 leading-7 text-red-950">
             <p className="font-bold">संकटमा हुनुहुन्छ?</p>
             <p>आत्महत्याको सोच आएमा वा तुरुन्त खतरा भएमा हेल्पलाइन 1166 मा सम्पर्क गर्नुहोस् वा नजिकको अस्पताल जानुहोस्।</p>
