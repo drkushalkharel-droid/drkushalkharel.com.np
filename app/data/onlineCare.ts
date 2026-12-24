@@ -117,7 +117,14 @@ export const careCoordinationSummary =
   "Dr. Kushal Kharel does not just hold a video call and stop there. He coordinates with your GP in your country, writes a comprehensive psychiatric assessment for an overseas psychiatrist when necessary, coordinates with your family in Nepal or abroad when needed, arranges a free 15-minute briefing call, and arranges for medicines to be sent by parcel or courier as per your country's rules.";
 
 // Extra FAQs on coordination, worded for a country when one is given.
-export function buildCoordinationFaqs(country?: string): OnlineFaq[] {
+// `core` returns only the three most asked, for pages that exist per country or
+// region: repeating all ten on 50 pages would be duplicate content.
+export function buildCoordinationFaqs(country?: string, core = false): OnlineFaq[] {
+  const all = buildAllCoordinationFaqs(country);
+  return core ? [all[0], all[5], all[1]] : all;
+}
+
+function buildAllCoordinationFaqs(country?: string): OnlineFaq[] {
   const where = country ? `in ${withArticle(country)}` : "abroad";
   const here = country ? withArticle(country) : "your country";
   return [
@@ -183,6 +190,14 @@ export function withArticle(country: string): string {
 // Pass a country to get the same six answers worded for that country's page;
 // leave it out for the generic "abroad" version.
 export function buildAbroadFaqs(country?: string): OnlineFaq[] {
+  const all = buildAllAbroadFaqs(country);
+  // Country and region pages carry the five country-specific questions plus three on
+  // coordination; the general questions (language, privacy, CBT and so on) live on the
+  // hub pages so they are not repeated on every country page.
+  return country ? [all[0], all[3], all[4], all[5], all[12], ...all.slice(13)] : all;
+}
+
+function buildAllAbroadFaqs(country?: string): OnlineFaq[] {
   const where = country ? `in ${withArticle(country)}` : "abroad";
   return [
     {
@@ -250,7 +265,7 @@ export function buildAbroadFaqs(country?: string): OnlineFaq[] {
       question: "How do I pay from abroad?",
       answer: paymentStatement,
     },
-    ...buildCoordinationFaqs(country),
+    ...buildCoordinationFaqs(country, Boolean(country)),
   ];
 }
 

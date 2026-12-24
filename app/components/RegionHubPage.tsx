@@ -322,7 +322,7 @@ export default function RegionHubPage({ region }: { region: Region }) {
 
       <NepaliBlock heading={region.nepaliHeading} text={region.nepaliText} />
 
-      <CareCoordination place={region.shortName} className="mx-auto max-w-7xl px-6 py-14 lg:px-8" />
+      <CareCoordination compact place={region.shortName} className="mx-auto max-w-7xl px-6 py-14 lg:px-8" />
 
       <section className="bg-white">
         <div className="mx-auto max-w-5xl px-6 py-14 lg:px-8">
