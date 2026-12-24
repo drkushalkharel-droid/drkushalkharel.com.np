@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Check, Clock3, CreditCard, Languages, ShieldCheck, Users, Video, Zap } from "lucide-react";
-import { conditionsTreated, consultantTitle, onlinePatientReachStatement, onlineTreatmentStatement, onlineTreatments, type OnlineFaq } from "../data/onlineCare";
+import { careCoordination, careCoordinationHeading, careCoordinationSummary, conditionsTreated, consultantTitle, onlinePatientReachStatement, onlineTreatmentStatement, onlineTreatments, type OnlineFaq } from "../data/onlineCare";
 
 // Name line shown above the H1 on every abroad page, so the role and the
 // service are attached to the doctor's name.
@@ -123,5 +123,46 @@ export function FaqList({ faqs }: { faqs: OnlineFaq[] }) {
         </div>
       ))}
     </div>
+  );
+}
+
+// The six ways Dr. Kushal coordinates care for patients abroad (free intro call,
+// GP, overseas psychiatrist, family in Nepal and abroad, medicine by courier).
+export function CareCoordination({ place, className = "", compact = false }: { place?: string; className?: string; compact?: boolean }) {
+  if (compact) {
+    return (
+      <section id="care-coordination" className={`scroll-mt-24 ${className}`}>
+        <h2 className="text-3xl font-bold text-stone-950">{place ? `Care coordination for patients in ${place}` : "Care coordination"}</h2>
+        <p className="mt-4 max-w-3xl leading-8 text-stone-600">
+          Dr. Kushal coordinates with your GP, writes a psychiatric assessment for a local psychiatrist when needed, works with family in Nepal or abroad with your consent, and arranges medicine by parcel or courier as per the rules of your country. A free 15-minute briefing call is available before you book.{" "}
+          <Link href="/psychiatrist-for-nepalis-abroad/#care-coordination" className="font-semibold text-sage-800 underline">How care coordination works</Link>.
+        </p>
+      </section>
+    );
+  }
+  return (
+    <section id="care-coordination" className={`scroll-mt-24 ${className}`}>
+      <h2 className="text-3xl font-bold text-stone-950">
+        {place ? `${careCoordinationHeading}, for patients in ${place}` : careCoordinationHeading}
+      </h2>
+      <p className="mt-4 max-w-3xl leading-8 text-stone-600">{careCoordinationSummary}</p>
+      <ol className="mt-8 grid gap-5 md:grid-cols-2">
+        {careCoordination.map((item, index) => (
+          <li key={item.id} className="rounded-lg border border-stone-200 bg-white p-6 shadow-sm">
+            <p className="text-sm font-semibold uppercase tracking-[2px] text-sage-700">Step {index + 1}</p>
+            <h3 className="mt-2 text-xl font-bold text-stone-950">{item.title}</h3>
+            <p className="mt-3 leading-7 text-stone-600">{item.detail}</p>
+          </li>
+        ))}
+      </ol>
+      <p className="mt-6 leading-7 text-stone-600">
+        Start with the free 15-minute call: message the clinic on{" "}
+        <a href="https://wa.me/9779861800547" className="font-semibold text-sage-800 underline">WhatsApp</a> or call{" "}
+        <a href="tel:+9779861800547" className="font-semibold text-sage-800 underline">+977 9861800547</a>. Read more about{" "}
+        <Link href="/blog/sending-psychiatric-medications-abroad-nepal/" className="font-semibold text-sage-800 underline">sending medication abroad</Link>{" "}
+        and{" "}
+        <Link href="/psychiatric-care-for-family-in-nepal/" className="font-semibold text-sage-800 underline">care for family in Nepal</Link>.
+      </p>
+    </section>
   );
 }

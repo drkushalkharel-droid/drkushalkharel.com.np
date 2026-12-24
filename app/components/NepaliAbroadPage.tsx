@@ -2,6 +2,7 @@ import Link from "next/link";
 import { abroadGuides } from "../data/abroad";
 import { abroadMeta } from "../data/abroadMeta";
 import { regions, type Region } from "../data/abroadRegions";
+import { nepaliCareCoordination, nepaliCareCoordinationFaqs, nepaliCareCoordinationHeading, nepaliCareCoordinationSummary } from "../data/nepaliCareCoordination";
 
 const phone = "+977 9861800547";
 
@@ -10,6 +11,13 @@ export default function NepaliAbroadPage({ region }: { region?: Region }) {
     ? region.countrySlugs.map((slug) => abroadGuides.find((guide) => guide.slug === slug)!).filter(Boolean)
     : abroadGuides;
   const title = region?.nepaliHeading ?? "विदेशमा रहेका नेपालीका लागि अनलाइन मनोचिकित्सा सेवा";
+
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    inLanguage: "ne",
+    mainEntity: nepaliCareCoordinationFaqs.map((faq) => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })),
+  };
 
   return (
     <main lang="ne" className="bg-stone-50 text-stone-900">
@@ -21,7 +29,7 @@ export default function NepaliAbroadPage({ region }: { region?: Region }) {
           नेपालका कन्सल्टेन्ट साइकाइट्रिस्ट तथा प्रमाणित CBT थेरापिस्ट डा. कुशल खरेलसँग Google Meet वा WhatsApp भिडियोमार्फत नेपाली वा अंग्रेजीमा परामर्श लिन सक्नुहुन्छ।
         </p>
         <p className="mt-4 max-w-4xl leading-7 text-stone-700">
-          प्रत्येक केसमा परामर्श (counselling) उपचारको हिस्सा हुन्छ। आवश्यकताअनुसार औषधि र संरचित मनोचिकित्सा (जस्तै CBT) पनि व्यक्तिगत उपचार योजनामा समावेश गरिन्छ। औषधि उपयुक्तता, प्रिस्क्रिप्सन र स्थानीय फार्मेसीमा उपलब्धता देशको नियम तथा चिकित्सकीय मूल्याङ्कनअनुसार फरक हुन सक्छ; नेपालबाट औषधि पठाउने व्यवस्था स्वतः सुनिश्चित हुँदैन।
+          प्रत्येक केसमा परामर्श (counselling) उपचारको हिस्सा हुन्छ। आवश्यकताअनुसार औषधि र संरचित मनोचिकित्सा (जस्तै CBT) पनि व्यक्तिगत उपचार योजनामा समावेश गरिन्छ। औषधि उपयुक्तता, प्रिस्क्रिप्सन र स्थानीय फार्मेसीमा उपलब्धता देशको नियम तथा चिकित्सकीय मूल्याङ्कनअनुसार फरक हुन सक्छ; त्यसैले तपाईंको देशको नियमअनुसार औषधि पार्सल वा कुरियरबाट पठाउने व्यवस्था क्लिनिकले मिलाउँछ, र आवश्यक परे GP वा स्थानीय मनोचिकित्सकसँग समन्वय गरिन्छ।
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
           <a className="rounded-lg bg-teal-800 px-5 py-3 font-semibold text-white hover:bg-teal-900" href={`https://wa.me/9779861800547?text=${encodeURIComponent("नमस्कार, म विदेशबाट अनलाइन परामर्शका लागि समय मिलाउन चाहन्छु।")}`}>WhatsApp मा समय मिलाउनुहोस्</a>
@@ -55,12 +63,33 @@ export default function NepaliAbroadPage({ region }: { region?: Region }) {
 
       {!region && <section className="border-t border-stone-200 bg-white"><div className="mx-auto max-w-6xl px-6 py-12"><h2 className="text-2xl font-bold">क्षेत्रअनुसार नेपाली पृष्ठहरू</h2><div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">{regions.map((item) => <Link key={item.slug} className="rounded-xl border border-stone-200 p-4 font-semibold text-teal-900 hover:border-teal-700" href={`/ne/bideshma-nepali/${item.slug}/`}>{item.nepaliHeading}</Link>)}</div></div></section>}
 
+      <section id="care-coordination" className="border-t border-stone-200 bg-white">
+        <div className="mx-auto max-w-6xl px-6 py-12">
+          <h2 className="text-2xl font-bold">{nepaliCareCoordinationHeading}</h2>
+          <p className="mt-3 max-w-4xl leading-7 text-stone-700">{nepaliCareCoordinationSummary}</p>
+          <ol className="mt-6 grid gap-4 md:grid-cols-2">
+            {nepaliCareCoordination.map((item, index) => (
+              <li key={item.title} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
+                <p className="text-sm font-semibold text-teal-800">चरण {index + 1}</p>
+                <h3 className="mt-1 text-lg font-bold">{item.title}</h3>
+                <p className="mt-2 leading-7 text-stone-700">{item.detail}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-5 leading-7 text-stone-700">निःशुल्क १५ मिनेटको कलका लागि <a className="font-semibold text-teal-800 underline" href="https://wa.me/9779861800547">WhatsApp</a> गर्नुहोस् वा {phone} मा फोन गर्नुहोस्।</p>
+        </div>
+      </section>
+
       <section className="mx-auto max-w-4xl px-6 py-12">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }} />
         <h2 className="text-2xl font-bold">बारम्बार सोधिने प्रश्न</h2>
         <div className="mt-5 space-y-5">
           <div><h3 className="font-bold">विदेशमै बसेर उपचार लिन सकिन्छ?</h3><p className="mt-1 leading-7 text-stone-700">धेरै अवस्थामा भिडियो परामर्शबाट मूल्याङ्कन, परामर्श र फलोअप गर्न सकिन्छ। कुन सेवा उपयुक्त हुन्छ भन्ने कुरा चिकित्सकीय मूल्याङ्कन र तपाईं बसेको देशका लागू नियमअनुसार तय हुन्छ।</p></div>
-          <div><h3 className="font-bold">नेपालबाट औषधि पठाउन मिल्छ?</h3><p className="mt-1 leading-7 text-stone-700">यो देशको आयात तथा औषधि नियम, औषधिको प्रकार र स्थानीय फार्मेसीका नियममा निर्भर हुन्छ; पठाउन मिल्छ भनेर पहिल्यै ग्यारेन्टी गर्न सकिँदैन। परामर्शमा स्थानीय रूपमा औषधि प्राप्त गर्ने विकल्पबारे छलफल गरिन्छ।</p></div>
+          <div><h3 className="font-bold">नेपालबाट औषधि पठाउन मिल्छ?</h3><p className="mt-1 leading-7 text-stone-700">तपाईंको देशको नियमले अनुमति दिएमा क्लिनिकले आवश्यक कागजातसहित पार्सल वा कुरियरको व्यवस्था मिलाउँछ। देशको आयात तथा औषधि नियम र औषधिको प्रकारअनुसार यो फरक हुन्छ; प्रतिबन्धित औषधि भए GP वा स्थानीय मनोचिकित्सकमार्फत लेख्ने व्यवस्था मिलाइन्छ।</p></div>
           <div><h3 className="font-bold">म कसरी समय बुक गर्ने?</h3><p className="mt-1 leading-7 text-stone-700">{phone} मा WhatsApp सन्देश पठाएर देश/शहर, स्थानीय समय क्षेत्र र आफूलाई मिल्ने समय लेख्नुहोस्। क्लिनिकले समय र शुल्क पुष्टि गरेपछि भेट तय हुन्छ।</p></div>
+          {nepaliCareCoordinationFaqs.map((faq) => (
+            <div key={faq.question}><h3 className="font-bold">{faq.question}</h3><p className="mt-1 leading-7 text-stone-700">{faq.answer}</p></div>
+          ))}
         </div>
         <p className="mt-8 text-sm leading-6 text-stone-600">आत्महानीको विचार, औषधिको ओभरडोज वा तत्काल सुरक्षा जोखिम छ भने अनलाइन भेटको प्रतीक्षा नगर्नुहोस्—आफ्नो देशको आपत्कालीन नम्बरमा फोन गर्नुहोस् वा नजिकको अस्पताल जानुहोस्।</p>
       </section>

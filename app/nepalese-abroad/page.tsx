@@ -11,7 +11,7 @@ import {
   buildSpeakableSpec,
   serializeJsonLd,
 } from "../lib/schema";
-import { FaqList, NameLine, OnlineFactsRow, OnlineTreatmentCards, TreatedList } from "../components/OnlineCareSections";
+import { CareCoordination, FaqList, NameLine, OnlineFactsRow, OnlineTreatmentCards, TreatedList } from "../components/OnlineCareSections";
 import AbroadSessionTimes from "../components/AbroadSessionTimes";
 import { seoDescription, seoTitle } from "../lib/seoText";
 import { hreflangAlternates } from "../data/translationPairs";
@@ -421,6 +421,8 @@ export default function NepaleseAbroadHubPage() {
           </p>
         </div>
       </section>
+
+      <CareCoordination className="mx-auto max-w-7xl px-6 py-14 lg:px-8" />
 
       <section className="bg-white">
         <div className="mx-auto max-w-5xl px-6 py-14 lg:px-8">

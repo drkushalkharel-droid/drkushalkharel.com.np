@@ -8,7 +8,7 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { seoDescription, seoTitle } from "../lib/seoText";
 import { reviewStats } from "../data/reviewStats";
-import { onlinePatientReachStatement, onlineTreatmentStatement, paymentStatement, prescriptionAbroadStatement, publishedClinicHours, timeZoneBookingStatement } from "../data/onlineCare";
+import { buildCoordinationFaqs, careCoordination, careCoordinationSummary, onlinePatientReachStatement, onlineTreatmentStatement, paymentStatement, prescriptionAbroadStatement, publishedClinicHours, timeZoneBookingStatement } from "../data/onlineCare";
 
 const siteUrl = "https://drkushalkharel.com.np";
 const pageUrl = `${siteUrl}/online-psychiatrist-nepal/`;
@@ -91,6 +91,7 @@ const faqs = [
     question: "When is online psychiatry not appropriate?",
     answer: "Immediate danger, severe confusion, overdose, serious withdrawal symptoms, violent behaviour, inability to care for basic needs and urgent physical symptoms need local in-person or emergency assessment.",
   },
+  ...buildCoordinationFaqs(),
 ];
 
 export default function OnlinePsychiatristNepalPage() {
@@ -209,6 +210,13 @@ export default function OnlinePsychiatristNepalPage() {
           <h3 className="text-xl font-bold text-sage-950">Cancellation and rescheduling</h3>
           {/* TODO(Dr. Kharel): cancellation notice period, refund rule and how to reschedule. */}
           <p>If you need to cancel or change your time, message the clinic on WhatsApp at +977 9861800547 as early as you can.</p>
+        </Section>
+
+        <Section title="Care coordination for patients abroad">
+          <p>{careCoordinationSummary}</p>
+          <ul className="list-disc space-y-2 pl-6">
+            {careCoordination.map((item) => <li key={item.id}><strong>{item.title}.</strong> {item.detail}</li>)}
+          </ul>
         </Section>
 
         <Section title="Frequently asked questions">

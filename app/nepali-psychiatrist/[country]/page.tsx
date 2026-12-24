@@ -12,7 +12,7 @@ import { buildZoneGuide } from "../../lib/timeGuide";
 import { fitTitle, pickDescription } from "../../lib/seoText";
 import AbroadFocusPanel from "../../components/AbroadFocusPanel";
 import { NepaliBlock } from "../../components/AbroadPracticalSections";
-import { FaqList } from "../../components/OnlineCareSections";
+import { CareCoordination, FaqList } from "../../components/OnlineCareSections";
 
 const site = "https://drkushalkharel.com.np";
 
@@ -81,10 +81,6 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
     {
       question: `What should I do in an emergency in ${place}?`,
       answer: `${emergency ?? `Call your local emergency number`} An online appointment is not an emergency service. If you are thinking of ending your life, do not wait for an appointment: call the local emergency number or go to the nearest emergency department.`,
-    },
-    {
-      question: `Can I get medicine from Nepal in ${place}?`,
-      answer: `Not automatically. A Nepal-issued prescription cannot be assumed to be valid at a pharmacy in ${place}, and rules on importing medicine differ. Dr. Kharel will discuss this honestly, and can provide a clinical summary you can take to a local doctor to arrange local prescribing.`,
     },
   ];
 
@@ -338,8 +334,10 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
 
       <NepaliBlock
         heading={`${meta.nepaliName}मा बस्ने नेपालीका लागि नेपाली मनोचिकित्सक`}
-        text={`${meta.nepaliName}मा पढ्दै वा काम गर्दै हुनुहुन्छ भने चिन्ता, डर, पैनिक, डिप्रेसन, निद्रा नलाग्ने समस्या, OCD वा धेरै सोच्ने बानीका लागि नेपाल फर्कनु पर्दैन। काठमाडौँका कन्सल्टेन्ट मनोचिकित्सक डा. कुशल खरेल (NMC दर्ता नं. २७१९९) सँग Google Meet वा WhatsApp भिडियोमार्फत नेपाली वा अंग्रेजी भाषामा परामर्श लिन सकिन्छ। आफ्नो काम वा पढाइको समयअनुसार समय मिलाइन्छ, र परामर्श गोप्य हुन्छ। नेपालको प्रिस्क्रिप्सन विदेशका फार्मेसीमा चल्छ भन्ने ग्यारेन्टी हुँदैन; यसबारे परामर्शमा इमानदार रूपमा छलफल गरिन्छ। आपत्कालीन अवस्थामा स्थानीय आपत्कालीन नम्बरमा फोन गर्नुहोस् वा नजिकको अस्पताल जानुहोस्। समय मिलाउन +977 9861800547 मा WhatsApp गर्नुहोस्।`}
+        text={`${meta.nepaliName}मा पढ्दै वा काम गर्दै हुनुहुन्छ भने चिन्ता, डर, पैनिक, डिप्रेसन, निद्रा नलाग्ने समस्या, OCD वा धेरै सोच्ने बानीका लागि नेपाल फर्कनु पर्दैन। काठमाडौँका कन्सल्टेन्ट मनोचिकित्सक डा. कुशल खरेल (NMC दर्ता नं. २७१९९) सँग Google Meet वा WhatsApp भिडियोमार्फत नेपाली वा अंग्रेजी भाषामा परामर्श लिन सकिन्छ। आफ्नो काम वा पढाइको समयअनुसार समय मिलाइन्छ, र परामर्श गोप्य हुन्छ। नेपालको प्रिस्क्रिप्सन विदेशका फार्मेसीमा चल्छ भन्ने ग्यारेन्टी हुँदैन, त्यसैले तपाईंको देशको नियमअनुसार औषधि पार्सल/कुरियरबाट पठाउने व्यवस्था मिलाइन्छ, र आवश्यक परे तपाईंको GP वा स्थानीय मनोचिकित्सकसँग समन्वय गरी विस्तृत मनोचिकित्सकीय मूल्याङ्कन लेखिन्छ। परामर्शअघि १५ मिनेटको निःशुल्क ब्रिफिङ कल पनि मिलाइन्छ; आवश्यक परे नेपाल र विदेशमा रहेका परिवारसँग पनि समन्वय गरिन्छ। आपत्कालीन अवस्थामा स्थानीय आपत्कालीन नम्बरमा फोन गर्नुहोस् वा नजिकको अस्पताल जानुहोस्। समय मिलाउन +977 9861800547 मा WhatsApp गर्नुहोस्।`}
       />
+
+      <CareCoordination compact place={place} className="mx-auto max-w-5xl px-6 py-14" />
 
       <section className="bg-white py-14">
         <div className="mx-auto max-w-4xl px-6">

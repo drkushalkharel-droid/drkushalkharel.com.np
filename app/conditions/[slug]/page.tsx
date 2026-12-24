@@ -98,8 +98,6 @@ export async function generateMetadata({
       `${condition.title} treatment Nepal`,
       `${condition.title} causes`,
       `${condition.title} diagnosis`,
-      `best psychiatrist in Nepal for ${condition.title}`,
-      `top psychiatrist in Kathmandu for ${condition.title}`,
       "Dr Kushal Kharel",
       "Psychiatrist Kathmandu",
       ...(condition.extraKeywords ?? []),

@@ -61,7 +61,120 @@ export const timeZoneBookingStatement =
 // psychiatrist, rather than any specific named partnership (none exists —
 // never invent one). Confirmed by Dr. Kushal 2026-09-26.
 export const prescriptionAbroadStatement =
-  "A Nepal-issued prescription cannot generally be assumed to be fillable at a pharmacy abroad. Where useful, Dr. Kushal Kharel can provide a letter of recommendation or clinical summary that you can take to a local clinic, hospital or general psychiatrist in your country of residence, to help them arrange local prescribing.";
+  "A Nepal-issued prescription cannot generally be assumed to be fillable at a pharmacy abroad, so the clinic plans medication with you in one of three ways: it arranges for your medicine to be sent from Nepal by parcel or courier as per your country's rules; it coordinates with your general practitioner (GP) or a local psychiatrist, and writes a comprehensive psychiatric assessment for them when needed so they can prescribe locally; or it combines the two. You do not have to work out the rules alone.";
+
+// How Dr. Kushal coordinates care for patients abroad. Stated by Dr. Kushal on
+// 2026-12-24: he (1) coordinates with the patient's GP in their country,
+// (2) writes a comprehensive psychiatric assessment for an overseas psychiatrist
+// when necessary, (3) coordinates with family in Nepal if needed, (4) coordinates
+// with family abroad when needed, (5) arranges a free 15-minute briefing
+// call, and (6) arranges medicines by parcel or courier as per country rules.
+// Shown on every abroad page, the online-consultation page and the FAQs.
+export type CareCoordinationItem = { id: string; title: string; detail: string };
+
+export const careCoordination: CareCoordinationItem[] = [
+  {
+    id: "free-intro-call",
+    title: "A free 15-minute briefing call",
+    detail:
+      "Before you commit to a consultation, the clinic arranges a free 15-minute briefing call so you can say what is happening, ask how online care works and decide whether it suits you.",
+  },
+  {
+    id: "gp-coordination",
+    title: "Coordination with your GP in your country",
+    detail:
+      "Dr. Kushal coordinates with your general practitioner (GP) or family doctor in the country where you live, so that ongoing treatment, blood tests and follow-up are shared rather than split between two doctors who never speak.",
+  },
+  {
+    id: "assessment-for-overseas-psychiatrist",
+    title: "A comprehensive psychiatric assessment for an overseas psychiatrist",
+    detail:
+      "When it is necessary, for example to refer you to a psychiatrist where you live or to support local prescribing, Dr. Kushal writes a complete, comprehensive psychiatric assessment covering your history, diagnosis, treatment so far and recommendations.",
+  },
+  {
+    id: "family-in-nepal",
+    title: "Coordination with your family in Nepal, if needed",
+    detail:
+      "With your consent, Dr. Kushal coordinates with parents, a spouse or other family in Nepal: explaining the plan, helping with local payment or collecting medicine, and supporting them when they are worried about you.",
+  },
+  {
+    id: "family-abroad",
+    title: "Coordination with your family abroad, when needed",
+    detail:
+      "With your consent, he also works with a partner, relative or close friend living with you or near you abroad, so someone close to you understands the treatment plan and what to do if things get worse.",
+  },
+  {
+    id: "medicine-by-courier",
+    title: "Medicine sent by parcel or courier, as per country rules",
+    detail:
+      "Where your country's rules allow it, the clinic arranges for your medicines to be sent from Nepal by parcel or courier, with the documents that country requires, so you do not have to worry about it. Where a medicine is restricted, a local prescriber is arranged instead.",
+  },
+];
+
+export const careCoordinationHeading = "How Dr. Kushal coordinates your care from Nepal";
+
+export const careCoordinationSummary =
+  "Dr. Kushal Kharel does not just hold a video call and stop there. He coordinates with your GP in your country, writes a comprehensive psychiatric assessment for an overseas psychiatrist when necessary, coordinates with your family in Nepal or abroad when needed, arranges a free 15-minute briefing call, and arranges for medicines to be sent by parcel or courier as per your country's rules.";
+
+// Extra FAQs on coordination, worded for a country when one is given.
+// `core` returns only the three most asked, for pages that exist per country or
+// region: repeating all ten on 50 pages would be duplicate content.
+export function buildCoordinationFaqs(country?: string, core = false): OnlineFaq[] {
+  const all = buildAllCoordinationFaqs(country);
+  return core ? [all[0], all[5], all[1]] : all;
+}
+
+function buildAllCoordinationFaqs(country?: string): OnlineFaq[] {
+  const where = country ? `in ${withArticle(country)}` : "abroad";
+  const here = country ? withArticle(country) : "your country";
+  return [
+    {
+      question: "Is there a free briefing call before I book?",
+      answer:
+        "Yes. The clinic arranges a free 15-minute briefing call. You can explain your situation, ask how online care works and decide whether to go ahead, with no obligation to book a full consultation.",
+    },
+    {
+      question: `Does Dr. Kushal coordinate with my GP ${where}?`,
+      answer: `Yes. With your consent, Dr. Kushal coordinates with your general practitioner (GP) or family doctor ${where}, so your psychiatric treatment, physical health checks and follow-up fit together.`,
+    },
+    {
+      question: `Can Dr. Kushal write an assessment for a psychiatrist ${where}?`,
+      answer: `Yes, when it is necessary. He writes a complete, comprehensive psychiatric assessment for an overseas psychiatrist, covering your history, diagnosis, treatment so far and recommendations, so a local specialist ${where} can take over or share your care without starting from zero.`,
+    },
+    {
+      question: "Will Dr. Kushal speak to my family in Nepal?",
+      answer:
+        "Yes, if needed and with your consent. He can coordinate with parents, a spouse or other relatives in Nepal: explaining the treatment plan, helping with local payment or collecting medicine, and supporting them if they are worried about you.",
+    },
+    {
+      question: `Can he involve my family or partner ${where}?`,
+      answer: `Yes, when needed and with your consent. A partner, relative or close friend ${where} can join a session or receive guidance, so someone near you understands the plan and what to do if symptoms worsen.`,
+    },
+    {
+      question: `Can my medicine be sent to ${here}?`,
+      answer: `Where the rules in ${here} allow it, yes. The clinic arranges for medicines to be sent from Nepal by parcel or courier as per the rules there, with the documents required, so you do not have to worry about it. If a medicine is restricted there, the clinic arranges local prescribing through your GP or a local psychiatrist instead.`,
+    },
+    {
+      question: "Is every medicine allowed to be sent by courier?",
+      answer:
+        "No. Each country has its own import rules, and some psychiatric medicines, especially controlled ones, are restricted or need permits. That is why medicines are sent only as per the destination country's rules, never through informal routes, and why a local prescriber is arranged when sending is not allowed.",
+    },
+    {
+      question: "Do I have to arrange the courier and customs paperwork myself?",
+      answer:
+        "No. The clinic arranges the parcel or courier and the documentation as per the country's rules, so you do not have to worry about it. You only need to give a delivery address and confirm who will receive the parcel.",
+    },
+    {
+      question: "What does a comprehensive psychiatric assessment include?",
+      answer:
+        "Your presenting problems and how they began, past psychiatric and medical history, medicines tried and how they worked, family and social background, a mental state examination, the diagnosis and a treatment plan with recommendations. It is written so another psychiatrist can use it directly.",
+    },
+    {
+      question: "Who pays if my family in Nepal helps?",
+      answer: paymentStatement,
+    },
+  ];
+}
 
 const countriesWithArticle = new Set(["USA", "UK", "Netherlands"]);
 
@@ -77,6 +190,14 @@ export function withArticle(country: string): string {
 // Pass a country to get the same six answers worded for that country's page;
 // leave it out for the generic "abroad" version.
 export function buildAbroadFaqs(country?: string): OnlineFaq[] {
+  const all = buildAllAbroadFaqs(country);
+  // Country and region pages carry the five country-specific questions plus three on
+  // coordination; the general questions (language, privacy, CBT and so on) live on the
+  // hub pages so they are not repeated on every country page.
+  return country ? [all[0], all[3], all[4], all[5], all[12], ...all.slice(13)] : all;
+}
+
+function buildAllAbroadFaqs(country?: string): OnlineFaq[] {
   const where = country ? `in ${withArticle(country)}` : "abroad";
   return [
     {
@@ -144,6 +265,7 @@ export function buildAbroadFaqs(country?: string): OnlineFaq[] {
       question: "How do I pay from abroad?",
       answer: paymentStatement,
     },
+    ...buildCoordinationFaqs(country, Boolean(country)),
   ];
 }
 
