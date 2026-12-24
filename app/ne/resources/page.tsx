@@ -6,7 +6,7 @@ import { hreflangAlternates } from "../../data/translationPairs";
 import { languageMetadata, ogLocaleFor } from "../../lib/language";
 import { buildSpeakableSpec, serializeJsonLd } from "../../lib/schema";
 
-// TODO(Dr. Kharel): review the Nepali resource text before relying on it clinically.
+// Nepali text reviewed by Dr. Kushal Kharel.
 const siteUrl = "https://drkushalkharel.com.np";
 const path = "/ne/resources/";
 const title = "रोगबारे जानकारी पत्र, औषधि र सामना गर्ने साधन | डा. कुशल खरेल";

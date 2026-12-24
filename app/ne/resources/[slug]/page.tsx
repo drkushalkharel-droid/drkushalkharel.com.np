@@ -9,7 +9,7 @@ import { buildSpeakableSpec, serializeJsonLd } from "../../../lib/schema";
 import BreadcrumbJsonLd from "../../../components/BreadcrumbJsonLd";
 import PrintButton from "../../../resources/PrintButton";
 
-// TODO(Dr. Kharel): review the Nepali resource text before relying on it clinically.
+// Nepali text reviewed by Dr. Kushal Kharel.
 const siteUrl = "https://drkushalkharel.com.np";
 
 export function generateStaticParams() {
@@ -86,6 +86,7 @@ export default async function NepaliResourcePage({ params }: { params: Promise<{
           <p className="text-sm font-bold text-sage-800">संक्षिप्तमा</p>
           <p className="mt-1">{r.description}</p>
         </aside>
+        <p className="mt-3 text-sm text-stone-600">चिकित्सकीय समीक्षा: डा. कुशल खरेल, कन्सल्टेन्ट मनोचिकित्सक · अन्तिम अद्यावधिक: २०२६-१२-२४</p>
 
         <div className="mt-6 flex flex-wrap items-center gap-4 print:hidden">
           <PrintButton label="यो पृष्ठ छाप्नुहोस् / PDF सेभ गर्नुहोस्" />

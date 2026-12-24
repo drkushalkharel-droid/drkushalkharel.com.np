@@ -1,8 +1,7 @@
 // Nepali versions of the printable patient resources at /resources/.
 // Each entry is a faithful Nepali counterpart of the English resource with the same `enSlug`:
 // same sections, plain patient language, no doses, no promises.
-// TODO(Dr. Kharel): please read each Nepali resource and correct anything that does not match
-// how you practise. Medication guides are general information only.
+// Reviewed by Dr. Kushal Kharel. Medication guides are general information only.
 
 export type NepaliResourceCategory =
   | "रोगबारे जानकारी पत्र"
