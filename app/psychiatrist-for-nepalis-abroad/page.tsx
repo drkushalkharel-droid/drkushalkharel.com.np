@@ -8,7 +8,7 @@ import {
   buildSpeakableSpec,
   serializeJsonLd,
 } from "../lib/schema";
-import { FaqList, NameLine, OnlineFactsRow, OnlineTreatmentCards, TreatedList } from "../components/OnlineCareSections";
+import { CareCoordination, FaqList, NameLine, OnlineFactsRow, OnlineTreatmentCards, TreatedList } from "../components/OnlineCareSections";
 import RelatedContent from "../components/RelatedContent";
 import { seoDescription, seoTitle } from "../lib/seoText";
 
@@ -191,6 +191,8 @@ export default function DiasporaPage() {
             usable overseas; this is discussed transparently before treatment decisions.
           </p>
         </Section>
+
+        <CareCoordination />
 
         <Section h="Frequently asked questions">
           <FaqList faqs={faqs} />

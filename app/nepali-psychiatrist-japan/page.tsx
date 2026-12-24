@@ -5,6 +5,8 @@ import { abroadGuides } from "../data/abroad";
 import { buildFaqPageJsonLd, buildOnlineServiceJsonLd, buildSpeakableSpec, serializeJsonLd } from "../lib/schema";
 import { buildZoneGuide } from "../lib/timeGuide";
 import RelatedContent from "../components/RelatedContent";
+import { buildCoordinationFaqs } from "../data/onlineCare";
+import { CareCoordination } from "../components/OnlineCareSections";
 import JapanTimeFinder from "../components/JapanTimeFinder";
 import { metaFor } from "../lib/seoText";
 
@@ -98,6 +100,7 @@ const faqs = [
     answer:
       "Anxiety and constant worry, panic attacks, low mood and depression, sleep problems and insomnia, OCD, overthinking, stress and burnout, and adjustment problems after moving abroad. Treatment is tailored to the person and may include counselling, CBT-based therapy and, where appropriate, medication through a prescriber who can legally prescribe for you.",
   },
+  ...buildCoordinationFaqs("Japan"),
 ];
 
 const whoItIsFor = [
@@ -523,6 +526,8 @@ export default function NepaliPsychiatristJapanPage() {
           </p>
         </div>
       </section>
+
+      <CareCoordination place="Japan" className="mx-auto max-w-5xl px-6 py-14" />
 
       {/* FAQ */}
       <section id="faq" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-14">
