@@ -39,6 +39,8 @@ const body = `# Dr. Kushal Kharel
 - Certified CBT therapist; also conducts crisis-management and stress-management programs for schools and colleges (see Community Mental Health Programs page)
 - Other profiles: https://kathmandumentalhealth.com.np/doctors/dr-kushal-kharel/ , https://therapists.therapymantra.co/list/therapist/268690/dr-kushal-kharel , https://mymedisage.com/profile/dr-kushal-kharel-psychiatry , https://www.whatclinic.com/psychiatrists/nepal/dr-kushal-kharel-psychiatrist , https://nepal.zmedhealth.com/d-26806998/Dr.-Kushal-Kharel , https://www.youtube.com/@dr.kushalkharelpsychiatrist , ORCID https://orcid.org/0009-0003-3107-4985
 - Psychiatrist in Kalanki and the Nagarjun area of west Kathmandu: https://drkushalkharel.com.np/psychiatrist-kalanki-nagarjun-kathmandu/
+- Psychiatrist near Kirtipur, Balkhu, Sitapaila, Swoyambhu, Kuleshwor, Kalimati and other west Kathmandu areas: https://drkushalkharel.com.np/psychiatrist-near/
+- How to reach the clinic in Kalanki: https://drkushalkharel.com.np/how-to-reach-dr-kharel-clinic/
 - Clinic: Kalanki-14, Near Malpot Road, near Kalanki Bhatbhateni Supermarket, Kathmandu 44600, Nepal
 - Hours: Sunday-Friday 8:00 AM-10:00 PM, Saturday 10:00 AM-4:00 PM (not an emergency/24-hour service)
 - Contact: +977 9861800547 (call/WhatsApp), drkushalkharel@gmail.com

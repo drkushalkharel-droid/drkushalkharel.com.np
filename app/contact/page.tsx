@@ -52,6 +52,11 @@ export default function ContactPage() {
               <Phone size={16} className="text-sage-700" aria-hidden="true" />
               Sunday–Friday 8:00 AM–10:00 PM, Saturday 10:00 AM–4:00 PM
             </p>
+            <p className="mt-3 text-stone-600">
+              <Link href="/how-to-reach-dr-kharel-clinic/" className="font-semibold text-sage-700 underline">How to reach the clinic</Link>
+              {" · "}
+              <Link href="/psychiatrist-near/" className="font-semibold text-sage-700 underline">Areas near Kalanki</Link>
+            </p>
           </div>
           <div className="w-full max-w-55 overflow-hidden rounded-lg border border-stone-200 sm:w-55">
             <Image

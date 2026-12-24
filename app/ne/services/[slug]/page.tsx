@@ -38,7 +38,8 @@ export default async function NepaliServicePage({ params }: { params: Promise<{ 
   if (!s) notFound();
   const path = `/ne/services/${s.slug}/`;
   const url = `${siteUrl}${path}`;
-  const others = nepaliServices.filter((x) => x.slug !== s.slug).slice(0, 4);
+  const idx = nepaliServices.findIndex((x) => x.slug === s.slug);
+  const others = [1, 2, 3, 4, 5].map((k) => nepaliServices[(idx + k) % nepaliServices.length]);
 
   const jsonLd = [
     {
