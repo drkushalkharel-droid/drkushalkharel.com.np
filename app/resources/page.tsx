@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getResourcesByCategory } from "../data/resources";
 import { seoDescription, seoTitle } from "../lib/seoText";
+import { hreflangAlternates } from "../data/translationPairs";
 import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
 
 const siteUrl = "https://drkushalkharel.com.np";
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description,
   alternates: {
     canonical: "/resources/",
+    languages: hreflangAlternates("/resources/"),
   },
   keywords: [
     "psychiatric patient leaflets Nepal",

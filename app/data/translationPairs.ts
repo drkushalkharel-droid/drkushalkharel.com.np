@@ -11,6 +11,8 @@
 //   but the Nepali page adds an overthinking section and drops the counselling-vs-
 //   psychiatry comparison, so it is not an equivalent. Pair them if you make it one.
 
+import { nepaliResources } from "./nepaliResources";
+
 const siteUrl = "https://drkushalkharel.com.np";
 
 export type TranslationPair = { en: string; ne: string };
@@ -129,6 +131,8 @@ export const translationPairs: TranslationPair[] = [
   { en: "/blog/psychiatric-doctor-kathmandu/", ne: "/knowledge/manochikitsak-kathmandu-kasari-chhanne-kalanki/" },
   { en: "/help-relative-abroad-see-psychiatrist/", ne: "/knowledge/help-relative-abroad-psychiatrist-nepal/" },
   { en: "/home-visit-psychiatrist-nepal/", ne: "/knowledge/home-visit-psychiatric-assessment-nepal/" },
+  { en: "/resources/", ne: "/ne/resources/" },
+  ...nepaliResources.map((r) => ({ en: `/resources/${r.enSlug}/`, ne: `/ne/resources/${r.slug}/` })),
 ];
 
 function withSlash(path: string): string {
