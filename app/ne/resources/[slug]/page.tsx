@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { metaDescriptionFor, metaTitleFor } from "../../../data/nepaliResourceMeta";
 import { getNepaliResource, nepaliResources } from "../../../data/nepaliResources";
 import { getCondition } from "../../../data/conditions";
 import { hreflangAlternates } from "../../../data/translationPairs";
@@ -21,15 +22,16 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const r = getNepaliResource(slug);
   if (!r) return {};
   const path = `/ne/resources/${r.slug}/`;
-  const title = `${r.title} | डा. कुशल खरेल`;
+  const title = metaTitleFor(r.slug, r.title);
+  const description = metaDescriptionFor(r.slug, r.description);
   return {
     title,
-    description: r.description,
+    description,
     alternates: { canonical: path, languages: hreflangAlternates(path) },
     ...languageMetadata("ne"),
     keywords: [r.title, r.category, "डा. कुशल खरेल", "मनोचिकित्सक काठमाडौँ"],
-    openGraph: { title, description: r.description, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel", locale: ogLocaleFor.ne, images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "article" },
-    twitter: { card: "summary_large_image", title, description: r.description },
+    openGraph: { title, description, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel", locale: ogLocaleFor.ne, images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "article" },
+    twitter: { card: "summary_large_image", title, description },
   };
 }
 

@@ -4,8 +4,8 @@ import NepaliAbroadPage from "../../components/NepaliAbroadPage";
 import { languageMetadata } from "../../lib/language";
 import { hreflangAlternates } from "../../data/translationPairs";
 
-const title = "विदेशमा रहेका नेपालीका लागि अनलाइन मनोचिकित्सा | डा. कुशल खरेल";
-const description = "विदेशमा बसेरै नेपाली भाषामा अनलाइन मानसिक स्वास्थ्य परामर्श लिनुहोस्। चिन्ता, डिप्रेसन र अन्य समस्याका लागि प्रमाणित CBT थेरापिस्ट तथा कन्सल्टेन्ट साइकाइट्रिस्ट डा. कुशल खरेलसँग भिडियो परामर्श।";
+const title = "विदेशका नेपालीका लागि अनलाइन मनोचिकित्सा";
+const description = "विदेशमै बसेर नेपालीमा मानसिक स्वास्थ्य परामर्श लिनुहोस्। चिन्ता, डिप्रेसन र निद्राको समस्यामा कन्सल्टेन्ट साइकाइट्रिस्ट डा. कुशल खरेलसँग भिडियो परामर्श।";
 const url = "https://drkushalkharel.com.np/ne/bideshma-nepali";
 
 export const metadata: Metadata = {

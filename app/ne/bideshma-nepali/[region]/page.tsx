@@ -4,6 +4,7 @@ import BreadcrumbJsonLd from "../../../components/BreadcrumbJsonLd";
 import NepaliAbroadPage from "../../../components/NepaliAbroadPage";
 import { regions } from "../../../data/abroadRegions";
 import { languageMetadata } from "../../../lib/language";
+import { nepaliRegionMeta } from "../../../data/nepaliRegionMeta";
 import { hreflangAlternates } from "../../../data/translationPairs";
 
 export const dynamicParams = false;
@@ -13,8 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ region: s
   const { region: slug } = await params;
   const region = regions.find((item) => item.slug === slug);
   if (!region) return {};
-  const title = `${region.nepaliHeading} | डा. कुशल खरेल`;
-  const description = `${region.nepaliText} अनलाइन भिडियो परामर्श, परामर्श सेवा र उपचार योजना।`;
+  const { title, description } = nepaliRegionMeta[slug] ?? { title: region.nepaliHeading, description: region.nepaliText };
   const path = `/ne/bideshma-nepali/${slug}/`;
   return {
     title, description,
