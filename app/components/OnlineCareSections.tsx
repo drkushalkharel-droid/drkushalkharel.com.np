@@ -135,7 +135,7 @@ export function CareCoordination({ place, className = "", compact = false }: { p
         <h2 className="text-3xl font-bold text-stone-950">{place ? `Care coordination for patients in ${place}` : "Care coordination"}</h2>
         <p className="mt-4 max-w-3xl leading-8 text-stone-600">
           Dr. Kushal coordinates with your GP, writes a psychiatric assessment for a local psychiatrist when needed, works with family in Nepal or abroad with your consent, and arranges medicine by parcel or courier as per the rules of your country. A free 15-minute briefing call is available before you book.{" "}
-          <Link href="/psychiatrist-for-nepalis-abroad/#care-coordination" className="font-semibold text-sage-800 underline">How care coordination works</Link>.
+          <Link href="/nepalese-abroad/#care-coordination" className="font-semibold text-sage-800 underline">How care coordination works</Link>.
         </p>
       </section>
     );

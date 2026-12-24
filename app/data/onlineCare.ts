@@ -3,7 +3,7 @@
 // and the per-condition treatment approach (depression, anxiety, OCD, sleep).
 //
 // Used by the /nepalese-abroad hub, every /nepalese-abroad/<country> page,
-// /psychiatrist-for-nepalis-abroad, the condition pages and /llms.txt, so the
+// /nepalese-abroad, the condition pages and /llms.txt, so the
 // wording (and the JSON-LD built from it) cannot drift between pages.
 
 export type OnlineFaq = { question: string; answer: string };

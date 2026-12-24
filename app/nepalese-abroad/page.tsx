@@ -73,6 +73,11 @@ const faqs = [
       "Where clinically appropriate, a prescription can be provided, though filling it depends on your local country's pharmacy and prescribing regulations, which is discussed individually.",
   },
   {
+    question: "Can students and working professionals book?",
+    answer:
+      "Yes. International students, working professionals, parents, couples and families can all book, and sessions are arranged around your classes, shifts and time zone.",
+  },
+  {
     question: "What if I have an urgent mental health crisis while abroad?",
     answer:
       "Contact local emergency services or the nearest hospital immediately for any urgent safety risk. For an urgent but non-emergency concern, such as a sudden relapse or a medication question, the Abroad Patient Help Desk above can be reached by call, WhatsApp or email. Online consultation is for ongoing psychiatric care, not a substitute for local emergency response.",
@@ -311,6 +316,21 @@ export default function NepaleseAbroadHubPage() {
             ))}
           </ol>
         </div>
+      </section>
+
+      <section id="who-may-benefit" className="mx-auto max-w-5xl px-6 py-14 lg:px-8">
+        <h2 className="text-3xl font-bold text-stone-950">Who online care suits, and when it does not</h2>
+        <p className="mt-4 leading-8 text-stone-700">
+          Nepali students, professionals, workers, parents, couples and families use the service for anxiety,
+          depression, panic, OCD, adult ADHD, sleep problems, burnout, grief, alcohol concerns, and stable
+          follow-up for longer-term conditions. Living overseas can bring study pressure, migration stress, family
+          expectations and the difficulty of explaining mental-health concerns across cultures; a Nepali-speaking
+          psychiatrist shares the language and context without reducing anyone to it.
+        </p>
+        <p className="mt-4 leading-8 text-stone-700">
+          Online care is not suitable for every situation. Immediate danger, severe confusion, overdose, serious
+          withdrawal, unsafe psychosis or being unable to care for basic needs require urgent local in-person care.
+        </p>
       </section>
 
       <section lang="ne" className="mx-auto max-w-5xl px-6 py-14 lg:px-8">

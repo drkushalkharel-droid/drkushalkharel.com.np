@@ -181,7 +181,7 @@ export default function OnlinePsychiatristNepalPage() {
 
         <Section title="Who online consultation is for">
           <p><strong>People in Nepal</strong> who need a psychiatric opinion but cannot easily visit the clinic in Kalanki, Kathmandu. There is no clinic in Pokhara or Chitwan, so care there is online only.</p>
-          <p><strong>Nepalis living abroad</strong> who prefer to speak in Nepali or English with a psychiatrist who understands family, migration, work and study pressures. See <Link href="/psychiatrist-for-nepalis-abroad/" className="underline">psychiatrist for Nepalis living abroad</Link> or <Link href="/nepalese-abroad/" className="underline">find your country</Link>.</p>
+          <p><strong>Nepalis living abroad</strong> who prefer to speak in Nepali or English with a psychiatrist who understands family, migration, work and study pressures. See <Link href="/nepalese-abroad/" className="underline">psychiatrist for Nepalis living abroad</Link> or <Link href="/nepalese-abroad/" className="underline">find your country</Link>.</p>
           <p>{onlinePatientReachStatement}</p>
         </Section>
 

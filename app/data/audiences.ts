@@ -2065,7 +2065,7 @@ export const audiencePages: AudiencePage[] = [
         heading: "ADHD care for Nepalis anywhere in the world, online",
         body:
           "ADHD assessment and follow-up can be done fully online, in Nepali or English, so you do not need to be in Kathmandu. Nepalis in the Gulf, Malaysia, Japan, Australia, the UK, the USA and Europe, and families whose child or young adult is studying abroad, can book a video or phone consultation. Please check before the first visit whether any medicine can be prescribed or posted to the country where you live, because rules differ between countries. If formal psychometric testing is needed, that part is done in person with a psychologist at the Kalanki clinic.",
-        link: { href: "/psychiatrist-for-nepalis-abroad/", label: "Psychiatrist for Nepalis abroad" },
+        link: { href: "/nepalese-abroad/", label: "Psychiatrist for Nepalis abroad" },
       },
       {
         heading: "Dr. Kharel's continuing education in ADHD",

@@ -559,7 +559,7 @@ export default function NepaliPsychiatristJapanPage() {
           This page gives general information and is not a substitute for personal medical advice. Dr. Kushal Kharel is registered with the Nepal Medical Council
           (#27199). Online consultation has limits and is not an emergency service. Related:{" "}
           <Link href="/nepalese-abroad/east-asia/" className="underline">Japan and South Korea hub</Link>,{" "}
-          <Link href="/psychiatrist-for-nepalis-abroad/" className="underline">psychiatrist for Nepalis abroad</Link>,{" "}
+          <Link href="/nepalese-abroad/" className="underline">psychiatrist for Nepalis abroad</Link>,{" "}
           <Link href="/online-psychiatrist-nepal/" className="underline">online psychiatrist</Link>.
         </p>
       </section>

@@ -332,9 +332,6 @@ export default function Footer() {
               Patient Testimonials
             </Link>
 
-            <Link href="/psychiatrist-for-nepalis-abroad/" className="block hover:text-white transition">
-              Psychiatrist for Nepalis Abroad
-            </Link>
 
             <Link href="/expatriates-in-nepal/" className="block hover:text-white transition">
               For Expatriates in Nepal
