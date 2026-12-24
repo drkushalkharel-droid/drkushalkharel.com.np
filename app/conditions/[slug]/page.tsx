@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "../../components/OptimizedImage";
 import Link from "next/link";
+import { counterpartOf, hreflangAlternates } from "../../data/translationPairs";
 import { notFound } from "next/navigation";
 import { conditions, getCondition } from "../../data/conditions";
 import { screeningTools } from "../../data/screening";
@@ -91,6 +92,7 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical: `/conditions/${condition.slug}/`,
+      languages: hreflangAlternates(`/conditions/${condition.slug}/`),
     },
     keywords: [
       condition.title,
@@ -228,6 +230,11 @@ export default async function ConditionPage({
           <p id="cond-quick-answer" className="mt-6 max-w-3xl text-lg leading-8 text-stone-600">
             {condition.shortDescription}
           </p>
+          {counterpartOf(`/conditions/${condition.slug}/`) && (
+            <p className="mt-4">
+              <Link href={counterpartOf(`/conditions/${condition.slug}/`)!.href} lang="ne" hrefLang="ne" className="font-semibold text-sage-700 hover:underline">नेपालीमा छोटो जानकारी पढ्नुहोस् &rarr;</Link>
+            </p>
+          )}
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="tel:+9779861800547" className="rounded-lg bg-sage-700 px-6 py-3 font-semibold text-white transition hover:bg-sage-800">
               Book Appointment
