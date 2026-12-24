@@ -8,7 +8,7 @@ import { buildSpeakableSpec } from "../../lib/schema";
 import PrintButton from "../PrintButton";
 import RelatedContent from "../../components/RelatedContent";
 import { metaFor } from "../../lib/seoText";
-import { hreflangAlternates } from "../../data/translationPairs";
+import { counterpartOf, hreflangAlternates } from "../../data/translationPairs";
 import ResourceAbout from "../../components/ResourceAbout";
 
 const siteUrl = "https://drkushalkharel.com.np";
@@ -127,6 +127,14 @@ export default async function ResourceDetailPage({
           </a>
           <PrintButton />
         </div>
+
+        {counterpartOf(`/resources/${resource.slug}/`) && (
+          <p className="mt-4 print:hidden">
+            <Link href={counterpartOf(`/resources/${resource.slug}/`)!.href} lang="ne" hrefLang="ne" className="font-semibold text-sage-700 underline">
+              नेपालीमा पढ्नुहोस्
+            </Link>
+          </p>
+        )}
 
         <ResourceAbout resource={resource} />
 

@@ -230,6 +230,14 @@ export default function Footer() {
               Blog
             </Link>
 
+            <Link href="/ne/resources/" lang="ne" className="block hover:text-white transition">
+              नेपाली जानकारी पत्र
+            </Link>
+
+            <Link href="/ne/bideshma-nepali/" lang="ne" className="block hover:text-white transition">
+              विदेशका नेपालीका लागि
+            </Link>
+
             <Link href="/calm-now/" className="block hover:text-white transition">
               Calm Now: Breathing &amp; Grounding Tools
             </Link>
