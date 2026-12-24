@@ -55,7 +55,12 @@ for (const file of walk(path.join(ROOT, "app"))) {
   if (file.includes("[")) continue;
   const to = src.match(/destination\s*=\s*"([^"]+)"/)?.[1] ?? src.match(/<RedirectNotice\s+to="([^"]+)"/)?.[1];
   const from = "/" + path.relative(path.join(ROOT, "app"), path.dirname(file)).split(path.sep).join("/") + "/";
-  if (!to) throw new Error(`No destination found in ${file}`);
+  // A stub whose target is computed (e.g. /review/, which forwards to the Google listing) is not a
+  // site-internal move, so it has no permanent redirect.
+  if (!to) {
+    console.warn(`skipped (no fixed destination): ${path.relative(ROOT, file)}`);
+    continue;
+  }
   ready.push({ from, to: slash(to), why: "legacy URL (fallback stub exists in app/)" });
 }
 
