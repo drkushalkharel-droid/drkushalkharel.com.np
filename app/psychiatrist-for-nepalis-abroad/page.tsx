@@ -194,6 +194,10 @@ export default function DiasporaPage() {
 
         <CareCoordination />
 
+        <p className="rounded-lg border border-stone-200 bg-white p-5 leading-7 text-stone-700">
+          <Link href="/ne/bideshma-nepali/" lang="ne" className="font-semibold text-sage-800 underline">विदेशमा बस्ने नेपालीका लागि नेपालीमा जानकारी</Link>{" "}— <Link href="/ne/resources/" lang="ne" className="font-semibold text-sage-800 underline">रोगबारे नेपाली जानकारी पत्र</Link>
+        </p>
+
         <Section h="Frequently asked questions">
           <FaqList faqs={faqs} />
         </Section>

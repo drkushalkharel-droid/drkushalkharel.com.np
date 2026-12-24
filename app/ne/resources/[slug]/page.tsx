@@ -42,6 +42,7 @@ export default async function NepaliResourcePage({ params }: { params: Promise<{
 
   const path = `/ne/resources/${r.slug}/`;
   const url = `${siteUrl}${path}`;
+  const siblings = nepaliResources.filter((x) => x.slug !== r.slug && x.category === r.category).slice(0, 4);
   const condition = r.relatedConditionSlug ? getCondition(r.relatedConditionSlug) : undefined;
 
   const jsonLd = [
@@ -128,6 +129,20 @@ export default async function NepaliResourcePage({ params }: { params: Promise<{
             ))}
           </div>
         </section>
+
+        {siblings.length > 0 && (
+          <nav aria-label="सम्बन्धित जानकारी पत्र" className="mt-10 print:hidden">
+            <h2 className="text-xl font-bold text-sage-950">सम्बन्धित जानकारी पत्र</h2>
+            <ul className="mt-3 list-disc space-y-2 pl-5 text-stone-700">
+              {siblings.map((s) => (
+                <li key={s.slug}>
+                  <Link href={`/ne/resources/${s.slug}/`} className="font-semibold text-sage-700 hover:underline">{s.title}</Link>
+                </li>
+              ))}
+              <li><Link href="/ne/resources/" className="font-semibold text-sage-700 hover:underline">सबै नेपाली जानकारी पत्र</Link></li>
+            </ul>
+          </nav>
+        )}
 
         <div className="mt-10 rounded-lg border border-stone-200 bg-stone-100 p-5 text-sm leading-6 text-stone-600 print:border-stone-300">
           <p>यो सामग्री बिरामी र परिवारको शिक्षाका लागि मात्र हो र व्यक्तिगत चिकित्सकीय सल्लाहको विकल्प होइन। आफ्नो निदान वा उपचार योजनाका लागि डा. कुशल खरेल वा योग्य मानसिक स्वास्थ्य विशेषज्ञसँग परामर्श गर्नुहोस्।</p>

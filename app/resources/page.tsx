@@ -56,7 +56,10 @@ export default function ResourcesPage() {
           <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-600">
             Free, printable patient information leaflets, medication guides,
             coping tools, and family psychoeducation sheets. Each resource can
-            be downloaded as a PDF or printed directly from your browser.
+            be downloaded as a PDF or printed directly from your browser.{" "}
+            <Link href="/ne/resources/" lang="ne" className="font-semibold text-sage-700 underline">
+              नेपालीमा पढ्नुहोस्
+            </Link>
           </p>
         </div>
       </section>
