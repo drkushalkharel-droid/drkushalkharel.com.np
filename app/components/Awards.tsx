@@ -1,5 +1,5 @@
 import Image from "./OptimizedImage";
-import { Award, ChevronDown, ExternalLink, FileBadge, Newspaper, Phone } from "lucide-react";
+import { Award, ChevronDown, ExternalLink, FileBadge, Newspaper } from "lucide-react";
 
 const certificates = [
   "/certificates/cert1.JPG",
@@ -23,11 +23,7 @@ export default function Awards() {
           <h2 className="mt-5 text-4xl font-bold leading-tight md:text-5xl">
             Recognition, teaching and continued professional development
           </h2>
-          <p className="mt-6 text-lg leading-8 text-stone-300">
-            Clinical trust is built through patient care, academic engagement,
-            ongoing learning and professional contribution to mental health.
-          </p>
-        </div>
+          </div>
 
         <div className="mx-auto mt-10 max-w-md">
           <figure className="overflow-hidden border border-white/10 bg-white/5 shadow-2xl">
@@ -48,13 +44,10 @@ export default function Awards() {
               <div className="flex items-center gap-3 text-clay-200">
                 <Award size={22} aria-hidden="true" />
                 <h3 className="text-2xl font-bold text-white">
-                  Award & Recognition
+                  Award
                 </h3>
               </div>
-              <p className="mt-3 leading-7 text-stone-300">
-                Professional recognition reflecting commitment to psychiatry,
-                patient care and mental health service.
-              </p>
+              <p className="mt-3 leading-7 text-stone-300">Dr. Kushal Kharel receiving an award.</p>
             </figcaption>
           </figure>
 
@@ -123,8 +116,7 @@ export default function Awards() {
               <div>
                 <h3 className="text-xl font-bold text-white">In the Media</h3>
                 <p className="mt-2 leading-7 text-stone-300">
-                  Dr. Kushal Kharel is a contributing writer for Nagarik News, one of
-                  Nepal&apos;s leading national news outlets.
+                  Dr. Kushal Kharel is a contributing writer for Nagarik News.
                 </p>
               </div>
             </div>
@@ -151,13 +143,6 @@ export default function Awards() {
                 Training, participation and professional certificates
               </h3>
             </div>
-            <a
-              href="tel:+9779861800547"
-              className="inline-flex items-center justify-center gap-3 rounded-lg bg-white px-6 py-3 font-bold text-stone-950 transition hover:bg-clay-100"
-            >
-              <Phone size={20} aria-hidden="true" />
-              Call for Appointment
-            </a>
           </div>
 
           <details className="group mt-8">

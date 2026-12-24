@@ -191,10 +191,10 @@ export function withArticle(country: string): string {
 // leave it out for the generic "abroad" version.
 export function buildAbroadFaqs(country?: string): OnlineFaq[] {
   const all = buildAllAbroadFaqs(country);
-  // Country and region pages carry the five country-specific questions plus three on
-  // coordination; the general questions (language, privacy, CBT and so on) live on the
+  // Country and region pages carry the country-specific questions plus three on
+  // coordination (time, emergency and medicine are answered by the page's own sections); the general questions (language, privacy, CBT and so on) live on the
   // hub pages so they are not repeated on every country page.
-  return country ? [all[0], all[3], all[4], all[5], all[12], ...all.slice(13)] : all;
+  return country ? [all[0], all[12], ...all.slice(13)] : all;
 }
 
 function buildAllAbroadFaqs(country?: string): OnlineFaq[] {
