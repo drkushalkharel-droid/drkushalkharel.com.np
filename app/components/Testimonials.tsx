@@ -22,7 +22,7 @@ const testimonials = [
 
 export default function Testimonials() {
   return (
-    <section className="bg-linear-to-b from-stone-50 to-white py-14 md:py-16">
+    <section className="bg-stone-50 py-14 md:py-16">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
           <span className="text-sm font-semibold uppercase tracking-[4px] text-sage-700">

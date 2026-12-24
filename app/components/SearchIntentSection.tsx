@@ -22,7 +22,7 @@ export default function SearchIntentSection() {
   return (
     <section className="bg-white py-20">
       <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
-        <div className="animate-fade-up">
+        <div >
           <span className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[3px] text-sage-700">
             <Search size={16} aria-hidden="true" />
             Find Psychiatric Care
