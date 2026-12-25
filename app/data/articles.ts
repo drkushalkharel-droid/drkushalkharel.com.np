@@ -44,7 +44,7 @@ export const publishedArticles: ArticleLink[] = [
   },
   {
     title: "Teen Mental Health: How Parents Can Help",
-    description: "Practical, compassionate guidance for parents supporting teen mental health and wellbeing.",
+    description: "Practical guidance for parents supporting teen mental health and wellbeing.",
     href: "/knowledge/teen-mental-health-parents",
     category: "Parenting",
     language: "Bilingual",

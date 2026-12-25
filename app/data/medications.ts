@@ -131,7 +131,7 @@ export const medications: Medication[] = [
     shortDescription:
       "Educational information on mood stabilizers, including lithium. What they treat, common side effects, required monitoring, and why consistent use and blood testing matter.",
     whatItIs:
-      "Mood stabilizers are medications used primarily to prevent and treat the mood episodes of bipolar disorder, both manic/hypomanic and depressive episodes. Lithium is the longest-established and most extensively studied mood stabilizer, with strong evidence for both treating acute mania and, importantly, reducing the risk of future episodes and suicide risk over the long term. Other medications used as mood stabilizers include certain anticonvulsants (such as valproate and lamotrigine), which affect mood through different mechanisms than lithium.",
+      "Mood stabilizers are medications used primarily to prevent and treat the mood episodes of bipolar disorder, both manic/hypomanic and depressive episodes. Lithium is the longest-established and most extensively studied mood stabilizer, with strong evidence for both treating acute mania and reducing the risk of future episodes and suicide risk over the long term. Other medications used as mood stabilizers include certain anticonvulsants (such as valproate and lamotrigine), which affect mood through different mechanisms than lithium.",
     commonIndications: [
       "Bipolar I and bipolar II disorder, acute mania and long-term relapse prevention",
       "Treatment-resistant depression, as an add-on to an antidepressant, in some cases",
@@ -155,7 +155,7 @@ export const medications: Medication[] = [
     timeToEffect:
       "For acute mania, some effect can be seen within one to two weeks, with fuller control often taking several weeks. For relapse-prevention (the primary long-term goal, particularly with lithium), benefit builds over months, and the medication's real value is often best judged over a longer period of stability rather than a short trial.",
     discontinuation:
-      "Mood stabilizers, particularly lithium, should not be stopped abruptly, since doing so (especially suddenly) is associated with a notably increased risk of relapse, including rebound mania. Any decision to reduce or stop a mood stabilizer is made collaboratively with a psychiatrist, typically with a slow taper and close monitoring.",
+      "Mood stabilizers, particularly lithium, should not be stopped abruptly, since doing so (especially suddenly) is associated with a increased risk of relapse, including rebound mania. Any decision to reduce or stop a mood stabilizer is made collaboratively with a psychiatrist, typically with a slow taper and close monitoring.",
     urgentCare:
       "Seek urgent medical care for signs of lithium toxicity (severe tremor, confusion, slurred speech, vomiting, unsteady walking, particularly after illness, dehydration or a dose change), any severe or spreading skin rash while taking lamotrigine, or any new severe abdominal pain, jaundice or bleeding while taking valproate.",
     individualizedNote:

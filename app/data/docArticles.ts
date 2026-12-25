@@ -1129,7 +1129,7 @@ const baseDocArticles = [
     "category": "Parenting",
     "language": "Bilingual",
     "sourceFile": "generated",
-    "description": "Practical, compassionate guidance for parents supporting teen mental health and wellbeing.",
+    "description": "Practical guidance for parents supporting teen mental health and wellbeing.",
     "sections": [
       { "heading": "Normal teen mood swings versus warning signs", "body": "Adolescence normally involves mood swings, irritability, wanting more privacy and pulling away from parents toward friends. This alone is not cause for alarm. Warning signs that go beyond typical teenage moodiness include a low or irritable mood lasting most of the day for two weeks or more, a marked loss of interest in activities the teen used to enjoy, significant changes in sleep or appetite, frequent tearfulness, expressions of hopelessness, or a sudden drop in how they are functioning at school or with friends. The distinguishing feature is not the presence of difficult emotions, which are normal, but their persistence, intensity and impact on daily functioning." },
       { "heading": "How Dr. Kharel approaches this", "body": "When a worried parent brings in a teenager who is withdrawn or irritable, I spend time first with the parent understanding what has actually changed, and then, separately, with the teenager in a way that doesn't feel like an interrogation. I don't need a teen's full enthusiasm to begin -- many arrive reluctant, and part of my approach is framing the appointment as support rather than punishment so they're more willing to engage over time. Where school, sleep or friendships are involved, I work out with the family what practical support at home can do alongside anything we address in sessions." },
