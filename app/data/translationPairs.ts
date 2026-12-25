@@ -138,6 +138,8 @@ export const translationPairs: TranslationPair[] = [
   ...nepaliResources.map((r) => ({ en: `/resources/${r.enSlug}/`, ne: `/ne/resources/${r.slug}/` })),
   ...nepaliServices.map((x) => ({ en: x.enPath, ne: `/ne/services/${x.slug}/` })),
   { en: "/screening/", ne: "/ne/screening/" },
+  { en: "/calm-now/", ne: "/ne/calm-now/" },
+  ...["breathing-exercise", "grounding-5-4-3-2-1", "stop-technique", "tipp-technique", "feelings-wheel", "muscle-relaxation", "thought-record", "safety-plan"].map((s) => ({ en: `/calm-now/${s}/`, ne: `/ne/calm-now/${s}/` })),
   ...screeningTools.map((t) => ({ en: `/screening/${t.id}/`, ne: `/ne/screening/${t.id}/` })),
   { en: "/conditions/", ne: "/ne/conditions/" },
   ...nepaliConditions.map((c) => ({ en: `/conditions/${c.enSlug}/`, ne: `/ne/conditions/${c.slug}/` })),

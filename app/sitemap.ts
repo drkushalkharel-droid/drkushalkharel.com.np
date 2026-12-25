@@ -326,6 +326,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const nepaliScreeningRoutes: MetadataRoute.Sitemap = [
+    { url: `${siteUrl}/ne/calm-now`, lastModified, changeFrequency: "monthly", priority: 0.8 },
+    ...["breathing-exercise", "grounding-5-4-3-2-1", "stop-technique", "tipp-technique", "feelings-wheel", "muscle-relaxation", "thought-record", "safety-plan"].map((s) => ({ url: `${siteUrl}/ne/calm-now/${s}`, lastModified, changeFrequency: "monthly" as const, priority: 0.7 })),
     { url: `${siteUrl}/ne/screening`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     ...screeningToolList.map((t) => ({ url: `${siteUrl}/ne/screening/${t.id}`, lastModified, changeFrequency: "monthly" as const, priority: 0.7 })),
   ];

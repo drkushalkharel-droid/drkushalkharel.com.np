@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import CalmShell from "../../components/calm/CalmShell";
 import GuidedSteps, { type Step } from "../../components/calm/GuidedSteps";
+import { hreflangAlternates } from "../../data/translationPairs";
 import { metaFor } from "../../lib/seoText";
 
 const path = "/calm-now/tipp-technique/";
@@ -12,7 +13,7 @@ const meta = metaFor(path, {
 export const metadata: Metadata = {
   title: meta.title,
   description: meta.description,
-  alternates: { canonical: path },
+  alternates: { canonical: path, languages: hreflangAlternates(path) },
 };
 
 // TODO: Dr. Kharel to review the safety wording and the Nepali before wider promotion.

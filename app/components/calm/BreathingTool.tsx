@@ -38,9 +38,16 @@ const patterns: { id: string; name: string; note: string; phases: Phase[] }[] = 
   },
 ];
 
+const patternsNe: Record<string, { name: string; note: string }> = {
+  slow: { name: "ढिलो सास छोड्ने (४ भित्र, ६ बाहिर)", note: "सुरुमा राम्रो रोजाइ। लामो सास छोड्दा शरीर शान्त हुन्छ।" },
+  even: { name: "बराबर सास (५ भित्र, ५ बाहिर)", note: "प्रतिमिनेट लगभग ६ सास। सहज र पछ्याउन सजिलो।" },
+  box: { name: "बक्स सास (४-४-४-४)", note: "बीचमा छोटो रोकावट हुन्छ। रोकिँदा बढी चिन्ता लाग्छ भने अर्को ढाँचा रोज्नुहोस्।" },
+};
+
 const lengths = [1, 3, 5];
 
-export default function BreathingTool() {
+export default function BreathingTool({ lang = "en" }: { lang?: "en" | "ne" }) {
+  const isNe = lang === "ne";
   const [patternId, setPatternId] = useState("slow");
   const [minutes, setMinutes] = useState(3);
   const [running, setRunning] = useState(false);
@@ -114,30 +121,30 @@ export default function BreathingTool() {
     <div className="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm md:p-8">
       <fieldset disabled={running} className="grid gap-6 md:grid-cols-2">
         <div>
-          <legend className="text-sm font-bold uppercase tracking-wider text-stone-600">Pattern</legend>
+          <legend className="text-sm font-bold uppercase tracking-wider text-stone-600">{isNe ? "ढाँचा" : "Pattern"}</legend>
           <div className="mt-3 space-y-2">
             {patterns.map((p) => (
               <label key={p.id} className="flex cursor-pointer items-start gap-3 rounded-lg border border-stone-200 p-3 has-[:checked]:border-sage-700 has-[:checked]:bg-sage-50">
                 <input type="radio" name="pattern" checked={patternId === p.id} onChange={() => setPatternId(p.id)} className="mt-1 h-5 w-5" />
                 <span>
-                  <span className="block font-semibold">{p.name}</span>
-                  <span className="block text-sm text-stone-600">{p.note}</span>
+                  <span className="block font-semibold">{isNe ? patternsNe[p.id].name : p.name}</span>
+                  <span className="block text-sm text-stone-600">{isNe ? patternsNe[p.id].note : p.note}</span>
                 </span>
               </label>
             ))}
           </div>
         </div>
         <div>
-          <p className="text-sm font-bold uppercase tracking-wider text-stone-600">How long</p>
+          <p className="text-sm font-bold uppercase tracking-wider text-stone-600">{isNe ? "कति समय" : "How long"}</p>
           <div className="mt-3 flex gap-2">
             {lengths.map((m) => (
               <label key={m} className="flex-1 cursor-pointer rounded-lg border border-stone-200 py-3 text-center font-semibold has-[:checked]:border-sage-700 has-[:checked]:bg-sage-50">
                 <input type="radio" name="length" checked={minutes === m} onChange={() => setMinutes(m)} className="sr-only" />
-                {m} min
+                {m} {isNe ? "मिनेट" : "min"}
               </label>
             ))}
           </div>
-          <div className="mt-4"><SoundToggle on={soundOn} onToggle={toggle} /></div>
+          <div className="mt-4"><SoundToggle on={soundOn} onToggle={toggle} lang={lang} /></div>
         </div>
       </fieldset>
 
@@ -154,37 +161,59 @@ export default function BreathingTool() {
         <div className="-mt-2 min-h-24 text-center" role="status" aria-live="polite">
           {running ? (
             <>
-              <p className="text-3xl font-bold">{phase.label} <span className="text-sage-700">{remaining}</span></p>
-              <p lang="ne" className="mt-1 text-xl text-sage-800">{phase.ne}</p>
+              {isNe ? (
+                <p lang="ne" className="text-3xl font-bold">{phase.ne} <span className="text-sage-700">{remaining}</span></p>
+              ) : (
+                <>
+                  <p className="text-3xl font-bold">{phase.label} <span className="text-sage-700">{remaining}</span></p>
+                  <p lang="ne" className="mt-1 text-xl text-sage-800">{phase.ne}</p>
+                </>
+              )}
             </>
           ) : done ? (
             <>
-              <p className="text-2xl font-bold">Well done.</p>
-              <p className="mt-1 text-stone-700">Notice how your body feels now. Repeat if you want to.</p>
-              <p lang="ne" className="text-stone-700">आफ्नो शरीरमा के फरक भयो, ध्यान दिनुहोस्।</p>
+              {isNe ? (
+                <>
+                  <p lang="ne" className="text-2xl font-bold">धेरै राम्रो।</p>
+                  <p lang="ne" className="mt-1 text-stone-700">आफ्नो शरीरमा अहिले के फरक भयो, ध्यान दिनुहोस्। चाहनुहुन्छ भने फेरि गर्नुहोस्।</p>
+                </>
+              ) : (
+                <>
+                  <p className="text-2xl font-bold">Well done.</p>
+                  <p className="mt-1 text-stone-700">Notice how your body feels now. Repeat if you want to.</p>
+                  <p lang="ne" className="text-stone-700">आफ्नो शरीरमा के फरक भयो, ध्यान दिनुहोस्।</p>
+                </>
+              )}
             </>
           ) : (
             <>
-              <p className="text-xl font-semibold">Sit or stand comfortably. Press start.</p>
-              <p lang="ne" className="mt-1 text-sage-800">आरामले बस्नुहोस्। सुरु गर्नुहोस् थिच्नुहोस्।</p>
+              {isNe ? (
+                <p lang="ne" className="text-xl font-semibold">आरामसँग बस्नुहोस् वा उभिनुहोस्। “सुरु गर्नुहोस्” थिच्नुहोस्।</p>
+              ) : (
+                <>
+                  <p className="text-xl font-semibold">Sit or stand comfortably. Press start.</p>
+                  <p lang="ne" className="mt-1 text-sage-800">आरामले बस्नुहोस्। सुरु गर्नुहोस् थिच्नुहोस्।</p>
+                </>
+              )}
             </>
           )}
         </div>
 
         <div className="mt-4">
           {running ? (
-            <button type="button" onClick={stop} className="min-h-12 rounded-lg border-2 border-stone-400 px-8 font-bold hover:bg-stone-100">Stop</button>
+            <button type="button" onClick={stop} className="min-h-12 rounded-lg border-2 border-stone-400 px-8 font-bold hover:bg-stone-100">{isNe ? "रोक्नुहोस्" : "Stop"}</button>
           ) : (
             <button type="button" onClick={start} className="min-h-12 rounded-lg bg-sage-800 px-10 text-lg font-bold text-white hover:bg-sage-900">
-              {done ? "Start again" : "Start"}
+              {isNe ? (done ? "फेरि सुरु गर्नुहोस्" : "सुरु गर्नुहोस्") : done ? "Start again" : "Start"}
             </button>
           )}
         </div>
       </div>
 
       <p className="mt-6 text-sm leading-6 text-stone-600">
-        Breathe gently through your nose if you can, into your belly, not as deeply as possible. If you feel dizzy,
-        tingly or more panicky, stop and breathe normally. Never force a long pause.
+        {isNe
+          ? "सम्भव भए नाकबाट बिस्तारै, पेटमा सास लिनुहोस्; सकेसम्म गहिरो होइन। चक्कर आए, झुनझुनी भए वा झन् आत्तिए रोकेर सामान्य रूपमा सास फेर्नुहोस्। लामो रोकावट कहिल्यै जबरजस्ती नगर्नुहोस्।"
+          : "Breathe gently through your nose if you can, into your belly, not as deeply as possible. If you feel dizzy, tingly or more panicky, stop and breathe normally. Never force a long pause."}
       </p>
     </div>
   );
