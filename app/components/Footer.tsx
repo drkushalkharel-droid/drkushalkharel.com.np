@@ -270,6 +270,10 @@ export default function Footer() {
               Community Mental Health Programs
             </Link>
 
+            <Link href="/media/" className="block hover:text-white transition">
+              Talks and Media Requests
+            </Link>
+
             <Link href="/psychology-internship-nepal/" className="block hover:text-white transition">
               Student Internship
             </Link>
