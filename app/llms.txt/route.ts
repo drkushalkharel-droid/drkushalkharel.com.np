@@ -159,6 +159,7 @@ ${regions.map((region) => `- [Nepalis in ${region.shortName}](https://drkushalkh
 - [Calm Now: guided breathing, grounding and coping exercises](https://drkushalkharel.com.np/calm-now/): free tools for panic, anxiety and intense emotion (Nepali version: https://drkushalkharel.com.np/ne/calm-now/)
 - [Mental health terms in Nepali](https://drkushalkharel.com.np/knowledge/mental-health-terms-in-nepali/): English-Nepali glossary linking each term to its patient guide
 - [How to reach the clinic](https://drkushalkharel.com.np/how-to-reach-dr-kharel-clinic/): directions to the Kalanki clinic
+- [Psychiatrist vs psychologist vs counsellor](https://drkushalkharel.com.np/psychiatrist-vs-psychologist-nepal/): who does what in Nepal, who can prescribe, how to choose
 - [Talks, training and media requests](https://drkushalkharel.com.np/media/): school, college and workplace talks; questions from journalists
 - Nepali-language hubs: [conditions](https://drkushalkharel.com.np/ne/conditions/), [services](https://drkushalkharel.com.np/ne/services/), [screening tools](https://drkushalkharel.com.np/ne/screening/), [resources](https://drkushalkharel.com.np/ne/resources/)
 - [Medications explained](https://drkushalkharel.com.np/medications/): plain-language guides to common psychiatric medication classes

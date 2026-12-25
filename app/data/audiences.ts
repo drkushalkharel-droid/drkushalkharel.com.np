@@ -1322,6 +1322,7 @@ export const audiencePages: AudiencePage[] = [
         body: "There is no official ranking of psychiatrists in Nepal, so check what can be verified: Nepal Medical Council registration, an MD in Psychiatry, a listing on the Psychiatrists' Association of Nepal register, and patient reviews. Dr. Kharel is registered with the Nepal Medical Council (#27199) and is listed on the Association's register of psychiatrists.",
         links: [
           { href: "/best-psychiatrist-nepal/", label: "How to choose a psychiatrist in Nepal" },
+          { href: "/psychiatrist-vs-psychologist-nepal/", label: "Psychiatrist, psychologist or counsellor?" },
           { href: "/about/", label: "About Dr. Kushal Kharel" },
         ],
       },
