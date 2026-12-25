@@ -53,7 +53,7 @@ export const regions: Region[] = [
       "Consultant psychiatrist & online therapy for Nepalis abroad in the Gulf (UAE, Qatar, Saudi Arabia, Kuwait, Oman, Bahrain): constant worry, sleep problems. Google Meet.",
     h1: "Nepali psychiatrist and online therapy for Nepalis in the Gulf",
     quickAnswer:
-      "Yes, Nepalis working or living in the Gulf can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad in the UAE, Qatar, Saudi Arabia, Kuwait, Oman and Bahrain through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift — including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential, including from employers.",
+      "Yes, Nepalis working or living in the Gulf can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad in the UAE, Qatar, Saudi Arabia, Kuwait, Oman and Bahrain through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift, including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential, including from employers.",
     intro: [
       "Hundreds of thousands of Nepalis work in the Gulf, most on employer-sponsored visas, in construction, hospitality, security, retail and domestic work. Long shifts in extreme heat, shared rooms with little privacy, months or years away from family and the steady pressure to send money home are common. This often shows up as constant worry, poor sleep, low mood or irritability, and many people hesitate to speak up because they fear it could affect their job.",
       "This page covers the six Gulf countries on this site. Each has its own section below with its own concerns, prescription notes and emergency numbers, and the session-time table shows what your local time is in Nepal.",
@@ -78,7 +78,7 @@ export const regions: Region[] = [
     ],
     nepaliHeading: "खाडी मुलुकमा बस्ने नेपालीका लागि अनलाइन मनोचिकित्सक",
     nepaliText:
-      "खाडी मुलुक (यूएई, कतार, साउदी अरब, कुवेत, ओमान र बहराइन) मा काम गर्ने वा बस्ने नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ — निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ, समय तपाईंको समयअनुसार मिलाइन्छ, र तपाईंको अनुमतिबिना परिवार, साथी वा रोजगारदातालाई कुनै जानकारी दिइँदैन। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
+      "खाडी मुलुक (यूएई, कतार, साउदी अरब, कुवेत, ओमान र बहराइन) मा काम गर्ने वा बस्ने नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ, निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ, समय तपाईंको समयअनुसार मिलाइन्छ, र तपाईंको अनुमतिबिना परिवार, साथी वा रोजगारदातालाई कुनै जानकारी दिइँदैन। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
     faqs: [
       {
         question: "Can I have a session from the Gulf without my employer knowing?",
@@ -100,7 +100,7 @@ export const regions: Region[] = [
       "Consultant psychiatrist & online therapy for Nepalis abroad in Europe and Israel (Germany, Portugal, Netherlands and more): constant worry, sleep problems. Google Meet.",
     h1: "Nepali psychiatrist and online therapy for Nepalis in Europe",
     quickAnswer:
-      "Yes, Nepalis living in Europe can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad in Germany, the Netherlands, France, Portugal, Israel and across Europe through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift — including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential.",
+      "Yes, Nepalis living in Europe can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad in Germany, the Netherlands, France, Portugal, Israel and across Europe through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift, including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential.",
     intro: [
       "Europe is a growing destination for Nepali students and workers, from Germany and the Netherlands to newer communities in Portugal, Romania and Cyprus. Getting mental health care there is not always easy: many systems ask you to see a GP first, waiting lists can run for months, and very few clinicians speak Nepali. Adjusting to a new language, residence-permit paperwork and long dark winters adds to the load.",
       "Europe sits roughly three to six hours behind Nepal. Because the clinic's published hours run until 10 PM Nepal time, early-morning, lunch-break and Sunday sessions fit most European time zones best. Evenings after work often fall too late at night in Nepal, so message first to ask about a time. The session-time table below shows your country exactly. The UK and Ireland have their own page. Israel is included here, in an Eastern Mediterranean section next to Cyprus, because it fits no other region.",
@@ -150,7 +150,7 @@ export const regions: Region[] = [
     ],
     nepaliHeading: "युरोपमा बस्ने नेपालीका लागि अनलाइन मनोचिकित्सक",
     nepaliText:
-      "युरोपका देश (जर्मनी, नेदरल्यान्ड्स, फ्रान्स, पोर्चुगल, रोमानिया, साइप्रस लगायत) र इजरायलमा बस्ने नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ — निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ र सबै कुरा गोप्य राखिन्छ। युरोपका धेरै देशका लागि बिहान, खाजा-समय वा आइतबार समय मिलाउन सजिलो हुन्छ; काम सकिएपछिको साँझ नेपालमा ढिलो रात पर्ने भएकाले पहिला सन्देश पठाएर सोध्नुहोस्। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
+      "युरोपका देश (जर्मनी, नेदरल्यान्ड्स, फ्रान्स, पोर्चुगल, रोमानिया, साइप्रस लगायत) र इजरायलमा बस्ने नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ, निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ र सबै कुरा गोप्य राखिन्छ। युरोपका धेरै देशका लागि बिहान, खाजा-समय वा आइतबार समय मिलाउन सजिलो हुन्छ; काम सकिएपछिको साँझ नेपालमा ढिलो रात पर्ने भएकाले पहिला सन्देश पठाएर सोध्नुहोस्। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
     faqs: [
       {
         question: "Do I need a referral from a European GP to book?",
@@ -172,7 +172,7 @@ export const regions: Region[] = [
       "Consultant psychiatrist & online therapy for Nepalis abroad in Japan and South Korea: constant worry, intrusive thoughts, sleep problems. Google Meet, Nepali or English.",
     h1: "Nepali psychiatrist and online therapy for Nepalis in Japan and South Korea",
     quickAnswer:
-      "Yes, Nepalis in Japan and South Korea can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift — including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential.",
+      "Yes, Nepalis in Japan and South Korea can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift, including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential.",
     intro: [
       "Nepalis in Japan and South Korea arrive mainly as students and workers: in Japan through language schools, universities and skilled-worker routes, and in South Korea largely through the Employment Permit System. Language pressure, hierarchical workplaces, long overtime and shift work, and dormitory living with little privacy are common, and it can be hard to explain emotional distress across a language and cultural barrier.",
       "Japan and South Korea are about three hours and fifteen minutes ahead of Nepal. Sessions after work, around 6 to 8 PM your time, fall in the Nepal afternoon, well inside clinic hours. The session-time table below shows exact times.",
@@ -198,7 +198,7 @@ export const regions: Region[] = [
     ],
     nepaliHeading: "जापान र दक्षिण कोरियामा बस्ने नेपालीका लागि अनलाइन मनोचिकित्सक",
     nepaliText:
-      "जापान र दक्षिण कोरिया (हङकङ र चीन पनि) मा पढ्न वा काम गर्न बसेका नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ — निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ र सबै कुरा गोप्य राखिन्छ। जापान र कोरियामा काम सकिएपछिको साँझ नेपालमा दिउँसो पर्छ, जुन क्लिनिकको समयभित्र पर्छ। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
+      "जापान र दक्षिण कोरिया (हङकङ र चीन पनि) मा पढ्न वा काम गर्न बसेका नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ, निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ र सबै कुरा गोप्य राखिन्छ। जापान र कोरियामा काम सकिएपछिको साँझ नेपालमा दिउँसो पर्छ, जुन क्लिनिकको समयभित्र पर्छ। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
     faqs: [
       {
         question: "Is there Nepali-language crisis support in Japan?",
@@ -220,7 +220,7 @@ export const regions: Region[] = [
       "Consultant psychiatrist & online therapy for Nepalis abroad in Malaysia and Singapore: constant worry, intrusive thoughts, sleep problems. Google Meet, Nepali or English.",
     h1: "Nepali psychiatrist and online therapy for Nepalis in Malaysia and Singapore",
     quickAnswer:
-      "Yes, Nepalis in Malaysia and Singapore can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift — including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential, including from employers.",
+      "Yes, Nepalis in Malaysia and Singapore can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift, including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential, including from employers.",
     intro: [
       "Malaysia and Singapore are among the most common destinations for Nepali workers, and Singapore also draws professionals. Many workers carry recruitment debt from before they left, work long or night shifts in factories, construction and shipyards, and live in large shared dormitories with little privacy. Professionals in Singapore face a different pressure: performance, visa requirements and building a life from scratch.",
       "Malaysia and Singapore are two hours and fifteen minutes ahead of Nepal. Sessions after work, around 6 to 8 PM your time, fall in the Nepal late afternoon, inside clinic hours. The session-time table below shows exact times, including for Thailand, Brunei and Myanmar.",
@@ -246,7 +246,7 @@ export const regions: Region[] = [
     ],
     nepaliHeading: "मलेसिया र सिंगापुरमा बस्ने नेपालीका लागि अनलाइन मनोचिकित्सक",
     nepaliText:
-      "मलेसिया र सिंगापुर (थाइल्यान्ड, ब्रुनाइ र म्यानमार पनि) मा काम गर्ने वा बस्ने नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ — निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ, समय तपाईंको समयअनुसार मिलाइन्छ, र तपाईंको अनुमतिबिना परिवार, साथी वा रोजगारदातालाई कुनै जानकारी दिइँदैन। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
+      "मलेसिया र सिंगापुर (थाइल्यान्ड, ब्रुनाइ र म्यानमार पनि) मा काम गर्ने वा बस्ने नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ, निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ, समय तपाईंको समयअनुसार मिलाइन्छ, र तपाईंको अनुमतिबिना परिवार, साथी वा रोजगारदातालाई कुनै जानकारी दिइँदैन। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
     faqs: [
       {
         question: "What time is best for someone in Malaysia or Singapore?",
@@ -268,7 +268,7 @@ export const regions: Region[] = [
       "Consultant psychiatrist & online therapy for Nepalis abroad in the UK and Ireland: constant worry, low mood, sleep problems. Google Meet, Nepali or English.",
     h1: "Nepali psychiatrist and online therapy for Nepalis in the UK and Ireland",
     quickAnswer:
-      "Yes, Nepalis in the UK and Ireland can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift — including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential.",
+      "Yes, Nepalis in the UK and Ireland can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift, including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential.",
     intro: [
       "The UK is home to Gurkha and ex-servicemen families settled for generations, alongside a fast-growing group of international students and Skilled Worker visa holders. Ireland has become one of Europe's fastest-growing destinations for Nepali students in just a few years, mostly in Dublin. In both, settled-status or stay-back visa deadlines, high rents, and grey, short winter days that can lower mood are common pressures, and NHS mental health referral waiting lists in the UK can run for many months.",
       "Early-morning, lunch-break and Sunday sessions fit most European time zones best. Evenings after work often fall late at night in Nepal, so message first to ask about a time. The session-time table below shows each country exactly.",
@@ -294,7 +294,7 @@ export const regions: Region[] = [
     ],
     nepaliHeading: "बेलायत र आयरल्यान्डमा बस्ने नेपालीका लागि अनलाइन मनोचिकित्सक",
     nepaliText:
-      "बेलायत र आयरल्यान्ड (UK र Ireland) मा बस्ने नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ — निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ र सबै कुरा गोप्य राखिन्छ। बिहान, खाजा-समय वा आइतबार समय मिलाउन सजिलो हुन्छ; काम सकिएपछिको साँझ नेपालमा ढिलो रात पर्ने भएकाले पहिला सन्देश पठाएर सोध्नुहोस्। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
+      "बेलायत र आयरल्यान्ड (UK र Ireland) मा बस्ने नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ, निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ र सबै कुरा गोप्य राखिन्छ। बिहान, खाजा-समय वा आइतबार समय मिलाउन सजिलो हुन्छ; काम सकिएपछिको साँझ नेपालमा ढिलो रात पर्ने भएकाले पहिला सन्देश पठाएर सोध्नुहोस्। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
     faqs: [
       {
         question: "Do I need to see an NHS or HSE GP before I can book?",
@@ -316,7 +316,7 @@ export const regions: Region[] = [
       "Consultant psychiatrist & online therapy for Nepalis abroad in the USA and Canada: constant worry, visa stress, sleep problems. Google Meet, Nepali or English.",
     h1: "Nepali psychiatrist and online therapy for Nepalis in the USA and Canada",
     quickAnswer:
-      "Yes, Nepalis in the USA and Canada can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift — including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential.",
+      "Yes, Nepalis in the USA and Canada can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift, including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential.",
     intro: [
       "Nepalis in the USA range from international students on F-1 visas to H-1B professionals and long-settled families, with sizeable communities in cities like Dallas, Columbus, Falls Church and New York. Nepal has also become one of the largest source countries for international students in Canada, many of them on study permits in cities such as Toronto, Winnipeg, Regina and Ottawa. Visa and permit deadlines, tuition debt, part-time work on top of study and, in Canada, long dark winters are common pressures.",
       "Sessions can usually be arranged for early morning or late evening on the Nepal side, which lines up with evening or morning hours across most US and Canadian time zones. It helps to say which state or province you are in when you book. The session-time table below lists each time zone.",
@@ -342,7 +342,7 @@ export const regions: Region[] = [
     ],
     nepaliHeading: "अमेरिका र क्यानडामा बस्ने नेपालीका लागि अनलाइन मनोचिकित्सक",
     nepaliText:
-      "अमेरिका र क्यानडा (USA र Canada) मा पढ्न वा काम गर्न बसेका नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ — निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ, समय तपाईंको समयअनुसार मिलाइन्छ, र सबै कुरा गोप्य राखिन्छ। नेपालको बिहान वा ढिलो साँझ समय मिलाउन सकिन्छ, जुन अमेरिका र क्यानडाका धेरैजसो समय क्षेत्रमा साँझ वा बिहान पर्छ। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
+      "अमेरिका र क्यानडा (USA र Canada) मा पढ्न वा काम गर्न बसेका नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ, निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ, समय तपाईंको समयअनुसार मिलाइन्छ, र सबै कुरा गोप्य राखिन्छ। नेपालको बिहान वा ढिलो साँझ समय मिलाउन सकिन्छ, जुन अमेरिका र क्यानडाका धेरैजसो समय क्षेत्रमा साँझ वा बिहान पर्छ। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
     faqs: [
       {
         question: "What time is best for someone in the USA or Canada?",
@@ -364,7 +364,7 @@ export const regions: Region[] = [
       "Consultant psychiatrist & online therapy for Nepalis abroad in Australia, New Zealand and Fiji: constant worry, study stress, sleep problems. Google Meet.",
     h1: "Nepali psychiatrist and online therapy for Nepalis in Australia and New Zealand",
     quickAnswer:
-      "Yes, Nepalis in Australia, New Zealand and Fiji can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift — including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential.",
+      "Yes, Nepalis in Australia, New Zealand and Fiji can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift, including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential.",
     intro: [
       "A large share of Nepal's diaspora in Australia arrived on student visas to cities like Sydney, Melbourne, Adelaide, Perth and Brisbane, and New Zealand has drawn a steadily growing number of Nepalis to Auckland, Wellington, Christchurch and Hamilton. Work-hour limits during study, high tuition and living costs, and shared student houses with little privacy are common pressures. Fiji, included here as the nearest Pacific neighbour, has a small, historic Nepali-origin community as well as newer students and professionals.",
       "The session-time table below shows exact times for each country, including Perth, so you can see which of your everyday windows fall inside the clinic's published hours.",
@@ -390,7 +390,7 @@ export const regions: Region[] = [
     ],
     nepaliHeading: "अष्ट्रेलिया र न्युजिल्यान्डमा बस्ने नेपालीका लागि अनलाइन मनोचिकित्सक",
     nepaliText:
-      "अष्ट्रेलिया र न्युजिल्यान्ड (फिजी पनि) मा पढ्न वा काम गर्न बसेका नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ — निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ, समय तपाईंको समयअनुसार मिलाइन्छ, र सबै कुरा गोप्य राखिन्छ। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
+      "अष्ट्रेलिया र न्युजिल्यान्ड (फिजी पनि) मा पढ्न वा काम गर्न बसेका नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ, निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ, समय तपाईंको समयअनुसार मिलाइन्छ, र सबै कुरा गोप्य राखिन्छ। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
     faqs: [
       {
         question: "Does Overseas Student Health Cover pay for an online session?",
@@ -412,7 +412,7 @@ export const regions: Region[] = [
       "Consultant psychiatrist & online therapy for Nepalis in India, Bangladesh and Sri Lanka: study pressure, constant worry, sleep problems. Google Meet, Nepali or English.",
     h1: "Nepali psychiatrist and online therapy for Nepalis in India, Bangladesh and Sri Lanka",
     quickAnswer:
-      "Yes, Nepalis in India, Bangladesh and Sri Lanka can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift — including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential.",
+      "Yes, Nepalis in India, Bangladesh and Sri Lanka can see a Nepali psychiatrist online. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift, including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential.",
     intro: [
       "Many Nepalis in India, Bangladesh and Sri Lanka are students in medical, engineering, nursing or hospitality-management programmes, alongside a smaller number of workers and business owners. Competitive academic cultures, tuition and hostel costs on a tight family budget, and living away from family supervision for the first time are common pressures. Being close to Nepal does not remove the weight of being away from home.",
       "India, Bangladesh and Sri Lanka are almost in the same time zone as Nepal, so scheduling a video consultation is usually simple and does not require planning around odd hours. The session-time table below shows each country.",
@@ -438,7 +438,7 @@ export const regions: Region[] = [
     ],
     nepaliHeading: "भारत, बंगलादेश र श्रीलङ्कामा बस्ने नेपालीका लागि अनलाइन मनोचिकित्सक",
     nepaliText:
-      "भारत, बंगलादेश र श्रीलङ्कामा पढ्न वा काम गर्न बसेका नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ — निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ, समय तपाईंको समयअनुसार मिलाइन्छ, र सबै कुरा गोप्य राखिन्छ। यी देशको समय नेपालको समयसँग लगभग उस्तै भएकाले समय मिलाउन सजिलो हुन्छ। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
+      "भारत, बंगलादेश र श्रीलङ्कामा पढ्न वा काम गर्न बसेका नेपालीहरूका लागि अनलाइन मनोचिकित्सक। डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ, निरन्तर चिन्ता, एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। परामर्श नेपाली वा अंग्रेजीमा हुन्छ, समय तपाईंको समयअनुसार मिलाइन्छ, र सबै कुरा गोप्य राखिन्छ। यी देशको समय नेपालको समयसँग लगभग उस्तै भएकाले समय मिलाउन सजिलो हुन्छ। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।",
     faqs: [
       {
         question: "What time is best for someone in India, Bangladesh or Sri Lanka?",

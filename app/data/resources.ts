@@ -68,7 +68,7 @@ function buildFamilySheet(slug: string, title: string): Resource {
   }
   sections.push({
     heading: "Taking care of yourself as a caregiver",
-    body: "Supporting a family member through a psychiatric condition is genuinely demanding. Build your own support network, take breaks without guilt, and seek your own counselling if you're feeling overwhelmed — you can't pour from an empty cup.",
+    body: "Supporting a family member through a psychiatric condition is genuinely demanding. Build your own support network, take breaks without guilt, and seek your own counselling if you're feeling overwhelmed. You can't pour from an empty cup.",
   });
   return {
     slug: `${slug}-family-guide`,
@@ -145,7 +145,7 @@ export const resources: Resource[] = [
         bullets: [
           "Nausea or stomach upset, usually early and temporary",
           "Headache or mild dizziness",
-          "Sleep changes — some antidepressants are more activating, others more sedating",
+          "Sleep changes, some antidepressants are more activating, others more sedating",
           "Reduced sexual interest or response, which can persist and should be discussed with your psychiatrist",
           "Mild weight change over time",
         ],
@@ -153,7 +153,7 @@ export const resources: Resource[] = [
       {
         heading: "Important safety notes",
         bullets: [
-          "Do not stop abruptly — stopping suddenly can cause discontinuation symptoms (dizziness, flu-like feelings, irritability); doses should be tapered under medical guidance",
+          "Do not stop abruptly, stopping suddenly can cause discontinuation symptoms (dizziness, flu-like feelings, irritability); doses should be tapered under medical guidance",
           "Tell your psychiatrist about all other medications and supplements, since some combinations increase serotonin syndrome risk",
           "Report any new or worsening suicidal thoughts immediately, especially in the first few weeks or after a dose change",
           "Avoid combining with alcohol or recreational drugs without discussing this with your psychiatrist",
@@ -187,7 +187,7 @@ export const resources: Resource[] = [
         heading: "Common side effects",
         bullets: [
           "Sedation or drowsiness, especially early in treatment",
-          "Weight gain and changes in blood sugar or cholesterol — regular monitoring is important",
+          "Weight gain and changes in blood sugar or cholesterol, regular monitoring is important",
           "Movement-related effects: stiffness, tremor, restlessness (report these to your psychiatrist)",
           "Dry mouth, constipation, or mild dizziness on standing",
         ],
@@ -203,8 +203,8 @@ export const resources: Resource[] = [
       {
         heading: "Important safety notes",
         bullets: [
-          "Do not stop abruptly without medical guidance — stopping suddenly increases relapse risk",
-          "Report severe muscle stiffness, high fever or confusion immediately (possible Neuroleptic Malignant Syndrome — a medical emergency)",
+          "Do not stop abruptly without medical guidance, stopping suddenly increases relapse risk",
+          "Report severe muscle stiffness, high fever or confusion immediately (possible Neuroleptic Malignant Syndrome, a medical emergency)",
           "Discuss alcohol use and other medications with your psychiatrist",
         ],
       },
@@ -228,13 +228,13 @@ export const resources: Resource[] = [
         bullets: [
           "Mood-stabilizing effect can take several weeks to become fully established",
           "Regular blood tests are required for lithium and valproate to check the medication level and ensure it stays in a safe, effective range",
-          "Consistency matters — taking the medication at the same time each day, and not skipping doses, helps maintain a stable blood level",
+          "Consistency matters, taking the medication at the same time each day, and not skipping doses, helps maintain a stable blood level",
         ],
       },
       {
         heading: "Common side effects",
         bullets: [
-          "Lithium: increased thirst and urination, mild tremor, weight gain — report any of these to your psychiatrist",
+          "Lithium: increased thirst and urination, mild tremor, weight gain, report any of these to your psychiatrist",
           "Valproate: nausea, weight gain, hair thinning, tremor",
           "Lamotrigine: needs a very slow, gradual dose increase to reduce serious skin rash risk",
         ],
@@ -242,7 +242,7 @@ export const resources: Resource[] = [
       {
         heading: "Important safety notes",
         bullets: [
-          "Lithium levels are affected by dehydration, some other medications, and kidney function — inform any doctor treating you that you take lithium",
+          "Lithium levels are affected by dehydration, some other medications, and kidney function, inform any doctor treating you that you take lithium",
           "Valproate carries significant risk to a developing baby and is generally avoided in pregnancy or for women who may become pregnant, without specialist discussion",
           "Any new skin rash while starting or increasing lamotrigine needs urgent medical review",
           "Never stop a mood stabilizer abruptly without medical guidance, given relapse risk",
@@ -275,7 +275,7 @@ export const resources: Resource[] = [
         heading: "Common side effects",
         bullets: [
           "Drowsiness or sedation",
-          "Impaired coordination or reaction time — avoid driving or operating machinery if affected",
+          "Impaired coordination or reaction time, avoid driving or operating machinery if affected",
           "Memory difficulties, particularly with higher doses",
         ],
       },
@@ -326,7 +326,7 @@ export const resources: Resource[] = [
           "Blood pressure and heart rate are checked at the start of treatment and periodically afterward",
           "Height and weight are monitored regularly in children and adolescents",
           "Report any chest pain, fainting, or significant mood changes to your psychiatrist",
-          "These medications have misuse potential — take exactly as prescribed and store securely",
+          "These medications have misuse potential, take exactly as prescribed and store securely",
         ],
       },
     ],
@@ -363,14 +363,14 @@ export const resources: Resource[] = [
         bullets: [
           "This is anxiety, not danger. It will pass.",
           "I have gotten through this feeling before, and I will again.",
-          "I don't need to fix this feeling right now — I just need to ride it out.",
+          "I don't need to fix this feeling right now. I just need to ride it out.",
           "My body is reacting, but I am safe right now.",
         ],
       },
       {
         heading: "Quick physical resets",
         bullets: [
-          "Slow, deep breathing — longer exhale than inhale",
+          "Slow, deep breathing, longer exhale than inhale",
           "Splash cold water on your face or hold a cold object",
           "Unclench your jaw and drop your shoulders",
           "Go for a short walk if possible",
@@ -378,7 +378,7 @@ export const resources: Resource[] = [
       },
       {
         heading: "When to use these tools",
-        body: "These techniques help manage in-the-moment anxiety, but they work best alongside ongoing treatment — therapy, medication, or both — for anxiety that is frequent, severe, or affecting your daily life.",
+        body: "These techniques help manage in-the-moment anxiety, but they work best alongside ongoing treatment (therapy, medication, or both) for anxiety that is frequent, severe, or affecting your daily life.",
       },
     ],
   },
@@ -387,7 +387,7 @@ export const resources: Resource[] = [
     title: "Breathing Exercise Guide",
     category: "Coping Tool",
     shortDescription:
-      "Three simple breathing techniques to reduce physical tension and anxiety — diaphragmatic breathing, 4-7-8 breathing, and box breathing.",
+      "Three simple breathing techniques to reduce physical tension and anxiety, diaphragmatic breathing, 4-7-8 breathing, and box breathing.",
     sections: [
       {
         heading: "Diaphragmatic (belly) breathing",
@@ -418,7 +418,7 @@ export const resources: Resource[] = [
       },
       {
         heading: "Tips for practice",
-        body: "Practice these techniques daily when calm, not just during moments of high anxiety — this builds the skill so it's easier to use effectively when you need it most.",
+        body: "Practice these techniques daily when calm, not just during moments of high anxiety. This builds the skill so it's easier to use effectively when you need it most.",
       },
     ],
   },
@@ -454,7 +454,7 @@ export const resources: Resource[] = [
           "Maintain your own sleep, meals and physical activity as much as possible",
           "Stay connected with friends and your own support network",
           "Consider your own counselling or a caregiver support group",
-          "Set realistic expectations — you cannot control the illness, only how you respond to it",
+          "Set realistic expectations, you cannot control the illness, only how you respond to it",
         ],
       },
       {
@@ -467,7 +467,7 @@ export const resources: Resource[] = [
       },
     ],
     urgentNote:
-      "If you are experiencing thoughts of self-harm, or feel unable to safely continue caregiving, reach out for professional support immediately — for yourself as well as the person you're caring for.",
+      "If you are experiencing thoughts of self-harm, or feel unable to safely continue caregiving, reach out for professional support immediately, for yourself as well as the person you're caring for.",
   },
 ];
 

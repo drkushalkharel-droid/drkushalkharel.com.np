@@ -349,7 +349,7 @@ export const screeningTools: ScreeningTool[] = [
     shortTitle: "OCD",
     searchQuestion: "Do I have OCD?",
     description:
-      "An OCI-R-style check across washing, checking, ordering, obsessing, hoarding and mental rituals — the core symptom domains of Obsessive-Compulsive Disorder.",
+      "An OCI-R-style check across washing, checking, ordering, obsessing, hoarding and mental rituals, the core symptom domains of Obsessive-Compulsive Disorder.",
     sourceNote:
       "This public web version uses symptom domains from the widely studied Obsessive-Compulsive Inventory-Revised (OCI-R) rather than reproducing its proprietary item wording. OCI-R scores of roughly 21 and above are commonly used as a screening cutoff for probable OCD.",
     maxScore: 48,
@@ -422,7 +422,7 @@ export const screeningTools: ScreeningTool[] = [
     options: frequencyOptions,
     relatedConditionSlug: "ptsd",
     seoDescription:
-      "Wondering 'do I have PTSD?' Take a free, confidential self-rated screening for post-traumatic stress symptoms — intrusive memories, avoidance, negative mood changes and hyperarousal.",
+      "Wondering 'do I have PTSD?' Take a free, confidential self-rated screening for post-traumatic stress symptoms, intrusive memories, avoidance, negative mood changes and hyperarousal.",
     keywords: [
       "do I have PTSD",
       "PTSD test Nepal",
@@ -480,14 +480,14 @@ export const screeningTools: ScreeningTool[] = [
     shortTitle: "Bipolar",
     searchQuestion: "Do I have bipolar disorder?",
     description:
-      "An MDQ-style checklist of elevated-mood (hypomanic/manic) experiences — energy, sleep need, talkativeness, racing thoughts and risk-taking — to discuss alongside any depressive episodes.",
+      "An MDQ-style checklist of elevated-mood (hypomanic/manic) experiences (energy, sleep need, talkativeness, racing thoughts and risk-taking) to discuss alongside any depressive episodes.",
     sourceNote:
-      "This public web version uses symptom domains from the widely used Mood Disorder Questionnaire (MDQ) rather than reproducing its proprietary item wording. Unlike the validated MDQ, it does not assess symptom co-occurrence or functional impact, both of which a clinician needs to consider — this checklist alone cannot diagnose bipolar disorder.",
+      "This public web version uses symptom domains from the widely used Mood Disorder Questionnaire (MDQ) rather than reproducing its proprietary item wording. Unlike the validated MDQ, it does not assess symptom co-occurrence or functional impact, both of which a clinician needs to consider. This checklist alone cannot diagnose bipolar disorder.",
     maxScore: 52,
     options: frequencyOptions,
     relatedConditionSlug: "bipolar-i-disorder",
     seoDescription:
-      "Wondering 'do I have bipolar disorder?' Take a free, confidential self-rated screening for elevated mood (hypomania/mania) symptoms — energy, sleep, racing thoughts and risk-taking.",
+      "Wondering 'do I have bipolar disorder?' Take a free, confidential self-rated screening for elevated mood (hypomania/mania) symptoms, energy, sleep, racing thoughts and risk-taking.",
     keywords: [
       "do I have bipolar disorder",
       "bipolar test Nepal",
@@ -547,7 +547,7 @@ export const screeningTools: ScreeningTool[] = [
     shortTitle: "Adult ADHD",
     searchQuestion: "Do I have ADHD?",
     description:
-      "An ASRS-style check across inattention and hyperactivity-impulsivity symptoms in daily adult life — organization, follow-through, restlessness and impulsivity.",
+      "An ASRS-style check across inattention and hyperactivity-impulsivity symptoms in daily adult life, organization, follow-through, restlessness and impulsivity.",
     sourceNote:
       "This public web version uses symptom domains from the WHO Adult ADHD Self-Report Scale (ASRS-v1.1) rather than reproducing its exact item wording. Adult ADHD screening is most informative alongside a childhood symptom history.",
     maxScore: 48,
@@ -612,7 +612,7 @@ export const screeningTools: ScreeningTool[] = [
     shortTitle: "Alcohol Use",
     searchQuestion: "Do I have a drinking problem?",
     description:
-      "An AUDIT-style check covering drinking frequency and quantity, signs of dependence, and alcohol-related harm — used worldwide as a first-step alcohol use screening tool.",
+      "An AUDIT-style check covering drinking frequency and quantity, signs of dependence, and alcohol-related harm, used worldwide as a first-step alcohol use screening tool.",
     sourceNote:
       "This public web version follows the structure and interpretation zones of the WHO Alcohol Use Disorders Identification Test (AUDIT), adapted into original wording rather than reproducing the official item text.",
     maxScore: 40,
@@ -702,7 +702,7 @@ export const screeningTools: ScreeningTool[] = [
       { id: "satisfaction", label: "Dissatisfaction with your current sleep pattern" },
       { id: "noticeable", label: "How noticeable your sleep problem is to others, in terms of impairing your quality of life" },
       { id: "worry", label: "How worried or distressed you are about your current sleep problem" },
-      { id: "interference", label: "How much your sleep problem interferes with daytime functioning — fatigue, mood, concentration" },
+      { id: "interference", label: "How much your sleep problem interferes with daytime functioning, fatigue, mood, concentration" },
     ],
     interpretations: [
       {
@@ -741,7 +741,7 @@ export const screeningTools: ScreeningTool[] = [
     shortTitle: "Panic Disorder",
     searchQuestion: "Do I have panic disorder?",
     description:
-      "A PDSS-style check covering panic attack frequency, distress, anticipatory worry about future attacks, and avoidance — the core features of Panic Disorder.",
+      "A PDSS-style check covering panic attack frequency, distress, anticipatory worry about future attacks, and avoidance, the core features of Panic Disorder.",
     sourceNote:
       "This public web version uses symptom domains from the Panic Disorder Severity Scale (PDSS) rather than reproducing its proprietary item wording.",
     maxScore: 28,
@@ -839,7 +839,7 @@ export const screeningTools: ScreeningTool[] = [
       {
         min: 2,
         max: 5,
-        label: "Possible eating disorder — worth a professional assessment",
+        label: "Possible eating disorder, worth a professional assessment",
         guidance:
           "Two or more 'yes' answers on this screen warrant a psychiatric or medical assessment for anorexia, bulimia or another eating disorder.",
       },

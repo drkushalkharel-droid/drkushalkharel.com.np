@@ -9,7 +9,7 @@ export const faqs: Faq[] = [
   {
     question: "Who is the best psychiatrist in Kathmandu?",
     answer:
-      "There is no official ranking for 'best psychiatrist' — it's a search phrase, not a clinical credential. A reasonable way to choose is a Nepal Medical Council-registered psychiatrist with relevant experience and a communication style that fits you. Dr. Kushal Kharel is a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, registration #27199) practicing in Kalanki, Kathmandu, offering in-person and online consultation for anxiety, depression, OCD, bipolar disorder, schizophrenia, ADHD and addiction.",
+      "There is no official ranking for 'best psychiatrist', it's a search phrase, not a clinical credential. A reasonable way to choose is a Nepal Medical Council-registered psychiatrist with relevant experience and a communication style that fits you. Dr. Kushal Kharel is a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, registration #27199) practicing in Kalanki, Kathmandu, offering in-person and online consultation for anxiety, depression, OCD, bipolar disorder, schizophrenia, ADHD and addiction.",
   },
   {
     question: "Who is a good psychiatrist in Kathmandu for anxiety or depression?",
@@ -94,7 +94,7 @@ export const faqs: Faq[] = [
   {
     question: "When should someone see a psychiatrist?",
     answer:
-      "See a psychiatrist when emotional, behavioral, or cognitive symptoms — low mood, excessive worry, sleep problems, concentration difficulties, or unusual thoughts or perceptions — persist for more than a few weeks and affect your daily life, work, or relationships.",
+      "See a psychiatrist when emotional, behavioral, or cognitive symptoms (low mood, excessive worry, sleep problems, concentration difficulties, or unusual thoughts or perceptions) persist for more than a few weeks and affect your daily life, work, or relationships.",
   },
   {
     question: "Can mental illnesses be treated effectively?",
@@ -144,7 +144,7 @@ export const faqs: Faq[] = [
   {
     question: "What can I expect during my first appointment?",
     answer:
-      "A first appointment is a structured conversation, not a test to pass or fail. Dr. Kharel asks about your main difficulties, when they started, how they affect daily life, previous treatment, physical health, current medicines, sleep and family history. You'll leave with a shared plan — which may include education, therapy, medication, a referral, or a follow-up appointment.",
+      "A first appointment is a structured conversation, not a test to pass or fail. Dr. Kharel asks about your main difficulties, when they started, how they affect daily life, previous treatment, physical health, current medicines, sleep and family history. You'll leave with a shared plan, which may include education, therapy, medication, a referral, or a follow-up appointment.",
   },
   {
     question: "Do I have to take lifelong medication if started on psychotropics?",
@@ -154,7 +154,7 @@ export const faqs: Faq[] = [
   {
     question: "How long are appointments?",
     answer:
-      "An initial assessment takes longer than a routine follow-up, since it involves a fuller history. Exact timing varies by complexity — ask when you call or message to book if you need to plan your day around it.",
+      "An initial assessment takes longer than a routine follow-up, since it involves a fuller history. Exact timing varies by complexity, ask when you call or message to book if you need to plan your day around it.",
   },
   {
     question: "Is medication needed in all the cases?",
@@ -194,7 +194,7 @@ export const faqs: Faq[] = [
   {
     question: "How much does a psychiatric consultation cost in Nepal?",
     answer:
-      "Fees vary by appointment type — an initial assessment typically costs more than a routine follow-up, since it involves a longer, fuller history. Ask when you call or message to book so you know the exact cost upfront before your appointment, with no surprises.",
+      "Fees vary by appointment type, an initial assessment typically costs more than a routine follow-up, since it involves a longer, fuller history. Ask when you call or message to book so you know the exact cost upfront before your appointment, with no surprises.",
   },
   {
     question: "How do I know if I need a psychiatrist or a psychologist/counselor?",
@@ -209,7 +209,7 @@ export const faqs: Faq[] = [
   {
     question: "Can I message Dr. Kushal Kharel between appointments if something comes up?",
     answer:
-      "Yes, for brief non-urgent questions such as clarifying a medication instruction or a mild side effect, WhatsApp messages are generally reviewed and responded to within clinic hours on the next working day. This isn't a substitute for a proper follow-up appointment when something has genuinely changed, and it should never be relied on in a psychiatric emergency — go to the nearest hospital emergency department instead if there is any risk to your safety.",
+      "Yes, for brief non-urgent questions such as clarifying a medication instruction or a mild side effect, WhatsApp messages are generally reviewed and responded to within clinic hours on the next working day. This isn't a substitute for a proper follow-up appointment when something has genuinely changed, and it should never be relied on in a psychiatric emergency, go to the nearest hospital emergency department instead if there is any risk to your safety.",
   },
   {
     question: "Do I need a referral from another doctor before booking?",
@@ -217,9 +217,9 @@ export const faqs: Faq[] = [
       "No referral is required. You can contact the clinic directly to book a consultation, though bringing any previous medical reports or a referral letter, if you have one, can still be useful background for the first assessment.",
   },
   {
-    question: "How does the process work for NRN (non-resident Nepali) patients — timezones, payment, prescriptions?",
+    question: "How does the process work for NRN (non-resident Nepali) patients, timezones, payment, prescriptions?",
     answer:
-      "Online consultation by Google Meet or WhatsApp video call is arranged around your time zone and work shift wherever you're based, with same-day consultation available for urgent needs. You can pay by card, bank transfer, or have a family member in Nepal pay locally on your behalf. A Nepal-issued prescription cannot generally be assumed to be fillable at a pharmacy abroad — where useful, Dr. Kushal Kharel can provide a letter of recommendation or clinical summary to take to a local clinic, hospital or psychiatrist. The Nepalese Abroad guides on this site cover country-specific detail in full.",
+      "Online consultation by Google Meet or WhatsApp video call is arranged around your time zone and work shift wherever you're based, with same-day consultation available for urgent needs. You can pay by card, bank transfer, or have a family member in Nepal pay locally on your behalf. A Nepal-issued prescription cannot generally be assumed to be fillable at a pharmacy abroad, where useful, Dr. Kushal Kharel can provide a letter of recommendation or clinical summary to take to a local clinic, hospital or psychiatrist. The Nepalese Abroad guides on this site cover country-specific detail in full.",
   },
   {
     question: "Do you see teenagers/adolescents, or adults only?",
@@ -239,7 +239,7 @@ export const faqs: Faq[] = [
   {
     question: "Do I need to stop or change my current medication before the first visit?",
     answer:
-      "No, don't stop or change any current medication on your own before the visit. Bring a list of what you're taking, or the medicines themselves, so it can be reviewed together — any changes are then made as part of a proper assessment, not beforehand.",
+      "No, don't stop or change any current medication on your own before the visit. Bring a list of what you're taking, or the medicines themselves, so it can be reviewed together, any changes are then made as part of a proper assessment, not beforehand.",
   },
 ];
 

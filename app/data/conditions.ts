@@ -107,22 +107,22 @@ export const conditions: Condition[] = [
     nepaliMeaning: { term: "चिन्ता रोग", meaning: "धेरै कुराको बारेमा लगातार र नियन्त्रण गर्न गाह्रो हुने अत्यधिक चिन्ता वा डर लाग्ने मानसिक अवस्था।" },
     slug: "generalized-anxiety-disorder",
     doctorsApproach:
-      "When patients come to me with the restless, hard-to-switch-off worry of GAD, I first map which parts of their life the worry has spread into — work, health, family — because that shapes whether we start with therapy, medication, or both together. I explain in plain terms how CBT retrains the worry cycle, and if sleep or concentration is badly affected I'll often add an SSRI rather than waiting for things to worsen. Quite a few of my GAD patients are Nepalis abroad who join by video call in Nepali or English. I always warn patients that benzodiazepines are a short-term bridge, not a long-term plan, and we adjust the mix at follow-up.",
+      "When patients come to me with the restless, hard-to-switch-off worry of GAD, I first map which parts of their life the worry has spread into (work, health, family) because that shapes whether we start with therapy, medication, or both together. I explain in plain terms how CBT retrains the worry cycle, and if sleep or concentration is badly affected I'll often add an SSRI rather than waiting for things to worsen. Quite a few of my GAD patients are Nepalis abroad who join by video call in Nepali or English. I always warn patients that benzodiazepines are a short-term bridge, not a long-term plan, and we adjust the mix at follow-up.",
     diagram: {
       src: "/images/diagrams/worry-cycle.webp",
       alt: "Diagram of the GAD worry cycle: a triggering thought, catastrophic thinking, physical symptoms, and checking or reassurance-seeking looping back",
-      caption: "The worry cycle: a triggering thought leads to catastrophic thinking and physical symptoms, and checking or reassurance-seeking brings brief relief that reinforces the next worry — the cycle CBT for GAD interrupts.",
+      caption: "The worry cycle: a triggering thought leads to catastrophic thinking and physical symptoms, and checking or reassurance-seeking brings brief relief that reinforces the next worry, the cycle CBT for GAD interrupts.",
     },
     title: "Generalized Anxiety Disorder (GAD)",
     category: "Anxiety Disorders",
     shortDescription:
       "Excessive, hard-to-control worry about everyday events, lasting months, with physical symptoms like restlessness, muscle tension and poor sleep.",
     overview:
-      "Generalized Anxiety Disorder (GAD) is one of the most common psychiatric conditions seen in both general practice and psychiatric clinics. It is characterized by persistent, excessive worry about multiple areas of daily life — work, health, family, finances, or routine responsibilities — that is disproportionate to the actual likelihood or impact of the feared events. Unlike everyday stress, which passes once a specific problem resolves, GAD worry tends to be free-floating, shifting from one concern to the next, and is accompanied by physical symptoms that can significantly affect sleep, concentration, relationships and work performance.",
+      "Generalized Anxiety Disorder (GAD) is one of the most common psychiatric conditions seen in both general practice and psychiatric clinics. It is characterized by persistent, excessive worry about multiple areas of daily life (work, health, family, finances, or routine responsibilities) that is disproportionate to the actual likelihood or impact of the feared events. Unlike everyday stress, which passes once a specific problem resolves, GAD worry tends to be free-floating, shifting from one concern to the next, and is accompanied by physical symptoms that can significantly affect sleep, concentration, relationships and work performance.",
     definition:
       "GAD is defined as excessive anxiety and worry occurring more days than not for at least six months, about a number of events or activities, which the person finds difficult to control. The worry is associated with physical and cognitive symptoms and causes clinically significant distress or impairment in social, occupational or other important areas of functioning.",
     causes:
-      "GAD develops through an interaction of genetic vulnerability, neurobiological factors and life experience. First-degree relatives of people with GAD have a higher risk of developing an anxiety disorder, suggesting a heritable component. Early life stress, childhood adversity, overprotective or inconsistent parenting, and a temperament marked by behavioral inhibition (a tendency to be cautious, shy or easily distressed as a child) all increase vulnerability. Ongoing chronic stress — financial pressure, relationship difficulties, illness, or major life transitions — commonly triggers or worsens the disorder in someone who is already predisposed.",
+      "GAD develops through an interaction of genetic vulnerability, neurobiological factors and life experience. First-degree relatives of people with GAD have a higher risk of developing an anxiety disorder, suggesting a heritable component. Early life stress, childhood adversity, overprotective or inconsistent parenting, and a temperament marked by behavioral inhibition (a tendency to be cautious, shy or easily distressed as a child) all increase vulnerability. Ongoing chronic stress (financial pressure, relationship difficulties, illness, or major life transitions) commonly triggers or worsens the disorder in someone who is already predisposed.",
     riskFactors: [
       "Family history of anxiety disorders, depression, or other mental health conditions",
       "Female sex (GAD is diagnosed roughly twice as often in women as in men)",
@@ -134,7 +134,7 @@ export const conditions: Condition[] = [
       "Excessive caffeine intake or stimulant use, which can mimic or worsen anxiety symptoms",
     ],
     brainMechanisms:
-      "Neuroimaging and neurobiological research point to dysregulation in the brain's fear and threat-detection circuitry. The amygdala, which processes threat and fear signals, tends to be overactive in GAD, while the prefrontal cortex — responsible for rational appraisal and 'putting the brakes' on the amygdala's alarm response — shows reduced regulatory control. This imbalance helps explain why worry in GAD feels automatic and hard to switch off even when a person recognizes it is excessive. Neurotransmitter systems involving GABA (the brain's main calming, inhibitory chemical), serotonin, and noradrenaline are also implicated, which is part of why GABA-enhancing and serotonergic medications can be effective.",
+      "Neuroimaging and neurobiological research point to dysregulation in the brain's fear and threat-detection circuitry. The amygdala, which processes threat and fear signals, tends to be overactive in GAD, while the prefrontal cortex (responsible for rational appraisal and 'putting the brakes' on the amygdala's alarm response) shows reduced regulatory control. This imbalance helps explain why worry in GAD feels automatic and hard to switch off even when a person recognizes it is excessive. Neurotransmitter systems involving GABA (the brain's main calming, inhibitory chemical), serotonin, and noradrenaline are also implicated, which is part of why GABA-enhancing and serotonergic medications can be effective.",
     symptoms: [
       "Excessive worry about multiple things (work, health, family, finances) most days for 6+ months",
       "Feeling restless, keyed up, or on edge",
@@ -142,7 +142,7 @@ export const conditions: Condition[] = [
       "Difficulty concentrating or the mind 'going blank'",
       "Irritability",
       "Muscle tension, headaches, or unexplained body aches",
-      "Sleep disturbance — difficulty falling asleep, staying asleep, or unsatisfying sleep",
+      "Sleep disturbance, difficulty falling asleep, staying asleep, or unsatisfying sleep",
       "Physical symptoms such as a racing heart, sweating, trembling, or gastrointestinal discomfort during periods of high anxiety",
     ],
     diagnosticCriteria: [
@@ -156,7 +156,7 @@ export const conditions: Condition[] = [
       { name: "Major Depressive Disorder", note: "Worry can occur in depression, but low mood, loss of interest and reduced energy are the dominant, driving features." },
       { name: "Panic Disorder", note: "Anxiety comes in discrete, intense attacks with a fear of the attack itself, rather than continuous, diffuse worry." },
       { name: "Social Anxiety Disorder", note: "Worry is specifically about social or performance situations and embarrassment, not free-floating across life domains." },
-      { name: "Hyperthyroidism", note: "Can mimic anxiety symptoms (palpitations, restlessness, weight change) — thyroid function tests help exclude this." },
+      { name: "Hyperthyroidism", note: "Can mimic anxiety symptoms (palpitations, restlessness, weight change), thyroid function tests help exclude this." },
       { name: "Caffeine or stimulant-related anxiety", note: "Excess caffeine, decongestants, or stimulant misuse can produce anxiety symptoms that resolve once the substance is stopped." },
       { name: "Adjustment Disorder with Anxiety", note: "Anxiety is a clear reaction to an identifiable stressor and typically resolves within months of the stressor easing." },
     ],
@@ -168,7 +168,7 @@ export const conditions: Condition[] = [
       "Screening for co-occurring depression, other anxiety disorders, or substance use, which are common alongside GAD",
     ],
     treatmentOverview:
-      "GAD is highly treatable. First-line treatment usually combines psychotherapy — particularly Cognitive Behavioral Therapy (CBT) — with medication when symptoms are moderate to severe, or when therapy alone is insufficient. Treatment is individualized based on symptom severity, coexisting conditions, personal preference, and past response to treatment. Most people see meaningful improvement within weeks to a few months of starting appropriate treatment, though building lasting skills to manage worry is an ongoing process.",
+      "GAD is highly treatable. First-line treatment usually combines psychotherapy, particularly Cognitive Behavioral Therapy (CBT), with medication when symptoms are moderate to severe, or when therapy alone is insufficient. Treatment is individualized based on symptom severity, coexisting conditions, personal preference, and past response to treatment. Most people see meaningful improvement within weeks to a few months of starting appropriate treatment, though building lasting skills to manage worry is an ongoing process.",
     medications: [
       { name: "SSRIs (e.g., sertraline, escitalopram, paroxetine)", note: "First-line medication option; take several weeks for full effect and are generally well tolerated." },
       { name: "SNRIs (e.g., venlafaxine, duloxetine)", note: "Also first-line; useful when anxiety overlaps with depression or chronic pain." },
@@ -185,7 +185,7 @@ export const conditions: Condition[] = [
     lifestyleAdvice: [
       "Maintain a regular sleep schedule and prioritize 7–9 hours of sleep",
       "Reduce or eliminate caffeine, especially in the afternoon and evening",
-      "Engage in regular physical activity — even brisk walking most days measurably reduces anxiety",
+      "Engage in regular physical activity, even brisk walking most days measurably reduces anxiety",
       "Practice structured relaxation or breathing exercises daily, not just during high-anxiety moments",
       "Limit alcohol, which disrupts sleep and can worsen anxiety as it wears off",
       "Set aside a specific, time-limited 'worry period' each day rather than worrying throughout the day",
@@ -193,7 +193,7 @@ export const conditions: Condition[] = [
       "Reduce exposure to rolling news or social media if it consistently increases worry",
     ],
     prognosis:
-      "With appropriate treatment, most people with GAD experience significant symptom reduction and improved functioning. GAD tends to be a chronic condition with a fluctuating course — symptoms may wax and wane with life stress — but ongoing use of learned coping skills, and continuation or resumption of treatment during high-stress periods, allows most patients to lead full, productive lives. Untreated, GAD tends to persist and is associated with higher rates of depression, other anxiety disorders and reduced quality of life.",
+      "With appropriate treatment, most people with GAD experience significant symptom reduction and improved functioning. GAD tends to be a chronic condition with a fluctuating course (symptoms may wax and wane with life stress) but ongoing use of learned coping skills, and continuation or resumption of treatment during high-stress periods, allows most patients to lead full, productive lives. Untreated, GAD tends to persist and is associated with higher rates of depression, other anxiety disorders and reduced quality of life.",
     prevention: [
       "Building stress-management and problem-solving skills early, especially in anxious or behaviorally inhibited children",
       "Addressing childhood adversity and family stress with appropriate support",
@@ -202,7 +202,7 @@ export const conditions: Condition[] = [
       "Limiting stimulant and excess caffeine use, particularly in those prone to anxiety",
     ],
     familyGuidance:
-      "Family members play an important role in recovery. It helps to listen without dismissing the person's worry as 'nothing to worry about,' since the anxiety feels very real and distressing to them even when the feared outcome is unlikely. Encourage — rather than take over — daily responsibilities, since accommodating every avoidance can unintentionally reinforce the anxiety. Support treatment attendance and medication adherence, learn the basics of the CBT techniques the person is practicing so you can reinforce them at home, and seek family or couples counselling if anxiety is significantly affecting relationships.",
+      "Family members play an important role in recovery. It helps to listen without dismissing the person's worry as 'nothing to worry about,' since the anxiety feels very real and distressing to them even when the feared outcome is unlikely. Encourage (rather than take over) daily responsibilities, since accommodating every avoidance can unintentionally reinforce the anxiety. Support treatment attendance and medication adherence, learn the basics of the CBT techniques the person is practicing so you can reinforce them at home, and seek family or couples counselling if anxiety is significantly affecting relationships.",
     faqs: [
       {
         question: "Is GAD the same as 'just being a worrier'?",
@@ -227,7 +227,7 @@ export const conditions: Condition[] = [
       {
         question: "Can lifestyle changes alone control GAD?",
         answer:
-          "Lifestyle measures — sleep, exercise, reduced caffeine — meaningfully reduce symptom severity and support treatment, but moderate-to-severe GAD usually also needs structured therapy and/or medication for full benefit.",
+          "Lifestyle measures (sleep, exercise, reduced caffeine) meaningfully reduce symptom severity and support treatment, but moderate-to-severe GAD usually also needs structured therapy and/or medication for full benefit.",
       },
       {
         question: "Is GAD dangerous?",
@@ -247,7 +247,7 @@ export const conditions: Condition[] = [
       {
         question: "Can anxiety cause physical symptoms?",
         answer:
-          "Yes. Anxiety commonly causes physical symptoms — racing heart, muscle tension, headaches, stomach upset, dizziness, and sleep disturbance — because the body's stress-response system activates alongside the psychological worry.",
+          "Yes. Anxiety commonly causes physical symptoms (racing heart, muscle tension, headaches, stomach upset, dizziness, and sleep disturbance) because the body's stress-response system activates alongside the psychological worry.",
       },
       {
         question: "Are anxiety medications addictive?",
@@ -276,19 +276,19 @@ export const conditions: Condition[] = [
       },
       {
         myth: "If you have GAD, you'll never be able to stop worrying entirely.",
-        fact: "Treatment does not aim to eliminate all worry — a normal, useful emotion — but to reduce its excessive, uncontrollable, and impairing nature.",
+        fact: "Treatment does not aim to eliminate all worry (a normal, useful emotion) but to reduce its excessive, uncontrollable, and impairing nature.",
       },
       {
         myth: "Therapy is only useful for 'severe' cases.",
         fact: "CBT is effective across mild, moderate and severe GAD and is often recommended as a first step even in milder presentations.",
       },
       {
-        myth: "Children can't have GAD — they're just naturally anxious.",
+        myth: "Children can't have GAD, they're just naturally anxious.",
         fact: "GAD is diagnosed in children and adolescents too, and untreated childhood anxiety often continues into adulthood if not addressed.",
       },
     ],
     urgentCare:
-      "Seek urgent psychiatric or medical attention if anxiety is accompanied by thoughts of self-harm or suicide, chest pain, or if you are using alcohol or other substances to cope with anxiety. Seek same-day medical review if physical symptoms (palpitations, breathlessness) are new, severe, or you are unsure whether they are anxiety-related or a separate medical emergency — anxiety should not be assumed to explain new physical symptoms without appropriate evaluation.",
+      "Seek urgent psychiatric or medical attention if anxiety is accompanied by thoughts of self-harm or suicide, chest pain, or if you are using alcohol or other substances to cope with anxiety. Seek same-day medical review if physical symptoms (palpitations, breathlessness) are new, severe, or you are unsure whether they are anxiety-related or a separate medical emergency, anxiety should not be assumed to explain new physical symptoms without appropriate evaluation.",
     references: [
       "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR).",
       "World Health Organization. International Classification of Diseases, 11th Revision (ICD-11).",
@@ -300,13 +300,13 @@ export const conditions: Condition[] = [
     nepaliMeaning: { term: "प्यानिक अट्याक / आतंक दौरा", meaning: "अचानक आउने डर र शारीरिक असजिलोको तीव्र लहर, जुन केही मिनेटमै चरम बिन्दुमा पुग्छ।" },
     slug: "panic-disorder",
     doctorsApproach:
-      "Panic Disorder patients almost always arrive convinced something is wrong with their heart, so my first job is to calmly separate what's medical from what's the panic cycle itself, sometimes after confirming with an ECG or blood test if there's any doubt. From there I teach the specific technique of gently provoking the very sensations — a racing heart, breathlessness — in session so the fear of the sensations themselves fades, alongside an SSRI when attacks are frequent enough to be shaping daily decisions. Follow-up visits track how much avoidance is creeping back in, since that's usually the last thing to resolve.",
+      "Panic Disorder patients almost always arrive convinced something is wrong with their heart, so my first job is to calmly separate what's medical from what's the panic cycle itself, sometimes after confirming with an ECG or blood test if there's any doubt. From there I teach the specific technique of gently provoking the very sensations (a racing heart, breathlessness) in session so the fear of the sensations themselves fades, alongside an SSRI when attacks are frequent enough to be shaping daily decisions. Follow-up visits track how much avoidance is creeping back in, since that's usually the last thing to resolve.",
     title: "Panic Disorder",
     category: "Anxiety Disorders",
     shortDescription:
       "Recurrent, unexpected panic attacks combined with persistent worry about future attacks or their consequences, often leading to avoidance behavior.",
     overview:
-      "Panic Disorder is characterized not simply by having panic attacks — which can occur in many anxiety and mood conditions — but by the pattern of recurrent, unexpected attacks combined with ongoing worry about having another one, or a significant change in behavior to avoid triggering an attack. This anticipatory anxiety and behavioral avoidance often become more disabling than the attacks themselves, and without treatment can narrow a person's life considerably as they avoid more and more situations.",
+      "Panic Disorder is characterized not simply by having panic attacks (which can occur in many anxiety and mood conditions) but by the pattern of recurrent, unexpected attacks combined with ongoing worry about having another one, or a significant change in behavior to avoid triggering an attack. This anticipatory anxiety and behavioral avoidance often become more disabling than the attacks themselves, and without treatment can narrow a person's life considerably as they avoid more and more situations.",
     definition:
       "Panic Disorder involves recurrent unexpected panic attacks, with at least one attack followed by one month or more of persistent concern about additional attacks, worry about the implications of an attack (such as losing control, having a heart attack, or 'going crazy'), or a significant maladaptive change in behavior related to the attacks (such as avoiding exercise or unfamiliar places).",
     causes:
@@ -321,7 +321,7 @@ export const conditions: Condition[] = [
       "Behaviorally inhibited or anxiety-sensitive temperament",
     ],
     brainMechanisms:
-      "Panic attacks are thought to arise from a hypersensitive fear network centered on the amygdala and its connections to the brainstem, including the locus coeruleus (the brain's primary noradrenaline source, which drives the surge of physical symptoms). One influential model, the 'false suffocation alarm' theory, suggests the brain's carbon-dioxide sensing system is oversensitive in panic disorder, triggering an air-hunger and suffocation alarm even when oxygen levels are normal — explaining why breathlessness and choking sensations are so prominent during attacks.",
+      "Panic attacks are thought to arise from a hypersensitive fear network centered on the amygdala and its connections to the brainstem, including the locus coeruleus (the brain's primary noradrenaline source, which drives the surge of physical symptoms). One influential model, the 'false suffocation alarm' theory, suggests the brain's carbon-dioxide sensing system is oversensitive in panic disorder, triggering an air-hunger and suffocation alarm even when oxygen levels are normal, explaining why breathlessness and choking sensations are so prominent during attacks.",
     symptoms: [
       "Sudden surge of intense fear or discomfort peaking within minutes",
       "Palpitations, pounding heart, or accelerated heart rate",
@@ -358,7 +358,7 @@ export const conditions: Condition[] = [
       "Review of caffeine, stimulant, and substance use",
     ],
     treatmentOverview:
-      "Cognitive Behavioral Therapy — particularly with an interoceptive exposure component (deliberately and safely provoking feared bodily sensations to break the fear-of-fear cycle) — is highly effective and considered first-line. Medication, usually an SSRI or SNRI, is commonly used alongside therapy or when therapy access is limited, especially for moderate-to-severe presentations.",
+      "Cognitive Behavioral Therapy, particularly with an interoceptive exposure component (deliberately and safely provoking feared bodily sensations to break the fear-of-fear cycle), is highly effective and considered first-line. Medication, usually an SSRI or SNRI, is commonly used alongside therapy or when therapy access is limited, especially for moderate-to-severe presentations.",
     medications: [
       { name: "SSRIs (e.g., sertraline, paroxetine, escitalopram)", note: "First-line long-term medication; started at a low dose since panic-prone patients can be sensitive to initial jitteriness." },
       { name: "SNRIs (e.g., venlafaxine)", note: "An effective alternative or second option to SSRIs." },
@@ -384,10 +384,10 @@ export const conditions: Condition[] = [
       "Early treatment after a first panic attack to prevent the fear-of-fear cycle from becoming established",
       "Limiting stimulant and caffeine intake, particularly in anxiety-prone individuals",
       "Stress management and regular physical activity",
-      "Avoiding avoidance — continuing to engage in daily activities after an isolated attack rather than withdrawing",
+      "Avoiding avoidance, continuing to engage in daily activities after an isolated attack rather than withdrawing",
     ],
     familyGuidance:
-      "Learn that panic attacks, while terrifying, are not medically dangerous — this understanding helps families respond calmly rather than reinforcing fear. Avoid encouraging avoidance (e.g., always driving instead of letting the person try public transport); instead, support gradual, agreed steps back into avoided situations. Accompanying someone to an initial exposure practice can help, provided the plan is to gradually reduce this support over time.",
+      "Learn that panic attacks, while terrifying, are not medically dangerous. This understanding helps families respond calmly rather than reinforcing fear. Avoid encouraging avoidance (e.g., always driving instead of letting the person try public transport); instead, support gradual, agreed steps back into avoided situations. Accompanying someone to an initial exposure practice can help, provided the plan is to gradually reduce this support over time.",
     faqs: [
       {
         question: "Can a panic attack cause a heart attack or kill me?",
@@ -402,7 +402,7 @@ export const conditions: Condition[] = [
       {
         question: "Why do I feel like I'm dying or losing control during an attack?",
         answer:
-          "These sensations are produced by an intense surge of adrenaline and the brain's alarm system activating without real danger present — they feel real but do not reflect actual physical danger.",
+          "These sensations are produced by an intense surge of adrenaline and the brain's alarm system activating without real danger present. They feel real but do not reflect actual physical danger.",
       },
       {
         question: "Will I need medication forever?",
@@ -422,7 +422,7 @@ export const conditions: Condition[] = [
       {
         question: "Is panic disorder hereditary?",
         answer:
-          "Panic disorder has a genetic component — having a first-degree relative with panic disorder or another anxiety disorder increases risk, though environmental factors and life stress also play a significant role.",
+          "Panic disorder has a genetic component, having a first-degree relative with panic disorder or another anxiety disorder increases risk, though environmental factors and life stress also play a significant role.",
       },
       {
         question: "How is panic disorder different from generalized anxiety disorder?",
@@ -448,7 +448,7 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "Panic attacks mean you're going crazy or losing your mind.",
-        fact: "Panic attacks are an intense but time-limited misfiring of the body's normal fear response — they do not indicate psychosis or 'losing your mind.'",
+        fact: "Panic attacks are an intense but time-limited misfiring of the body's normal fear response. They do not indicate psychosis or 'losing your mind.'",
       },
       {
         myth: "If you just avoid stressful situations, panic disorder goes away.",
@@ -471,23 +471,23 @@ export const conditions: Condition[] = [
     diagram: {
       src: "/images/diagrams/panic-attack-cycle.webp",
       alt: "Diagram of the panic attack cycle: bodily sensation, catastrophic thought, more anxiety, and more bodily sensation looping back",
-      caption: "The panic attack cycle: a bodily sensation triggers a catastrophic thought, which produces more anxiety and more sensation — the cycle CBT interrupts.",
+      caption: "The panic attack cycle: a bodily sensation triggers a catastrophic thought, which produces more anxiety and more sensation, the cycle CBT interrupts.",
     },
   },
   {
     slug: "panic-attacks",
     doctorsApproach:
-      "Not everyone who has a panic attack needs ongoing treatment, and I try to figure out early which kind of patient is in front of me — someone who had one frightening episode during a stressful week, or someone heading toward a recurring pattern. For the first group, a clear explanation of what actually happened in their body is often enough to prevent it from becoming a bigger problem. For the second, we move into structured breathing retraining and, if attacks keep recurring, the same exposure-based approach used for panic disorder. I keep the door open for a follow-up if attacks return.",
+      "Not everyone who has a panic attack needs ongoing treatment, and I try to figure out early which kind of patient is in front of me, someone who had one frightening episode during a stressful week, or someone heading toward a recurring pattern. For the first group, a clear explanation of what actually happened in their body is often enough to prevent it from becoming a bigger problem. For the second, we move into structured breathing retraining and, if attacks keep recurring, the same exposure-based approach used for panic disorder. I keep the door open for a follow-up if attacks return.",
     title: "Panic Attacks",
     category: "Anxiety Disorders",
     shortDescription:
-      "A sudden surge of intense fear with physical symptoms peaking within minutes — can occur as an isolated event, or as part of panic disorder or another anxiety condition.",
+      "A sudden surge of intense fear with physical symptoms peaking within minutes, can occur as an isolated event, or as part of panic disorder or another anxiety condition.",
     overview:
       "A panic attack is a sudden, intense wave of fear or discomfort that reaches its peak within minutes, accompanied by physical symptoms so severe that many people mistake it for a heart attack or another life-threatening emergency. Panic attacks can occur unexpectedly ('out of the blue') or in response to a specific trigger, and can happen as an isolated experience, as a feature of Panic Disorder (recurrent, unexpected attacks with ongoing worry), or alongside other conditions such as social anxiety disorder, PTSD, or depression.",
     definition:
-      "A panic attack is an abrupt surge of intense fear or intense discomfort that reaches a peak within minutes, during which four or more characteristic physical or cognitive symptoms occur (such as palpitations, sweating, trembling, shortness of breath, chest discomfort, dizziness, or fear of dying). Panic attacks themselves are not a standalone diagnosis in DSM-5 — they are a symptom specifier that can be attached to any diagnosis, or occur without any diagnosis at all.",
+      "A panic attack is an abrupt surge of intense fear or intense discomfort that reaches a peak within minutes, during which four or more characteristic physical or cognitive symptoms occur (such as palpitations, sweating, trembling, shortness of breath, chest discomfort, dizziness, or fear of dying). Panic attacks themselves are not a standalone diagnosis in DSM-5. They are a symptom specifier that can be attached to any diagnosis, or occur without any diagnosis at all.",
     causes:
-      "A single panic attack can be triggered by acute stress, sleep deprivation, excessive caffeine or stimulant use, substance withdrawal, a frightening experience, or can occur with no identifiable trigger. It reflects a sudden, exaggerated activation of the body's fight-or-flight response. Whether an isolated attack develops into recurring Panic Disorder depends on genetic vulnerability and how the person interprets and responds to that first attack — significant fear of future attacks is what drives the transition from a single event to an ongoing disorder.",
+      "A single panic attack can be triggered by acute stress, sleep deprivation, excessive caffeine or stimulant use, substance withdrawal, a frightening experience, or can occur with no identifiable trigger. It reflects a sudden, exaggerated activation of the body's fight-or-flight response. Whether an isolated attack develops into recurring Panic Disorder depends on genetic vulnerability and how the person interprets and responds to that first attack, significant fear of future attacks is what drives the transition from a single event to an ongoing disorder.",
     riskFactors: [
       "High life stress or a recent major stressor",
       "Sleep deprivation",
@@ -498,7 +498,7 @@ export const conditions: Condition[] = [
       "Alcohol or sedative withdrawal",
     ],
     brainMechanisms:
-      "During a panic attack, the amygdala triggers a rapid activation of the sympathetic nervous system, releasing adrenaline that produces the characteristic racing heart, sweating, and trembling. Hyperventilation lowers blood carbon dioxide levels, which can itself cause dizziness, tingling, and a sense of unreality — physical sensations that then feed back into further fear, creating a rapid escalation within minutes.",
+      "During a panic attack, the amygdala triggers a rapid activation of the sympathetic nervous system, releasing adrenaline that produces the characteristic racing heart, sweating, and trembling. Hyperventilation lowers blood carbon dioxide levels, which can itself cause dizziness, tingling, and a sense of unreality, physical sensations that then feed back into further fear, creating a rapid escalation within minutes.",
     symptoms: [
       "Racing or pounding heartbeat",
       "Sweating",
@@ -543,7 +543,7 @@ export const conditions: Condition[] = [
       { name: "Breathing retraining", note: "Slow, diaphragmatic breathing techniques help interrupt the hyperventilation that intensifies attacks." },
     ],
     lifestyleAdvice: [
-      "During an attack, try slow, controlled breathing — in through the nose for 4 counts, out through the mouth for 6–8 counts",
+      "During an attack, try slow, controlled breathing, in through the nose for 4 counts, out through the mouth for 6–8 counts",
       "Remind yourself the attack will peak and pass within minutes",
       "Reduce caffeine, energy drinks, and stimulant use",
       "Prioritize consistent, adequate sleep",
@@ -559,12 +559,12 @@ export const conditions: Condition[] = [
       "Treating underlying anxiety, mood, or trauma-related conditions early",
     ],
     familyGuidance:
-      "Stay calm during an attack — your own composure helps the person feel safer. Encourage slow breathing, avoid saying 'calm down' in a way that feels dismissive, and reassure them the attack will pass. Afterwards, encourage them to seek assessment if attacks recur, rather than assuming it will resolve on its own.",
+      "Stay calm during an attack. Your own composure helps the person feel safer. Encourage slow breathing, avoid saying 'calm down' in a way that feels dismissive, and reassure them the attack will pass. Afterwards, encourage them to seek assessment if attacks recur, rather than assuming it will resolve on its own.",
     faqs: [
       {
         question: "Are panic attacks the same as anxiety attacks?",
         answer:
-          "'Anxiety attack' is not a formal clinical term. It's often used informally for a panic attack or for a more gradual build-up of intense worry — panic attacks specifically peak abruptly within minutes.",
+          "'Anxiety attack' is not a formal clinical term. It's often used informally for a panic attack or for a more gradual build-up of intense worry, panic attacks specifically peak abruptly within minutes.",
       },
       {
         question: "Can you have just one panic attack and never again?",
@@ -574,17 +574,17 @@ export const conditions: Condition[] = [
       {
         question: "What should I do in the middle of a panic attack?",
         answer:
-          "Try slow, controlled breathing, remind yourself it will pass within minutes, and avoid fighting the sensations — accepting them, rather than panicking about the panic, often shortens the episode.",
+          "Try slow, controlled breathing, remind yourself it will pass within minutes, and avoid fighting the sensations, accepting them, rather than panicking about the panic, often shortens the episode.",
       },
       {
         question: "Can panic attacks happen during sleep?",
         answer:
-          "Yes — nocturnal panic attacks can wake a person from sleep with the same sudden surge of fear and physical symptoms as daytime attacks, and are treated the same way as other panic attacks.",
+          "Yes, nocturnal panic attacks can wake a person from sleep with the same sudden surge of fear and physical symptoms as daytime attacks, and are treated the same way as other panic attacks.",
       },
       {
         question: "Why do panic attacks feel like a heart attack?",
         answer:
-          "Panic attacks and heart attacks share overlapping symptoms — chest pain, racing heart, shortness of breath — because both involve a surge of adrenaline; this overlap is why a first attack should always be medically evaluated.",
+          "Panic attacks and heart attacks share overlapping symptoms (chest pain, racing heart, shortness of breath) because both involve a surge of adrenaline; this overlap is why a first attack should always be medically evaluated.",
       },
       {
         question: "Can children experience panic attacks?",
@@ -594,22 +594,22 @@ export const conditions: Condition[] = [
       {
         question: "Does hyperventilating cause a panic attack, or the other way around?",
         answer:
-          "Both directions occur — hyperventilation can trigger the dizziness and tingling that intensify a panic attack, while an attack itself often causes rapid breathing, creating a self-reinforcing cycle that breathing retraining helps interrupt.",
+          "Both directions occur, hyperventilation can trigger the dizziness and tingling that intensify a panic attack, while an attack itself often causes rapid breathing, creating a self-reinforcing cycle that breathing retraining helps interrupt.",
       },
       {
         question: "How common are panic attacks?",
         answer:
-          "Panic attacks are common — up to a third of adults experience at least one in their lifetime, though only a smaller proportion go on to develop recurrent attacks that meet criteria for panic disorder.",
+          "Panic attacks are common, up to a third of adults experience at least one in their lifetime, though only a smaller proportion go on to develop recurrent attacks that meet criteria for panic disorder.",
       },
       {
         question: "Can too much caffeine trigger a panic attack?",
         answer:
-          "Yes. Caffeine and other stimulants can provoke physical sensations — a racing heart, jitteriness — that closely mimic the early symptoms of a panic attack and can trigger a full attack in vulnerable individuals.",
+          "Yes. Caffeine and other stimulants can provoke physical sensations (a racing heart, jitteriness) that closely mimic the early symptoms of a panic attack and can trigger a full attack in vulnerable individuals.",
       },
       {
         question: "What's the best way to prevent panic attacks from becoming frequent?",
         answer:
-          "Addressing underlying stress, limiting stimulants, prioritizing sleep, and staying engaged in normal activities after an isolated attack — rather than avoiding situations out of fear — all help prevent a recurring pattern.",
+          "Addressing underlying stress, limiting stimulants, prioritizing sleep, and staying engaged in normal activities after an isolated attack (rather than avoiding situations out of fear) all help prevent a recurring pattern.",
       },
     ],
     mythsVsFacts: [
@@ -619,7 +619,7 @@ export const conditions: Condition[] = [
       },
       {
         myth: "If you have one panic attack, you now have panic disorder.",
-        fact: "Panic Disorder requires recurrent attacks plus a month or more of ongoing worry or behavior change — a single attack does not meet this threshold.",
+        fact: "Panic Disorder requires recurrent attacks plus a month or more of ongoing worry or behavior change, a single attack does not meet this threshold.",
       },
     ],
     urgentCare:
@@ -636,7 +636,7 @@ export const conditions: Condition[] = [
       steps: [
         {
           name: "Recognize what's happening",
-          text: "Remind yourself this is a panic attack, not a heart attack or life-threatening emergency — it will peak within minutes and then pass.",
+          text: "Remind yourself this is a panic attack, not a heart attack or life-threatening emergency. It will peak within minutes and then pass.",
         },
         {
           name: "Practice slow, controlled breathing",
@@ -660,22 +660,22 @@ export const conditions: Condition[] = [
   {
     slug: "social-anxiety-disorder",
     doctorsApproach:
-      "For social anxiety, I usually hear the same story first: years of assuming this is just shyness, until avoiding meetings, calls, or eating in front of others has quietly narrowed someone's life. I map exactly which situations are avoided and which safety behaviors — avoiding eye contact, rehearsing sentences — keep the fear alive, then build a graded plan to face those situations, often alongside an SSRI when it's affecting most areas of life. For Nepalis abroad, a video consultation in Nepali or English is often a more comfortable first step. For patients who only fear public speaking, a beta-blocker before the event is sometimes all that's needed.",
+      "For social anxiety, I usually hear the same story first: years of assuming this is just shyness, until avoiding meetings, calls, or eating in front of others has quietly narrowed someone's life. I map exactly which situations are avoided and which safety behaviors (avoiding eye contact, rehearsing sentences) keep the fear alive, then build a graded plan to face those situations, often alongside an SSRI when it's affecting most areas of life. For Nepalis abroad, a video consultation in Nepali or English is often a more comfortable first step. For patients who only fear public speaking, a beta-blocker before the event is sometimes all that's needed.",
     diagram: {
       src: "/images/diagrams/social-anxiety-cycle.webp",
       alt: "Diagram of the social anxiety cycle: an upcoming social situation, anticipatory anxiety, avoidance or safety behaviors, and relief that reinforces the fear",
-      caption: "The social anxiety cycle: anticipating a social situation triggers anxiety, which leads to avoidance or safety behaviors — the short-term relief confirms the fear and strengthens it next time.",
+      caption: "The social anxiety cycle: anticipating a social situation triggers anxiety, which leads to avoidance or safety behaviors, the short-term relief confirms the fear and strengthens it next time.",
     },
     title: "Social Anxiety Disorder (Social Phobia)",
     category: "Anxiety Disorders",
     shortDescription:
       "Persistent, intense fear of social or performance situations driven by fear of negative judgment, embarrassment, or humiliation.",
     overview:
-      "Social Anxiety Disorder involves a marked and persistent fear of social or performance situations in which a person may be exposed to scrutiny by others — such as meeting new people, public speaking, eating in public, or being observed while performing a task. The core fear is of acting in a way, or showing anxiety symptoms, that will lead to negative evaluation, embarrassment, or humiliation. It is one of the most common anxiety disorders and often begins in adolescence, frequently going unrecognized for years because it can be mistaken for shyness.",
+      "Social Anxiety Disorder involves a marked and persistent fear of social or performance situations in which a person may be exposed to scrutiny by others, such as meeting new people, public speaking, eating in public, or being observed while performing a task. The core fear is of acting in a way, or showing anxiety symptoms, that will lead to negative evaluation, embarrassment, or humiliation. It is one of the most common anxiety disorders and often begins in adolescence, frequently going unrecognized for years because it can be mistaken for shyness.",
     definition:
       "Social Anxiety Disorder is marked fear or anxiety about one or more social situations in which the person is exposed to possible scrutiny by others, driven by fear of acting in a way (or showing anxiety symptoms) that will be negatively evaluated. The social situations almost always provoke fear and are avoided or endured with intense distress, out of proportion to the actual threat, persisting for six months or more and causing significant distress or impairment.",
     causes:
-      "Social Anxiety Disorder develops from an interplay of genetic temperament, learning experiences, and brain-based sensitivity to social threat cues. Many affected individuals had a temperamentally shy or behaviorally inhibited disposition in early childhood. Negative social experiences — being bullied, publicly embarrassed, harshly criticized, or excessively shielded from social situations by overprotective parenting — can further condition the fear of scrutiny.",
+      "Social Anxiety Disorder develops from an interplay of genetic temperament, learning experiences, and brain-based sensitivity to social threat cues. Many affected individuals had a temperamentally shy or behaviorally inhibited disposition in early childhood. Negative social experiences (being bullied, publicly embarrassed, harshly criticized, or excessively shielded from social situations by overprotective parenting) can further condition the fear of scrutiny.",
     riskFactors: [
       "Family history of social anxiety disorder or other anxiety conditions",
       "Childhood behavioral inhibition or shyness",
@@ -718,7 +718,7 @@ export const conditions: Condition[] = [
       "Screening for co-occurring depression, other anxiety disorders, and alcohol use",
     ],
     treatmentOverview:
-      "Cognitive Behavioral Therapy — especially group-based CBT with structured social exposure — is the most effective and most extensively studied treatment. SSRIs or SNRIs are effective first-line medications, particularly for more generalized (across many situations) presentations, while beta-blockers can help for isolated performance anxiety (e.g., public speaking).",
+      "Cognitive Behavioral Therapy (especially group-based CBT with structured social exposure) is the most effective and most extensively studied treatment. SSRIs or SNRIs are effective first-line medications, particularly for more generalized (across many situations) presentations, while beta-blockers can help for isolated performance anxiety (e.g., public speaking).",
     medications: [
       { name: "SSRIs (e.g., sertraline, paroxetine, escitalopram)", note: "First-line for generalized social anxiety disorder." },
       { name: "SNRIs (e.g., venlafaxine)", note: "An effective alternative to SSRIs." },
@@ -771,7 +771,7 @@ export const conditions: Condition[] = [
       {
         question: "Can social anxiety be limited to specific situations, like public speaking?",
         answer:
-          "Yes — this is called the 'performance-only' subtype, where fear is limited to speaking or performing in front of others, distinct from generalized social anxiety disorder, which affects a broad range of social situations.",
+          "Yes, this is called the 'performance-only' subtype, where fear is limited to speaking or performing in front of others, distinct from generalized social anxiety disorder, which affects a broad range of social situations.",
       },
       {
         question: "Does drinking alcohol help manage social anxiety?",
@@ -781,7 +781,7 @@ export const conditions: Condition[] = [
       {
         question: "Can medication alone treat social anxiety disorder effectively?",
         answer:
-          "Medication can meaningfully reduce symptoms, but combining it with CBT — particularly structured exposure to feared social situations — generally produces more durable, longer-lasting improvement than medication alone.",
+          "Medication can meaningfully reduce symptoms, but combining it with CBT (particularly structured exposure to feared social situations) generally produces more durable, longer-lasting improvement than medication alone.",
       },
       {
         question: "How is social anxiety disorder diagnosed?",
@@ -796,7 +796,7 @@ export const conditions: Condition[] = [
       {
         question: "Is blushing or a shaky voice a sign of social anxiety disorder?",
         answer:
-          "These physical symptoms are common during socially anxious moments, but a diagnosis requires the broader pattern of persistent fear, avoidance, and significant distress or impairment — not simply occasional blushing or nervousness.",
+          "These physical symptoms are common during socially anxious moments, but a diagnosis requires the broader pattern of persistent fear, avoidance, and significant distress or impairment, not simply occasional blushing or nervousness.",
       },
     ],
     mythsVsFacts: [
@@ -820,15 +820,15 @@ export const conditions: Condition[] = [
   {
     slug: "agoraphobia",
     doctorsApproach:
-      "Agoraphobia tends to creep in gradually — someone stops taking the bus, then avoids the market, then eventually finds it hard to leave the house alone — so I start by mapping out exactly which places and situations have been dropped over time. Treatment is built as a step-by-step ladder back into those situations, starting with whatever feels only mildly difficult, and I'll sometimes involve a family member for early practice sessions before gradually stepping back their support. Medication, usually an SSRI, is added when the agoraphobia grew out of untreated panic attacks. Progress is genuinely gradual, and I tell families that directly.",
+      "Agoraphobia tends to creep in gradually (someone stops taking the bus, then avoids the market, then eventually finds it hard to leave the house alone) so I start by mapping out exactly which places and situations have been dropped over time. Treatment is built as a step-by-step ladder back into those situations, starting with whatever feels only mildly difficult, and I'll sometimes involve a family member for early practice sessions before gradually stepping back their support. Medication, usually an SSRI, is added when the agoraphobia grew out of untreated panic attacks. Progress is genuinely gradual, and I tell families that directly.",
     title: "Agoraphobia",
     category: "Anxiety Disorders",
     shortDescription:
-      "Fear or avoidance of situations where escape might be difficult or help unavailable if panic-like symptoms occur — such as public transport, crowds, or being outside alone.",
+      "Fear or avoidance of situations where escape might be difficult or help unavailable if panic-like symptoms occur, such as public transport, crowds, or being outside alone.",
     overview:
-      "Agoraphobia involves a marked fear or avoidance of a range of situations — using public transportation, being in open spaces, being in enclosed spaces such as shops or theaters, standing in a line or being in a crowd, or being outside the home alone — driven by the fear that escape would be difficult or help unavailable if panic-like or embarrassing symptoms developed. It frequently develops after a person has experienced panic attacks and begins associating more and more situations with the risk of another attack, gradually shrinking the range of places they feel safe.",
+      "Agoraphobia involves a marked fear or avoidance of a range of situations (using public transportation, being in open spaces, being in enclosed spaces such as shops or theaters, standing in a line or being in a crowd, or being outside the home alone) driven by the fear that escape would be difficult or help unavailable if panic-like or embarrassing symptoms developed. It frequently develops after a person has experienced panic attacks and begins associating more and more situations with the risk of another attack, gradually shrinking the range of places they feel safe.",
     definition:
-      "Agoraphobia is marked fear or anxiety about two or more of: using public transportation, being in open spaces, being in enclosed spaces, standing in line or being in a crowd, or being outside the home alone — because escape might be difficult or help might not be available if panic-like or other incapacitating symptoms occur. These situations are actively avoided, require a companion, or are endured with intense fear, are disproportionate to actual danger, and persist for six months or longer.",
+      "Agoraphobia is marked fear or anxiety about two or more of: using public transportation, being in open spaces, being in enclosed spaces, standing in line or being in a crowd, or being outside the home alone, because escape might be difficult or help might not be available if panic-like or other incapacitating symptoms occur. These situations are actively avoided, require a companion, or are endured with intense fear, are disproportionate to actual danger, and persist for six months or longer.",
     causes:
       "Agoraphobia most commonly develops as a complication of Panic Disorder, when repeated panic attacks lead a person to avoid an increasing number of places associated with previous attacks, out of fear of being trapped or unable to get help. It can also develop independently of panic attacks, arising from generalized anxiety about losing control in public. Genetic vulnerability to anxiety, combined with this conditioned avoidance learning, drives the progressive narrowing of a person's activities.",
     riskFactors: [
@@ -840,7 +840,7 @@ export const conditions: Condition[] = [
       "Living in a highly urban environment with frequent crowding or reliance on public transport (situational risk factor for exposure to triggers)",
     ],
     brainMechanisms:
-      "Agoraphobia reflects generalization of the fear-conditioning process seen in panic attacks — the brain's fear network (amygdala and connected regions) increasingly associates a widening range of environmental cues with danger, while avoidance behavior prevents the natural extinction of this fear that would otherwise occur through repeated safe exposure.",
+      "Agoraphobia reflects generalization of the fear-conditioning process seen in panic attacks, the brain's fear network (amygdala and connected regions) increasingly associates a widening range of environmental cues with danger, while avoidance behavior prevents the natural extinction of this fear that would otherwise occur through repeated safe exposure.",
     symptoms: [
       "Avoiding buses, trains, planes, or driving long distances",
       "Avoiding open spaces such as parking lots, bridges, or marketplaces",
@@ -871,7 +871,7 @@ export const conditions: Condition[] = [
       "Screening for underlying or co-occurring Panic Disorder",
     ],
     treatmentOverview:
-      "Graded, systematic exposure therapy — gradually and repeatedly entering avoided situations in a planned hierarchy, starting with the least distressing — is the cornerstone of treatment, usually within a CBT framework. Medication (typically an SSRI) is often used alongside therapy, particularly when agoraphobia developed from Panic Disorder.",
+      "Graded, systematic exposure therapy (gradually and repeatedly entering avoided situations in a planned hierarchy, starting with the least distressing) is the cornerstone of treatment, usually within a CBT framework. Medication (typically an SSRI) is often used alongside therapy, particularly when agoraphobia developed from Panic Disorder.",
     medications: [
       { name: "SSRIs (e.g., sertraline, escitalopram)", note: "First-line, especially when agoraphobia occurs alongside Panic Disorder." },
       { name: "SNRIs (e.g., venlafaxine)", note: "An effective alternative." },
@@ -887,7 +887,7 @@ export const conditions: Condition[] = [
       "Practice relaxation and breathing techniques before planned exposures",
       "Avoid last-minute cancellation of exposure plans, which reinforces avoidance",
       "Track progress to notice gradual improvement, which is often slower to notice day-to-day",
-      "Limit reliance on a companion as a long-term 'safety behavior' — treat it as a temporary bridge, not a permanent solution",
+      "Limit reliance on a companion as a long-term 'safety behavior', treat it as a temporary bridge, not a permanent solution",
     ],
     prognosis:
       "Without treatment, agoraphobia tends to progressively worsen, sometimes to the point of a person becoming housebound. With structured exposure-based treatment, the majority of people regain the ability to move through previously feared situations, though this typically requires sustained, gradual practice rather than a single breakthrough.",
@@ -897,17 +897,17 @@ export const conditions: Condition[] = [
       "Family and workplace understanding that supports gradual re-engagement rather than accommodation of avoidance",
     ],
     familyGuidance:
-      "Avoid simply taking over tasks the person now avoids (driving them everywhere, doing all the errands), as this can unintentionally maintain the avoidance long-term. Instead, support a structured, gradual exposure plan agreed with their treating clinician, celebrate incremental progress, and be patient — progress is often slower and less linear than families expect.",
+      "Avoid simply taking over tasks the person now avoids (driving them everywhere, doing all the errands), as this can unintentionally maintain the avoidance long-term. Instead, support a structured, gradual exposure plan agreed with their treating clinician, celebrate incremental progress, and be patient, progress is often slower and less linear than families expect.",
     faqs: [
       {
         question: "Does agoraphobia mean someone is afraid to leave the house entirely?",
         answer:
-          "Not always. Agoraphobia exists on a spectrum — some people avoid only certain situations like crowded trains, while others, in severe untreated cases, become unable to leave home at all.",
+          "Not always. Agoraphobia exists on a spectrum, some people avoid only certain situations like crowded trains, while others, in severe untreated cases, become unable to leave home at all.",
       },
       {
         question: "Is agoraphobia the same as social anxiety?",
         answer:
-          "No. Agoraphobia centers on fear of being trapped or unable to get help if panic-like symptoms occur, while social anxiety centers on fear of negative judgment by others — the two can, however, co-occur.",
+          "No. Agoraphobia centers on fear of being trapped or unable to get help if panic-like symptoms occur, while social anxiety centers on fear of negative judgment by others, the two can, however, co-occur.",
       },
       {
         question: "How long does exposure therapy take to work?",
@@ -947,7 +947,7 @@ export const conditions: Condition[] = [
       {
         question: "Does avoiding just one place, like a specific bridge, count as agoraphobia?",
         answer:
-          "Not necessarily — agoraphobia requires fear across two or more situation categories (transport, open spaces, enclosed spaces, crowds, being alone outside). Avoiding a single specific place may instead be a specific phobia.",
+          "Not necessarily, agoraphobia requires fear across two or more situation categories (transport, open spaces, enclosed spaces, crowds, being alone outside). Avoiding a single specific place may instead be a specific phobia.",
       },
     ],
     mythsVsFacts: [
@@ -970,17 +970,17 @@ export const conditions: Condition[] = [
   {
     slug: "specific-phobias",
     doctorsApproach:
-      "Specific phobias respond faster than almost anything else I treat, and I say that directly to patients who've often avoided a single trigger — flying, injections, a particular animal — for years out of embarrassment. Depending on the phobia, we may do a single longer session of structured, real-life exposure rather than spreading it over months, and for blood or injection phobias I teach a muscle-tensing technique specifically to prevent the fainting that makes this phobia different from others. Medication has a very limited role here, mostly an occasional short-term option before an unavoidable one-off exposure like a flight.",
+      "Specific phobias respond faster than almost anything else I treat, and I say that directly to patients who've often avoided a single trigger (flying, injections, a particular animal) for years out of embarrassment. Depending on the phobia, we may do a single longer session of structured, real-life exposure rather than spreading it over months, and for blood or injection phobias I teach a muscle-tensing technique specifically to prevent the fainting that makes this phobia different from others. Medication has a very limited role here, mostly an occasional short-term option before an unavoidable one-off exposure like a flight.",
     title: "Specific Phobias",
     category: "Anxiety Disorders",
     shortDescription:
-      "A marked, persistent fear of a particular object or situation — such as animals, heights, injections, or flying — that is disproportionate to the actual danger involved.",
+      "A marked, persistent fear of a particular object or situation (such as animals, heights, injections, or flying) that is disproportionate to the actual danger involved.",
     overview:
-      "A specific phobia is an intense, persistent fear of a particular object or situation that is out of proportion to any real danger it poses. Common examples include fears of specific animals or insects, heights, storms, water, flying, enclosed spaces, or medical procedures such as injections or seeing blood. While many people have mild versions of these fears, a specific phobia is diagnosed when the fear leads to significant distress or actively restricts a person's life — for example, refusing necessary medical care due to a needle phobia, or avoiding air travel entirely.",
+      "A specific phobia is an intense, persistent fear of a particular object or situation that is out of proportion to any real danger it poses. Common examples include fears of specific animals or insects, heights, storms, water, flying, enclosed spaces, or medical procedures such as injections or seeing blood. While many people have mild versions of these fears, a specific phobia is diagnosed when the fear leads to significant distress or actively restricts a person's life, for example, refusing necessary medical care due to a needle phobia, or avoiding air travel entirely.",
     definition:
       "A specific phobia is marked fear or anxiety about a specific object or situation, which almost always provokes an immediate fear response on exposure, is actively avoided or endured with intense distress, is out of proportion to the actual danger posed, and persists for six months or longer, causing significant distress or impairment. Specific phobias are further categorized into subtypes: animal, natural environment (heights, storms, water), blood-injection-injury, situational (flying, elevators, enclosed spaces), and other.",
     causes:
-      "Specific phobias commonly arise through direct traumatic experiences (such as being bitten by a dog), observational learning (witnessing a parent's fear), or informational transmission (repeatedly being warned about a danger). Evolutionary theory also plays a role — humans appear biologically prepared to acquire fears of certain ancestral threats (snakes, heights, spiders) more readily than modern dangers (electrical outlets, cars), which may explain why these particular phobias are so common across cultures.",
+      "Specific phobias commonly arise through direct traumatic experiences (such as being bitten by a dog), observational learning (witnessing a parent's fear), or informational transmission (repeatedly being warned about a danger). Evolutionary theory also plays a role, humans appear biologically prepared to acquire fears of certain ancestral threats (snakes, heights, spiders) more readily than modern dangers (electrical outlets, cars), which may explain why these particular phobias are so common across cultures.",
     riskFactors: [
       "A direct frightening or painful experience with the object or situation",
       "Witnessing a family member's fear of the same object or situation",
@@ -989,7 +989,7 @@ export const conditions: Condition[] = [
       "For blood-injection-injury phobia specifically, a family history of fainting at the sight of blood or needles",
     ],
     brainMechanisms:
-      "Most specific phobias involve classic fear conditioning, where the amygdala forms a strong, persistent association between the object/situation and threat, triggering a sympathetic 'fight-or-flight' surge on exposure. Blood-injection-injury phobia is neurologically distinct: it often triggers a biphasic response — an initial surge in heart rate and blood pressure followed by a sudden parasympathetic-driven drop, which can cause genuine fainting, unlike other phobia subtypes.",
+      "Most specific phobias involve classic fear conditioning, where the amygdala forms a strong, persistent association between the object/situation and threat, triggering a sympathetic 'fight-or-flight' surge on exposure. Blood-injection-injury phobia is neurologically distinct: it often triggers a biphasic response, an initial surge in heart rate and blood pressure followed by a sudden parasympathetic-driven drop, which can cause genuine fainting, unlike other phobia subtypes.",
     symptoms: [
       "Immediate, intense fear or anxiety on exposure to the specific object or situation",
       "Physical symptoms: racing heart, sweating, trembling, shortness of breath",
@@ -1018,7 +1018,7 @@ export const conditions: Condition[] = [
       "Blood pressure/heart rate monitoring during exposure assessment for suspected blood-injection-injury phobia, given the fainting risk",
     ],
     treatmentOverview:
-      "Exposure-based therapy is highly effective for specific phobias and is considered the treatment of choice — in many cases, a single extended exposure session can produce lasting improvement. Medication is not typically needed but can occasionally help manage anticipatory anxiety for unavoidable, infrequent exposures such as flying.",
+      "Exposure-based therapy is highly effective for specific phobias and is considered the treatment of choice, in many cases, a single extended exposure session can produce lasting improvement. Medication is not typically needed but can occasionally help manage anticipatory anxiety for unavoidable, infrequent exposures such as flying.",
     medications: [
       { name: "Short-term benzodiazepines", note: "Occasionally used for infrequent, unavoidable exposures (e.g., a single flight), but not a substitute for exposure therapy." },
       { name: "Beta-blockers", note: "Can reduce physical symptoms like tremor for situational anxiety, though evidence for phobias specifically is limited." },
@@ -1035,7 +1035,7 @@ export const conditions: Condition[] = [
       "Avoid reinforcing the fear through repeated reassurance-seeking about avoiding the object entirely",
     ],
     prognosis:
-      "Specific phobias have an excellent prognosis with treatment — exposure-based therapy produces high response rates, often within just a handful of sessions. Without treatment, phobias tend to persist indefinitely and can restrict travel, healthcare access, or occupational choices depending on the specific fear.",
+      "Specific phobias have an excellent prognosis with treatment, exposure-based therapy produces high response rates, often within just a handful of sessions. Without treatment, phobias tend to persist indefinitely and can restrict travel, healthcare access, or occupational choices depending on the specific fear.",
     prevention: [
       "Calm, gradual exposure to common childhood fears rather than either forcing or completely avoiding them",
       "Modeling calm behavior around commonly feared objects/situations as a parent or caregiver",
@@ -1052,7 +1052,7 @@ export const conditions: Condition[] = [
       {
         question: "Why do some people faint at the sight of blood or needles?",
         answer:
-          "Blood-injection-injury phobia has a distinct physiological pattern — an initial heart rate spike followed by a sudden drop in blood pressure — which can cause genuine fainting, unlike other phobia types.",
+          "Blood-injection-injury phobia has a distinct physiological pattern (an initial heart rate spike followed by a sudden drop in blood pressure) which can cause genuine fainting, unlike other phobia types.",
       },
       {
         question: "Can a phobia develop suddenly in adulthood without an obvious trigger?",
@@ -1077,7 +1077,7 @@ export const conditions: Condition[] = [
       {
         question: "Can a phobia develop after just one frightening experience?",
         answer:
-          "Yes. A single traumatic experience — such as a dog bite or frightening turbulence during a flight — can be enough to establish a lasting phobia, particularly in someone with an anxiety-prone temperament.",
+          "Yes. A single traumatic experience (such as a dog bite or frightening turbulence during a flight) can be enough to establish a lasting phobia, particularly in someone with an anxiety-prone temperament.",
       },
       {
         question: "Is fear of needles a real medical condition?",
@@ -1087,7 +1087,7 @@ export const conditions: Condition[] = [
       {
         question: "Can medication alone cure a specific phobia?",
         answer:
-          "No. Medication can reduce anxiety for an occasional, unavoidable exposure, but exposure-based therapy — not medication — is the treatment that produces lasting resolution of a specific phobia.",
+          "No. Medication can reduce anxiety for an occasional, unavoidable exposure, but exposure-based therapy (not medication) is the treatment that produces lasting resolution of a specific phobia.",
       },
       {
         question: "Do specific phobias run in families?",
@@ -1115,13 +1115,13 @@ export const conditions: Condition[] = [
   {
     slug: "separation-anxiety",
     doctorsApproach:
-      "With separation anxiety, whether in a child or an adult, I spend real time with whoever is most affected by the separations — often a parent — because how they respond to the distress matters as much as anything I do in session. We build a plan of brief, then gradually longer, separations, and I coach parents on responding consistently rather than accommodating every protest, since that unintentionally reinforces the fear. Medication is added only for more moderate-to-severe presentations where therapy alone isn't shifting things quickly enough. Most families see real change within a few months of sticking with the plan.",
+      "With separation anxiety, whether in a child or an adult, I spend real time with whoever is most affected by the separations (often a parent) because how they respond to the distress matters as much as anything I do in session. We build a plan of brief, then gradually longer, separations, and I coach parents on responding consistently rather than accommodating every protest, since that unintentionally reinforces the fear. Medication is added only for more moderate-to-severe presentations where therapy alone isn't shifting things quickly enough. Most families see real change within a few months of sticking with the plan.",
     title: "Separation Anxiety Disorder",
     category: "Anxiety Disorders",
     shortDescription:
-      "Developmentally excessive fear or anxiety about separation from attachment figures — can affect children and, less commonly, persist into or begin in adulthood.",
+      "Developmentally excessive fear or anxiety about separation from attachment figures, can affect children and, less commonly, persist into or begin in adulthood.",
     overview:
-      "Separation Anxiety Disorder involves fear or anxiety about separation from home or attachment figures that is beyond what is developmentally expected. While it is most commonly recognized in children — who may refuse to go to school or resist being left with a caregiver — it is also diagnosed in adolescents and adults, who may experience intense distress about a partner or close family member being away, or excessive worry that harm will come to a loved one when apart.",
+      "Separation Anxiety Disorder involves fear or anxiety about separation from home or attachment figures that is beyond what is developmentally expected. While it is most commonly recognized in children (who may refuse to go to school or resist being left with a caregiver) it is also diagnosed in adolescents and adults, who may experience intense distress about a partner or close family member being away, or excessive worry that harm will come to a loved one when apart.",
     definition:
       "Separation Anxiety Disorder is developmentally inappropriate and excessive fear or anxiety concerning separation from those to whom the individual is attached, evidenced by at least three characteristic features (such as recurrent distress when separation occurs or is anticipated, persistent worry about losing an attachment figure, or reluctance to be alone), persisting for four weeks or more in children and adolescents, or six months or more in adults, and causing significant distress or impairment.",
     causes:
@@ -1135,7 +1135,7 @@ export const conditions: Condition[] = [
       "History of a frightening separation experience (e.g., a parent's serious illness or hospitalization)",
     ],
     brainMechanisms:
-      "Separation anxiety reflects dysregulation of the brain's attachment and fear systems. The amygdala and related fear circuits become highly reactive to actual or anticipated separation cues, while the attachment system — which normally provides a felt sense of security through a caregiver's presence — fails to adequately buffer this fear response, leading to a persistent, exaggerated alarm reaction to being apart from the attachment figure.",
+      "Separation anxiety reflects dysregulation of the brain's attachment and fear systems. The amygdala and related fear circuits become highly reactive to actual or anticipated separation cues, while the attachment system (which normally provides a felt sense of security through a caregiver's presence) fails to adequately buffer this fear response, leading to a persistent, exaggerated alarm reaction to being apart from the attachment figure.",
     symptoms: [
       "Recurrent, excessive distress when separation from home or attachment figures occurs or is anticipated",
       "Persistent worry about losing a major attachment figure or that something bad will happen to them",
@@ -1200,7 +1200,7 @@ export const conditions: Condition[] = [
       {
         question: "Isn't some separation anxiety normal in young children?",
         answer:
-          "Yes — mild separation distress is a normal developmental stage, typically peaking between 8 months and 3 years. It becomes a disorder only when it is excessive for the child's age and significantly impairs functioning.",
+          "Yes, mild separation distress is a normal developmental stage, typically peaking between 8 months and 3 years. It becomes a disorder only when it is excessive for the child's age and significantly impairs functioning.",
       },
       {
         question: "Will my child grow out of it without treatment?",
@@ -1249,7 +1249,7 @@ export const conditions: Condition[] = [
         fact: "Separation anxiety disorder reflects a genuine, involuntary fear response, not manipulation or poor discipline.",
       },
       {
-        myth: "Adults can't have separation anxiety — that's just childhood clinginess.",
+        myth: "Adults can't have separation anxiety, that's just childhood clinginess.",
         fact: "Separation Anxiety Disorder is a recognized adult diagnosis, often centered on intense worry about a partner or close family member's safety when apart.",
       },
     ],
@@ -1263,13 +1263,13 @@ export const conditions: Condition[] = [
   {
     slug: "ocd",
     doctorsApproach:
-      "OCD is one of the conditions where I'm most direct with patients about what actually works: gradually facing the triggers that set off obsessions while resisting the urge to perform the compulsion — a specific technique called ERP — done in small enough steps that it's tolerable rather than overwhelming. I explain that SSRIs for OCD typically need higher doses and a longer trial before we judge whether they're working, which differs from how they're used for depression, and I make sure patients know that upfront so they don't give up early. Combining ERP with medication that I, as a psychiatrist with an MD in Psychiatry, adjust carefully at each follow-up is usually how we get the most durable improvement.",
+      "OCD is one of the conditions where I'm most direct with patients about what actually works: gradually facing the triggers that set off obsessions while resisting the urge to perform the compulsion (a specific technique called ERP) done in small enough steps that it's tolerable rather than overwhelming. I explain that SSRIs for OCD typically need higher doses and a longer trial before we judge whether they're working, which differs from how they're used for depression, and I make sure patients know that upfront so they don't give up early. Combining ERP with medication that I, as a psychiatrist with an MD in Psychiatry, adjust carefully at each follow-up is usually how we get the most durable improvement.",
     title: "Obsessive-Compulsive Disorder (OCD)",
     category: "Obsessive-Compulsive and Related Disorders",
     shortDescription:
       "Intrusive, unwanted thoughts (obsessions) that cause intense anxiety, temporarily relieved by repetitive behaviors or mental acts (compulsions).",
     overview:
-      "Obsessive-Compulsive Disorder involves obsessions — recurrent, intrusive, unwanted thoughts, images, or urges that cause significant anxiety — and/or compulsions, repetitive behaviors or mental acts performed to reduce that anxiety or prevent a feared outcome. Common themes include contamination and cleaning, symmetry and ordering, fears of causing harm, and unwanted taboo or aggressive thoughts. Compulsions provide only brief relief, which paradoxically strengthens the cycle, making the obsessions return more strongly over time.",
+      "Obsessive-Compulsive Disorder involves obsessions (recurrent, intrusive, unwanted thoughts, images, or urges that cause significant anxiety) and/or compulsions, repetitive behaviors or mental acts performed to reduce that anxiety or prevent a feared outcome. Common themes include contamination and cleaning, symmetry and ordering, fears of causing harm, and unwanted taboo or aggressive thoughts. Compulsions provide only brief relief, which paradoxically strengthens the cycle, making the obsessions return more strongly over time.",
     definition:
       "OCD is defined by the presence of obsessions, compulsions, or both, which are time-consuming (taking more than one hour per day) or cause clinically significant distress or impairment in social, occupational, or other functioning, and are not attributable to a substance or another medical condition.",
     causes:
@@ -1298,7 +1298,7 @@ export const conditions: Condition[] = [
       "The obsessions/compulsions are time-consuming (more than 1 hour per day) or cause significant distress or impairment",
       "Not attributable to the physiological effects of a substance or another medical condition",
       "Not better explained by another mental disorder",
-      "Insight is specified as good/fair, poor, or absent (delusional) — some individuals fully recognize their fears are excessive, while others are convinced the feared outcome is real",
+      "Insight is specified as good/fair, poor, or absent (delusional), some individuals fully recognize their fears are excessive, while others are convinced the feared outcome is real",
     ],
     differentialDiagnosis: [
       { name: "Generalized Anxiety Disorder", note: "Worries in GAD concern realistic life circumstances, whereas OCD obsessions are typically senseless, intrusive, and ego-dystonic (unwanted)." },
@@ -1322,7 +1322,7 @@ export const conditions: Condition[] = [
       { name: "Antipsychotic augmentation (e.g., low-dose risperidone, aripiprazole)", note: "Added to an SSRI for treatment-resistant OCD under specialist supervision." },
     ],
     psychotherapy: [
-      { name: "Exposure and Response Prevention (ERP)", note: "The core, most effective treatment — gradual, planned exposure to feared triggers while resisting the urge to perform compulsions, allowing anxiety to naturally decline." },
+      { name: "Exposure and Response Prevention (ERP)", note: "The core, most effective treatment, gradual, planned exposure to feared triggers while resisting the urge to perform compulsions, allowing anxiety to naturally decline." },
       { name: "Cognitive Behavioral Therapy", note: "Addresses distorted beliefs such as 'thought-action fusion' (believing a thought is as bad as the act itself)." },
     ],
     lifestyleAdvice: [
@@ -1340,7 +1340,7 @@ export const conditions: Condition[] = [
       "Prompt medical evaluation for sudden-onset symptoms in children (to screen for PANDAS/PANS)",
     ],
     familyGuidance:
-      "The single most important thing families can do is avoid 'accommodation' — participating in rituals, providing repeated reassurance, or helping avoid triggers — as this maintains and often worsens OCD over time, even though it reduces distress in the moment. Learn the basic principles of ERP so you can support treatment consistently, and reduce accommodation gradually and collaboratively with the treating clinician rather than abruptly.",
+      "The single most important thing families can do is avoid 'accommodation' (participating in rituals, providing repeated reassurance, or helping avoid triggers) as this maintains and often worsens OCD over time, even though it reduces distress in the moment. Learn the basic principles of ERP so you can support treatment consistently, and reduce accommodation gradually and collaboratively with the treating clinician rather than abruptly.",
     faqs: [
       {
         question: "Is OCD just being very clean or organized?",
@@ -1370,7 +1370,7 @@ export const conditions: Condition[] = [
       {
         question: "Can OCD go away on its own without treatment?",
         answer:
-          "OCD rarely resolves fully without treatment and tends to follow a chronic, waxing-and-waning course if untreated. Structured treatment — particularly Exposure and Response Prevention — produces substantially better and faster outcomes than waiting it out.",
+          "OCD rarely resolves fully without treatment and tends to follow a chronic, waxing-and-waning course if untreated. Structured treatment (particularly Exposure and Response Prevention) produces substantially better and faster outcomes than waiting it out.",
       },
       {
         question: "Is OCD hereditary?",
@@ -1390,7 +1390,7 @@ export const conditions: Condition[] = [
       {
         question: "Are medications necessary for OCD?",
         answer:
-          "Not always — mild OCD can respond well to ERP alone. Medication is generally recommended for moderate-to-severe OCD or when therapy alone isn't sufficient, and SSRIs at higher doses are the typical first-line choice.",
+          "Not always, mild OCD can respond well to ERP alone. Medication is generally recommended for moderate-to-severe OCD or when therapy alone isn't sufficient, and SSRIs at higher doses are the typical first-line choice.",
       },
       {
         question: "Is there an OCD specialist in Nepal?",
@@ -1430,13 +1430,13 @@ export const conditions: Condition[] = [
   {
     slug: "body-dysmorphic-disorder",
     doctorsApproach:
-      "When someone describes a flaw in their appearance that I genuinely cannot see, or that looks minor to me, I don't argue with them about how they look — I focus instead on the checking, camouflaging, and reassurance-seeking that's keeping the preoccupation alive, and gradually work on reducing those behaviors alongside an SSRI, often at a higher dose similar to OCD treatment. I'm also honest that cosmetic procedures rarely solve this and can sometimes shift the focus to a new perceived flaw, which is important for patients to hear before, not after, they've spent money on one. We track mood closely given how much distress this condition can carry.",
+      "When someone describes a flaw in their appearance that I genuinely cannot see, or that looks minor to me, I don't argue with them about how they look. I focus instead on the checking, camouflaging, and reassurance-seeking that's keeping the preoccupation alive, and gradually work on reducing those behaviors alongside an SSRI, often at a higher dose similar to OCD treatment. I'm also honest that cosmetic procedures rarely solve this and can sometimes shift the focus to a new perceived flaw, which is important for patients to hear before, not after, they've spent money on one. We track mood closely given how much distress this condition can carry.",
     title: "Body Dysmorphic Disorder (BDD)",
     category: "Obsessive-Compulsive and Related Disorders",
     shortDescription:
       "Preoccupation with perceived flaws in physical appearance that are not observable or appear only slight to others, driving repetitive checking, grooming, or reassurance-seeking behaviors.",
     overview:
-      "Body Dysmorphic Disorder involves an intense preoccupation with one or more perceived defects or flaws in physical appearance — commonly involving skin, hair, nose, or muscle build — that others do not notice or consider minor. This preoccupation drives repetitive behaviors such as mirror checking or avoidance, excessive grooming, skin picking, camouflaging with makeup or clothing, and frequently seeking cosmetic reassurance or procedures, none of which bring lasting relief.",
+      "Body Dysmorphic Disorder involves an intense preoccupation with one or more perceived defects or flaws in physical appearance (commonly involving skin, hair, nose, or muscle build) that others do not notice or consider minor. This preoccupation drives repetitive behaviors such as mirror checking or avoidance, excessive grooming, skin picking, camouflaging with makeup or clothing, and frequently seeking cosmetic reassurance or procedures, none of which bring lasting relief.",
     definition:
       "BDD is defined as preoccupation with one or more perceived defects or flaws in physical appearance that are not observable or appear only slight to others, accompanied by repetitive behaviors (such as mirror checking, excessive grooming, skin picking, or reassurance seeking) or mental acts (such as comparing one's appearance to others), causing significant distress or impairment, and not better explained by an eating disorder if concerns are limited to body fat or weight.",
     causes:
@@ -1453,9 +1453,9 @@ export const conditions: Condition[] = [
       "Neuroimaging studies show that people with BDD tend to process visual information about faces and appearance abnormally, focusing on small details rather than the whole picture in a way that exaggerates perceived flaws. This overlaps with, but is distinct from, the CSTC circuit dysfunction seen in OCD, and serotonergic dysregulation is similarly implicated, explaining the shared effectiveness of SSRIs across both conditions.",
     symptoms: [
       "Preoccupation with perceived flaws in skin, hair, nose, or other features",
-      "'Muscle dysmorphia' — preoccupation with being insufficiently muscular or lean, more common in men",
+      "'Muscle dysmorphia', preoccupation with being insufficiently muscular or lean, more common in men",
       "Excessive mirror checking, or complete mirror avoidance",
-      "Camouflaging behaviors — heavy makeup, specific clothing, or posture to hide the perceived flaw",
+      "Camouflaging behaviors, heavy makeup, specific clothing, or posture to hide the perceived flaw",
       "Excessive grooming, skin picking, or hair removal related to the perceived flaw",
       "Repeatedly seeking reassurance about appearance from others",
       "Frequent comparison of one's appearance to others or to photos",
@@ -1503,7 +1503,7 @@ export const conditions: Condition[] = [
       "Early psychiatric assessment when appearance concerns begin to consume significant time or affect daily functioning",
     ],
     familyGuidance:
-      "Avoid providing repeated reassurance about the person's appearance, as this — though well-intentioned — reinforces the checking cycle in the same way it does in OCD. Discourage pursuit of further cosmetic procedures without psychiatric input first, and take any expression of hopelessness or suicidal thoughts seriously and seek help promptly given the elevated suicide risk associated with BDD.",
+      "Avoid providing repeated reassurance about the person's appearance, as this (though well-intentioned) reinforces the checking cycle in the same way it does in OCD. Discourage pursuit of further cosmetic procedures without psychiatric input first, and take any expression of hopelessness or suicidal thoughts seriously and seek help promptly given the elevated suicide risk associated with BDD.",
     faqs: [
       {
         question: "Isn't BDD just vanity or excessive concern about looks?",
@@ -1523,7 +1523,7 @@ export const conditions: Condition[] = [
       {
         question: "How is BDD diagnosed and different from normal appearance concerns?",
         answer:
-          "Diagnosis requires preoccupation with a perceived flaw that others don't notice or consider minor, combined with repetitive behaviors like checking or reassurance-seeking, and significant distress or impairment — well beyond everyday self-consciousness.",
+          "Diagnosis requires preoccupation with a perceived flaw that others don't notice or consider minor, combined with repetitive behaviors like checking or reassurance-seeking, and significant distress or impairment, well beyond everyday self-consciousness.",
       },
       {
         question: "Is BDD related to eating disorders?",
@@ -1533,7 +1533,7 @@ export const conditions: Condition[] = [
       {
         question: "Does BDD affect men as well as women?",
         answer:
-          "Yes. BDD affects all genders roughly equally, though the specific focus can differ — muscle dysmorphia, a preoccupation with being insufficiently muscular, is a recognized BDD presentation more common in men.",
+          "Yes. BDD affects all genders roughly equally, though the specific focus can differ, muscle dysmorphia, a preoccupation with being insufficiently muscular, is a recognized BDD presentation more common in men.",
       },
       {
         question: "What is muscle dysmorphia?",
@@ -1563,7 +1563,7 @@ export const conditions: Condition[] = [
       },
       {
         myth: "BDD only affects women concerned about their face or skin.",
-        fact: "BDD affects all genders, and 'muscle dysmorphia' — preoccupation with insufficient muscularity — is a recognized presentation more common in men.",
+        fact: "BDD affects all genders, and 'muscle dysmorphia' (preoccupation with insufficient muscularity) is a recognized presentation more common in men.",
       },
     ],
     urgentCare:
@@ -1576,7 +1576,7 @@ export const conditions: Condition[] = [
   {
     slug: "hoarding-disorder",
     doctorsApproach:
-      "Hoarding is one condition where I try to lower the pressure rather than raise it — patients usually already feel judged, and pushing for a fully decluttered home overnight almost never works and often ends contact with treatment altogether. Instead we work on specific decision-making and sorting skills, practice discarding a manageable number of items at a time, often in the person's own home, and prioritize genuine safety risks — blocked exits, fire hazards — over cosmetic tidiness. Insight into the severity is often limited, so I spend real time on motivation before pushing on the behavior itself. Change tends to be slow and needs patience from everyone involved.",
+      "Hoarding is one condition where I try to lower the pressure rather than raise it. Patients usually already feel judged, and pushing for a fully decluttered home overnight almost never works and often ends contact with treatment altogether. Instead we work on specific decision-making and sorting skills, practice discarding a manageable number of items at a time, often in the person's own home, and prioritize genuine safety risks (blocked exits, fire hazards) over cosmetic tidiness. Insight into the severity is often limited, so I spend real time on motivation before pushing on the behavior itself. Change tends to be slow and needs patience from everyone involved.",
     title: "Hoarding Disorder",
     category: "Obsessive-Compulsive and Related Disorders",
     shortDescription:
@@ -1586,7 +1586,7 @@ export const conditions: Condition[] = [
     definition:
       "Hoarding Disorder is persistent difficulty discarding or parting with possessions, regardless of their actual value, due to a perceived need to save the items and distress associated with discarding them, resulting in accumulation that congests and clutters active living areas and substantially compromises their intended use, unless areas are kept clear by the efforts of third parties. It causes significant distress or impairment, including maintaining a safe environment for oneself or others.",
     causes:
-      "Hoarding Disorder has a genetic component and is understood partly as a disorder of decision-making and categorization — many affected individuals have genuine difficulty deciding what to keep and organizing possessions into meaningful categories. Strong emotional attachment to objects (sentimental value, fear of needing an item later, or a sense of responsibility to not waste something usable) drives the accumulation, and symptoms typically begin in adolescence but worsen gradually, often becoming most severe in mid-to-late adulthood.",
+      "Hoarding Disorder has a genetic component and is understood partly as a disorder of decision-making and categorization, many affected individuals have genuine difficulty deciding what to keep and organizing possessions into meaningful categories. Strong emotional attachment to objects (sentimental value, fear of needing an item later, or a sense of responsibility to not waste something usable) drives the accumulation, and symptoms typically begin in adolescence but worsen gradually, often becoming most severe in mid-to-late adulthood.",
     riskFactors: [
       "Family history of hoarding disorder",
       "Older age (symptoms typically worsen over decades)",
@@ -1626,12 +1626,12 @@ export const conditions: Condition[] = [
       "Screening for co-occurring depression, anxiety, and ADHD",
     ],
     treatmentOverview:
-      "Specialized CBT for hoarding — distinct from standard OCD ERP — is the primary evidence-based treatment, focusing on building decision-making and categorization skills, practicing sorting and discarding, and addressing acquisition behavior. Insight is often limited, so motivational interviewing techniques are frequently used alongside CBT to build engagement. A harm-reduction approach, prioritizing safety over complete decluttering, is often more realistic and effective than aiming for an immediately clutter-free home.",
+      "Specialized CBT for hoarding (distinct from standard OCD ERP) is the primary evidence-based treatment, focusing on building decision-making and categorization skills, practicing sorting and discarding, and addressing acquisition behavior. Insight is often limited, so motivational interviewing techniques are frequently used alongside CBT to build engagement. A harm-reduction approach, prioritizing safety over complete decluttering, is often more realistic and effective than aiming for an immediately clutter-free home.",
     medications: [
       { name: "SSRIs", note: "Evidence for hoarding symptoms specifically is weaker than for OCD, but SSRIs can help significantly when co-occurring depression or anxiety is present." },
     ],
     psychotherapy: [
-      { name: "Specialized CBT for hoarding", note: "Focuses on decision-making skills, categorization practice, graded sorting and discarding exercises, and reducing excessive acquisition — most effective when sessions occur in the person's own home." },
+      { name: "Specialized CBT for hoarding", note: "Focuses on decision-making skills, categorization practice, graded sorting and discarding exercises, and reducing excessive acquisition, most effective when sessions occur in the person's own home." },
       { name: "Motivational interviewing", note: "Used to build engagement and readiness for change, given that insight into the severity of hoarding is often limited." },
       { name: "Case management / harm reduction", note: "Coordinates with family, community services, or (in severe cases) housing and safety authorities to prioritize immediate safety risks." },
     ],
@@ -1640,7 +1640,7 @@ export const conditions: Condition[] = [
       "Use simple decision rules (e.g., 'touch it once, decide immediately')",
       "Work with a trusted support person during sorting sessions rather than alone",
       "Pause new acquisitions during active treatment",
-      "Focus first on safety-critical areas — exits, stovetops, sleeping areas — before aesthetic decluttering",
+      "Focus first on safety-critical areas (exits, stovetops, sleeping areas) before aesthetic decluttering",
     ],
     prognosis:
       "Hoarding Disorder is a chronic condition that historically responds less robustly to standard OCD treatments; however, specialized hoarding-focused CBT produces meaningful, sustained improvement for many people. Limited insight can slow engagement and progress, making patience and a harm-reduction approach important for realistic, lasting change.",
@@ -1650,22 +1650,22 @@ export const conditions: Condition[] = [
       "Family awareness and early, non-confrontational support before clutter becomes severe or unsafe",
     ],
     familyGuidance:
-      "Avoid unilaterally removing or discarding a person's possessions without their involvement — this is frequently experienced as traumatic and tends to worsen the disorder and damage trust. Prioritize safety (fire risks, blocked exits, sanitation) over achieving a fully decluttered home, and support professional, gradual, collaborative treatment rather than a one-time forced cleanout. Progress is often slow, and setbacks are common.",
+      "Avoid unilaterally removing or discarding a person's possessions without their involvement. This is frequently experienced as traumatic and tends to worsen the disorder and damage trust. Prioritize safety (fire risks, blocked exits, sanitation) over achieving a fully decluttered home, and support professional, gradual, collaborative treatment rather than a one-time forced cleanout. Progress is often slow, and setbacks are common.",
     faqs: [
       {
         question: "Is hoarding disorder just being messy or disorganized?",
         answer:
-          "No. Hoarding Disorder involves a specific, persistent difficulty discarding possessions driven by strong emotional attachment and distress, resulting in clutter severe enough to compromise the safe use of living spaces — well beyond ordinary messiness.",
+          "No. Hoarding Disorder involves a specific, persistent difficulty discarding possessions driven by strong emotional attachment and distress, resulting in clutter severe enough to compromise the safe use of living spaces, well beyond ordinary messiness.",
       },
       {
         question: "Can family members just clean out the house to fix it?",
         answer:
-          "This is generally not recommended without the person's involvement — forced cleanouts are frequently experienced as highly distressing, tend to be short-lived, and often worsen the underlying condition and the relationship.",
+          "This is generally not recommended without the person's involvement, forced cleanouts are frequently experienced as highly distressing, tend to be short-lived, and often worsen the underlying condition and the relationship.",
       },
       {
         question: "Does hoarding disorder get worse with age?",
         answer:
-          "Often, yes — symptoms typically begin in adolescence but tend to gradually worsen over decades, frequently becoming most severe in older adulthood.",
+          "Often, yes, symptoms typically begin in adolescence but tend to gradually worsen over decades, frequently becoming most severe in older adulthood.",
       },
       {
         question: "What's the difference between hoarding disorder and simply being a collector?",
@@ -1695,7 +1695,7 @@ export const conditions: Condition[] = [
       {
         question: "What happens during specialized CBT for hoarding?",
         answer:
-          "Treatment builds decision-making and categorization skills, practices graded sorting and discarding exercises — often in the person's own home — and addresses excessive acquisition, typically alongside motivational interviewing.",
+          "Treatment builds decision-making and categorization skills, practices graded sorting and discarding exercises (often in the person's own home) and addresses excessive acquisition, typically alongside motivational interviewing.",
       },
       {
         question: "Can medication treat hoarding disorder?",
@@ -1706,7 +1706,7 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "People who hoard just need to 'get organized.'",
-        fact: "Hoarding Disorder involves genuine difficulty with decision-making and categorization, plus significant emotional distress about discarding — it requires specialized treatment, not simple organizing tips.",
+        fact: "Hoarding Disorder involves genuine difficulty with decision-making and categorization, plus significant emotional distress about discarding. It requires specialized treatment, not simple organizing tips.",
       },
       {
         myth: "Hoarding is a lifestyle choice.",
@@ -1723,13 +1723,13 @@ export const conditions: Condition[] = [
   {
     slug: "trichotillomania",
     doctorsApproach:
-      "For hair-pulling, I start by helping patients notice the two different patterns — pulling they're barely aware of during other activities, and pulling that follows a specific urge or tension — because the plan differs depending on which is more common for them. We build habit reversal training together: catching the early warning signs, and swapping in a competing action like clenching a fist before the urge takes over. I'll sometimes suggest N-acetylcysteine, an over-the-counter supplement with a favorable safety profile, alongside this work. Progress is usually a steady reduction in pulling rather than a sudden stop, and I set that expectation early.",
+      "For hair-pulling, I start by helping patients notice the two different patterns (pulling they're barely aware of during other activities, and pulling that follows a specific urge or tension) because the plan differs depending on which is more common for them. We build habit reversal training together: catching the early warning signs, and swapping in a competing action like clenching a fist before the urge takes over. I'll sometimes suggest N-acetylcysteine, an over-the-counter supplement with a favorable safety profile, alongside this work. Progress is usually a steady reduction in pulling rather than a sudden stop, and I set that expectation early.",
     title: "Trichotillomania (Hair-Pulling Disorder)",
     category: "Obsessive-Compulsive and Related Disorders",
     shortDescription:
       "Recurrent pulling out of one's own hair, resulting in noticeable hair loss, despite repeated attempts to stop.",
     overview:
-      "Trichotillomania is a body-focused repetitive behavior involving recurrent pulling out of one's own hair — most often from the scalp, eyebrows, or eyelashes — resulting in noticeable hair loss. Pulling can be 'automatic,' occurring largely outside conscious awareness during sedentary activities like reading or watching television, or 'focused,' a deliberate response to an urge or feeling of tension that is relieved by pulling. Most people make repeated, often unsuccessful, attempts to stop.",
+      "Trichotillomania is a body-focused repetitive behavior involving recurrent pulling out of one's own hair (most often from the scalp, eyebrows, or eyelashes) resulting in noticeable hair loss. Pulling can be 'automatic,' occurring largely outside conscious awareness during sedentary activities like reading or watching television, or 'focused,' a deliberate response to an urge or feeling of tension that is relieved by pulling. Most people make repeated, often unsuccessful, attempts to stop.",
     definition:
       "Trichotillomania is defined as recurrent pulling out of one's hair, resulting in hair loss, with repeated attempts to decrease or stop the behavior, causing clinically significant distress or impairment, and not attributable to another medical or dermatological condition or better explained by another mental disorder.",
     causes:
@@ -1743,14 +1743,14 @@ export const conditions: Condition[] = [
       "Co-occurring anxiety or depressive disorders",
     ],
     brainMechanisms:
-      "Trichotillomania shares some overlap with the CSTC circuit dysfunction seen in OCD but is distinguished by stronger involvement of the basal ganglia's habit-formation pathways, reflecting its more automatic, habit-like quality in many individuals — as opposed to the fear-driven, obsession-focused quality typical of classic OCD.",
+      "Trichotillomania shares some overlap with the CSTC circuit dysfunction seen in OCD but is distinguished by stronger involvement of the basal ganglia's habit-formation pathways, reflecting its more automatic, habit-like quality in many individuals, as opposed to the fear-driven, obsession-focused quality typical of classic OCD.",
     symptoms: [
       "Recurrent pulling of hair from the scalp, eyebrows, eyelashes, or other body areas",
       "Noticeable hair loss or thinning in the affected area",
       "Repeated, often unsuccessful attempts to decrease or stop pulling",
       "'Automatic' pulling occurring largely outside awareness during other activities",
       "'Focused' pulling as a deliberate response to an urge or tension, often followed by relief or gratification",
-      "Rituals accompanying pulling — examining the hair root, biting or chewing the hair, or, in some cases, eating pulled hair (trichophagia)",
+      "Rituals accompanying pulling, examining the hair root, biting or chewing the hair, or, in some cases, eating pulled hair (trichophagia)",
       "Avoidance of situations that might reveal hair loss (swimming, windy weather, close inspection)",
     ],
     diagnosticCriteria: [
@@ -1785,7 +1785,7 @@ export const conditions: Condition[] = [
       { name: "Acceptance and Commitment Therapy (ACT)", note: "Helps build tolerance of the urge to pull without acting on it, alongside HRT." },
     ],
     lifestyleAdvice: [
-      "Identify specific triggers — boredom, sedentary activities, stress — and plan alternative behaviors in advance",
+      "Identify specific triggers (boredom, sedentary activities, stress) and plan alternative behaviors in advance",
       "Use fidget objects, gloves, or hats during high-risk times or activities",
       "Keep nails short and trimmed to reduce the ease and satisfaction of pulling",
       "Keep an awareness journal to track patterns and progress",
@@ -1804,22 +1804,22 @@ export const conditions: Condition[] = [
       {
         question: "Is trichotillomania just a bad habit I can stop through willpower?",
         answer:
-          "It is more than a simple habit — it is a recognized psychiatric condition involving both automatic and tension-driven pulling that typically requires structured behavioral treatment (Habit Reversal Training) rather than willpower alone.",
+          "It is more than a simple habit. It is a recognized psychiatric condition involving both automatic and tension-driven pulling that typically requires structured behavioral treatment (Habit Reversal Training) rather than willpower alone.",
       },
       {
         question: "Will the hair grow back?",
         answer:
-          "In most cases, yes — hair typically regrows once pulling from a specific area stops, unless pulling has been severe and prolonged enough to cause permanent follicle damage.",
+          "In most cases, yes, hair typically regrows once pulling from a specific area stops, unless pulling has been severe and prolonged enough to cause permanent follicle damage.",
       },
       {
         question: "Why do I sometimes pull hair without even realizing it?",
         answer:
-          "This is 'automatic' pulling, which occurs outside conscious awareness, often during sedentary activities — Habit Reversal Training specifically includes awareness training to help notice these episodes earlier.",
+          "This is 'automatic' pulling, which occurs outside conscious awareness, often during sedentary activities, Habit Reversal Training specifically includes awareness training to help notice these episodes earlier.",
       },
       {
         question: "What's the difference between automatic and focused hair pulling?",
         answer:
-          "Automatic pulling happens largely outside conscious awareness during sedentary activities, while focused pulling is a deliberate response to an urge or tension that is relieved by pulling — many people experience a mix of both.",
+          "Automatic pulling happens largely outside conscious awareness during sedentary activities, while focused pulling is a deliberate response to an urge or tension that is relieved by pulling, many people experience a mix of both.",
       },
       {
         question: "Can trichotillomania cause permanent hair loss?",
@@ -1834,7 +1834,7 @@ export const conditions: Condition[] = [
       {
         question: "Can children have trichotillomania?",
         answer:
-          "Yes, it often begins in adolescence, though younger children can also develop hair-pulling behavior — mild, transient pulling in very young children sometimes resolves on its own, but persistent pulling warrants evaluation.",
+          "Yes, it often begins in adolescence, though younger children can also develop hair-pulling behavior, mild, transient pulling in very young children sometimes resolves on its own, but persistent pulling warrants evaluation.",
       },
       {
         question: "What is Habit Reversal Training?",
@@ -1859,7 +1859,7 @@ export const conditions: Condition[] = [
       },
       {
         myth: "People who pull their hair are trying to harm themselves.",
-        fact: "Trichotillomania is a body-focused repetitive behavior, distinct from self-harm — it is typically driven by automatic habit or urge-tension relief rather than an intent to cause injury.",
+        fact: "Trichotillomania is a body-focused repetitive behavior, distinct from self-harm. It is typically driven by automatic habit or urge-tension relief rather than an intent to cause injury.",
       },
     ],
     urgentCare:
@@ -1872,13 +1872,13 @@ export const conditions: Condition[] = [
   {
     slug: "excoriation-disorder",
     doctorsApproach:
-      "Skin picking often starts with a small, real irregularity — a bump or scab — and I find it helps patients to actually name that trigger out loud in session, since most have never mapped out what sets it off. From there we build the same kind of habit reversal approach used for hair-pulling: noticing the urge early, substituting another action, and adjusting situations that make picking more likely, such as bright bathroom mirrors. N-acetylcysteine is a reasonable add-on given its safety profile, and an SSRI helps when anxiety is clearly part of what's driving the picking. Most people see a real drop in frequency well before the skin has fully healed.",
+      "Skin picking often starts with a small, real irregularity (a bump or scab) and I find it helps patients to actually name that trigger out loud in session, since most have never mapped out what sets it off. From there we build the same kind of habit reversal approach used for hair-pulling: noticing the urge early, substituting another action, and adjusting situations that make picking more likely, such as bright bathroom mirrors. N-acetylcysteine is a reasonable add-on given its safety profile, and an SSRI helps when anxiety is clearly part of what's driving the picking. Most people see a real drop in frequency well before the skin has fully healed.",
     title: "Excoriation (Skin-Picking) Disorder",
     category: "Obsessive-Compulsive and Related Disorders",
     shortDescription:
       "Recurrent picking at one's own skin resulting in lesions, despite repeated attempts to decrease or stop the behavior.",
     overview:
-      "Excoriation Disorder, also known as skin-picking disorder, involves recurrent picking at one's own skin — most commonly the face, arms, and hands — resulting in visible lesions or scarring. Picking is often triggered by minor skin irregularities (a pimple, scab, or rough patch), stress, or boredom, and provides brief tension relief or satisfaction, but the cycle typically continues despite repeated attempts to stop and despite the resulting skin damage.",
+      "Excoriation Disorder, also known as skin-picking disorder, involves recurrent picking at one's own skin (most commonly the face, arms, and hands) resulting in visible lesions or scarring. Picking is often triggered by minor skin irregularities (a pimple, scab, or rough patch), stress, or boredom, and provides brief tension relief or satisfaction, but the cycle typically continues despite repeated attempts to stop and despite the resulting skin damage.",
     definition:
       "Excoriation Disorder is defined as recurrent skin picking resulting in skin lesions, with repeated attempts to decrease or stop the behavior, causing clinically significant distress or impairment, and not attributable to a substance, another medical or dermatological condition alone, or better explained by another mental disorder.",
     causes:
@@ -1960,17 +1960,17 @@ export const conditions: Condition[] = [
       {
         question: "Is skin picking related to anxiety?",
         answer:
-          "Often, yes — picking frequently increases during periods of stress or anxiety and can provide temporary tension relief, though it can also occur automatically during boredom or sedentary activity, independent of anxiety.",
+          "Often, yes, picking frequently increases during periods of stress or anxiety and can provide temporary tension relief, though it can also occur automatically during boredom or sedentary activity, independent of anxiety.",
       },
       {
         question: "What triggers skin-picking episodes?",
         answer:
-          "Picking is often triggered by a real or perceived skin irregularity — a pimple, scab, or rough patch — as well as stress, anxiety, or boredom during sedentary activities, providing brief tension relief that reinforces the cycle.",
+          "Picking is often triggered by a real or perceived skin irregularity (a pimple, scab, or rough patch) as well as stress, anxiety, or boredom during sedentary activities, providing brief tension relief that reinforces the cycle.",
       },
       {
         question: "Can excoriation disorder cause skin infections?",
         answer:
-          "Yes. Repeated picking can break the skin barrier and introduce bacteria, leading to infection — signs like increasing redness, warmth, pus, or fever at a picking site need prompt medical attention.",
+          "Yes. Repeated picking can break the skin barrier and introduce bacteria, leading to infection, signs like increasing redness, warmth, pus, or fever at a picking site need prompt medical attention.",
       },
       {
         question: "Is excoriation disorder related to trichotillomania?",
@@ -2019,13 +2019,13 @@ export const conditions: Condition[] = [
     nepaliMeaning: { term: "डिप्रेसन / निराशा रोग", meaning: "कम्तीमा दुई हप्तासम्म रहने गहिरो उदासी, रुचि हराउने र दैनिक कामकाजमा असर पार्ने मानसिक अवस्था।" },
     slug: "major-depressive-disorder",
     doctorsApproach:
-      "With major depression, my first priority in the room is simply making sure someone doesn't feel judged for how flat or exhausted they've become — many patients apologize for their own symptoms before I've asked a single question. I match the treatment to severity: therapy alone for milder presentations, and a combination of an antidepressant with CBT or interpersonal therapy when sleep, appetite, and functioning have been badly affected for weeks. I explain honestly that antidepressants take a few weeks to show their full effect, and that depression carries a real chance of returning, which is why we keep a maintenance plan in place even after someone feels better.",
+      "With major depression, my first priority in the room is simply making sure someone doesn't feel judged for how flat or exhausted they've become, many patients apologize for their own symptoms before I've asked a single question. I match the treatment to severity: therapy alone for milder presentations, and a combination of an antidepressant with CBT or interpersonal therapy when sleep, appetite, and functioning have been badly affected for weeks. I explain honestly that antidepressants take a few weeks to show their full effect, and that depression carries a real chance of returning, which is why we keep a maintenance plan in place even after someone feels better.",
     title: "Major Depressive Disorder (MDD)",
     category: "Depressive Disorders",
     shortDescription:
       "Persistent low mood and/or loss of interest lasting two weeks or more, with physical and cognitive symptoms that significantly affect daily functioning.",
     overview:
-      "Major Depressive Disorder is one of the most common and disabling psychiatric conditions worldwide. It is characterized by episodes of persistent low mood and/or a marked loss of interest or pleasure in activities (anhedonia), accompanied by a range of physical symptoms — changes in sleep, appetite, and energy — and cognitive symptoms such as poor concentration, feelings of worthlessness, and, in more severe cases, thoughts of death or suicide. Episodes may occur once or recur throughout life, and severity ranges from mild to severe, occasionally with psychotic features.",
+      "Major Depressive Disorder is one of the most common and disabling psychiatric conditions worldwide. It is characterized by episodes of persistent low mood and/or a marked loss of interest or pleasure in activities (anhedonia), accompanied by a range of physical symptoms (changes in sleep, appetite, and energy) and cognitive symptoms such as poor concentration, feelings of worthlessness, and, in more severe cases, thoughts of death or suicide. Episodes may occur once or recur throughout life, and severity ranges from mild to severe, occasionally with psychotic features.",
     definition:
       "MDD is diagnosed when five or more specific symptoms are present during the same two-week period, representing a change from previous functioning, with at least one symptom being either depressed mood or loss of interest/pleasure. The symptoms cause clinically significant distress or impairment and are not attributable to a substance or another medical condition, and there has been no history of a manic or hypomanic episode.",
     causes:
@@ -2042,7 +2042,7 @@ export const conditions: Condition[] = [
       "Low social support or social isolation",
     ],
     brainMechanisms:
-      "The classic 'monoamine hypothesis' proposes reduced availability or signaling of serotonin, noradrenaline, and dopamine as central to depression, which underlies why antidepressants targeting these systems are effective. Chronic stress and elevated cortisol are associated with reduced hippocampal volume and impaired neuroplasticity, while the prefrontal cortex — involved in regulating mood and emotional responses — often shows reduced activity, alongside amygdala hyperactivity in response to negative stimuli. Emerging research also implicates neuroinflammation and disrupted connectivity within brain networks involved in self-referential thinking.",
+      "The classic 'monoamine hypothesis' proposes reduced availability or signaling of serotonin, noradrenaline, and dopamine as central to depression, which underlies why antidepressants targeting these systems are effective. Chronic stress and elevated cortisol are associated with reduced hippocampal volume and impaired neuroplasticity, while the prefrontal cortex (involved in regulating mood and emotional responses) often shows reduced activity, alongside amygdala hyperactivity in response to negative stimuli. Emerging research also implicates neuroinflammation and disrupted connectivity within brain networks involved in self-referential thinking.",
     symptoms: [
       "Depressed mood most of the day, nearly every day",
       "Markedly diminished interest or pleasure in almost all activities (anhedonia)",
@@ -2101,7 +2101,7 @@ export const conditions: Condition[] = [
       "Prioritize sunlight exposure and time outdoors where possible",
     ],
     prognosis:
-      "MDD is highly treatable, with most people experiencing substantial improvement with appropriate treatment. However, depression has a significant risk of recurrence — over 50% after a first episode, and higher after multiple episodes — which is why maintenance treatment is often recommended for people with recurrent depression, even after symptoms resolve.",
+      "MDD is highly treatable, with most people experiencing substantial improvement with appropriate treatment. However, depression has a significant risk of recurrence (over 50% after a first episode, and higher after multiple episodes) which is why maintenance treatment is often recommended for people with recurrent depression, even after symptoms resolve.",
     prevention: [
       "Early treatment of emerging or subclinical depressive symptoms",
       "Ongoing stress management and building social support",
@@ -2109,12 +2109,12 @@ export const conditions: Condition[] = [
       "Addressing modifiable risk factors such as chronic sleep disruption or excessive alcohol use",
     ],
     familyGuidance:
-      "Understand depression as a genuine medical illness, not a sign of weakness or a mood the person can simply choose to change. Avoid dismissive statements such as 'just cheer up' or 'think positive,' which can deepen feelings of guilt and isolation. Encourage — without forcing — engagement in activities and treatment, support medication adherence, and take any mention of suicidal thoughts seriously and seek help immediately. Caring for a depressed family member is also demanding, and caregivers benefit from their own support.",
+      "Understand depression as a genuine medical illness, not a sign of weakness or a mood the person can simply choose to change. Avoid dismissive statements such as 'just cheer up' or 'think positive,' which can deepen feelings of guilt and isolation. Encourage (without forcing) engagement in activities and treatment, support medication adherence, and take any mention of suicidal thoughts seriously and seek help immediately. Caring for a depressed family member is also demanding, and caregivers benefit from their own support.",
     faqs: [
       {
         question: "Is depression just deep sadness?",
         answer:
-          "No. While sadness is one feature, MDD involves a cluster of physical and cognitive symptoms — sleep and appetite changes, loss of interest, poor concentration, and sometimes suicidal thoughts — persisting for two weeks or more and significantly affecting functioning.",
+          "No. While sadness is one feature, MDD involves a cluster of physical and cognitive symptoms (sleep and appetite changes, loss of interest, poor concentration, and sometimes suicidal thoughts) persisting for two weeks or more and significantly affecting functioning.",
       },
       {
         question: "How long does antidepressant treatment take to work?",
@@ -2139,12 +2139,12 @@ export const conditions: Condition[] = [
       {
         question: "When should I seek help for depression?",
         answer:
-          "Seek help when low mood, loss of interest, or other symptoms persist for two weeks or more and interfere with work, relationships, or daily functioning — or immediately if you have any thoughts of self-harm or suicide.",
+          "Seek help when low mood, loss of interest, or other symptoms persist for two weeks or more and interfere with work, relationships, or daily functioning, or immediately if you have any thoughts of self-harm or suicide.",
       },
       {
         question: "Can depression be treated without medication?",
         answer:
-          "Yes, for mild-to-moderate depression, psychotherapy alone — particularly CBT or Interpersonal Therapy — is often effective. Moderate-to-severe depression generally responds best to a combination of therapy and medication.",
+          "Yes, for mild-to-moderate depression, psychotherapy alone (particularly CBT or Interpersonal Therapy) is often effective. Moderate-to-severe depression generally responds best to a combination of therapy and medication.",
       },
       {
         question: "How long does depression treatment take overall?",
@@ -2159,7 +2159,7 @@ export const conditions: Condition[] = [
       {
         question: "Can depression return after recovery?",
         answer:
-          "Yes. Depression has a significant recurrence risk — over 50% after a first episode, higher after subsequent episodes — which is why maintenance treatment and ongoing monitoring are often recommended even after full recovery.",
+          "Yes. Depression has a significant recurrence risk (over 50% after a first episode, higher after subsequent episodes) which is why maintenance treatment and ongoing monitoring are often recommended even after full recovery.",
       },
       {
         question: "What lifestyle changes help depression?",
@@ -2180,7 +2180,7 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "Depression is a sign of personal weakness.",
-        fact: "Depression is a medical condition involving genuine changes in brain chemistry and function — it is not a character flaw or lack of willpower.",
+        fact: "Depression is a medical condition involving genuine changes in brain chemistry and function. It is not a character flaw or lack of willpower.",
       },
       {
         myth: "Antidepressants change your personality or make you feel 'fake happy.'",
@@ -2188,7 +2188,7 @@ export const conditions: Condition[] = [
       },
       {
         myth: "You can just 'snap out of' depression if you try hard enough.",
-        fact: "Depression involves real physiological changes that willpower alone cannot reverse — appropriate treatment meaningfully changes the underlying biology and thought patterns.",
+        fact: "Depression involves real physiological changes that willpower alone cannot reverse, appropriate treatment meaningfully changes the underlying biology and thought patterns.",
       },
     ],
     urgentCare:
@@ -2203,13 +2203,13 @@ export const conditions: Condition[] = [
     diagram: {
       src: "/images/diagrams/depression-spiral.webp",
       alt: "Diagram of the depression spiral: low mood, withdrawal from activity, less pleasure and reward, and lower mood looping back",
-      caption: "The depression spiral (behavioral activation cycle): low mood leads to withdrawal and less reward, which lowers mood further — small, meaningful actions break the cycle.",
+      caption: "The depression spiral (behavioral activation cycle): low mood leads to withdrawal and less reward, which lowers mood further, small, meaningful actions break the cycle.",
     },
   },
   {
     slug: "persistent-depressive-disorder",
     doctorsApproach:
-      "Persistent Depressive Disorder is the one where patients most often tell me they thought this low, flat baseline was simply their personality, not something treatable — so the first real work is helping them recognize that two years or more of this isn't how they're supposed to feel. Because it's such a long-standing pattern, I generally recommend combining medication with therapy from the start rather than trying one alone, and I'm upfront that it may take a longer trial than for a typical depressive episode before we see the shift. Recognizing the problem early, rather than years into it, tends to make the biggest difference to how quickly things improve.",
+      "Persistent Depressive Disorder is the one where patients most often tell me they thought this low, flat baseline was simply their personality, not something treatable, so the first real work is helping them recognize that two years or more of this isn't how they're supposed to feel. Because it's such a long-standing pattern, I generally recommend combining medication with therapy from the start rather than trying one alone, and I'm upfront that it may take a longer trial than for a typical depressive episode before we see the shift. Recognizing the problem early, rather than years into it, tends to make the biggest difference to how quickly things improve.",
     title: "Persistent Depressive Disorder (Dysthymia)",
     category: "Depressive Disorders",
     shortDescription:
@@ -2228,7 +2228,7 @@ export const conditions: Condition[] = [
       "Chronic medical illness",
     ],
     brainMechanisms:
-      "Persistent Depressive Disorder involves similar monoamine and HPA-axis dysregulation as Major Depressive Disorder, but the chronicity suggests a more stable, trait-like pattern of dysregulation rather than an acute, episodic disruption — which may partly explain why standard antidepressant trials sometimes need to be longer before a response is judged.",
+      "Persistent Depressive Disorder involves similar monoamine and HPA-axis dysregulation as Major Depressive Disorder, but the chronicity suggests a more stable, trait-like pattern of dysregulation rather than an acute, episodic disruption, which may partly explain why standard antidepressant trials sometimes need to be longer before a response is judged.",
     symptoms: [
       "Chronic low mood present most of the day, more days than not",
       "Poor appetite or overeating",
@@ -2247,7 +2247,7 @@ export const conditions: Condition[] = [
       "Not better explained by a psychotic disorder, and no history of mania/hypomania",
     ],
     differentialDiagnosis: [
-      { name: "Major Depressive Disorder", note: "MDD is typically more acute and episodic, whereas Persistent Depressive Disorder is continuous and chronic — the two can co-occur as 'double depression.'" },
+      { name: "Major Depressive Disorder", note: "MDD is typically more acute and episodic, whereas Persistent Depressive Disorder is continuous and chronic, the two can co-occur as 'double depression.'" },
       { name: "Bipolar II Disorder", note: "Screening for past hypomanic episodes is essential before assuming a purely depressive course." },
       { name: "Personality disorders", note: "Chronic low self-esteem and negative self-view can overlap with certain personality disorder features, requiring careful longitudinal assessment." },
       { name: "Chronic medical illness with secondary depression", note: "Ongoing physical illness can produce a similarly chronic low mood; both conditions may need concurrent management." },
@@ -2276,29 +2276,29 @@ export const conditions: Condition[] = [
       "Tracking mood over time to recognize that the chronic low mood is not simply 'personality' but a treatable pattern",
     ],
     prognosis:
-      "Persistent Depressive Disorder follows a chronic course, but responds well to a sustained combination of psychotherapy and medication. Because symptoms have often been present so long, treatment engagement can be delayed until the person recognizes their baseline mood is not normal — earlier recognition generally leads to a better outcome.",
+      "Persistent Depressive Disorder follows a chronic course, but responds well to a sustained combination of psychotherapy and medication. Because symptoms have often been present so long, treatment engagement can be delayed until the person recognizes their baseline mood is not normal, earlier recognition generally leads to a better outcome.",
     prevention: [
       "Early identification and treatment of childhood or adolescent depressive symptoms before they become chronic",
       "Addressing chronic family or life stressors that maintain low mood",
       "Treating co-occurring anxiety or other psychiatric conditions promptly",
     ],
     familyGuidance:
-      "Recognize that persistent low mood, even without the dramatic presentation of an acute depressive episode, is a real and treatable illness — not simply a pessimistic or difficult personality. Because the person may have normalized feeling this way for years, gentle encouragement to seek assessment can be especially valuable, along with patience, since chronic depression often takes longer to respond fully to treatment than an acute episode.",
+      "Recognize that persistent low mood, even without the dramatic presentation of an acute depressive episode, is a real and treatable illness, not simply a pessimistic or difficult personality. Because the person may have normalized feeling this way for years, gentle encouragement to seek assessment can be especially valuable, along with patience, since chronic depression often takes longer to respond fully to treatment than an acute episode.",
     faqs: [
       {
         question: "How is dysthymia different from just having a naturally pessimistic personality?",
         answer:
-          "Persistent Depressive Disorder involves specific, persistent symptoms — appetite and sleep changes, low energy, poor concentration, hopelessness — that go well beyond a general outlook or temperament, and importantly, it responds to treatment the way an illness does.",
+          "Persistent Depressive Disorder involves specific, persistent symptoms (appetite and sleep changes, low energy, poor concentration, hopelessness) that go well beyond a general outlook or temperament, and importantly, it responds to treatment the way an illness does.",
       },
       {
         question: "Can persistent depressive disorder turn into a major depressive episode?",
         answer:
-          "Yes — this is common enough to have its own term, 'double depression,' where a full major depressive episode occurs on top of the chronic baseline low mood.",
+          "Yes, this is common enough to have its own term, 'double depression,' where a full major depressive episode occurs on top of the chronic baseline low mood.",
       },
       {
         question: "Why did it take me so long to realize something was wrong?",
         answer:
-          "Because the low mood has been present for years, many people come to see it as simply who they are, rather than recognizing it as a treatable medical condition — this is a very common and understandable experience.",
+          "Because the low mood has been present for years, many people come to see it as simply who they are, rather than recognizing it as a treatable medical condition. This is a very common and understandable experience.",
       },
       {
         question: "How is persistent depressive disorder treated differently from major depressive disorder?",
@@ -2356,13 +2356,13 @@ export const conditions: Condition[] = [
   {
     slug: "postpartum-depression",
     doctorsApproach:
-      "For postpartum depression, I always ask directly about bonding with the baby and about intrusive worries, because many mothers are too afraid or ashamed to bring these up unprompted, worried it makes them a bad mother. Treatment is individualized around breastfeeding plans — often starting with interpersonal therapy focused on the huge role transition motherhood involves, and choosing medication options with a good safety profile for breastfeeding when symptoms are more than mild. For mothers who can't easily leave a newborn to come in, I offer this same care over a video consultation. I explain to the whole family, not just the mother, that this is a medical condition that affects bonding and needs prompt treatment, not something to wait out quietly.",
+      "For postpartum depression, I always ask directly about bonding with the baby and about intrusive worries, because many mothers are too afraid or ashamed to bring these up unprompted, worried it makes them a bad mother. Treatment is individualized around breastfeeding plans, often starting with interpersonal therapy focused on the huge role transition motherhood involves, and choosing medication options with a good safety profile for breastfeeding when symptoms are more than mild. For mothers who can't easily leave a newborn to come in, I offer this same care over a video consultation. I explain to the whole family, not just the mother, that this is a medical condition that affects bonding and needs prompt treatment, not something to wait out quietly.",
     title: "Postpartum Depression",
     category: "Depressive Disorders",
     shortDescription:
-      "A depressive episode occurring during pregnancy or in the weeks to months after childbirth — more severe and longer-lasting than the common 'baby blues.'",
+      "A depressive episode occurring during pregnancy or in the weeks to months after childbirth, more severe and longer-lasting than the common 'baby blues.'",
     overview:
-      "Postpartum Depression is a major depressive episode with onset during pregnancy or in the period following childbirth. It is far more intense and longer-lasting than the common 'baby blues' — a brief, mild period of tearfulness and mood swings affecting most new mothers in the first two weeks that resolves on its own. Postpartum depression can affect a mother's ability to care for herself and her baby, interfere with bonding, and, if untreated, can affect infant development, making early recognition and treatment especially important.",
+      "Postpartum Depression is a major depressive episode with onset during pregnancy or in the period following childbirth. It is far more intense and longer-lasting than the common 'baby blues', a brief, mild period of tearfulness and mood swings affecting most new mothers in the first two weeks that resolves on its own. Postpartum depression can affect a mother's ability to care for herself and her baby, interfere with bonding, and, if untreated, can affect infant development, making early recognition and treatment especially important.",
     definition:
       "Clinically, postpartum depression refers to a major depressive episode with onset during pregnancy or within the weeks to months following delivery (DSM-5 specifies onset during pregnancy or within 4 weeks postpartum, though screening and clinical concern commonly extend to 12 months after birth), meeting standard criteria for a major depressive episode with the additional context of the peripartum period.",
     causes:
@@ -2379,7 +2379,7 @@ export const conditions: Condition[] = [
       "Severe sleep deprivation",
     ],
     brainMechanisms:
-      "The rapid postpartum fall in allopregnanolone — a neurosteroid that normally enhances calming GABA-A receptor activity — is a key mechanism specific to postpartum depression, which is why neurosteroid-based treatments (brexanolone, zuranolone) were specifically developed and approved for this condition. This combines with the same serotonin and HPA-axis dysregulation seen in major depression more broadly, along with heightened sensitivity to the hormonal shifts of the peripartum period in vulnerable individuals.",
+      "The rapid postpartum fall in allopregnanolone (a neurosteroid that normally enhances calming GABA-A receptor activity) is a key mechanism specific to postpartum depression, which is why neurosteroid-based treatments (brexanolone, zuranolone) were specifically developed and approved for this condition. This combines with the same serotonin and HPA-axis dysregulation seen in major depression more broadly, along with heightened sensitivity to the hormonal shifts of the peripartum period in vulnerable individuals.",
     symptoms: [
       "Persistent sadness or low mood beyond the first two weeks after delivery",
       "Loss of interest in the baby or usual activities",
@@ -2404,14 +2404,14 @@ export const conditions: Condition[] = [
       { name: "Normal adjustment to parenthood", note: "New parenthood is genuinely exhausting and stressful; postpartum depression is distinguished by the severity, persistence, and pervasiveness of depressive symptoms beyond typical adjustment difficulty." },
     ],
     investigations: [
-      "Edinburgh Postnatal Depression Scale (EPDS) — a validated screening tool used at postnatal checkups",
+      "Edinburgh Postnatal Depression Scale (EPDS), a validated screening tool used at postnatal checkups",
       "Thyroid function tests",
       "Clinical interview assessing mood, bonding, and any intrusive thoughts",
       "Careful screening for suicidal ideation and any thoughts of harm toward the infant",
       "Screening for psychotic symptoms to exclude postpartum psychosis",
     ],
     treatmentOverview:
-      "Psychotherapy — particularly Interpersonal Therapy, given its focus on role transitions and relationship changes — is effective for mild-to-moderate postpartum depression and is often preferred as a first step, especially considering breastfeeding. SSRIs are used for moderate-to-severe cases, with several considered relatively compatible with breastfeeding. Newer, specifically approved treatments (brexanolone infusion, zuranolone tablets) offer more rapid relief for moderate-to-severe postpartum depression.",
+      "Psychotherapy (particularly Interpersonal Therapy, given its focus on role transitions and relationship changes) is effective for mild-to-moderate postpartum depression and is often preferred as a first step, especially considering breastfeeding. SSRIs are used for moderate-to-severe cases, with several considered relatively compatible with breastfeeding. Newer, specifically approved treatments (brexanolone infusion, zuranolone tablets) offer more rapid relief for moderate-to-severe postpartum depression.",
     medications: [
       { name: "SSRIs (e.g., sertraline)", note: "Often preferred given a relatively favorable profile for use during breastfeeding, though the choice is individualized with the treating psychiatrist." },
       { name: "Brexanolone (IV infusion)", note: "A neurosteroid specifically approved for moderate-to-severe postpartum depression, administered under close medical supervision." },
@@ -2438,7 +2438,7 @@ export const conditions: Condition[] = [
       "Considering prophylactic treatment discussion for those with a strong prior history of postpartum depression",
     ],
     familyGuidance:
-      "Postpartum depression is a medical condition, not a reflection of a mother's love for her baby or her capability as a parent — this reassurance matters greatly given how much guilt and shame mothers often feel. Partners and family can help most by providing practical support (night feeds, household tasks), encouraging rest, and taking any expression of hopelessness or thoughts of harm to herself or the baby seriously, seeking help immediately rather than waiting to see if it passes.",
+      "Postpartum depression is a medical condition, not a reflection of a mother's love for her baby or her capability as a parent. This reassurance matters greatly given how much guilt and shame mothers often feel. Partners and family can help most by providing practical support (night feeds, household tasks), encouraging rest, and taking any expression of hopelessness or thoughts of harm to herself or the baby seriously, seeking help immediately rather than waiting to see if it passes.",
     faqs: [
       {
         question: "Is this just the baby blues?",
@@ -2453,12 +2453,12 @@ export const conditions: Condition[] = [
       {
         question: "Will I still be able to bond with my baby?",
         answer:
-          "Yes. Difficulty bonding is a recognized symptom of postpartum depression, not a permanent state — with treatment, most mothers find that bonding improves significantly as their depression lifts.",
+          "Yes. Difficulty bonding is a recognized symptom of postpartum depression, not a permanent state, with treatment, most mothers find that bonding improves significantly as their depression lifts.",
       },
       {
-        question: "I've had intrusive thoughts about something bad happening to my baby — does this mean I'll act on them?",
+        question: "I've had intrusive thoughts about something bad happening to my baby, does this mean I'll act on them?",
         answer:
-          "Unwanted, distressing intrusive thoughts are common in postpartum depression and anxiety and are almost always the opposite of what a mother wants — they are a symptom to discuss openly with your psychiatrist, not a sign of intent to harm.",
+          "Unwanted, distressing intrusive thoughts are common in postpartum depression and anxiety and are almost always the opposite of what a mother wants. They are a symptom to discuss openly with your psychiatrist, not a sign of intent to harm.",
       },
       {
         question: "How soon after delivery can postpartum depression start?",
@@ -2494,11 +2494,11 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "Postpartum depression means you don't love your baby.",
-        fact: "Postpartum depression is a medical condition that affects mood and bonding — it says nothing about a mother's love or intentions toward her child.",
+        fact: "Postpartum depression is a medical condition that affects mood and bonding. It says nothing about a mother's love or intentions toward her child.",
       },
       {
         myth: "Only 'weak' or 'unprepared' mothers get postpartum depression.",
-        fact: "Postpartum depression can affect any new mother regardless of preparation, personality, or prior resilience — it results from a combination of hormonal, biological, and psychosocial factors.",
+        fact: "Postpartum depression can affect any new mother regardless of preparation, personality, or prior resilience. It results from a combination of hormonal, biological, and psychosocial factors.",
       },
       {
         myth: "It will just go away on its own with time.",
@@ -2506,9 +2506,9 @@ export const conditions: Condition[] = [
       },
     ],
     urgentCare:
-      "Seek immediate emergency care for any thoughts of harming herself or the baby, or for symptoms of postpartum psychosis — hallucinations, delusions, confusion, or severely disorganized behavior — which is a psychiatric emergency requiring immediate hospitalization.",
+      "Seek immediate emergency care for any thoughts of harming herself or the baby, or for symptoms of postpartum psychosis (hallucinations, delusions, confusion, or severely disorganized behavior) which is a psychiatric emergency requiring immediate hospitalization.",
     references: [
-      "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR) — peripartum onset specifier.",
+      "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR), peripartum onset specifier.",
       "American College of Obstetricians and Gynecologists (ACOG). Screening and Diagnosis of Mental Health Conditions During Pregnancy and Postpartum.",
       "World Health Organization. Maternal mental health.",
     ],
@@ -2522,7 +2522,7 @@ export const conditions: Condition[] = [
     shortDescription:
       "Recurrent depressive episodes that follow a seasonal pattern, most commonly beginning in fall or winter and resolving by spring, linked to reduced sunlight exposure.",
     overview:
-      "Seasonal Affective Disorder describes a pattern in which major depressive episodes recur at the same time each year — most commonly during fall and winter months, with full remission by spring or summer — and is understood to be closely linked to reduced sunlight exposure and its effects on the body's internal circadian rhythm. A much less common summer pattern also exists, presenting differently with agitation and insomnia rather than the more typical winter 'slowing down' pattern.",
+      "Seasonal Affective Disorder describes a pattern in which major depressive episodes recur at the same time each year (most commonly during fall and winter months, with full remission by spring or summer) and is understood to be closely linked to reduced sunlight exposure and its effects on the body's internal circadian rhythm. A much less common summer pattern also exists, presenting differently with agitation and insomnia rather than the more typical winter 'slowing down' pattern.",
     definition:
       "SAD is not a separate diagnosis in DSM-5, but rather a 'seasonal pattern' specifier applied to Major Depressive Disorder (or, less commonly, Bipolar Disorder), defined by a regular temporal relationship between the onset of depressive episodes and a particular time of year, full remission (or in bipolar disorder, a shift to mania/hypomania) at a characteristic time of year, this pattern being demonstrated over at least two consecutive years, and seasonal episodes substantially outnumbering any non-seasonal episodes across the person's lifetime.",
     causes:
@@ -2536,7 +2536,7 @@ export const conditions: Condition[] = [
       "Occupations involving limited daylight exposure (indoor work, night shifts)",
     ],
     brainMechanisms:
-      "Reduced winter light exposure is thought to cause a 'phase delay' in melatonin secretion timing, disrupting the alignment between the internal circadian clock and the external light-dark cycle. Additionally, seasonal changes in serotonin transporter density affect how much serotonin remains available for mood regulation, with transporter activity peaking (and available serotonin dropping) during darker winter months — providing a biological basis for both the seasonal symptom pattern and the effectiveness of light therapy.",
+      "Reduced winter light exposure is thought to cause a 'phase delay' in melatonin secretion timing, disrupting the alignment between the internal circadian clock and the external light-dark cycle. Additionally, seasonal changes in serotonin transporter density affect how much serotonin remains available for mood regulation, with transporter activity peaking (and available serotonin dropping) during darker winter months, providing a biological basis for both the seasonal symptom pattern and the effectiveness of light therapy.",
     symptoms: [
       "Winter pattern (most common): low mood, low energy and fatigue, increased sleep (hypersomnia), increased appetite with carbohydrate cravings, weight gain, and social withdrawal",
       "Summer pattern (less common): agitation, insomnia, decreased appetite, weight loss, and increased anxiety",
@@ -2562,7 +2562,7 @@ export const conditions: Condition[] = [
       "Sleep assessment where hypersomnia or sleep-disordered breathing is suspected",
     ],
     treatmentOverview:
-      "Bright light therapy — typically 10,000 lux for 20–30 minutes each morning — is the first-line, specifically evidence-based treatment for winter-pattern SAD. Antidepressant medication, particularly extended-release bupropion (specifically approved for SAD prevention), and CBT adapted for seasonal depression (CBT-SAD) are also effective, and treatments are often started proactively before the expected seasonal onset.",
+      "Bright light therapy (typically 10,000 lux for 20–30 minutes each morning) is the first-line, specifically evidence-based treatment for winter-pattern SAD. Antidepressant medication, particularly extended-release bupropion (specifically approved for SAD prevention), and CBT adapted for seasonal depression (CBT-SAD) are also effective, and treatments are often started proactively before the expected seasonal onset.",
     medications: [
       { name: "Bupropion (extended-release)", note: "Specifically approved for the prevention of seasonal major depressive episodes, typically started in early fall." },
       { name: "SSRIs", note: "Effective for seasonal depressive episodes, similar to their use in non-seasonal MDD." },
@@ -2592,7 +2592,7 @@ export const conditions: Condition[] = [
       {
         question: "Is SAD just 'winter blues'?",
         answer:
-          "SAD is more than simply feeling low in winter — it involves a full depressive episode with significant impact on functioning, occurring on a recognizable seasonal pattern for two or more years, and it responds to specific treatments like light therapy.",
+          "SAD is more than simply feeling low in winter. It involves a full depressive episode with significant impact on functioning, occurring on a recognizable seasonal pattern for two or more years, and it responds to specific treatments like light therapy.",
       },
       {
         question: "How long do I need to use a light therapy box each day?",
@@ -2602,12 +2602,12 @@ export const conditions: Condition[] = [
       {
         question: "Does seasonal affective disorder happen in summer too?",
         answer:
-          "Yes, though it's much less common — summer-pattern SAD presents differently, with agitation, insomnia, reduced appetite, and increased anxiety, rather than the low-energy, oversleeping pattern typical of winter SAD.",
+          "Yes, though it's much less common, summer-pattern SAD presents differently, with agitation, insomnia, reduced appetite, and increased anxiety, rather than the low-energy, oversleeping pattern typical of winter SAD.",
       },
       {
         question: "Does seasonal affective disorder need to be treated every year?",
         answer:
-          "Because the pattern is predictable and recurrent, most people benefit from starting treatment — light therapy or medication — proactively each year before the usual seasonal onset, rather than waiting for symptoms to develop first.",
+          "Because the pattern is predictable and recurrent, most people benefit from starting treatment (light therapy or medication) proactively each year before the usual seasonal onset, rather than waiting for symptoms to develop first.",
       },
       {
         question: "Can moving to a place with less sunlight cause SAD to develop?",
@@ -2617,7 +2617,7 @@ export const conditions: Condition[] = [
       {
         question: "Is vitamin D deficiency the cause of seasonal affective disorder?",
         answer:
-          "Vitamin D deficiency is common in people with SAD and may contribute, but current evidence doesn't support vitamin D supplementation alone as an effective treatment — light therapy and, when needed, medication remain first-line.",
+          "Vitamin D deficiency is common in people with SAD and may contribute, but current evidence doesn't support vitamin D supplementation alone as an effective treatment, light therapy and, when needed, medication remain first-line.",
       },
       {
         question: "Can antidepressants alone treat SAD without light therapy?",
@@ -2653,20 +2653,20 @@ export const conditions: Condition[] = [
     urgentCare:
       "Seek urgent psychiatric care for suicidal thoughts during a seasonal depressive episode, or if symptoms are not improving with light therapy or first-line treatment and require specialist reassessment.",
     references: [
-      "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR) — seasonal pattern specifier.",
+      "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR), seasonal pattern specifier.",
       "National Institute of Mental Health (NIMH). Seasonal Affective Disorder.",
     ],
   },
   {
     slug: "bipolar-i-disorder",
     doctorsApproach:
-      "With Bipolar I, one of my first conversations is about recognizing a patient's own early warning signs — changes in sleep, spending, or talkativeness — because catching an episode early makes an enormous difference to how disruptive it becomes. Lithium remains my usual starting point given how well-established it is for both acute mania and long-term stability, though the choice is individualized and requires regular blood level and kidney/thyroid monitoring, which I build into every follow-up visit. I involve family in understanding the warning signs too, and, as a psychiatrist, I'm cautious about antidepressants used alone, since they can destabilize mood without a mood stabilizer alongside them.",
+      "With Bipolar I, one of my first conversations is about recognizing a patient's own early warning signs (changes in sleep, spending, or talkativeness) because catching an episode early makes an enormous difference to how disruptive it becomes. Lithium remains my usual starting point given how well-established it is for both acute mania and long-term stability, though the choice is individualized and requires regular blood level and kidney/thyroid monitoring, which I build into every follow-up visit. I involve family in understanding the warning signs too, and, as a psychiatrist, I'm cautious about antidepressants used alone, since they can destabilize mood without a mood stabilizer alongside them.",
     title: "Bipolar I Disorder",
     category: "Bipolar and Related Disorders",
     shortDescription:
-      "Defined by at least one full manic episode — a sustained period of elevated or irritable mood, high energy, and impaired judgment — usually alongside episodes of depression.",
+      "Defined by at least one full manic episode (a sustained period of elevated or irritable mood, high energy, and impaired judgment) usually alongside episodes of depression.",
     overview:
-      "Bipolar I Disorder is defined by the occurrence of at least one manic episode: a distinct period of abnormally elevated, expansive, or irritable mood combined with a marked increase in energy and activity, severe enough to cause significant impairment, require hospitalization, or involve psychotic features. While most people with Bipolar I also experience major depressive episodes over their lifetime, depression is not required for the diagnosis — a single manic episode is sufficient. Between episodes, many people return to their usual level of functioning, though the illness carries a substantial risk of relapse and, notably, one of the highest suicide risks of any psychiatric condition.",
+      "Bipolar I Disorder is defined by the occurrence of at least one manic episode: a distinct period of abnormally elevated, expansive, or irritable mood combined with a marked increase in energy and activity, severe enough to cause significant impairment, require hospitalization, or involve psychotic features. While most people with Bipolar I also experience major depressive episodes over their lifetime, depression is not required for the diagnosis, a single manic episode is sufficient. Between episodes, many people return to their usual level of functioning, though the illness carries a substantial risk of relapse and, notably, one of the highest suicide risks of any psychiatric condition.",
     definition:
       "Bipolar I Disorder requires at least one manic episode: a distinct period lasting at least one week (or any duration if hospitalization is required) of abnormally and persistently elevated, expansive, or irritable mood and increased goal-directed activity or energy, accompanied by three or more (four if the mood is only irritable) characteristic symptoms, causing marked impairment in functioning, necessitating hospitalization, or including psychotic features.",
     causes:
@@ -2730,14 +2730,14 @@ export const conditions: Condition[] = [
       { name: "Cognitive Behavioral Therapy", note: "Used as an adjunct, particularly for managing depressive symptoms and relapse prevention." },
     ],
     lifestyleAdvice: [
-      "Maintain a strict, regular sleep schedule — sleep deprivation is one of the most powerful triggers of mania",
+      "Maintain a strict, regular sleep schedule, sleep deprivation is one of the most powerful triggers of mania",
       "Avoid alcohol and recreational drugs, which can destabilize mood",
       "Track mood, sleep, and energy daily to notice early warning signs",
       "Maintain consistent daily routines and manage stress proactively",
       "Prioritize medication adherence even when feeling well, since stopping treatment is a leading cause of relapse",
     ],
     prognosis:
-      "Bipolar I Disorder is a chronic, relapsing condition, but with consistent treatment — especially lithium or another mood stabilizer — many people achieve good long-term functional stability. Left untreated, the illness tends to have a high relapse rate and can lead to progressive functional decline. Suicide risk is significantly elevated compared to the general population, making ongoing treatment and monitoring especially important.",
+      "Bipolar I Disorder is a chronic, relapsing condition, but with consistent treatment (especially lithium or another mood stabilizer) many people achieve good long-term functional stability. Left untreated, the illness tends to have a high relapse rate and can lead to progressive functional decline. Suicide risk is significantly elevated compared to the general population, making ongoing treatment and monitoring especially important.",
     prevention: [
       "Early recognition and treatment of the first manic or depressive episode",
       "Consistent maintenance mood stabilizer treatment, even during periods of stability",
@@ -2746,12 +2746,12 @@ export const conditions: Condition[] = [
       "Family psychoeducation to recognize early prodromal signs of relapse",
     ],
     familyGuidance:
-      "Learn the early warning signs of both mania (reduced sleep need, increased spending, grandiosity, irritability) and depression, since early intervention can prevent a full-blown episode. Avoid taking behavior during an acute episode personally — it is driven by the illness, not the person's true character or feelings toward you. Medication adherence is often the biggest challenge, since a person feeling well (or even mildly elevated) may feel they no longer need treatment; gentle, consistent support and involvement in a relapse-prevention plan is more effective than confrontation. Have a safety plan in place for periods of acute risk.",
+      "Learn the early warning signs of both mania (reduced sleep need, increased spending, grandiosity, irritability) and depression, since early intervention can prevent a full-blown episode. Avoid taking behavior during an acute episode personally. It is driven by the illness, not the person's true character or feelings toward you. Medication adherence is often the biggest challenge, since a person feeling well (or even mildly elevated) may feel they no longer need treatment; gentle, consistent support and involvement in a relapse-prevention plan is more effective than confrontation. Have a safety plan in place for periods of acute risk.",
     faqs: [
       {
         question: "Is bipolar disorder just having frequent mood swings?",
         answer:
-          "No. Bipolar I involves sustained episodes of mania or depression lasting days to weeks, not rapid hour-to-hour mood changes — this is a key difference from the common, informal use of 'bipolar' to describe general moodiness.",
+          "No. Bipolar I involves sustained episodes of mania or depression lasting days to weeks, not rapid hour-to-hour mood changes. This is a key difference from the common, informal use of 'bipolar' to describe general moodiness.",
       },
       {
         question: "Will I need medication for the rest of my life?",
@@ -2771,7 +2771,7 @@ export const conditions: Condition[] = [
       {
         question: "What are the symptoms of bipolar disorder?",
         answer:
-          "Bipolar I involves at least one manic episode — elevated or irritable mood, decreased need for sleep, grandiosity, racing thoughts and risky behavior — usually alongside depressive episodes with low mood, fatigue and loss of interest.",
+          "Bipolar I involves at least one manic episode (elevated or irritable mood, decreased need for sleep, grandiosity, racing thoughts and risky behavior) usually alongside depressive episodes with low mood, fatigue and loss of interest.",
       },
       {
         question: "How is bipolar disorder diagnosed?",
@@ -2781,12 +2781,12 @@ export const conditions: Condition[] = [
       {
         question: "Can bipolar disorder be cured?",
         answer:
-          "Bipolar disorder is a chronic condition without a permanent cure, but with consistent treatment — particularly mood stabilizers like lithium — most people achieve substantial symptom control and long periods of stability.",
+          "Bipolar disorder is a chronic condition without a permanent cure, but with consistent treatment (particularly mood stabilizers like lithium) most people achieve substantial symptom control and long periods of stability.",
       },
       {
         question: "Are mood stabilizers a lifelong treatment?",
         answer:
-          "For most people with Bipolar I Disorder, yes — long-term maintenance treatment significantly reduces relapse risk. Stopping medication, even after a long stable period, carries a high risk of a new episode.",
+          "For most people with Bipolar I Disorder, yes, long-term maintenance treatment significantly reduces relapse risk. Stopping medication, even after a long stable period, carries a high risk of a new episode.",
       },
       {
         question: "What triggers mood episodes in bipolar disorder?",
@@ -2807,7 +2807,7 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "People with bipolar disorder swing between moods multiple times a day.",
-        fact: "Manic and depressive episodes in bipolar I disorder typically last days to weeks, not hours — rapid within-day mood shifts point to a different condition, such as a personality disorder.",
+        fact: "Manic and depressive episodes in bipolar I disorder typically last days to weeks, not hours, rapid within-day mood shifts point to a different condition, such as a personality disorder.",
       },
       {
         myth: "People with bipolar disorder are dangerous or violent.",
@@ -2835,17 +2835,17 @@ export const conditions: Condition[] = [
   {
     slug: "bipolar-ii-disorder",
     doctorsApproach:
-      "Bipolar II is frequently missed for years because the hypomanic periods often don't feel like a problem at the time — patients tell me those weeks felt like their best, most productive self, which is exactly why I ask about them carefully rather than only asking about the depression that brought them in. Since depression is usually the more burdensome part of this condition, I lean toward mood stabilizers with good evidence for the depressive phase, like lamotrigine or quetiapine, rather than an antidepressant on its own. We keep a simple mood record together so the pattern becomes visible over time, not just in hindsight.",
+      "Bipolar II is frequently missed for years because the hypomanic periods often don't feel like a problem at the time. Patients tell me those weeks felt like their best, most productive self, which is exactly why I ask about them carefully rather than only asking about the depression that brought them in. Since depression is usually the more burdensome part of this condition, I lean toward mood stabilizers with good evidence for the depressive phase, like lamotrigine or quetiapine, rather than an antidepressant on its own. We keep a simple mood record together so the pattern becomes visible over time, not just in hindsight.",
     title: "Bipolar II Disorder",
     category: "Bipolar and Related Disorders",
     shortDescription:
-      "Defined by at least one hypomanic episode and at least one major depressive episode, without ever experiencing a full manic episode — often misdiagnosed as unipolar depression.",
+      "Defined by at least one hypomanic episode and at least one major depressive episode, without ever experiencing a full manic episode, often misdiagnosed as unipolar depression.",
     overview:
-      "Bipolar II Disorder involves at least one hypomanic episode — a milder, shorter version of mania that does not cause marked impairment, psychosis, or require hospitalization — together with at least one major depressive episode. Depression is often the more prominent and impairing feature of the illness, while hypomania may feel pleasant, productive, or simply like 'a good period,' meaning it frequently goes unreported or unrecognized. This commonly leads to years of misdiagnosis and treatment as unipolar depression before the bipolar pattern is correctly identified.",
+      "Bipolar II Disorder involves at least one hypomanic episode (a milder, shorter version of mania that does not cause marked impairment, psychosis, or require hospitalization) together with at least one major depressive episode. Depression is often the more prominent and impairing feature of the illness, while hypomania may feel pleasant, productive, or simply like 'a good period,' meaning it frequently goes unreported or unrecognized. This commonly leads to years of misdiagnosis and treatment as unipolar depression before the bipolar pattern is correctly identified.",
     definition:
-      "Bipolar II Disorder requires at least one hypomanic episode — a distinct period of abnormally elevated, expansive, or irritable mood and increased activity lasting at least four consecutive days, with three or more (four if irritable only) characteristic symptoms and an unequivocal change in functioning observable by others, but without marked impairment, psychotic features, or hospitalization — together with at least one major depressive episode, and no lifetime history of a full manic episode.",
+      "Bipolar II Disorder requires at least one hypomanic episode, a distinct period of abnormally elevated, expansive, or irritable mood and increased activity lasting at least four consecutive days, with three or more (four if irritable only) characteristic symptoms and an unequivocal change in functioning observable by others, but without marked impairment, psychotic features, or hospitalization, together with at least one major depressive episode, and no lifetime history of a full manic episode.",
     causes:
-      "Bipolar II Disorder shares a genetic and neurobiological basis with Bipolar I Disorder, and family studies show it can run in families either alongside or independently of Bipolar I, suggesting a related but somewhat distinct position on the bipolar spectrum. The same triggers implicated in Bipolar I — sleep disruption, antidepressant use without a mood stabilizer, and the postpartum period — are also relevant.",
+      "Bipolar II Disorder shares a genetic and neurobiological basis with Bipolar I Disorder, and family studies show it can run in families either alongside or independently of Bipolar I, suggesting a related but somewhat distinct position on the bipolar spectrum. The same triggers implicated in Bipolar I (sleep disruption, antidepressant use without a mood stabilizer, and the postpartum period) are also relevant.",
     riskFactors: [
       "Family history of bipolar disorder (Bipolar I or II) or depression",
       "Sleep deprivation",
@@ -2863,7 +2863,7 @@ export const conditions: Condition[] = [
       "Increased goal-directed activity, noticeable to others but without severe impairment",
       "Mildly risky behavior, without the severe consequences seen in full mania",
       "Major depressive episodes, often more frequent and prominent than hypomanic periods",
-      "Depressive episodes sometimes with 'atypical' features — increased sleep and appetite rather than the classic insomnia/appetite loss",
+      "Depressive episodes sometimes with 'atypical' features, increased sleep and appetite rather than the classic insomnia/appetite loss",
     ],
     diagnosticCriteria: [
       "At least one hypomanic episode: 4+ days, 3+ symptoms, an observable change in functioning, but without marked impairment, hospitalization, or psychosis",
@@ -2883,7 +2883,7 @@ export const conditions: Condition[] = [
       "Collateral history from family, often more revealing than self-report for hypomanic periods",
     ],
     treatmentOverview:
-      "Mood stabilizers with particular evidence for the depressive phase — lamotrigine and quetiapine — are central to treatment, since depression is often the more burdensome feature of Bipolar II. Antidepressants are generally avoided as monotherapy and, if used, are combined with a mood stabilizer to reduce the risk of triggering hypomania or destabilizing the mood cycle.",
+      "Mood stabilizers with particular evidence for the depressive phase (lamotrigine and quetiapine) are central to treatment, since depression is often the more burdensome feature of Bipolar II. Antidepressants are generally avoided as monotherapy and, if used, are combined with a mood stabilizer to reduce the risk of triggering hypomania or destabilizing the mood cycle.",
     medications: [
       { name: "Lamotrigine", note: "Particularly effective for preventing depressive episodes in bipolar II disorder." },
       { name: "Quetiapine", note: "Specifically approved for bipolar depression, including in Bipolar II Disorder." },
@@ -2910,12 +2910,12 @@ export const conditions: Condition[] = [
       "Protecting regular sleep patterns",
     ],
     familyGuidance:
-      "Understand that hypomania often feels good to the person experiencing it — increased confidence, productivity, and energy — which can make them reluctant to see it as part of an illness or to adhere to treatment that 'levels out' this state. Help track the pattern over time (noticing the shift from a baseline into hypomania or depression) rather than judging any single mood state in isolation, support consistent treatment, and take depressive-phase safety concerns seriously given the significant depression burden in this condition.",
+      "Understand that hypomania often feels good to the person experiencing it (increased confidence, productivity, and energy) which can make them reluctant to see it as part of an illness or to adhere to treatment that 'levels out' this state. Help track the pattern over time (noticing the shift from a baseline into hypomania or depression) rather than judging any single mood state in isolation, support consistent treatment, and take depressive-phase safety concerns seriously given the significant depression burden in this condition.",
     faqs: [
       {
         question: "Is Bipolar II just a 'milder form' of Bipolar I?",
         answer:
-          "Not necessarily in terms of overall burden — while hypomania is less severe than mania, the depressive episodes in Bipolar II are often more frequent and can be just as severe and impairing as in Bipolar I, including significant suicide risk.",
+          "Not necessarily in terms of overall burden, while hypomania is less severe than mania, the depressive episodes in Bipolar II are often more frequent and can be just as severe and impairing as in Bipolar I, including significant suicide risk.",
       },
       {
         question: "Why was I diagnosed with depression for years before this?",
@@ -2925,7 +2925,7 @@ export const conditions: Condition[] = [
       {
         question: "Can hypomania actually feel enjoyable?",
         answer:
-          "Yes, many people describe hypomania as feeling confident, productive, and energized — which is part of why it often goes unreported to a doctor and why family observation of the pattern over time is so valuable for accurate diagnosis.",
+          "Yes, many people describe hypomania as feeling confident, productive, and energized, which is part of why it often goes unreported to a doctor and why family observation of the pattern over time is so valuable for accurate diagnosis.",
       },
     ],
     mythsVsFacts: [
@@ -2939,7 +2939,7 @@ export const conditions: Condition[] = [
       },
     ],
     urgentCare:
-      "Seek urgent psychiatric care for suicidal thoughts during a depressive episode — a significant risk given how prominent depression is in Bipolar II — or if hypomanic symptoms begin escalating toward a full manic episode, which requires urgent reassessment and treatment adjustment.",
+      "Seek urgent psychiatric care for suicidal thoughts during a depressive episode (a significant risk given how prominent depression is in Bipolar II) or if hypomanic symptoms begin escalating toward a full manic episode, which requires urgent reassessment and treatment adjustment.",
     references: [
       "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR).",
       "World Health Organization. International Classification of Diseases, 11th Revision (ICD-11).",
@@ -2971,10 +2971,10 @@ export const conditions: Condition[] = [
       "A temperamentally cyclothymic disposition (naturally fluctuating energy and mood even before formal diagnosis)",
     ],
     brainMechanisms:
-      "Cyclothymic Disorder is thought to involve similar, but less severe and less sustained, dysregulation of the circadian and limbic mood-regulating circuits implicated in full bipolar disorder — reflecting a milder form of the same underlying neurobiological vulnerability rather than a fundamentally different mechanism.",
+      "Cyclothymic Disorder is thought to involve similar, but less severe and less sustained, dysregulation of the circadian and limbic mood-regulating circuits implicated in full bipolar disorder, reflecting a milder form of the same underlying neurobiological vulnerability rather than a fundamentally different mechanism.",
     symptoms: [
-      "Numerous periods resembling hypomania — elevated mood, increased energy, decreased need for sleep — but not lasting the full four days or reaching full severity",
-      "Numerous periods resembling depression — low mood, low energy — but not lasting the full two weeks or reaching full severity",
+      "Numerous periods resembling hypomania (elevated mood, increased energy, decreased need for sleep) but not lasting the full four days or reaching full severity",
+      "Numerous periods resembling depression (low mood, low energy) but not lasting the full two weeks or reaching full severity",
       "Chronic mood instability rather than distinct episodes with a clear, stable baseline in between",
       "Symptoms present at least half the time over a 2-year period (1 year in children/adolescents)",
     ],
@@ -2986,7 +2986,7 @@ export const conditions: Condition[] = [
       "Criteria for a manic, hypomanic, or major depressive episode have never been met (this would instead indicate Bipolar I or II Disorder)",
     ],
     differentialDiagnosis: [
-      { name: "Bipolar II Disorder", note: "Distinguished by whether full hypomanic and major depressive episodes have occurred — cyclothymia is, by definition, subthreshold to this." },
+      { name: "Bipolar II Disorder", note: "Distinguished by whether full hypomanic and major depressive episodes have occurred, cyclothymia is, by definition, subthreshold to this." },
       { name: "Borderline Personality Disorder", note: "Mood lability in BPD is typically more reactive to interpersonal events and shorter in duration (hours) than the sustained, multi-day pattern in cyclothymia." },
       { name: "Major Depressive Disorder", note: "Considered if clear hypomanic-like periods are not identifiable alongside the depressive symptoms." },
       { name: "ADHD", note: "Shares overlapping features of energy and distractibility, but follows a chronic, non-cyclical course from childhood rather than a fluctuating mood pattern." },
@@ -3031,7 +3031,7 @@ export const conditions: Condition[] = [
       {
         question: "Will cyclothymia turn into full bipolar disorder?",
         answer:
-          "It can, in a meaningful proportion of cases — this is why ongoing monitoring matters, even when current symptoms seem mild or manageable.",
+          "It can, in a meaningful proportion of cases. This is why ongoing monitoring matters, even when current symptoms seem mild or manageable.",
       },
       {
         question: "Is treatment worthwhile if my symptoms never reach 'full' severity?",
@@ -3042,7 +3042,7 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "Cyclothymia isn't a real or serious diagnosis since symptoms don't reach full episode severity.",
-        fact: "The chronic, unrelenting nature of cyclothymia — present at least half the time for years — can be significantly impairing, and it carries a real risk of progressing to full bipolar disorder without monitoring and treatment.",
+        fact: "The chronic, unrelenting nature of cyclothymia (present at least half the time for years) can be significantly impairing, and it carries a real risk of progressing to full bipolar disorder without monitoring and treatment.",
       },
       {
         myth: "It's just moodiness that some people naturally have.",
@@ -3063,18 +3063,18 @@ export const conditions: Condition[] = [
     diagram: {
       src: "/images/diagrams/schizophrenia-relapse-pathway.webp",
       alt: "Diagram of the schizophrenia illness course: prodrome, acute episode, treatment and stabilization, and recovery and maintenance, with a relapse-risk arrow back to the acute stage",
-      caption: "Illness course and relapse pathway: from early prodromal changes through an acute episode to treatment and recovery — relapse risk rises sharply if maintenance medication is stopped without medical guidance.",
+      caption: "Illness course and relapse pathway: from early prodromal changes through an acute episode to treatment and recovery, relapse risk rises sharply if maintenance medication is stopped without medical guidance.",
     },
     title: "Schizophrenia",
     category: "Psychotic Disorders",
     shortDescription:
       "A chronic psychotic disorder involving hallucinations, delusions, disorganized thinking, reduced emotional expression, and cognitive difficulties that affect daily functioning.",
     overview:
-      "Schizophrenia is a serious, chronic psychiatric disorder that typically emerges in late adolescence or early adulthood. It involves a combination of 'positive' symptoms — hallucinations, delusions, and disorganized speech or behavior that represent an excess or distortion of normal function — and 'negative' symptoms, such as reduced emotional expression, low motivation, and social withdrawal, which reflect a loss of normal function. Cognitive difficulties with memory, attention, and planning are also common and often have the greatest impact on long-term functioning. With modern treatment, many people achieve meaningful stability and quality of life, though outcomes vary considerably.",
+      "Schizophrenia is a serious, chronic psychiatric disorder that typically emerges in late adolescence or early adulthood. It involves a combination of 'positive' symptoms (hallucinations, delusions, and disorganized speech or behavior that represent an excess or distortion of normal function) and 'negative' symptoms, such as reduced emotional expression, low motivation, and social withdrawal, which reflect a loss of normal function. Cognitive difficulties with memory, attention, and planning are also common and often have the greatest impact on long-term functioning. With modern treatment, many people achieve meaningful stability and quality of life, though outcomes vary considerably.",
     definition:
       "Schizophrenia requires two or more of the following, each present for a significant portion of time during a one-month period (at least one must be delusions, hallucinations, or disorganized speech): delusions, hallucinations, disorganized speech, grossly disorganized or catatonic behavior, and negative symptoms. Continuous signs of disturbance must persist for at least six months, including active-phase symptoms for at least one month, and there must be a significant decline in social or occupational functioning from a previous level.",
     causes:
-      "Schizophrenia has one of the highest heritability estimates in psychiatry (around 80%), reflecting a polygenic combination of many genetic variants, and is understood through a neurodevelopmental model — subtle disruptions in early brain development that only become clinically apparent after the brain's natural adolescent maturation and synaptic pruning processes. Environmental contributors include obstetric complications, prenatal infection or malnutrition, heavy adolescent cannabis use, urban upbringing, and migration-related social adversity, each of which appears to interact with underlying genetic vulnerability rather than cause the illness alone.",
+      "Schizophrenia has one of the highest heritability estimates in psychiatry (around 80%), reflecting a polygenic combination of many genetic variants, and is understood through a neurodevelopmental model, subtle disruptions in early brain development that only become clinically apparent after the brain's natural adolescent maturation and synaptic pruning processes. Environmental contributors include obstetric complications, prenatal infection or malnutrition, heavy adolescent cannabis use, urban upbringing, and migration-related social adversity, each of which appears to interact with underlying genetic vulnerability rather than cause the illness alone.",
     riskFactors: [
       "Family history of schizophrenia (risk increases with genetic relatedness to an affected relative)",
       "Obstetric complications or prenatal exposure to infection, malnutrition, or maternal stress",
@@ -3085,10 +3085,10 @@ export const conditions: Condition[] = [
       "Childhood trauma or adversity",
     ],
     brainMechanisms:
-      "The dopamine hypothesis proposes that hyperactivity in the brain's mesolimbic dopamine pathway drives positive symptoms (hallucinations, delusions), while reduced dopamine activity in the mesocortical pathway contributes to negative and cognitive symptoms — explaining why antipsychotics, which block dopamine receptors, primarily improve positive symptoms. A complementary theory implicates glutamate/NMDA receptor hypofunction, supported by the observation that NMDA-antagonist drugs like ketamine can produce psychosis-like states. Neuroimaging commonly shows enlarged brain ventricles and reduced grey matter volume, consistent with the neurodevelopmental model.",
+      "The dopamine hypothesis proposes that hyperactivity in the brain's mesolimbic dopamine pathway drives positive symptoms (hallucinations, delusions), while reduced dopamine activity in the mesocortical pathway contributes to negative and cognitive symptoms, explaining why antipsychotics, which block dopamine receptors, primarily improve positive symptoms. A complementary theory implicates glutamate/NMDA receptor hypofunction, supported by the observation that NMDA-antagonist drugs like ketamine can produce psychosis-like states. Neuroimaging commonly shows enlarged brain ventricles and reduced grey matter volume, consistent with the neurodevelopmental model.",
     symptoms: [
       "Hallucinations, most commonly auditory (hearing voices)",
-      "Delusions — fixed, false beliefs such as persecutory, referential, or grandiose ideas",
+      "Delusions, fixed, false beliefs such as persecutory, referential, or grandiose ideas",
       "Disorganized speech (loose associations, tangential or incoherent thinking)",
       "Grossly disorganized or catatonic behavior",
       "Flat or blunted emotional expression",
@@ -3098,7 +3098,7 @@ export const conditions: Condition[] = [
       "Cognitive difficulties: impaired attention, working memory, and executive function",
     ],
     diagnosticCriteria: [
-      "Two or more of: delusions, hallucinations, disorganized speech, grossly disorganized or catatonic behavior, negative symptoms — each present for a significant portion of a 1-month period",
+      "Two or more of: delusions, hallucinations, disorganized speech, grossly disorganized or catatonic behavior, negative symptoms, each present for a significant portion of a 1-month period",
       "At least one of the two must be delusions, hallucinations, or disorganized speech",
       "Continuous signs of disturbance for 6+ months, including at least 1 month of active-phase symptoms (may include prodromal or residual periods with only negative or attenuated symptoms)",
       "Significant decline in social, occupational, or self-care functioning from a previous level",
@@ -3131,7 +3131,7 @@ export const conditions: Condition[] = [
     ],
     psychotherapy: [
       { name: "Cognitive Behavioral Therapy for psychosis (CBTp)", note: "Helps manage distress from hallucinations and delusions and improve coping strategies." },
-      { name: "Family psychoeducation and therapy", note: "Reduces relapse risk, particularly by lowering 'expressed emotion' — high levels of criticism, hostility, or over-involvement in the family environment." },
+      { name: "Family psychoeducation and therapy", note: "Reduces relapse risk, particularly by lowering 'expressed emotion', high levels of criticism, hostility, or over-involvement in the family environment." },
       { name: "Social skills training", note: "Builds practical skills for social and occupational functioning." },
       { name: "Supported employment and education programs", note: "Helps maintain or return to work/study alongside symptom management." },
       { name: "Cognitive remediation", note: "Targets cognitive symptoms like memory and attention difficulties." },
@@ -3152,12 +3152,12 @@ export const conditions: Condition[] = [
       "Consistent support for medication adherence",
     ],
     familyGuidance:
-      "Understand schizophrenia as a chronic brain disorder requiring ongoing management, similar in some ways to a condition like diabetes. Learn about 'expressed emotion' — calm, supportive, low-criticism communication measurably reduces relapse risk compared to a highly critical or over-involved family environment. Support medication adherence without confrontation, avoid directly arguing with delusional beliefs (while also not reinforcing them), and watch for early warning signs of relapse. Caring for a family member with schizophrenia is demanding, and caregivers benefit from their own support and respite.",
+      "Understand schizophrenia as a chronic brain disorder requiring ongoing management, similar in some ways to a condition like diabetes. Learn about 'expressed emotion', calm, supportive, low-criticism communication measurably reduces relapse risk compared to a highly critical or over-involved family environment. Support medication adherence without confrontation, avoid directly arguing with delusional beliefs (while also not reinforcing them), and watch for early warning signs of relapse. Caring for a family member with schizophrenia is demanding, and caregivers benefit from their own support and respite.",
     faqs: [
       {
         question: "Does schizophrenia mean having a 'split personality'?",
         answer:
-          "No — this is one of the most common misconceptions. Schizophrenia does not involve multiple personalities; that describes a different, much rarer condition (Dissociative Identity Disorder). Schizophrenia involves disturbances in perception, thinking, and functioning.",
+          "No, this is one of the most common misconceptions. Schizophrenia does not involve multiple personalities; that describes a different, much rarer condition (Dissociative Identity Disorder). Schizophrenia involves disturbances in perception, thinking, and functioning.",
       },
       {
         question: "Can people with schizophrenia recover and live independently?",
@@ -3177,7 +3177,7 @@ export const conditions: Condition[] = [
       {
         question: "Can schizophrenia be treated successfully?",
         answer:
-          "Yes. Antipsychotic medication combined with psychosocial support — CBT for psychosis, family therapy, social skills training — helps most people achieve significant symptom control, and early treatment substantially improves long-term outcomes.",
+          "Yes. Antipsychotic medication combined with psychosocial support (CBT for psychosis, family therapy, social skills training) helps most people achieve significant symptom control, and early treatment substantially improves long-term outcomes.",
       },
       {
         question: "Are antipsychotic medications safe?",
@@ -3217,7 +3217,7 @@ export const conditions: Condition[] = [
       },
       {
         myth: "Schizophrenia means 'split' or 'multiple' personalities.",
-        fact: "Schizophrenia involves a single personality experiencing disturbances in perception and thinking — it is entirely distinct from Dissociative Identity Disorder.",
+        fact: "Schizophrenia involves a single personality experiencing disturbances in perception and thinking. It is entirely distinct from Dissociative Identity Disorder.",
       },
       {
         myth: "Once diagnosed with schizophrenia, meaningful recovery isn't possible.",
@@ -3244,7 +3244,7 @@ export const conditions: Condition[] = [
         },
         {
           name: "Practice calm, low-criticism communication",
-          text: "Reducing 'expressed emotion' — high criticism, hostility, or over-involvement — measurably lowers relapse risk compared to a highly critical family environment.",
+          text: "Reducing 'expressed emotion' (high criticism, hostility, or over-involvement) measurably lowers relapse risk compared to a highly critical family environment.",
         },
         {
           name: "Support medication adherence without confrontation",
@@ -3252,7 +3252,7 @@ export const conditions: Condition[] = [
         },
         {
           name: "Respond carefully to delusional beliefs",
-          text: "Avoid directly arguing with delusional beliefs, while also not reinforcing them — acknowledge the person's distress without agreeing with the content.",
+          text: "Avoid directly arguing with delusional beliefs, while also not reinforcing them, acknowledge the person's distress without agreeing with the content.",
         },
         {
           name: "Watch for early warning signs of relapse",
@@ -3268,13 +3268,13 @@ export const conditions: Condition[] = [
   {
     slug: "schizoaffective-disorder",
     doctorsApproach:
-      "Schizoaffective disorder means I'm treating two things at once — psychosis and a significant mood episode — and I explain to patients and family why the medication plan usually needs both an antipsychotic and a mood stabilizer or antidepressant rather than just one. I pay close attention to which symptoms showed up first and which persist even when mood has settled, since that distinction shapes how we adjust treatment over time. Because relapse risk is high without consistent treatment, I build a follow-up schedule that checks both the psychotic and mood sides of the picture, not just whichever symptom brought someone in that week.",
+      "Schizoaffective disorder means I'm treating two things at once (psychosis and a significant mood episode) and I explain to patients and family why the medication plan usually needs both an antipsychotic and a mood stabilizer or antidepressant rather than just one. I pay close attention to which symptoms showed up first and which persist even when mood has settled, since that distinction shapes how we adjust treatment over time. Because relapse risk is high without consistent treatment, I build a follow-up schedule that checks both the psychotic and mood sides of the picture, not just whichever symptom brought someone in that week.",
     title: "Schizoaffective Disorder",
     category: "Psychotic Disorders",
     shortDescription:
       "A condition combining features of schizophrenia (psychosis) with a major mood disorder (depression or mania), with psychotic symptoms also occurring independently of mood episodes.",
     overview:
-      "Schizoaffective Disorder involves an uninterrupted period of illness in which a major mood episode (depressive or manic) occurs alongside the active-phase psychotic symptoms of schizophrenia. What distinguishes it from a mood disorder with psychotic features is that delusions or hallucinations must also occur for at least two weeks at some point without a prominent mood episode present — showing that the psychosis is not simply a feature of the mood disturbance. It is specified as bipolar type (with manic episodes) or depressive type.",
+      "Schizoaffective Disorder involves an uninterrupted period of illness in which a major mood episode (depressive or manic) occurs alongside the active-phase psychotic symptoms of schizophrenia. What distinguishes it from a mood disorder with psychotic features is that delusions or hallucinations must also occur for at least two weeks at some point without a prominent mood episode present, showing that the psychosis is not simply a feature of the mood disturbance. It is specified as bipolar type (with manic episodes) or depressive type.",
     definition:
       "Schizoaffective Disorder requires an uninterrupted period of illness during which there is a major mood episode (major depressive or manic) concurrent with active-phase schizophrenia symptoms, delusions or hallucinations for two or more weeks in the absence of a major mood episode at some point during the lifetime course of the illness, and symptoms meeting criteria for a major mood episode present for the majority of the total duration of the active and residual portions of the illness.",
     causes:
@@ -3305,7 +3305,7 @@ export const conditions: Condition[] = [
       { name: "Substance-induced psychotic or mood disorder", note: "Considered and excluded through careful substance use history and toxicology screening." },
     ],
     investigations: [
-      "Detailed longitudinal history to establish the relative timing and duration of psychotic versus mood symptoms — the key diagnostic challenge in this condition",
+      "Detailed longitudinal history to establish the relative timing and duration of psychotic versus mood symptoms, the key diagnostic challenge in this condition",
       "PANSS and standardized mood rating scales",
       "Medical workup to exclude organic or substance-induced causes",
     ],
@@ -3329,7 +3329,7 @@ export const conditions: Condition[] = [
       "Stay engaged with family and treatment support",
     ],
     prognosis:
-      "Schizoaffective Disorder generally has an intermediate prognosis — often somewhat better functional outcomes than schizophrenia alone, but a more complex and chronic course than mood disorders alone. Relapse risk is high without consistent maintenance treatment addressing both the psychotic and mood components.",
+      "Schizoaffective Disorder generally has an intermediate prognosis, often somewhat better functional outcomes than schizophrenia alone, but a more complex and chronic course than mood disorders alone. Relapse risk is high without consistent maintenance treatment addressing both the psychotic and mood components.",
     prevention: [
       "Early intervention and consistent long-term treatment",
       "Medication adherence for both antipsychotic and mood-stabilizing components",
@@ -3341,18 +3341,18 @@ export const conditions: Condition[] = [
       {
         question: "Is schizoaffective disorder just schizophrenia with mood swings?",
         answer:
-          "Not quite — it is a distinct diagnosis requiring that psychotic symptoms also occur for two or more weeks independently of any mood episode, showing that the psychosis is not solely a feature of mood disturbance.",
+          "Not quite, it is a distinct diagnosis requiring that psychotic symptoms also occur for two or more weeks independently of any mood episode, showing that the psychosis is not solely a feature of mood disturbance.",
       },
       {
         question: "Is schizoaffective disorder treated differently from schizophrenia?",
         answer:
-          "Treatment overlaps significantly (antipsychotic medication, psychosocial support), but schizoaffective disorder also requires targeted treatment of the mood component — a mood stabilizer for the bipolar type or careful antidepressant use for the depressive type.",
+          "Treatment overlaps significantly (antipsychotic medication, psychosocial support), but schizoaffective disorder also requires targeted treatment of the mood component, a mood stabilizer for the bipolar type or careful antidepressant use for the depressive type.",
       },
     ],
     mythsVsFacts: [
       {
         myth: "Schizoaffective disorder is just a 'less severe' version of schizophrenia.",
-        fact: "It is a distinct diagnosis with its own course and treatment needs, not simply a milder form of schizophrenia — outcomes and severity vary widely between individuals.",
+        fact: "It is a distinct diagnosis with its own course and treatment needs, not simply a milder form of schizophrenia, outcomes and severity vary widely between individuals.",
       },
     ],
     urgentCare:
@@ -3365,17 +3365,17 @@ export const conditions: Condition[] = [
   {
     slug: "brief-psychotic-disorder",
     doctorsApproach:
-      "Brief Psychotic Disorder is unsettling precisely because it arrives suddenly, often after real stress, and resolves within a month — so my approach leans toward short-term medication to manage symptoms safely rather than assuming this is the start of a lifelong illness. I talk openly with the patient and family about the stressor that may have triggered it, and I schedule closer follow-up in the months after recovery specifically to watch for any sign this becomes something more chronic, since a minority of people do go on to develop a longer-term condition. Most people return fully to how they were before the episode.",
+      "Brief Psychotic Disorder is unsettling precisely because it arrives suddenly, often after real stress, and resolves within a month, so my approach leans toward short-term medication to manage symptoms safely rather than assuming this is the start of a lifelong illness. I talk openly with the patient and family about the stressor that may have triggered it, and I schedule closer follow-up in the months after recovery specifically to watch for any sign this becomes something more chronic, since a minority of people do go on to develop a longer-term condition. Most people return fully to how they were before the episode.",
     title: "Brief Psychotic Disorder",
     category: "Psychotic Disorders",
     shortDescription:
-      "A sudden onset of psychotic symptoms lasting at least one day but less than one month, with an eventual full return to normal functioning — often triggered by significant stress.",
+      "A sudden onset of psychotic symptoms lasting at least one day but less than one month, with an eventual full return to normal functioning, often triggered by significant stress.",
     overview:
-      "Brief Psychotic Disorder involves a sudden onset of psychotic symptoms — delusions, hallucinations, disorganized speech, or grossly disorganized or catatonic behavior — that lasts at least a day but resolves within a month, with a full return to the person's usual level of functioning. It is frequently triggered by an acute, significant psychosocial stressor (sometimes called 'brief reactive psychosis'), though it can also occur without an identifiable trigger, and is a recognized risk associated with the postpartum period.",
+      "Brief Psychotic Disorder involves a sudden onset of psychotic symptoms (delusions, hallucinations, disorganized speech, or grossly disorganized or catatonic behavior) that lasts at least a day but resolves within a month, with a full return to the person's usual level of functioning. It is frequently triggered by an acute, significant psychosocial stressor (sometimes called 'brief reactive psychosis'), though it can also occur without an identifiable trigger, and is a recognized risk associated with the postpartum period.",
     definition:
       "Brief Psychotic Disorder is defined by the presence of one or more of delusions, hallucinations, disorganized speech, or grossly disorganized or catatonic behavior (at least one being delusions, hallucinations, or disorganized speech), lasting at least one day but less than one month, with an eventual full return to the premorbid level of functioning, and not better explained by a mood disorder with psychotic features, schizoaffective disorder, schizophrenia, or a substance or medical condition.",
     causes:
-      "Brief Psychotic Disorder often arises in the context of an acute, severe psychosocial stressor — such as bereavement, trauma, or major life disruption — in someone with an underlying vulnerability, though it can occur without any identifiable trigger. The postpartum period is a specifically recognized time of elevated risk. A minority of cases may represent an early or attenuated presentation in individuals who go on to develop schizophrenia or another psychotic disorder, though many people experience full, lasting recovery with no recurrence.",
+      "Brief Psychotic Disorder often arises in the context of an acute, severe psychosocial stressor (such as bereavement, trauma, or major life disruption) in someone with an underlying vulnerability, though it can occur without any identifiable trigger. The postpartum period is a specifically recognized time of elevated risk. A minority of cases may represent an early or attenuated presentation in individuals who go on to develop schizophrenia or another psychotic disorder, though many people experience full, lasting recovery with no recurrence.",
     riskFactors: [
       "Pre-existing personality vulnerability (some personality disorders are associated with transient stress-related psychotic experiences)",
       "A major acute stressor: bereavement, trauma, sudden major life disruption",
@@ -3383,7 +3383,7 @@ export const conditions: Condition[] = [
       "Family history of a psychotic or mood disorder",
     ],
     brainMechanisms:
-      "Brief Psychotic Disorder is thought to reflect acute stress-induced dysregulation of dopaminergic and HPA-axis (stress hormone) systems in a vulnerable individual, without the more sustained, progressive neurodevelopmental changes characteristic of schizophrenia — consistent with its typically full and rapid resolution.",
+      "Brief Psychotic Disorder is thought to reflect acute stress-induced dysregulation of dopaminergic and HPA-axis (stress hormone) systems in a vulnerable individual, without the more sustained, progressive neurodevelopmental changes characteristic of schizophrenia, consistent with its typically full and rapid resolution.",
     symptoms: [
       "Sudden onset of delusions and/or hallucinations",
       "Disorganized speech",
@@ -3442,7 +3442,7 @@ export const conditions: Condition[] = [
       {
         question: "Will the psychotic symptoms come back?",
         answer:
-          "In most cases, no — many people have a single episode with full recovery and no recurrence. However, ongoing follow-up is recommended since a minority go on to develop a more chronic psychotic or mood disorder.",
+          "In most cases, no, many people have a single episode with full recovery and no recurrence. However, ongoing follow-up is recommended since a minority go on to develop a more chronic psychotic or mood disorder.",
       },
       {
         question: "How is this different from schizophrenia?",
@@ -3466,13 +3466,13 @@ export const conditions: Condition[] = [
   {
     slug: "delusional-disorder",
     doctorsApproach:
-      "With delusional disorder, I've learned that the first real task isn't confronting the belief itself, since directly disputing it tends to entrench it further — it's building enough trust that the person is willing to keep coming back and talking with me at all. I focus treatment on day-to-day functioning and coping rather than trying to argue someone out of a fixed belief, while still offering an antipsychotic, with the honest caveat that response is often partial. Outside the specific area affected by the delusion, many patients function well, and I try to help them and their families hold onto that alongside the harder parts.",
+      "With delusional disorder, I've learned that the first real task isn't confronting the belief itself, since directly disputing it tends to entrench it further, it's building enough trust that the person is willing to keep coming back and talking with me at all. I focus treatment on day-to-day functioning and coping rather than trying to argue someone out of a fixed belief, while still offering an antipsychotic, with the honest caveat that response is often partial. Outside the specific area affected by the delusion, many patients function well, and I try to help them and their families hold onto that alongside the harder parts.",
     title: "Delusional Disorder",
     category: "Psychotic Disorders",
     shortDescription:
       "One or more fixed, false beliefs lasting a month or longer, without the broader psychotic symptoms or functional decline seen in schizophrenia.",
     overview:
-      "Delusional Disorder involves one or more delusions — fixed, false beliefs maintained despite clear contrary evidence — persisting for a month or longer, without the hallucinations, disorganized speech, or grossly disorganized behavior that characterize schizophrenia, and without the marked functional decline typically seen in that condition. Apart from the direct impact of the delusion itself, a person's behavior often appears otherwise unremarkable, which can make the condition especially difficult for family members to understand or for the person to be persuaded to seek treatment.",
+      "Delusional Disorder involves one or more delusions (fixed, false beliefs maintained despite clear contrary evidence) persisting for a month or longer, without the hallucinations, disorganized speech, or grossly disorganized behavior that characterize schizophrenia, and without the marked functional decline typically seen in that condition. Apart from the direct impact of the delusion itself, a person's behavior often appears otherwise unremarkable, which can make the condition especially difficult for family members to understand or for the person to be persuaded to seek treatment.",
     definition:
       "Delusional Disorder is defined by the presence of one or more delusions for one month or longer, without ever having met the broader symptom criteria for schizophrenia (any hallucinations present are not prominent and are related to the delusional theme), with functioning not markedly impaired apart from the direct impact of the delusion(s), and behavior that is not obviously bizarre. If mood episodes have occurred, they have been brief relative to the delusional periods.",
     causes:
@@ -3488,8 +3488,8 @@ export const conditions: Condition[] = [
     brainMechanisms:
       "The neurobiology of Delusional Disorder is less extensively characterized than schizophrenia, though some evidence points to dopaminergic dysregulation confined to neural circuits involved in threat detection and social cognition, without the broader disorganization seen in schizophrenia. Sensory deprivation, particularly hearing loss, is theorized to contribute to some late-onset persecutory presentations by disrupting normal social information processing.",
     symptoms: [
-      "Persecutory delusions (belief of being conspired against, followed, or harmed) — the most common subtype",
-      "Jealous delusions (fixed belief that a partner is unfaithful, without supporting evidence — sometimes called 'Othello syndrome')",
+      "Persecutory delusions (belief of being conspired against, followed, or harmed), the most common subtype",
+      "Jealous delusions (fixed belief that a partner is unfaithful, without supporting evidence, sometimes called 'Othello syndrome')",
       "Erotomanic delusions (belief that another person, often of higher status, is secretly in love with them)",
       "Grandiose delusions (belief of exceptional talent, insight, or importance)",
       "Somatic delusions (fixed belief of having a physical illness or defect despite medical reassurance to the contrary)",
@@ -3550,18 +3550,18 @@ export const conditions: Condition[] = [
       {
         question: "Can someone with delusional disorder function normally otherwise?",
         answer:
-          "Often, yes — many people with delusional disorder maintain jobs, relationships, and daily functioning relatively well, with the delusion's impact often confined to the specific area it concerns.",
+          "Often, yes, many people with delusional disorder maintain jobs, relationships, and daily functioning relatively well, with the delusion's impact often confined to the specific area it concerns.",
       },
       {
         question: "Why won't they believe me when I show them evidence their belief isn't true?",
         answer:
-          "Delusions are, by clinical definition, fixed beliefs that are not responsive to contrary evidence or logical argument — this resistance to correction is a core feature of the condition, not stubbornness.",
+          "Delusions are, by clinical definition, fixed beliefs that are not responsive to contrary evidence or logical argument. This resistance to correction is a core feature of the condition, not stubbornness.",
       },
     ],
     mythsVsFacts: [
       {
         myth: "All psychotic disorders look the same.",
-        fact: "Delusional disorder is distinctly different from schizophrenia — functioning is often relatively preserved, and hallucinations or disorganized behavior are typically absent.",
+        fact: "Delusional disorder is distinctly different from schizophrenia, functioning is often relatively preserved, and hallucinations or disorganized behavior are typically absent.",
       },
       {
         myth: "You can argue someone out of a delusion with enough evidence.",
@@ -3569,7 +3569,7 @@ export const conditions: Condition[] = [
       },
     ],
     urgentCare:
-      "Seek urgent assessment if a specific delusion creates a safety risk — for example, jealous-type delusions posing risk to a partner, persecutory delusions leading to defensive aggression, or somatic delusions driving risky self-treatment or repeated unnecessary medical procedures — or if any additional psychotic symptoms emerge, which may indicate evolution toward a different diagnosis.",
+      "Seek urgent assessment if a specific delusion creates a safety risk (for example, jealous-type delusions posing risk to a partner, persecutory delusions leading to defensive aggression, or somatic delusions driving risky self-treatment or repeated unnecessary medical procedures) or if any additional psychotic symptoms emerge, which may indicate evolution toward a different diagnosis.",
     references: [
       "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR).",
       "World Health Organization. International Classification of Diseases, 11th Revision (ICD-11).",
@@ -3578,18 +3578,18 @@ export const conditions: Condition[] = [
   {
     slug: "ptsd",
     doctorsApproach:
-      "For PTSD, I don't rush into asking someone to recount the traumatic event in detail on day one — we first build safety and stability, then move into trauma-focused therapy at a pace the patient can tolerate, whether that's trauma-focused CBT, EMDR, or prolonged exposure depending on what fits. I generally avoid benzodiazepines here, since evidence suggests they can interfere with trauma memories actually healing, and I explain that reasoning clearly. An SSRI is often added, and prazosin specifically when nightmares are a major part of the picture.",
+      "For PTSD, I don't rush into asking someone to recount the traumatic event in detail on day one. We first build safety and stability, then move into trauma-focused therapy at a pace the patient can tolerate, whether that's trauma-focused CBT, EMDR, or prolonged exposure depending on what fits. I generally avoid benzodiazepines here, since evidence suggests they can interfere with trauma memories actually healing, and I explain that reasoning clearly. An SSRI is often added, and prazosin specifically when nightmares are a major part of the picture.",
     diagram: {
       src: "/images/diagrams/trauma-response-cycle.webp",
       alt: "Diagram of the PTSD trauma response cycle: a reminder or trigger, intrusive memory, avoidance, and hyperarousal looping back",
-      caption: "The trauma response cycle: reminders trigger intrusive memories and hyperarousal, which lead to avoidance — narrowing life without resolving the underlying trauma memory.",
+      caption: "The trauma response cycle: reminders trigger intrusive memories and hyperarousal, which lead to avoidance, narrowing life without resolving the underlying trauma memory.",
     },
     title: "Post-Traumatic Stress Disorder (PTSD)",
     category: "Trauma and Stressor-Related Disorders",
     shortDescription:
       "Persistent intrusive memories, avoidance, negative changes in mood and thinking, and heightened arousal following exposure to a traumatic event.",
     overview:
-      "Post-Traumatic Stress Disorder develops after exposure to actual or threatened death, serious injury, or sexual violence — whether directly experienced, witnessed, learned to have happened to a close family member or friend, or encountered through repeated exposure to distressing details (as in some first-responder professions). It involves four symptom clusters: intrusive re-experiencing of the trauma, avoidance of reminders, negative changes in mood and thinking, and heightened arousal and reactivity, persisting for more than a month and causing significant distress or impairment.",
+      "Post-Traumatic Stress Disorder develops after exposure to actual or threatened death, serious injury, or sexual violence, whether directly experienced, witnessed, learned to have happened to a close family member or friend, or encountered through repeated exposure to distressing details (as in some first-responder professions). It involves four symptom clusters: intrusive re-experiencing of the trauma, avoidance of reminders, negative changes in mood and thinking, and heightened arousal and reactivity, persisting for more than a month and causing significant distress or impairment.",
     definition:
       "PTSD requires exposure to a qualifying traumatic event, along with at least one intrusion symptom, at least one avoidance symptom, two or more negative alterations in cognition or mood, and two or more alterations in arousal and reactivity, all persisting for more than one month and causing clinically significant distress or impairment, not attributable to a substance or medical condition.",
     causes:
@@ -3604,7 +3604,7 @@ export const conditions: Condition[] = [
       "Dissociation during the traumatic event itself (peritraumatic dissociation), a strong predictor of later PTSD",
     ],
     brainMechanisms:
-      "PTSD involves amygdala hyperactivity, producing an exaggerated fear response, alongside reduced hippocampal volume, which affects the brain's ability to properly contextualize memories as belonging to the past — part of why trauma memories often feel fragmented and intrusively present rather than settled. Reduced regulatory input from the prefrontal cortex over the amygdala further impairs fear-response control, while noradrenergic hyperactivity underlies hyperarousal symptoms and explains why medications targeting this system (such as prazosin) can help with trauma-related nightmares.",
+      "PTSD involves amygdala hyperactivity, producing an exaggerated fear response, alongside reduced hippocampal volume, which affects the brain's ability to properly contextualize memories as belonging to the past, part of why trauma memories often feel fragmented and intrusively present rather than settled. Reduced regulatory input from the prefrontal cortex over the amygdala further impairs fear-response control, while noradrenergic hyperactivity underlies hyperarousal symptoms and explains why medications targeting this system (such as prazosin) can help with trauma-related nightmares.",
     symptoms: [
       "Intrusive distressing memories, flashbacks, or nightmares of the traumatic event",
       "Intense psychological or physical distress when exposed to trauma reminders",
@@ -3648,7 +3648,7 @@ export const conditions: Condition[] = [
       { name: "SSRIs (sertraline, paroxetine)", note: "Specifically approved for PTSD and considered first-line medication." },
       { name: "SNRIs (e.g., venlafaxine)", note: "An effective alternative to SSRIs." },
       { name: "Prazosin", note: "Specifically targets trauma-related nightmares and sleep disturbance." },
-      { name: "Benzodiazepines", note: "Generally avoided — evidence suggests they may worsen long-term outcomes, carry dependence risk, and can interfere with the fear-extinction process central to exposure-based therapy." },
+      { name: "Benzodiazepines", note: "Generally avoided, evidence suggests they may worsen long-term outcomes, carry dependence risk, and can interfere with the fear-extinction process central to exposure-based therapy." },
     ],
     psychotherapy: [
       { name: "Trauma-Focused Cognitive Behavioral Therapy", note: "Addresses trauma-related thoughts and gradually processes traumatic memories." },
@@ -3673,7 +3673,7 @@ export const conditions: Condition[] = [
       "Building and maintaining strong social support networks",
     ],
     familyGuidance:
-      "Avoid pushing someone to 'just talk about it' before they are ready — trauma processing works best at a pace guided by the person and their therapist. Learn basic grounding techniques to help during flashbacks or acute distress. Be patient with avoidance behaviors while supporting gradual, treatment-guided re-engagement with avoided situations, rather than either forcing exposure or enabling complete long-term avoidance. Understand hypervigilance, irritability, and emotional numbing as symptoms of the condition, not personal rejection.",
+      "Avoid pushing someone to 'just talk about it' before they are ready, trauma processing works best at a pace guided by the person and their therapist. Learn basic grounding techniques to help during flashbacks or acute distress. Be patient with avoidance behaviors while supporting gradual, treatment-guided re-engagement with avoided situations, rather than either forcing exposure or enabling complete long-term avoidance. Understand hypervigilance, irritability, and emotional numbing as symptoms of the condition, not personal rejection.",
     faqs: [
       {
         question: "Does everyone who experiences trauma develop PTSD?",
@@ -3683,22 +3683,22 @@ export const conditions: Condition[] = [
       {
         question: "Can PTSD develop months after the trauma occurred?",
         answer:
-          "Yes — this is recognized as 'delayed expression,' where full diagnostic criteria are not met until six months or more after the traumatic event, though most cases begin within the first three months.",
+          "Yes, this is recognized as 'delayed expression,' where full diagnostic criteria are not met until six months or more after the traumatic event, though most cases begin within the first three months.",
       },
       {
         question: "Is EMDR really effective, or is it 'just talking'?",
         answer:
-          "EMDR is a distinct, structured, and extensively researched therapy with strong evidence for reducing PTSD symptoms — it is not simply conversation, though the exact mechanism behind its bilateral stimulation component is still debated.",
+          "EMDR is a distinct, structured, and extensively researched therapy with strong evidence for reducing PTSD symptoms. It is not simply conversation, though the exact mechanism behind its bilateral stimulation component is still debated.",
       },
     ],
     mythsVsFacts: [
       {
         myth: "Only combat veterans get PTSD.",
-        fact: "PTSD can result from any qualifying traumatic exposure — accidents, physical or sexual assault, natural disasters, medical trauma, or witnessing violence — not only combat.",
+        fact: "PTSD can result from any qualifying traumatic exposure (accidents, physical or sexual assault, natural disasters, medical trauma, or witnessing violence) not only combat.",
       },
       {
         myth: "Having PTSD means being weak.",
-        fact: "PTSD reflects the brain's fear and stress systems responding to an overwhelming event — it is not a matter of personal weakness or resilience.",
+        fact: "PTSD reflects the brain's fear and stress systems responding to an overwhelming event. It is not a matter of personal weakness or resilience.",
       },
       {
         myth: "Talking about the trauma always makes it worse.",
@@ -3717,15 +3717,15 @@ export const conditions: Condition[] = [
   {
     slug: "acute-stress-disorder",
     doctorsApproach:
-      "In the first weeks after a trauma, I'm cautious about doing too much too soon — a single, mandatory debriefing session right after a traumatic event isn't something I use, since the evidence suggests it can sometimes make things worse rather than better. Instead I focus on practical, non-intrusive support and start trauma-focused CBT if symptoms are significant, since that has the best evidence for preventing this from progressing into full PTSD. Medication plays a limited early role, mostly for severe insomnia or anxiety, and I hold off on benzodiazepines given their downsides here too. Most patients I see at this stage recover well with the right early support.",
+      "In the first weeks after a trauma, I'm cautious about doing too much too soon, a single, mandatory debriefing session right after a traumatic event isn't something I use, since the evidence suggests it can sometimes make things worse rather than better. Instead I focus on practical, non-intrusive support and start trauma-focused CBT if symptoms are significant, since that has the best evidence for preventing this from progressing into full PTSD. Medication plays a limited early role, mostly for severe insomnia or anxiety, and I hold off on benzodiazepines given their downsides here too. Most patients I see at this stage recover well with the right early support.",
     title: "Acute Stress Disorder",
     category: "Trauma and Stressor-Related Disorders",
     shortDescription:
-      "A PTSD-like symptom pattern — intrusion, dissociation, avoidance, negative mood, and arousal — occurring in the first month after a traumatic event.",
+      "A PTSD-like symptom pattern (intrusion, dissociation, avoidance, negative mood, and arousal) occurring in the first month after a traumatic event.",
     overview:
-      "Acute Stress Disorder shares much of the same symptom picture as PTSD — intrusive memories, dissociation, avoidance, negative mood, and heightened arousal — but is specifically diagnosed within the first month following a traumatic event, with onset from three days after the trauma. If symptoms persist beyond one month, the diagnosis is revised to PTSD. Acute Stress Disorder is an important focus of early intervention, since it identifies people at heightened risk of going on to develop PTSD.",
+      "Acute Stress Disorder shares much of the same symptom picture as PTSD (intrusive memories, dissociation, avoidance, negative mood, and heightened arousal) but is specifically diagnosed within the first month following a traumatic event, with onset from three days after the trauma. If symptoms persist beyond one month, the diagnosis is revised to PTSD. Acute Stress Disorder is an important focus of early intervention, since it identifies people at heightened risk of going on to develop PTSD.",
     definition:
-      "Acute Stress Disorder requires exposure to a qualifying traumatic event (the same threshold as PTSD) along with nine or more symptoms drawn from any combination of five categories — intrusion, negative mood, dissociation, avoidance, and arousal — occurring from three days to one month after the trauma, and causing significant distress or impairment. Unlike PTSD, symptoms do not need to be distributed across all categories, only reach a total of nine or more from the combined pool.",
+      "Acute Stress Disorder requires exposure to a qualifying traumatic event (the same threshold as PTSD) along with nine or more symptoms drawn from any combination of five categories (intrusion, negative mood, dissociation, avoidance, and arousal) occurring from three days to one month after the trauma, and causing significant distress or impairment. Unlike PTSD, symptoms do not need to be distributed across all categories, only reach a total of nine or more from the combined pool.",
     causes:
       "Acute Stress Disorder reflects the brain's acute response to overwhelming trauma. Risk factors overlap substantially with those for PTSD, but dissociation occurring during the traumatic event itself (peritraumatic dissociation) is a particularly strong and specific predictor of developing Acute Stress Disorder and, subsequently, PTSD.",
     riskFactors: [
@@ -3736,7 +3736,7 @@ export const conditions: Condition[] = [
       "Lack of immediate social support after the event",
     ],
     brainMechanisms:
-      "Acute Stress Disorder reflects immediate activation of the brain's fear and stress circuitry (amygdala and HPA axis) in the direct aftermath of trauma. Dissociative symptoms — feeling detached, in a daze, or unable to recall aspects of the event — are thought to reflect an acute protective numbing response that can become problematic if it persists or intensifies rather than gradually resolving.",
+      "Acute Stress Disorder reflects immediate activation of the brain's fear and stress circuitry (amygdala and HPA axis) in the direct aftermath of trauma. Dissociative symptoms (feeling detached, in a daze, or unable to recall aspects of the event) are thought to reflect an acute protective numbing response that can become problematic if it persists or intensifies rather than gradually resolving.",
     symptoms: [
       "Intrusive memories, flashbacks, or nightmares of the trauma",
       "Dissociative symptoms: altered sense of reality, feeling detached or in a daze, gaps in memory of the event",
@@ -3764,7 +3764,7 @@ export const conditions: Condition[] = [
       "Assessment of immediate safety and social support needs",
     ],
     treatmentOverview:
-      "Trauma-focused CBT is the primary evidence-based early intervention and has the best evidence for reducing progression to PTSD. Psychological first aid — practical and social support in the immediate aftermath — is important, while formal single-session 'psychological debriefing' is not recommended, as some studies suggest it can worsen outcomes.",
+      "Trauma-focused CBT is the primary evidence-based early intervention and has the best evidence for reducing progression to PTSD. Psychological first aid (practical and social support in the immediate aftermath) is important, while formal single-session 'psychological debriefing' is not recommended, as some studies suggest it can worsen outcomes.",
     medications: [
       { name: "Minimal medication use in the acute phase", note: "Short-term treatment of severe insomnia or anxiety may be considered, but early benzodiazepine use is generally avoided given evidence it may worsen longer-term outcomes." },
       { name: "SSRIs", note: "May be started if symptoms are severe or persisting toward the PTSD threshold." },
@@ -3790,7 +3790,7 @@ export const conditions: Condition[] = [
       "Avoiding social isolation in the aftermath of a traumatic event",
     ],
     familyGuidance:
-      "Provide practical and emotional support without forcing a detailed recounting of the traumatic event before the person is ready. Help meet basic needs — safety, rest, food — and encourage professional support if symptoms are severe or not improving within the first few weeks. Be patient with dissociative, 'spaced out' presentations, which are a recognized part of the acute stress response rather than a sign of something being fundamentally wrong.",
+      "Provide practical and emotional support without forcing a detailed recounting of the traumatic event before the person is ready. Help meet basic needs (safety, rest, food) and encourage professional support if symptoms are severe or not improving within the first few weeks. Be patient with dissociative, 'spaced out' presentations, which are a recognized part of the acute stress response rather than a sign of something being fundamentally wrong.",
     faqs: [
       {
         question: "Will Acute Stress Disorder always turn into PTSD?",
@@ -3823,17 +3823,17 @@ export const conditions: Condition[] = [
   {
     slug: "complex-ptsd",
     doctorsApproach:
-      "Complex PTSD, from prolonged or repeated trauma, needs a different pace than a single traumatic event, so I work in phases — first building safety and emotion-regulation skills, often drawing on DBT-style tools, before we ever move into processing the trauma itself. Many patients with this history carry a deep sense of shame or of being permanently damaged, and I address that directly, since it rarely resolves from symptom reduction alone. Medication can help with associated depression or anxiety but isn't the core treatment. I'm upfront that this is usually longer, more gradual work than treating a single-incident trauma — and that pace is normal, not failure.",
+      "Complex PTSD, from prolonged or repeated trauma, needs a different pace than a single traumatic event, so I work in phases, first building safety and emotion-regulation skills, often drawing on DBT-style tools, before we ever move into processing the trauma itself. Many patients with this history carry a deep sense of shame or of being permanently damaged, and I address that directly, since it rarely resolves from symptom reduction alone. Medication can help with associated depression or anxiety but isn't the core treatment. I'm upfront that this is usually longer, more gradual work than treating a single-incident trauma, and that pace is normal, not failure.",
     title: "Complex PTSD",
     category: "Trauma and Stressor-Related Disorders",
     shortDescription:
-      "Develops after prolonged, repeated, inescapable trauma — combining core PTSD symptoms with severe emotion dysregulation, a persistently negative self-concept, and lasting relationship difficulties.",
+      "Develops after prolonged, repeated, inescapable trauma, combining core PTSD symptoms with severe emotion dysregulation, a persistently negative self-concept, and lasting relationship difficulties.",
     overview:
-      "Complex PTSD, formally recognized in ICD-11, develops following prolonged and repeated traumatic experiences from which escape is difficult or impossible — such as childhood abuse or neglect, domestic violence, human trafficking, or prolonged captivity or torture. It includes the core symptoms of PTSD (re-experiencing, avoidance, a persistent sense of current threat) alongside additional, pervasive 'disturbances in self-organization': severe difficulty regulating emotions, a deeply negative self-concept marked by shame and worthlessness, and lasting difficulty feeling close to or trusting others.",
+      "Complex PTSD, formally recognized in ICD-11, develops following prolonged and repeated traumatic experiences from which escape is difficult or impossible, such as childhood abuse or neglect, domestic violence, human trafficking, or prolonged captivity or torture. It includes the core symptoms of PTSD (re-experiencing, avoidance, a persistent sense of current threat) alongside additional, pervasive 'disturbances in self-organization': severe difficulty regulating emotions, a deeply negative self-concept marked by shame and worthlessness, and lasting difficulty feeling close to or trusting others.",
     definition:
-      "Complex PTSD (ICD-11) requires all core PTSD features — re-experiencing the trauma in the present, avoidance, and a persistent sense of current threat — plus disturbances across three additional domains: affect dysregulation (difficulty managing emotions, ranging from being overwhelmed to emotional numbing), negative self-concept (persistent beliefs of being diminished, defeated, or worthless, accompanied by shame or guilt), and disturbances in relationships (difficulty feeling close to others or sustaining relationships). It typically follows prolonged or repeated traumatic exposure from which escape was difficult or impossible.",
+      "Complex PTSD (ICD-11) requires all core PTSD features (re-experiencing the trauma in the present, avoidance, and a persistent sense of current threat) plus disturbances across three additional domains: affect dysregulation (difficulty managing emotions, ranging from being overwhelmed to emotional numbing), negative self-concept (persistent beliefs of being diminished, defeated, or worthless, accompanied by shame or guilt), and disturbances in relationships (difficulty feeling close to others or sustaining relationships). It typically follows prolonged or repeated traumatic exposure from which escape was difficult or impossible.",
     causes:
-      "Complex PTSD arises from prolonged, repeated, and inescapable trauma, particularly interpersonal trauma occurring in childhood or in situations of ongoing captivity or control — childhood abuse or neglect, domestic violence, human trafficking, torture, or prolonged war captivity. The chronic, inescapable nature of the trauma is thought to be central to why it affects broader self-organization and relational functioning, beyond the fear-based symptoms seen in 'single-incident' PTSD.",
+      "Complex PTSD arises from prolonged, repeated, and inescapable trauma, particularly interpersonal trauma occurring in childhood or in situations of ongoing captivity or control, childhood abuse or neglect, domestic violence, human trafficking, torture, or prolonged war captivity. The chronic, inescapable nature of the trauma is thought to be central to why it affects broader self-organization and relational functioning, beyond the fear-based symptoms seen in 'single-incident' PTSD.",
     riskFactors: [
       "Childhood abuse or neglect, particularly by a caregiver or other attachment figure",
       "Domestic violence or intimate partner violence",
@@ -3843,11 +3843,11 @@ export const conditions: Condition[] = [
       "Lack of a protective, trusted relationship during or after the traumatic experience",
     ],
     brainMechanisms:
-      "Complex PTSD involves the same core fear-circuitry dysregulation seen in PTSD (amygdala, hippocampus, prefrontal cortex), with additional impact on emotion regulation networks and attachment-related neural systems, particularly significant when trauma occurs during childhood while these systems are still developing — helping explain the broader impact on self-concept and relationships.",
+      "Complex PTSD involves the same core fear-circuitry dysregulation seen in PTSD (amygdala, hippocampus, prefrontal cortex), with additional impact on emotion regulation networks and attachment-related neural systems, particularly significant when trauma occurs during childhood while these systems are still developing, helping explain the broader impact on self-concept and relationships.",
     symptoms: [
       "Core PTSD symptoms: re-experiencing, avoidance, hypervigilance and a persistent sense of current threat",
-      "Severe emotional dysregulation — overwhelming anger or sadness, or emotional numbing",
-      "Persistent negative self-concept — deep shame, guilt, or a pervasive sense of being permanently damaged or worthless",
+      "Severe emotional dysregulation, overwhelming anger or sadness, or emotional numbing",
+      "Persistent negative self-concept, deep shame, guilt, or a pervasive sense of being permanently damaged or worthless",
       "Difficulty trusting or feeling close to others",
       "Alternating between avoiding relationships and an intense need for connection",
     ],
@@ -3859,7 +3859,7 @@ export const conditions: Condition[] = [
       "Typically follows prolonged or repeated trauma from which escape was difficult or impossible",
     ],
     differentialDiagnosis: [
-      { name: "PTSD", note: "Lacks the pervasive disturbances in self-organization — affect dysregulation, negative self-concept, relationship difficulties — that define complex PTSD." },
+      { name: "PTSD", note: "Lacks the pervasive disturbances in self-organization (affect dysregulation, negative self-concept, relationship difficulties) that define complex PTSD." },
       { name: "Borderline Personality Disorder", note: "Significant symptom overlap exists (emotion dysregulation, relationship difficulties), though BPD is conceptualized around identity disturbance and fear of abandonment rather than being explicitly trauma-linked; distinguishing the two remains an active area of clinical discussion." },
       { name: "Major Depressive Disorder", note: "Negative self-concept can overlap, but MDD lacks the trauma-specific re-experiencing and avoidance central to complex PTSD." },
     ],
@@ -3875,7 +3875,7 @@ export const conditions: Condition[] = [
       { name: "SSRIs/SNRIs", note: "May help with associated depression and anxiety symptoms, though no medication is specifically approved for complex PTSD, and medication is generally considered adjunctive to psychotherapy." },
     ],
     psychotherapy: [
-      { name: "Phase-based trauma treatment", note: "Stabilization, followed by trauma processing, followed by integration — the standard framework for treating complex trauma." },
+      { name: "Phase-based trauma treatment", note: "Stabilization, followed by trauma processing, followed by integration, the standard framework for treating complex trauma." },
       { name: "Dialectical Behavior Therapy (DBT) skills", note: "Builds emotion regulation and distress tolerance skills, often used in the stabilization phase." },
       { name: "Trauma-focused CBT / EMDR", note: "Used for trauma processing once the person is sufficiently stabilized." },
       { name: "Schema Therapy", note: "Addresses persistent, deeply held negative self-concept patterns." },
@@ -3895,12 +3895,12 @@ export const conditions: Condition[] = [
       "Trauma-informed care systems that recognize and appropriately respond to complex trauma histories",
     ],
     familyGuidance:
-      "Understand that complex PTSD often stems from prolonged relational trauma, meaning relationships — even well-intentioned close ones — can trigger both fear and a simultaneous craving for connection. Be patient with fluctuating closeness-seeking and withdrawal, support professional trauma-informed treatment, avoid recreating dynamics of control or unpredictability, and understand shame and self-blame as trauma symptoms requiring compassion rather than correction.",
+      "Understand that complex PTSD often stems from prolonged relational trauma, meaning relationships (even well-intentioned close ones) can trigger both fear and a simultaneous craving for connection. Be patient with fluctuating closeness-seeking and withdrawal, support professional trauma-informed treatment, avoid recreating dynamics of control or unpredictability, and understand shame and self-blame as trauma symptoms requiring compassion rather than correction.",
     faqs: [
       {
         question: "How is complex PTSD different from regular PTSD?",
         answer:
-          "Complex PTSD includes all the core symptoms of PTSD plus additional, pervasive difficulties with emotion regulation, self-concept, and relationships — reflecting the impact of prolonged, repeated, inescapable trauma rather than a single incident.",
+          "Complex PTSD includes all the core symptoms of PTSD plus additional, pervasive difficulties with emotion regulation, self-concept, and relationships, reflecting the impact of prolonged, repeated, inescapable trauma rather than a single incident.",
       },
       {
         question: "Is complex PTSD the same as borderline personality disorder?",
@@ -3916,7 +3916,7 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "Complex PTSD is just a more severe version of PTSD.",
-        fact: "It involves qualitatively different additional symptom domains — self-concept and relational functioning — not simply a greater intensity of standard PTSD symptoms.",
+        fact: "It involves qualitatively different additional symptom domains (self-concept and relational functioning) not simply a greater intensity of standard PTSD symptoms.",
       },
       {
         myth: "People with complex PTSD are manipulative or overly dramatic in relationships.",
@@ -3933,13 +3933,13 @@ export const conditions: Condition[] = [
   {
     slug: "adhd",
     doctorsApproach:
-      "With ADHD, whether in a child or an adult who's only just being diagnosed, I spend a good portion of the first visit simply mapping where the inattention or restlessness is actually causing problems — schoolwork, work deadlines, relationships — since that shapes the whole plan. Stimulant medication works well for most patients and I explain dosing and side effects clearly, but for children especially I pair it with behavioral strategies for parents and teachers rather than relying on medication alone. Adults living abroad who suspect undiagnosed ADHD often start with a video assessment before deciding on next steps. I adjust the plan at follow-up based on what's actually changed day to day.",
+      "With ADHD, whether in a child or an adult who's only just being diagnosed, I spend a good portion of the first visit simply mapping where the inattention or restlessness is actually causing problems (schoolwork, work deadlines, relationships) since that shapes the whole plan. Stimulant medication works well for most patients and I explain dosing and side effects clearly, but for children especially I pair it with behavioral strategies for parents and teachers rather than relying on medication alone. Adults living abroad who suspect undiagnosed ADHD often start with a video assessment before deciding on next steps. I adjust the plan at follow-up based on what's actually changed day to day.",
     title: "Attention-Deficit/Hyperactivity Disorder (ADHD)",
     category: "Neurodevelopmental Disorders",
     shortDescription:
       "A persistent pattern of inattention and/or hyperactivity-impulsivity that interferes with functioning, beginning in childhood and often continuing into adulthood.",
     overview:
-      "ADHD is one of the most common neurodevelopmental disorders, affecting both children and adults, characterized by a persistent pattern of inattention and/or hyperactivity-impulsivity that is more frequent and severe than typically observed at a comparable developmental level. Symptoms must be present across multiple settings — home, school, or work — and cause genuine functional impairment, distinguishing ADHD from ordinary variation in activity level or attention span.",
+      "ADHD is one of the most common neurodevelopmental disorders, affecting both children and adults, characterized by a persistent pattern of inattention and/or hyperactivity-impulsivity that is more frequent and severe than typically observed at a comparable developmental level. Symptoms must be present across multiple settings (home, school, or work) and cause genuine functional impairment, distinguishing ADHD from ordinary variation in activity level or attention span.",
     definition:
       "ADHD requires six or more symptoms of inattention and/or six or more symptoms of hyperactivity-impulsivity (five or more for individuals aged 17 and older) persisting for six months or more, with several symptoms present before age 12, occurring in two or more settings, and clear evidence that the symptoms interfere with social, academic, or occupational functioning. The presentation is specified as predominantly inattentive, predominantly hyperactive-impulsive, or combined.",
     causes:
@@ -4022,7 +4022,7 @@ export const conditions: Condition[] = [
       {
         question: "Is ADHD overdiagnosed?",
         answer:
-          "While diagnosis rates have increased with greater awareness, ADHD remains a genuine neurodevelopmental condition with a strong biological basis — increased recognition, particularly of inattentive-type presentations and adult ADHD, largely reflects improved identification rather than overdiagnosis alone.",
+          "While diagnosis rates have increased with greater awareness, ADHD remains a genuine neurodevelopmental condition with a strong biological basis, increased recognition, particularly of inattentive-type presentations and adult ADHD, largely reflects improved identification rather than overdiagnosis alone.",
       },
       {
         question: "Do people 'grow out of' ADHD?",
@@ -4101,23 +4101,23 @@ export const conditions: Condition[] = [
     diagram: {
       src: "/images/diagrams/adhd-executive-function.webp",
       alt: "Diagram of the five ADHD executive function domains: attention, impulse control, working memory, emotional regulation, and time management and organization",
-      caption: "ADHD affects five distinct executive function domains, each with its own struggles and impact — not just “difficulty paying attention.”",
+      caption: "ADHD affects five distinct executive function domains, each with its own struggles and impact, not just “difficulty paying attention.”",
     },
   },
   {
     slug: "autism-spectrum-disorder",
     doctorsApproach:
-      "When a family brings in a child, or occasionally an adult, with signs of autism, I focus first on understanding their specific pattern of strengths and challenges rather than applying a single template, since the range within autism is genuinely wide. There's no medication that treats the core features of autism itself, so I coordinate with speech and occupational therapy where needed and reserve medication for specific, separate issues like irritability or a co-occurring condition such as ADHD or anxiety. I make a point of discussing real strengths — focus, pattern recognition, depth in areas of interest — with families alongside the challenges, since both matter for a realistic, supportive plan.",
+      "When a family brings in a child, or occasionally an adult, with signs of autism, I focus first on understanding their specific pattern of strengths and challenges rather than applying a single template, since the range within autism is genuinely wide. There's no medication that treats the core features of autism itself, so I coordinate with speech and occupational therapy where needed and reserve medication for specific, separate issues like irritability or a co-occurring condition such as ADHD or anxiety. I make a point of discussing real strengths (focus, pattern recognition, depth in areas of interest) with families alongside the challenges, since both matter for a realistic, supportive plan.",
     title: "Autism Spectrum Disorder (ASD)",
     category: "Neurodevelopmental Disorders",
     shortDescription:
       "A neurodevelopmental condition involving persistent differences in social communication and interaction, combined with restricted or repetitive patterns of behavior and interests.",
     overview:
-      "Autism Spectrum Disorder is a neurodevelopmental condition marked by persistent differences in social communication and interaction across contexts, together with restricted, repetitive patterns of behavior, interests, or activities. It is present from early childhood, though it may not become fully apparent until social demands exceed a person's capacity, or may be masked by learned coping strategies later in life. Autism is a broad spectrum, with wide variation in presentation, strengths, and support needs — some individuals live fully independently, while others require substantial lifelong support.",
+      "Autism Spectrum Disorder is a neurodevelopmental condition marked by persistent differences in social communication and interaction across contexts, together with restricted, repetitive patterns of behavior, interests, or activities. It is present from early childhood, though it may not become fully apparent until social demands exceed a person's capacity, or may be masked by learned coping strategies later in life. Autism is a broad spectrum, with wide variation in presentation, strengths, and support needs, some individuals live fully independently, while others require substantial lifelong support.",
     definition:
-      "ASD requires persistent deficits in social communication and social interaction across multiple contexts — social-emotional reciprocity, nonverbal communicative behaviors, and developing and maintaining relationships — together with restricted, repetitive patterns of behavior, interests, or activities (at least two of: stereotyped or repetitive movements/speech/object use, insistence on sameness or inflexible routines, highly restricted fixated interests, or unusual reactivity to sensory input). Symptoms must be present in the early developmental period, though they may not fully manifest until later, and cause clinically significant impairment. Severity is specified separately for each domain based on the level of support required.",
+      "ASD requires persistent deficits in social communication and social interaction across multiple contexts (social-emotional reciprocity, nonverbal communicative behaviors, and developing and maintaining relationships) together with restricted, repetitive patterns of behavior, interests, or activities (at least two of: stereotyped or repetitive movements/speech/object use, insistence on sameness or inflexible routines, highly restricted fixated interests, or unusual reactivity to sensory input). Symptoms must be present in the early developmental period, though they may not fully manifest until later, and cause clinically significant impairment. Severity is specified separately for each domain based on the level of support required.",
     causes:
-      "ASD has a strong genetic basis, with heritability estimated at 70–90%, and is highly polygenic, though some cases are linked to specific genetic syndromes such as Fragile X syndrome. It reflects differences in early brain development and connectivity. Advanced parental age (both maternal and paternal) is associated with a slightly increased risk, and certain prenatal factors, including some maternal infections or medications (such as valproate) taken during pregnancy, have been implicated. Autism is explicitly not caused by vaccines — a claim thoroughly and repeatedly disproven by extensive research — nor by parenting style.",
+      "ASD has a strong genetic basis, with heritability estimated at 70–90%, and is highly polygenic, though some cases are linked to specific genetic syndromes such as Fragile X syndrome. It reflects differences in early brain development and connectivity. Advanced parental age (both maternal and paternal) is associated with a slightly increased risk, and certain prenatal factors, including some maternal infections or medications (such as valproate) taken during pregnancy, have been implicated. Autism is explicitly not caused by vaccines (a claim thoroughly and repeatedly disproven by extensive research) nor by parenting style.",
     riskFactors: [
       "Family history of autism or broader autism-related traits",
       "Having an older sibling with autism",
@@ -4130,7 +4130,7 @@ export const conditions: Condition[] = [
       "Autism involves atypical patterns of brain connectivity, with some studies showing early overgrowth in certain brain regions followed by atypical synaptic pruning. Differences in connectivity between regions involved in social cognition, altered processing of faces and social stimuli, and differences in sensory processing pathways help explain the characteristic social communication differences and sensory sensitivities. Given autism's highly heterogeneous underlying biology, considerable variability exists between individuals.",
     symptoms: [
       "Reduced social-emotional reciprocity, such as difficulty with back-and-forth conversation or reduced sharing of interests and emotions",
-      "Differences in nonverbal communication — eye contact, gestures, facial expressions",
+      "Differences in nonverbal communication, eye contact, gestures, facial expressions",
       "Difficulty developing and understanding relationships appropriate to developmental level",
       "Stereotyped or repetitive motor movements (such as hand-flapping or rocking) or repetitive speech",
       "Insistence on sameness, rigid routines, or ritualized behavior patterns",
@@ -4183,7 +4183,7 @@ export const conditions: Condition[] = [
       "Seek family and caregiver training in behavioral strategies",
     ],
     prognosis:
-      "Outcomes in autism are highly variable given the spectrum nature of the condition, ranging from individuals living fully independently to those requiring substantial lifelong support. Early intervention is associated with improved developmental trajectories. It is important to recognize both strengths — such as attention to detail, deep expertise in areas of interest, and pattern recognition — alongside genuine areas of challenge, and growing societal understanding and accommodation continues to improve quality-of-life outcomes.",
+      "Outcomes in autism are highly variable given the spectrum nature of the condition, ranging from individuals living fully independently to those requiring substantial lifelong support. Early intervention is associated with improved developmental trajectories. It is important to recognize both strengths (such as attention to detail, deep expertise in areas of interest, and pattern recognition) alongside genuine areas of challenge, and growing societal understanding and accommodation continues to improve quality-of-life outcomes.",
     prevention: [
       "There is no known way to prevent autism itself, given its neurodevelopmental and genetic basis",
       "Focus instead on early identification and intervention to optimize developmental trajectory",
@@ -4205,12 +4205,12 @@ export const conditions: Condition[] = [
       {
         question: "Is autism the same as intellectual disability?",
         answer:
-          "No. The two conditions frequently co-occur, but they are distinct — many autistic individuals have average or above-average intelligence, while intellectual disability is defined by separate criteria around intellectual and adaptive functioning.",
+          "No. The two conditions frequently co-occur, but they are distinct, many autistic individuals have average or above-average intelligence, while intellectual disability is defined by separate criteria around intellectual and adaptive functioning.",
       },
       {
         question: "What does 'spectrum' mean in autism spectrum disorder?",
         answer:
-          "It reflects the wide variation in how autism presents and the range of support needs — from individuals who live fully independently to those who require substantial, lifelong support — rather than a single, uniform presentation.",
+          "It reflects the wide variation in how autism presents and the range of support needs (from individuals who live fully independently to those who require substantial, lifelong support) rather than a single, uniform presentation.",
       },
       {
         question: "Where can I get an autism assessment in Nepal?",
@@ -4221,7 +4221,7 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "All autistic people have intellectual disability.",
-        fact: "Autism co-occurs with intellectual disability in some, but far from all, cases — many autistic individuals have average or above-average intelligence.",
+        fact: "Autism co-occurs with intellectual disability in some, but far from all, cases, many autistic individuals have average or above-average intelligence.",
       },
       {
         myth: "Autistic people don't want friendships or relationships.",
@@ -4245,17 +4245,17 @@ export const conditions: Condition[] = [
   {
     slug: "intellectual-disability",
     doctorsApproach:
-      "For intellectual disability, my role is less about a single treatment and more about coordinating the right supports — early intervention services, individualized schooling, and treatment of any co-occurring condition like anxiety, depression, or ADHD that's adding an extra, addressable layer of difficulty. I spend time with families explaining that support needs and levels of independence vary enormously depending on severity, and that the goal is maximizing functioning and quality of life rather than expecting a single medication or therapy to change the underlying picture. I check in regularly as needs shift with age and circumstances, since the right support today may not be right in a few years.",
+      "For intellectual disability, my role is less about a single treatment and more about coordinating the right supports, early intervention services, individualized schooling, and treatment of any co-occurring condition like anxiety, depression, or ADHD that's adding an extra, addressable layer of difficulty. I spend time with families explaining that support needs and levels of independence vary enormously depending on severity, and that the goal is maximizing functioning and quality of life rather than expecting a single medication or therapy to change the underlying picture. I check in regularly as needs shift with age and circumstances, since the right support today may not be right in a few years.",
     title: "Intellectual Disability (Intellectual Developmental Disorder)",
     category: "Neurodevelopmental Disorders",
     shortDescription:
       "A neurodevelopmental disorder involving deficits in both intellectual functioning and adaptive skills for daily independence, with onset during the developmental period.",
     overview:
-      "Intellectual Disability is a neurodevelopmental disorder characterized by deficits in both intellectual functioning — reasoning, problem-solving, planning, abstract thinking, and academic learning — and adaptive functioning, which covers the conceptual, social, and practical skills needed for everyday independence. Severity is now classified based on the level of adaptive functioning (mild, moderate, severe, or profound) rather than IQ score alone, since adaptive functioning better predicts the actual support a person needs in daily life.",
+      "Intellectual Disability is a neurodevelopmental disorder characterized by deficits in both intellectual functioning (reasoning, problem-solving, planning, abstract thinking, and academic learning) and adaptive functioning, which covers the conceptual, social, and practical skills needed for everyday independence. Severity is now classified based on the level of adaptive functioning (mild, moderate, severe, or profound) rather than IQ score alone, since adaptive functioning better predicts the actual support a person needs in daily life.",
     definition:
       "Intellectual Disability requires deficits in intellectual functions (reasoning, problem-solving, planning, abstract thinking, judgment, academic learning, and learning from experience), confirmed by clinical assessment and individualized standardized intelligence testing, together with deficits in adaptive functioning that result in failure to meet developmental and sociocultural standards for personal independence across conceptual, social, and practical domains, requiring ongoing support. Onset occurs during the developmental period, and severity is specified based on adaptive functioning rather than IQ score alone.",
     causes:
-      "Causes can be prenatal (genetic conditions such as Down syndrome or Fragile X syndrome; prenatal alcohol exposure — a leading preventable cause via fetal alcohol spectrum disorder; maternal infection; malnutrition), perinatal (birth complications, oxygen deprivation, extreme prematurity), or postnatal (severe childhood infections such as meningitis or encephalitis, traumatic brain injury, severe malnutrition or neglect, or toxin exposure such as lead). In many cases, particularly milder presentations, no single specific cause is identified despite thorough evaluation.",
+      "Causes can be prenatal (genetic conditions such as Down syndrome or Fragile X syndrome; prenatal alcohol exposure, a leading preventable cause via fetal alcohol spectrum disorder; maternal infection; malnutrition), perinatal (birth complications, oxygen deprivation, extreme prematurity), or postnatal (severe childhood infections such as meningitis or encephalitis, traumatic brain injury, severe malnutrition or neglect, or toxin exposure such as lead). In many cases, particularly milder presentations, no single specific cause is identified despite thorough evaluation.",
     riskFactors: [
       "Genetic syndromes, such as Down syndrome or Fragile X syndrome",
       "Prenatal alcohol exposure",
@@ -4266,7 +4266,7 @@ export const conditions: Condition[] = [
       "Limited access to prenatal or perinatal healthcare",
     ],
     brainMechanisms:
-      "The underlying brain mechanisms are highly variable depending on the specific cause — ranging from distinct genetic abnormalities affecting brain development (such as an extra copy of chromosome 21 in Down syndrome) to the diffuse effects of prenatal toxin exposure (such as alcohol's broad disruption of neural migration and brain structure formation) or localized or diffuse brain injury from a perinatal or postnatal insult.",
+      "The underlying brain mechanisms are highly variable depending on the specific cause, ranging from distinct genetic abnormalities affecting brain development (such as an extra copy of chromosome 21 in Down syndrome) to the diffuse effects of prenatal toxin exposure (such as alcohol's broad disruption of neural migration and brain structure formation) or localized or diffuse brain injury from a perinatal or postnatal insult.",
     symptoms: [
       "Below-average intellectual functioning affecting reasoning, problem-solving, and abstract thinking",
       "Difficulty with academic learning relative to peers",
@@ -4331,17 +4331,17 @@ export const conditions: Condition[] = [
       {
         question: "Is intellectual disability the same as being unable to learn?",
         answer:
-          "No. With appropriate support and teaching methods, ongoing learning and skill development is possible throughout life — intellectual disability affects the pace and level of learning, not the capacity to learn altogether.",
+          "No. With appropriate support and teaching methods, ongoing learning and skill development is possible throughout life, intellectual disability affects the pace and level of learning, not the capacity to learn altogether.",
       },
       {
         question: "Can people with intellectual disability live independently?",
         answer:
-          "Many people, particularly with mild intellectual disability, achieve considerable independence with appropriate support, while those with more significant support needs may live in supported or assisted arrangements — outcomes vary widely by severity level and available support.",
+          "Many people, particularly with mild intellectual disability, achieve considerable independence with appropriate support, while those with more significant support needs may live in supported or assisted arrangements, outcomes vary widely by severity level and available support.",
       },
       {
         question: "Is intellectual disability the same thing as autism?",
         answer:
-          "No. The two conditions frequently co-occur but are diagnosed separately, based on distinct criteria — intellectual disability centers on intellectual and adaptive functioning, while autism centers on social communication and repetitive behavior patterns.",
+          "No. The two conditions frequently co-occur but are diagnosed separately, based on distinct criteria, intellectual disability centers on intellectual and adaptive functioning, while autism centers on social communication and repetitive behavior patterns.",
       },
     ],
     mythsVsFacts: [
@@ -4365,17 +4365,17 @@ export const conditions: Condition[] = [
   {
     slug: "specific-learning-disorder",
     doctorsApproach:
-      "When a learning difficulty in reading, writing, or math is the concern, I make clear early on that there's no medication for the learning disorder itself — my role is usually identifying whether a co-occurring condition like ADHD is also present and treating that, since it can make it much easier for a child to actually benefit from the structured, skill-specific educational support that does the real work. I coordinate with schools on individualized plans and appropriate accommodations, and I spend time with families on protecting a child's self-esteem, since years of academic struggle before diagnosis often does as much damage as the learning difficulty itself.",
+      "When a learning difficulty in reading, writing, or math is the concern, I make clear early on that there's no medication for the learning disorder itself, my role is usually identifying whether a co-occurring condition like ADHD is also present and treating that, since it can make it much easier for a child to actually benefit from the structured, skill-specific educational support that does the real work. I coordinate with schools on individualized plans and appropriate accommodations, and I spend time with families on protecting a child's self-esteem, since years of academic struggle before diagnosis often does as much damage as the learning difficulty itself.",
     title: "Specific Learning Disorder",
     category: "Neurodevelopmental Disorders",
     shortDescription:
-      "Persistent difficulty learning or using specific academic skills — reading, written expression, or mathematics — despite adequate intelligence, instruction, and opportunity.",
+      "Persistent difficulty learning or using specific academic skills (reading, written expression, or mathematics) despite adequate intelligence, instruction, and opportunity.",
     overview:
-      "Specific Learning Disorder involves persistent difficulty learning or using specific academic skills — reading, written expression, or mathematics — despite adequate intelligence, appropriate educational opportunity, and instruction, with performance well below what would be expected for the person's age. Depending on the affected domain, it is often referred to by more specific, familiar terms: dyslexia for reading, dysgraphia for writing, and dyscalculia for mathematics.",
+      "Specific Learning Disorder involves persistent difficulty learning or using specific academic skills (reading, written expression, or mathematics) despite adequate intelligence, appropriate educational opportunity, and instruction, with performance well below what would be expected for the person's age. Depending on the affected domain, it is often referred to by more specific, familiar terms: dyslexia for reading, dysgraphia for writing, and dyscalculia for mathematics.",
     definition:
-      "Specific Learning Disorder is defined by persistent difficulties learning or using academic skills — such as inaccurate or effortful word reading, difficulty understanding what is read, difficulties with spelling or written expression, or difficulties mastering number sense or mathematical reasoning — persisting for six months or more despite targeted intervention. The affected academic skills must be substantially below what is expected for the person's age, confirmed by individually administered standardized testing, causing significant interference with academic, occupational, or daily functioning, with onset during school-age years, and not better explained by intellectual disability, uncorrected sensory impairment, other conditions, or inadequate instruction.",
+      "Specific Learning Disorder is defined by persistent difficulties learning or using academic skills (such as inaccurate or effortful word reading, difficulty understanding what is read, difficulties with spelling or written expression, or difficulties mastering number sense or mathematical reasoning) persisting for six months or more despite targeted intervention. The affected academic skills must be substantially below what is expected for the person's age, confirmed by individually administered standardized testing, causing significant interference with academic, occupational, or daily functioning, with onset during school-age years, and not better explained by intellectual disability, uncorrected sensory impairment, other conditions, or inadequate instruction.",
     causes:
-      "Specific Learning Disorders, particularly dyslexia, have a strong genetic and heritable component and commonly run in families. They reflect differences in specific neural processing pathways related to the affected academic skill — for example, differences in phonological processing that affect the brain's ability to connect sounds to letters in dyslexia. They are not caused by low intelligence, laziness, or poor motivation.",
+      "Specific Learning Disorders, particularly dyslexia, have a strong genetic and heritable component and commonly run in families. They reflect differences in specific neural processing pathways related to the affected academic skill, for example, differences in phonological processing that affect the brain's ability to connect sounds to letters in dyslexia. They are not caused by low intelligence, laziness, or poor motivation.",
     riskFactors: [
       "Family history of learning disorders",
       "Prematurity or low birth weight",
@@ -4417,7 +4417,7 @@ export const conditions: Condition[] = [
       "Review of response to targeted academic intervention over time",
     ],
     treatmentOverview:
-      "No medication treats specific learning disorders directly. The primary treatment is structured, evidence-based educational intervention specific to the affected skill — such as structured literacy or phonics-based instruction for dyslexia, or explicit numeracy instruction for dyscalculia — combined with individualized education plans and appropriate academic accommodations.",
+      "No medication treats specific learning disorders directly. The primary treatment is structured, evidence-based educational intervention specific to the affected skill (such as structured literacy or phonics-based instruction for dyslexia, or explicit numeracy instruction for dyscalculia) combined with individualized education plans and appropriate academic accommodations.",
     medications: [
       { name: "No medication treats the core learning disorder", note: "Medication may be used to treat a co-occurring condition such as ADHD, which can improve a person's ability to engage with and benefit from educational interventions." },
     ],
@@ -4448,7 +4448,7 @@ export const conditions: Condition[] = [
       {
         question: "Is dyslexia the same as having low intelligence?",
         answer:
-          "No. Specific learning disorders occur across the full range of intelligence, including in individuals who are highly intelligent in other domains — dyslexia specifically relates to difficulty with phonological processing, not overall cognitive ability.",
+          "No. Specific learning disorders occur across the full range of intelligence, including in individuals who are highly intelligent in other domains, dyslexia specifically relates to difficulty with phonological processing, not overall cognitive ability.",
       },
       {
         question: "Can specific learning disorders be outgrown?",
@@ -4464,7 +4464,7 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "People with dyslexia see letters backwards.",
-        fact: "This is a common oversimplification — dyslexia is fundamentally about phonological processing, or connecting sounds to letters, rather than primarily a visual letter-reversal problem.",
+        fact: "This is a common oversimplification, dyslexia is fundamentally about phonological processing, or connecting sounds to letters, rather than primarily a visual letter-reversal problem.",
       },
       {
         myth: "Learning disorders mean someone isn't intelligent.",
@@ -4482,22 +4482,22 @@ export const conditions: Condition[] = [
   {
     slug: "borderline-personality-disorder",
     doctorsApproach:
-      "BPD is a condition I want patients to hear a genuinely hopeful message about early on, because so many have already been told, directly or indirectly, that they're 'too much' or untreatable — neither is true. Dialectical Behavior Therapy, teaching skills in managing intense emotion, tolerating distress, and navigating relationships, is where I focus treatment, with medication used only for specific symptoms like mood instability rather than as the main treatment. I take any self-harm or suicidal thoughts seriously and build a clear safety plan around them from the first sessions. People who engage consistently with DBT skills over time often see real, lasting improvement, and that's the message I try to keep front and center.",
+      "BPD is a condition I want patients to hear a genuinely hopeful message about early on, because so many have already been told, directly or indirectly, that they're 'too much' or untreatable, neither is true. Dialectical Behavior Therapy, teaching skills in managing intense emotion, tolerating distress, and navigating relationships, is where I focus treatment, with medication used only for specific symptoms like mood instability rather than as the main treatment. I take any self-harm or suicidal thoughts seriously and build a clear safety plan around them from the first sessions. People who engage consistently with DBT skills over time often see real, lasting improvement, and that's the message I try to keep front and center.",
     diagram: {
       src: "/images/diagrams/emotional-dysregulation-cycle.webp",
       alt: "Diagram of the BPD emotional dysregulation cycle: a sensitive trigger, intense emotional surge, urgent response, and relationship strain and shame looping back",
-      caption: "The emotional dysregulation cycle: a sensitive trigger produces a rapid emotional surge and an urgent response, which strains relationships and creates fresh triggers — DBT skills target the response, not the emotion itself.",
+      caption: "The emotional dysregulation cycle: a sensitive trigger produces a rapid emotional surge and an urgent response, which strains relationships and creates fresh triggers, DBT skills target the response, not the emotion itself.",
     },
     title: "Borderline Personality Disorder (BPD)",
     category: "Personality Disorders",
     shortDescription:
-      "A pervasive pattern of instability in relationships, self-image, and emotions, with marked impulsivity, beginning by early adulthood — highly treatable despite historical stigma.",
+      "A pervasive pattern of instability in relationships, self-image, and emotions, with marked impulsivity, beginning by early adulthood, highly treatable despite historical stigma.",
     overview:
       "Borderline Personality Disorder is characterized by a pervasive pattern of instability in interpersonal relationships, self-image, and emotional regulation, along with marked impulsivity. People with BPD often experience intense emotional pain, a deep fear of abandonment, and difficulty regulating emotions, which can lead to unstable relationships, self-harm, and a shifting sense of self. Despite significant historical stigma and outdated pessimism about treatability, BPD responds very well to specialized therapy, particularly Dialectical Behavior Therapy.",
     definition:
       "BPD is defined by a pervasive pattern of instability of interpersonal relationships, self-image, and affect, and marked impulsivity, beginning by early adulthood and present across a variety of contexts, indicated by five or more of nine specific criteria, including frantic efforts to avoid abandonment, unstable relationships, identity disturbance, impulsivity, recurrent self-harm or suicidal behavior, affective instability, chronic emptiness, inappropriate intense anger, and transient stress-related paranoia or dissociation.",
     causes:
-      "BPD arises from an interaction between genetic vulnerability (heritability estimated at 40–50%) and environmental experience, particularly childhood trauma or an 'invalidating environment' — one in which a child's emotional expression is punished, dismissed, or inconsistently responded to. Marsha Linehan's influential biosocial theory proposes that an inborn heightened emotional sensitivity and reactivity, combined with this kind of invalidating environment, together produce the disorder.",
+      "BPD arises from an interaction between genetic vulnerability (heritability estimated at 40–50%) and environmental experience, particularly childhood trauma or an 'invalidating environment', one in which a child's emotional expression is punished, dismissed, or inconsistently responded to. Marsha Linehan's influential biosocial theory proposes that an inborn heightened emotional sensitivity and reactivity, combined with this kind of invalidating environment, together produce the disorder.",
     riskFactors: [
       "Family history of BPD or mood disorders",
       "Childhood abuse or neglect (physical, sexual, or emotional)",
@@ -4536,7 +4536,7 @@ export const conditions: Condition[] = [
       "Careful suicide risk assessment, given the elevated risk associated with this condition",
     ],
     treatmentOverview:
-      "Dialectical Behavior Therapy (DBT) is the gold-standard, most extensively researched treatment for BPD. Other specialized approaches — Mentalization-Based Treatment, Transference-Focused Psychotherapy, and Schema Therapy — are also effective. Medication is used adjunctively for specific symptom clusters rather than as a primary treatment for the disorder itself.",
+      "Dialectical Behavior Therapy (DBT) is the gold-standard, most extensively researched treatment for BPD. Other specialized approaches (Mentalization-Based Treatment, Transference-Focused Psychotherapy, and Schema Therapy) are also effective. Medication is used adjunctively for specific symptom clusters rather than as a primary treatment for the disorder itself.",
     medications: [
       { name: "Mood stabilizers or antipsychotics", note: "Used adjunctively for mood instability or impulsivity, not as a primary treatment for BPD." },
       { name: "SSRIs", note: "Used for co-occurring depression or anxiety symptoms." },
@@ -4557,7 +4557,7 @@ export const conditions: Condition[] = [
       "Build and maintain a supportive social network",
     ],
     prognosis:
-      "Contrary to older, more pessimistic views, BPD has a genuinely good prognosis with appropriate treatment. Most people show significant symptomatic improvement over time, and many eventually no longer meet full diagnostic criteria. DBT and other specialized therapies produce substantial, durable improvement. Left untreated, BPD carries an elevated suicide risk — among the highest of any psychiatric condition — along with chronic relationship and occupational difficulties.",
+      "Contrary to older, more pessimistic views, BPD has a genuinely good prognosis with appropriate treatment. Most people show significant symptomatic improvement over time, and many eventually no longer meet full diagnostic criteria. DBT and other specialized therapies produce substantial, durable improvement. Left untreated, BPD carries an elevated suicide risk (among the highest of any psychiatric condition) along with chronic relationship and occupational difficulties.",
     prevention: [
       "Early intervention for at-risk youth showing emotional dysregulation or self-harm",
       "Addressing childhood trauma and invalidating caregiving environments",
@@ -4565,7 +4565,7 @@ export const conditions: Condition[] = [
       "Early treatment engagement once symptoms emerge",
     ],
     familyGuidance:
-      "Learn validation skills — acknowledging the person's emotional experience as real and understandable, even while working toward more effective coping strategies together. Avoid taking 'splitting' (sudden shifts between idealizing and devaluing you) personally. Set consistent, clear boundaries while remaining supportive, take any self-harm or suicidal statements seriously without reacting in a way that inadvertently reinforces crisis-seeking behavior, and consider seeking your own support or family-focused DBT resources.",
+      "Learn validation skills, acknowledging the person's emotional experience as real and understandable, even while working toward more effective coping strategies together. Avoid taking 'splitting' (sudden shifts between idealizing and devaluing you) personally. Set consistent, clear boundaries while remaining supportive, take any self-harm or suicidal statements seriously without reacting in a way that inadvertently reinforces crisis-seeking behavior, and consider seeking your own support or family-focused DBT resources.",
     faqs: [
       {
         question: "Is BPD the same as bipolar disorder?",
@@ -4580,7 +4580,7 @@ export const conditions: Condition[] = [
       {
         question: "Is BPD 'untreatable'?",
         answer:
-          "No — this is an outdated and inaccurate view. BPD responds very well to specialized treatment, and DBT in particular has strong evidence for producing lasting improvement.",
+          "No, this is an outdated and inaccurate view. BPD responds very well to specialized treatment, and DBT in particular has strong evidence for producing lasting improvement.",
       },
     ],
     mythsVsFacts: [
@@ -4594,7 +4594,7 @@ export const conditions: Condition[] = [
       },
       {
         myth: "BPD is the same as just being 'moody.'",
-        fact: "BPD involves a specific, pervasive, clinically significant pattern affecting relationships, identity, and emotion regulation — not ordinary mood variation.",
+        fact: "BPD involves a specific, pervasive, clinically significant pattern affecting relationships, identity, and emotion regulation, not ordinary mood variation.",
       },
     ],
     urgentCare:
@@ -4608,17 +4608,17 @@ export const conditions: Condition[] = [
   {
     slug: "narcissistic-personality-disorder",
     doctorsApproach:
-      "People rarely come to see me specifically for narcissistic traits — it's usually a relationship crisis, a job loss, or a depressive episode that brings them in, and the grandiosity or need for admiration only becomes apparent once we're talking. I try to work with whatever motivated them to come in that day, since insight into their own contribution to relationship or work difficulties is often limited early on, and pushing too hard, too fast on that tends to end treatment. Therapy focused on the more fragile self-esteem underneath the grandiose presentation is where real change happens, though it's honestly slower and more uneven than with most other conditions I treat.",
+      "People rarely come to see me specifically for narcissistic traits, it's usually a relationship crisis, a job loss, or a depressive episode that brings them in, and the grandiosity or need for admiration only becomes apparent once we're talking. I try to work with whatever motivated them to come in that day, since insight into their own contribution to relationship or work difficulties is often limited early on, and pushing too hard, too fast on that tends to end treatment. Therapy focused on the more fragile self-esteem underneath the grandiose presentation is where real change happens, though it's honestly slower and more uneven than with most other conditions I treat.",
     title: "Narcissistic Personality Disorder (NPD)",
     category: "Personality Disorders",
     shortDescription:
       "A pervasive pattern of grandiosity, need for admiration, and lack of empathy, often masking underlying fragile self-esteem and intense sensitivity to criticism.",
     overview:
-      "Narcissistic Personality Disorder involves a pervasive pattern of grandiosity (in fantasy or behavior), a need for excessive admiration, and a lack of empathy, beginning by early adulthood. Beneath the outwardly grandiose presentation, many people with NPD experience profound underlying fragility and are intensely sensitive to criticism or perceived slights — a phenomenon sometimes called 'narcissistic injury' — which can trigger disproportionate rage, shame, or withdrawal.",
+      "Narcissistic Personality Disorder involves a pervasive pattern of grandiosity (in fantasy or behavior), a need for excessive admiration, and a lack of empathy, beginning by early adulthood. Beneath the outwardly grandiose presentation, many people with NPD experience profound underlying fragility and are intensely sensitive to criticism or perceived slights (a phenomenon sometimes called 'narcissistic injury') which can trigger disproportionate rage, shame, or withdrawal.",
     definition:
       "NPD is defined by a pervasive pattern of grandiosity, need for admiration, and lack of empathy, beginning by early adulthood and present across a variety of contexts, indicated by five or more of nine specific criteria, including a grandiose sense of self-importance, preoccupation with fantasies of unlimited success, a belief in one's own uniqueness, a need for excessive admiration, a sense of entitlement, interpersonal exploitativeness, lack of empathy, envy of others, and arrogant attitudes or behaviors.",
     causes:
-      "The causes of NPD are not fully understood. There is a genetic component, and childhood developmental pathways are debated — the condition can arise from either excessive, unconditional overvaluation ('you're the best at everything') or, conversely, from harsh criticism, conditional love, or neglect. Both pathways are theorized to produce a fragile, externally-dependent sense of self-esteem that requires ongoing external validation to maintain.",
+      "The causes of NPD are not fully understood. There is a genetic component, and childhood developmental pathways are debated, the condition can arise from either excessive, unconditional overvaluation ('you're the best at everything') or, conversely, from harsh criticism, conditional love, or neglect. Both pathways are theorized to produce a fragile, externally-dependent sense of self-esteem that requires ongoing external validation to maintain.",
     riskFactors: [
       "Family history of NPD or related personality traits",
       "Childhood experience of excessive parental overvaluation without limits",
@@ -4642,7 +4642,7 @@ export const conditions: Condition[] = [
     diagnosticCriteria: [
       "Five or more of nine specific criteria (grandiosity, fantasies of success, sense of uniqueness, need for admiration, entitlement, exploitativeness, lack of empathy, envy, arrogance)",
       "A pervasive pattern present since early adulthood across multiple contexts",
-      "Causes significant distress or impairment — though impairment often shows up in relational or occupational conflict rather than subjective personal distress, which contributes to treatment engagement challenges",
+      "Causes significant distress or impairment, though impairment often shows up in relational or occupational conflict rather than subjective personal distress, which contributes to treatment engagement challenges",
     ],
     differentialDiagnosis: [
       { name: "Bipolar Disorder", note: "Grandiosity during a manic episode is time-limited and accompanied by other manic symptoms, unlike the pervasive, trait-level pattern of NPD." },
@@ -4695,7 +4695,7 @@ export const conditions: Condition[] = [
       {
         question: "Why don't people with NPD think they have a problem?",
         answer:
-          "Limited insight into how one's own behavior affects others is a core feature of the condition — difficulties often show up as relationship or occupational conflict that the person attributes to others, rather than as personal distress they connect to their own patterns.",
+          "Limited insight into how one's own behavior affects others is a core feature of the condition, difficulties often show up as relationship or occupational conflict that the person attributes to others, rather than as personal distress they connect to their own patterns.",
       },
     ],
     mythsVsFacts: [
@@ -4709,7 +4709,7 @@ export const conditions: Condition[] = [
       },
     ],
     urgentCare:
-      "Seek urgent psychiatric care for severe depression or suicidal ideation when grandiose defenses collapse — for example, after a major failure or public humiliation — or for significant relationship aggression requiring safety intervention.",
+      "Seek urgent psychiatric care for severe depression or suicidal ideation when grandiose defenses collapse (for example, after a major failure or public humiliation) or for significant relationship aggression requiring safety intervention.",
     references: [
       "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR).",
       "World Health Organization. International Classification of Diseases, 11th Revision (ICD-11).",
@@ -4718,7 +4718,7 @@ export const conditions: Condition[] = [
   {
     slug: "antisocial-personality-disorder",
     doctorsApproach:
-      "Antisocial personality disorder is one of the more difficult conditions to treat by the nature of the pattern itself — most people I see with these traits aren't seeking change for its own sake, and I'm realistic with families about that from the start rather than promising more than treatment can deliver. My focus tends to be on specific, tractable targets: a co-occurring substance use problem, mood symptoms, or ADHD, since treating those directly often does more good than attempting to change the underlying personality pattern. When the person in front of me is a child or teenager showing early conduct problems, I push harder for family-based intervention then, since that's where the real opportunity to change course lies.",
+      "Antisocial personality disorder is one of the more difficult conditions to treat by the nature of the pattern itself, most people I see with these traits aren't seeking change for its own sake, and I'm realistic with families about that from the start rather than promising more than treatment can deliver. My focus tends to be on specific, tractable targets: a co-occurring substance use problem, mood symptoms, or ADHD, since treating those directly often does more good than attempting to change the underlying personality pattern. When the person in front of me is a child or teenager showing early conduct problems, I push harder for family-based intervention then, since that's where the real opportunity to change course lies.",
     title: "Antisocial Personality Disorder (ASPD)",
     category: "Personality Disorders",
     shortDescription:
@@ -4728,7 +4728,7 @@ export const conditions: Condition[] = [
     definition:
       "ASPD is defined by a pervasive pattern of disregard for and violation of the rights of others occurring since age 15, indicated by three or more of seven specific criteria (unlawful behavior, deceitfulness, impulsivity, irritability/aggressiveness, reckless disregard for safety, irresponsibility, lack of remorse), with the individual being at least 18 years old, evidence of Conduct Disorder with onset before age 15, and the antisocial behavior not occurring exclusively during schizophrenia or bipolar disorder.",
     causes:
-      "ASPD has a genetic component, with heritability estimated at 40–50%, and childhood Conduct Disorder is a well-established developmental precursor. Adverse childhood experiences — abuse, neglect, inconsistent or harsh discipline, and exposure to violence — significantly increase risk. It is related to, but distinct from, the construct of psychopathy: psychopathy emphasizes specific affective and interpersonal traits (such as callousness and lack of guilt), while ASPD's diagnostic criteria focus more on observable behavioral rule violations.",
+      "ASPD has a genetic component, with heritability estimated at 40–50%, and childhood Conduct Disorder is a well-established developmental precursor. Adverse childhood experiences (abuse, neglect, inconsistent or harsh discipline, and exposure to violence) significantly increase risk. It is related to, but distinct from, the construct of psychopathy: psychopathy emphasizes specific affective and interpersonal traits (such as callousness and lack of guilt), while ASPD's diagnostic criteria focus more on observable behavioral rule violations.",
     riskFactors: [
       "Childhood Conduct Disorder",
       "Family history of ASPD or substance use disorders",
@@ -4746,7 +4746,7 @@ export const conditions: Condition[] = [
       "Impulsivity and poor planning",
       "Irritability and aggressiveness, including physical fights or assaults",
       "Reckless disregard for the safety of oneself or others",
-      "Chronic irresponsibility — unstable employment, unpaid debts",
+      "Chronic irresponsibility, unstable employment, unpaid debts",
       "Lack of remorse or rationalization of harm caused to others",
     ],
     diagnosticCriteria: [
@@ -4785,9 +4785,9 @@ export const conditions: Condition[] = [
       "Vocational or occupational structure can help channel impulsivity into productive activity",
     ],
     prognosis:
-      "ASPD is generally more chronic and treatment-resistant than most other personality disorders in adulthood, though some reduction in the most impulsive or aggressive behaviors is often observed with aging — sometimes described as a 'burnout' of antisocial behavior in later adulthood. Early identification and intervention during childhood Conduct Disorder offers the best opportunity to alter the developmental trajectory before the adult pattern becomes fully established.",
+      "ASPD is generally more chronic and treatment-resistant than most other personality disorders in adulthood, though some reduction in the most impulsive or aggressive behaviors is often observed with aging, sometimes described as a 'burnout' of antisocial behavior in later adulthood. Early identification and intervention during childhood Conduct Disorder offers the best opportunity to alter the developmental trajectory before the adult pattern becomes fully established.",
     prevention: [
-      "Early intervention for childhood Conduct Disorder — the strongest available opportunity for prevention",
+      "Early intervention for childhood Conduct Disorder, the strongest available opportunity for prevention",
       "Addressing childhood abuse, neglect, and harsh or inconsistent parenting",
       "Community-based violence prevention and early family support programs",
       "Treating childhood ADHD, a known risk factor",
@@ -4798,7 +4798,7 @@ export const conditions: Condition[] = [
       {
         question: "Is antisocial personality disorder the same as being a 'psychopath'?",
         answer:
-          "They are related but distinct concepts — psychopathy, assessed with specialized tools, emphasizes specific affective and interpersonal traits like callousness and lack of guilt, while ASPD's diagnostic criteria focus more on observable behavioral rule violations. Not everyone with ASPD meets criteria for psychopathy, and vice versa.",
+          "They are related but distinct concepts, psychopathy, assessed with specialized tools, emphasizes specific affective and interpersonal traits like callousness and lack of guilt, while ASPD's diagnostic criteria focus more on observable behavioral rule violations. Not everyone with ASPD meets criteria for psychopathy, and vice versa.",
       },
       {
         question: "Can ASPD be treated?",
@@ -4808,13 +4808,13 @@ export const conditions: Condition[] = [
       {
         question: "Does having conduct disorder as a child mean someone will develop ASPD?",
         answer:
-          "No — many children with Conduct Disorder do not go on to develop ASPD, particularly with appropriate early intervention and support.",
+          "No, many children with Conduct Disorder do not go on to develop ASPD, particularly with appropriate early intervention and support.",
       },
     ],
     mythsVsFacts: [
       {
         myth: "ASPD and psychopathy are exactly the same thing.",
-        fact: "They are related but distinct constructs — psychopathy centers on specific affective and interpersonal traits, while ASPD's diagnostic criteria focus on behavioral patterns of rule violation.",
+        fact: "They are related but distinct constructs, psychopathy centers on specific affective and interpersonal traits, while ASPD's diagnostic criteria focus on behavioral patterns of rule violation.",
       },
       {
         myth: "Everyone with childhood conduct disorder becomes an antisocial adult.",
@@ -4831,7 +4831,7 @@ export const conditions: Condition[] = [
   {
     slug: "avoidant-personality-disorder",
     doctorsApproach:
-      "Avoidant personality disorder often gets mistaken for simple shyness or introversion, so I spend the early sessions distinguishing it from social anxiety disorder, since the fear here runs deeper — into a person's whole sense of being inadequate or unlikeable, not just fear of a specific situation. Treatment leans on CBT that challenges those core beliefs about the self, paired with structured, graded practice being around and vulnerable with other people. Because the difficulty is woven into identity rather than a single fear, I set expectations for steady, gradual movement over months rather than a quick fix, and most patients do see real change with sustained work.",
+      "Avoidant personality disorder often gets mistaken for simple shyness or introversion, so I spend the early sessions distinguishing it from social anxiety disorder, since the fear here runs deeper, into a person's whole sense of being inadequate or unlikeable, not just fear of a specific situation. Treatment leans on CBT that challenges those core beliefs about the self, paired with structured, graded practice being around and vulnerable with other people. Because the difficulty is woven into identity rather than a single fear, I set expectations for steady, gradual movement over months rather than a quick fix, and most patients do see real change with sustained work.",
     title: "Avoidant Personality Disorder (AVPD)",
     category: "Personality Disorders",
     shortDescription:
@@ -4841,7 +4841,7 @@ export const conditions: Condition[] = [
     definition:
       "AVPD is defined by a pervasive pattern of social inhibition, feelings of inadequacy, and hypersensitivity to negative evaluation, beginning by early adulthood and present across a variety of contexts, indicated by four or more of seven specific criteria, including avoidance of interpersonally demanding occupational activities due to fear of criticism, reluctance to engage with others without certainty of being liked, restraint within intimate relationships due to fear of shame, preoccupation with criticism or rejection, inhibition in new social situations, a persistent self-view as socially inept or inferior, and reluctance to take personal risks due to potential embarrassment.",
     causes:
-      "AVPD arises from a combination of genetic and temperamental vulnerability — particularly 'behavioral inhibition,' a temperament trait present from early childhood marked by shyness and wariness toward novelty — combined with childhood experiences of rejection, criticism, or humiliation, often from parents or peers. It shares substantial underlying vulnerability with Social Anxiety Disorder.",
+      "AVPD arises from a combination of genetic and temperamental vulnerability (particularly 'behavioral inhibition,' a temperament trait present from early childhood marked by shyness and wariness toward novelty) combined with childhood experiences of rejection, criticism, or humiliation, often from parents or peers. It shares substantial underlying vulnerability with Social Anxiety Disorder.",
     riskFactors: [
       "Family history of avoidant personality disorder or social anxiety disorder",
       "Childhood behavioral inhibition or shyness",
@@ -4939,17 +4939,17 @@ export const conditions: Condition[] = [
     slug: "insomnia",
     nepaliMeaning: { term: "अनिद्रा / निद्रा नलाग्ने समस्या", meaning: "रातभर सजिलै निदाउन नसक्ने, बारम्बार ब्युँझने वा चाँडै ब्युँझेर फेरि निदाउन नसक्ने समस्या।" },
     doctorsApproach:
-      "For insomnia, my first question usually isn't about medication at all — it's about the bed itself: what someone does there besides sleep, what time they get up regardless of how the night went, and how they respond to a bad night's sleep the next day. CBT for insomnia, using stimulus control and a temporary reduction in time spent in bed to rebuild sleep drive, is genuinely the most effective long-term option and where I start for most patients, rather than reaching for a sleeping tablet first. Because sleep problems don't keep office hours, I keep the clinic open until 10pm most nights specifically for visits like this. When a short-term medication is needed alongside that, I use it briefly, not as an ongoing crutch.",
+      "For insomnia, my first question usually isn't about medication at all, it's about the bed itself: what someone does there besides sleep, what time they get up regardless of how the night went, and how they respond to a bad night's sleep the next day. CBT for insomnia, using stimulus control and a temporary reduction in time spent in bed to rebuild sleep drive, is genuinely the most effective long-term option and where I start for most patients, rather than reaching for a sleeping tablet first. Because sleep problems don't keep office hours, I keep the clinic open until 10pm most nights specifically for visits like this. When a short-term medication is needed alongside that, I use it briefly, not as an ongoing crutch.",
     title: "Insomnia Disorder",
     category: "Sleep-Wake Disorders",
     shortDescription:
       "Persistent difficulty falling asleep, staying asleep, or waking too early, despite adequate opportunity for sleep, causing significant distress or daytime impairment.",
     overview:
-      "Insomnia Disorder is one of the most common sleep complaints, involving dissatisfaction with sleep quantity or quality — difficulty initiating sleep, difficulty maintaining sleep, or early-morning awakening with an inability to return to sleep. It occurs despite adequate opportunity for sleep and causes significant distress or impairment in daytime functioning. Insomnia can occur as a standalone condition or alongside other psychiatric or medical conditions, and in either case can be an independent focus of treatment.",
+      "Insomnia Disorder is one of the most common sleep complaints, involving dissatisfaction with sleep quantity or quality, difficulty initiating sleep, difficulty maintaining sleep, or early-morning awakening with an inability to return to sleep. It occurs despite adequate opportunity for sleep and causes significant distress or impairment in daytime functioning. Insomnia can occur as a standalone condition or alongside other psychiatric or medical conditions, and in either case can be an independent focus of treatment.",
     definition:
       "Insomnia Disorder is defined by dissatisfaction with sleep quantity or quality, with at least one of: difficulty initiating sleep, difficulty maintaining sleep, or early-morning awakening with inability to return to sleep, occurring three or more nights per week for three months or more, despite adequate opportunity for sleep, and causing significant distress or impairment.",
     causes:
-      "Insomnia is understood through the '3P model': predisposing factors (genetic vulnerability, a trait-level tendency toward hyperarousal, an anxious temperament), precipitating factors (an acute stressor, illness, or life change that triggers an episode), and perpetuating factors (maladaptive behaviors that develop in response to poor sleep — such as spending excessive time in bed awake or worrying about sleep — that maintain the insomnia even after the original trigger has resolved). Over time, the bed and bedroom can become conditioned cues for wakefulness and frustration rather than sleep.",
+      "Insomnia is understood through the '3P model': predisposing factors (genetic vulnerability, a trait-level tendency toward hyperarousal, an anxious temperament), precipitating factors (an acute stressor, illness, or life change that triggers an episode), and perpetuating factors (maladaptive behaviors that develop in response to poor sleep, such as spending excessive time in bed awake or worrying about sleep, that maintain the insomnia even after the original trigger has resolved). Over time, the bed and bedroom can become conditioned cues for wakefulness and frustration rather than sleep.",
     riskFactors: [
       "Female sex",
       "Older age",
@@ -4962,7 +4962,7 @@ export const conditions: Condition[] = [
       "An irregular sleep schedule",
     ],
     brainMechanisms:
-      "Chronic insomnia is associated with a state of physiological 'hyperarousal' — studies show increased metabolic rate, elevated cortisol, and increased high-frequency brain activity during sleep in affected individuals, suggesting heightened cognitive and physiological arousal that interferes with normal sleep processes. This reflects a dysregulated balance between the brain's sleep-promoting circuits (centered on the hypothalamus's ventrolateral preoptic nucleus) and wake-promoting circuits (including the orexin/hypocretin system).",
+      "Chronic insomnia is associated with a state of physiological 'hyperarousal', studies show increased metabolic rate, elevated cortisol, and increased high-frequency brain activity during sleep in affected individuals, suggesting heightened cognitive and physiological arousal that interferes with normal sleep processes. This reflects a dysregulated balance between the brain's sleep-promoting circuits (centered on the hypothalamus's ventrolateral preoptic nucleus) and wake-promoting circuits (including the orexin/hypocretin system).",
     symptoms: [
       "Difficulty falling asleep (sleep-onset insomnia)",
       "Frequent nighttime awakenings with difficulty returning to sleep (sleep-maintenance insomnia)",
@@ -5029,17 +5029,17 @@ export const conditions: Condition[] = [
       "Avoiding excessive reliance on hypnotic medication, which can perpetuate rather than resolve the underlying pattern",
     ],
     familyGuidance:
-      "Avoid pressuring the person about their sleep, which can increase performance anxiety around sleeping. Support consistent sleep-wake routines within the household, and understand that 'trying harder' to sleep often backfires — CBT-I techniques may initially involve less time in bed (sleep restriction), which can seem counterintuitive but is evidence-based. Encourage professional treatment rather than prolonged reliance on over-the-counter sleep aids alone.",
+      "Avoid pressuring the person about their sleep, which can increase performance anxiety around sleeping. Support consistent sleep-wake routines within the household, and understand that 'trying harder' to sleep often backfires, CBT-I techniques may initially involve less time in bed (sleep restriction), which can seem counterintuitive but is evidence-based. Encourage professional treatment rather than prolonged reliance on over-the-counter sleep aids alone.",
     faqs: [
       {
         question: "Is it normal to need sleep medication forever?",
         answer:
-          "Not necessarily — most guidelines recommend CBT-I as the first-line, longer-term solution, with medication reserved for short-term use or when CBT-I isn't sufficient or accessible on its own.",
+          "Not necessarily, most guidelines recommend CBT-I as the first-line, longer-term solution, with medication reserved for short-term use or when CBT-I isn't sufficient or accessible on its own.",
       },
       {
         question: "Why does trying harder to sleep make it worse?",
         answer:
-          "Effortful 'trying' to sleep increases mental and physiological arousal, which works directly against the relaxed state needed for sleep onset — this is part of why CBT-I focuses on reducing sleep-related effort and anxiety rather than increasing it.",
+          "Effortful 'trying' to sleep increases mental and physiological arousal, which works directly against the relaxed state needed for sleep onset. This is part of why CBT-I focuses on reducing sleep-related effort and anxiety rather than increasing it.",
       },
       {
         question: "Is melatonin a good treatment for insomnia?",
@@ -5063,11 +5063,11 @@ export const conditions: Condition[] = [
       },
       {
         myth: "Lying in bed resting is just as good as sleeping if you can't fall asleep.",
-        fact: "Spending excessive time in bed awake actually reinforces the association between bed and wakefulness, worsening chronic insomnia — getting up and returning when sleepy is often recommended instead.",
+        fact: "Spending excessive time in bed awake actually reinforces the association between bed and wakefulness, worsening chronic insomnia, getting up and returning when sleepy is often recommended instead.",
       },
     ],
     urgentCare:
-      "Insomnia itself is rarely a psychiatric emergency, but seek prompt evaluation if it is accompanied by significant depression or suicidal ideation, or for symptoms suggestive of a co-occurring sleep disorder like severe sleep apnea — choking or gasping during sleep, or severe daytime sleepiness affecting safety, such as while driving.",
+      "Insomnia itself is rarely a psychiatric emergency, but seek prompt evaluation if it is accompanied by significant depression or suicidal ideation, or for symptoms suggestive of a co-occurring sleep disorder like severe sleep apnea, choking or gasping during sleep, or severe daytime sleepiness affecting safety, such as while driving.",
     references: [
       "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR).",
       "World Health Organization. International Classification of Diseases, 11th Revision (ICD-11).",
@@ -5122,17 +5122,17 @@ export const conditions: Condition[] = [
   {
     slug: "parasomnias",
     doctorsApproach:
-      "Parasomnias cover quite different problems, so my approach depends heavily on which one is in front of me — sleepwalking and night terrors in a child are usually reassured and managed with safety measures and better sleep habits, while an adult acting out vivid dreams gets a different conversation entirely, including melatonin or clonazepam and a careful, unalarming discussion about the recognized link between that specific pattern and future neurological conditions. For recurring nightmares, I teach a technique of rehearsing a changed, less threatening version of the dream while awake. Safety in the bedroom environment is something I address concretely in every case.",
+      "Parasomnias cover quite different problems, so my approach depends heavily on which one is in front of me, sleepwalking and night terrors in a child are usually reassured and managed with safety measures and better sleep habits, while an adult acting out vivid dreams gets a different conversation entirely, including melatonin or clonazepam and a careful, unalarming discussion about the recognized link between that specific pattern and future neurological conditions. For recurring nightmares, I teach a technique of rehearsing a changed, less threatening version of the dream while awake. Safety in the bedroom environment is something I address concretely in every case.",
     title: "Parasomnias",
     category: "Sleep-Wake Disorders",
     shortDescription:
-      "A group of sleep disorders involving abnormal behaviors or experiences during sleep, sleep transitions, or arousal — including sleepwalking, sleep terrors, and REM Sleep Behavior Disorder.",
+      "A group of sleep disorders involving abnormal behaviors or experiences during sleep, sleep transitions, or arousal, including sleepwalking, sleep terrors, and REM Sleep Behavior Disorder.",
     overview:
       "Parasomnias are a group of sleep disorders involving abnormal, undesired physical events or experiences occurring during sleep, sleep transitions, or arousal from sleep. They differ fundamentally from insomnia in that the primary problem is not difficulty sleeping but rather abnormal behaviors or experiences during sleep itself. Key types include NREM sleep arousal disorders (sleepwalking, sleep terrors) and REM-related disorders (REM Sleep Behavior Disorder, Nightmare Disorder), each with distinct mechanisms, timing, and clinical significance.",
     definition:
-      "Parasomnias are grouped broadly into NREM sleep arousal disorders — recurrent episodes of incomplete awakening, usually during the first third of the major sleep period, involving either sleepwalking or sleep terrors, with little dream recall and typically amnesia for the episode — and REM-related parasomnias, including REM Sleep Behavior Disorder (physically acting out dreams due to loss of normal sleep paralysis) and Nightmare Disorder (repeated, well-remembered, distressing dreams). Diagnosis requires the episodes to cause distress or impairment and not be attributable to a substance or another medical condition.",
+      "Parasomnias are grouped broadly into NREM sleep arousal disorders (recurrent episodes of incomplete awakening, usually during the first third of the major sleep period, involving either sleepwalking or sleep terrors, with little dream recall and typically amnesia for the episode) and REM-related parasomnias, including REM Sleep Behavior Disorder (physically acting out dreams due to loss of normal sleep paralysis) and Nightmare Disorder (repeated, well-remembered, distressing dreams). Diagnosis requires the episodes to cause distress or impairment and not be attributable to a substance or another medical condition.",
     causes:
-      "NREM parasomnias (sleepwalking, sleep terrors) have a strong genetic and familial component, and are triggered or worsened by sleep deprivation, irregular sleep schedules, fever, certain medications, alcohol, and stress — all of which disrupt normal sleep architecture and lower the threshold for arousal disorders. REM Sleep Behavior Disorder results from loss of the normal muscle paralysis that occurs during REM sleep, allowing a person to physically act out dream content; notably, it is strongly associated with, and can be an early warning sign of, later neurodegenerative disease (Parkinson's disease, Lewy body dementia), sometimes appearing years before other symptoms.",
+      "NREM parasomnias (sleepwalking, sleep terrors) have a strong genetic and familial component, and are triggered or worsened by sleep deprivation, irregular sleep schedules, fever, certain medications, alcohol, and stress, all of which disrupt normal sleep architecture and lower the threshold for arousal disorders. REM Sleep Behavior Disorder results from loss of the normal muscle paralysis that occurs during REM sleep, allowing a person to physically act out dream content; notably, it is strongly associated with, and can be an early warning sign of, later neurodegenerative disease (Parkinson's disease, Lewy body dementia), sometimes appearing years before other symptoms.",
     riskFactors: [
       "Family history of parasomnias, especially for sleepwalking and sleep terrors",
       "Sleep deprivation and irregular sleep schedules",
@@ -5144,7 +5144,7 @@ export const conditions: Condition[] = [
       "Certain neurodegenerative conditions or their prodromal (early) phase",
     ],
     brainMechanisms:
-      "NREM parasomnias reflect an incomplete transition between deep non-REM sleep and wakefulness — motor behavior and some brainwave patterns appear wake-like while regions governing conscious awareness and memory formation remain in a sleep-like state, explaining the characteristic blank, unresponsive presentation and subsequent amnesia. REM Sleep Behavior Disorder reflects loss of brainstem mechanisms, particularly in the pons, that normally produce muscle atonia (paralysis) during REM sleep — this same brainstem dysfunction overlaps with early neurodegeneration in Parkinson's-spectrum conditions, explaining RBD's significance as a prodromal marker.",
+      "NREM parasomnias reflect an incomplete transition between deep non-REM sleep and wakefulness, motor behavior and some brainwave patterns appear wake-like while regions governing conscious awareness and memory formation remain in a sleep-like state, explaining the characteristic blank, unresponsive presentation and subsequent amnesia. REM Sleep Behavior Disorder reflects loss of brainstem mechanisms, particularly in the pons, that normally produce muscle atonia (paralysis) during REM sleep. This same brainstem dysfunction overlaps with early neurodegeneration in Parkinson's-spectrum conditions, explaining RBD's significance as a prodromal marker.",
     symptoms: [
       "Sleepwalking: rising from bed and walking with a blank, unresponsive expression, sometimes performing complex behaviors, difficult to awaken, no memory of the episode",
       "Sleep terrors: abrupt arousal with a panicked scream, intense autonomic activation (rapid heart rate, sweating), relative unresponsiveness to comforting, little to no memory afterward",
@@ -5170,7 +5170,7 @@ export const conditions: Condition[] = [
       "Neurological evaluation for suspected REM Sleep Behavior Disorder, given its association with Parkinson's disease and Lewy body dementia",
     ],
     treatmentOverview:
-      "For NREM parasomnias (sleepwalking, sleep terrors), treatment primarily addresses triggers — ensuring adequate sleep, treating sleep apnea, reducing alcohol — and ensuring a safe sleep environment. For REM Sleep Behavior Disorder, melatonin or clonazepam are the primary evidence-based treatments, alongside environmental safety modifications. For Nightmare Disorder, Image Rehearsal Therapy has strong evidence, and prazosin is used specifically for trauma-related nightmares.",
+      "For NREM parasomnias (sleepwalking, sleep terrors), treatment primarily addresses triggers (ensuring adequate sleep, treating sleep apnea, reducing alcohol) and ensuring a safe sleep environment. For REM Sleep Behavior Disorder, melatonin or clonazepam are the primary evidence-based treatments, alongside environmental safety modifications. For Nightmare Disorder, Image Rehearsal Therapy has strong evidence, and prazosin is used specifically for trauma-related nightmares.",
     medications: [
       { name: "Melatonin", note: "A primary, well-tolerated treatment specifically for REM Sleep Behavior Disorder." },
       { name: "Clonazepam", note: "An effective treatment for REM Sleep Behavior Disorder, used alongside safety precautions." },
@@ -5184,7 +5184,7 @@ export const conditions: Condition[] = [
     lifestyleAdvice: [
       "Prioritize adequate, consistent sleep to reduce sleep deprivation as a trigger",
       "Limit alcohol, particularly close to bedtime",
-      "Create a safe sleep environment — remove sharp objects, secure doors and windows, consider a bed alarm for sleepwalking",
+      "Create a safe sleep environment, remove sharp objects, secure doors and windows, consider a bed alarm for sleepwalking",
       "Address any underlying sleep apnea",
       "For REM Sleep Behavior Disorder, pad sharp furniture edges near the bed and consider a bed-partner safety plan given injury risk",
     ],
@@ -5197,12 +5197,12 @@ export const conditions: Condition[] = [
       "Ensuring a safe sleep environment for children with sleepwalking or sleep terrors while the condition typically resolves with age",
     ],
     familyGuidance:
-      "For sleepwalking or sleep terrors, prioritize safety over trying to fully wake the person — gently guiding them back to bed is usually easier and less distressing than attempting to forcefully wake them mid-episode. Don't expect the person to remember the episode the next morning, and secure the sleep environment with locks, alarms, and clear pathways. For REM Sleep Behavior Disorder specifically, bed partners should be aware of injury risk from dream-enactment behaviors, consider safety modifications, and encourage prompt medical evaluation given the neurological significance of this particular parasomnia. Understand these are involuntary events, not intentional behavior.",
+      "For sleepwalking or sleep terrors, prioritize safety over trying to fully wake the person, gently guiding them back to bed is usually easier and less distressing than attempting to forcefully wake them mid-episode. Don't expect the person to remember the episode the next morning, and secure the sleep environment with locks, alarms, and clear pathways. For REM Sleep Behavior Disorder specifically, bed partners should be aware of injury risk from dream-enactment behaviors, consider safety modifications, and encourage prompt medical evaluation given the neurological significance of this particular parasomnia. Understand these are involuntary events, not intentional behavior.",
     faqs: [
       {
         question: "Is it dangerous to wake a sleepwalker?",
         answer:
-          "Waking a sleepwalker is not itself medically dangerous, though it can cause confusion and disorientation — gently guiding them back to bed is often easier and less distressing, but waking them when needed for safety is not harmful.",
+          "Waking a sleepwalker is not itself medically dangerous, though it can cause confusion and disorientation, gently guiding them back to bed is often easier and less distressing, but waking them when needed for safety is not harmful.",
       },
       {
         question: "Does REM sleep behavior disorder mean I'll develop Parkinson's disease?",
@@ -5212,13 +5212,13 @@ export const conditions: Condition[] = [
       {
         question: "Are nightmares and sleep terrors the same thing?",
         answer:
-          "No — they are distinct. Sleep terrors occur in deep NREM sleep with no memory afterward and are more common in children, while nightmares occur in REM sleep with full, vivid recall.",
+          "No, they are distinct. Sleep terrors occur in deep NREM sleep with no memory afterward and are more common in children, while nightmares occur in REM sleep with full, vivid recall.",
       },
     ],
     mythsVsFacts: [
       {
         myth: "You should never wake a sleepwalker because it's dangerous or can cause a heart attack.",
-        fact: "Waking a sleepwalker isn't inherently medically dangerous, though it can cause temporary confusion — gently guiding them back to bed is often gentler, but waking them if needed for safety is not itself harmful.",
+        fact: "Waking a sleepwalker isn't inherently medically dangerous, though it can cause temporary confusion, gently guiding them back to bed is often gentler, but waking them if needed for safety is not itself harmful.",
       },
       {
         myth: "Sleep terrors and nightmares are the same thing.",
@@ -5236,7 +5236,7 @@ export const conditions: Condition[] = [
   {
     slug: "circadian-rhythm-sleep-wake-disorders",
     doctorsApproach:
-      "When someone's real problem is timing rather than the sleep itself — unable to fall asleep until very late, or waking long before they need to — I focus on shifting the body clock deliberately, using carefully timed light exposure and melatonin at specific times of day rather than as a general sedative. For shift workers, we build a schedule around strategic light and nap timing rather than fighting the work pattern itself. I'm honest that delayed sleep phase in particular can be stubborn against a strong natural tendency, and that consistency with the plan matters more than any single tool.",
+      "When someone's real problem is timing rather than the sleep itself (unable to fall asleep until very late, or waking long before they need to) I focus on shifting the body clock deliberately, using carefully timed light exposure and melatonin at specific times of day rather than as a general sedative. For shift workers, we build a schedule around strategic light and nap timing rather than fighting the work pattern itself. I'm honest that delayed sleep phase in particular can be stubborn against a strong natural tendency, and that consistency with the plan matters more than any single tool.",
     title: "Circadian Rhythm Sleep-Wake Disorders",
     category: "Sleep-Wake Disorders",
     shortDescription:
@@ -5307,12 +5307,12 @@ export const conditions: Condition[] = [
       "Proactive circadian adjustment strategies before long-distance travel",
     ],
     familyGuidance:
-      "Understand that circadian rhythm disorders reflect a genuine mismatch between biological sleep timing and external demands, not simply poor discipline or laziness — particularly relevant for adolescents with delayed sleep phase, who are often unfairly characterized as lazy for a biologically driven late sleep pattern. Support consistent light exposure and schedule strategies as recommended by treatment, and be mindful of the significant impact of shift work on sleep and overall health for family members working non-standard schedules.",
+      "Understand that circadian rhythm disorders reflect a genuine mismatch between biological sleep timing and external demands, not simply poor discipline or laziness, particularly relevant for adolescents with delayed sleep phase, who are often unfairly characterized as lazy for a biologically driven late sleep pattern. Support consistent light exposure and schedule strategies as recommended by treatment, and be mindful of the significant impact of shift work on sleep and overall health for family members working non-standard schedules.",
     faqs: [
       {
         question: "Is being a 'night owl' the same as having a circadian rhythm disorder?",
         answer:
-          "Not necessarily — it is only diagnosed as a disorder when the mismatch between biological timing and required schedule causes significant distress or impairment, not simply as a personal preference for later hours.",
+          "Not necessarily, it is only diagnosed as a disorder when the mismatch between biological timing and required schedule causes significant distress or impairment, not simply as a personal preference for later hours.",
       },
       {
         question: "Can circadian rhythm disorders be permanently fixed?",
@@ -5322,7 +5322,7 @@ export const conditions: Condition[] = [
       {
         question: "Why do teenagers naturally want to stay up late?",
         answer:
-          "Adolescence involves a normal, biologically driven delay in circadian timing, meaning many teenagers genuinely cannot fall asleep as early as younger children or adults — this is a real physiological shift, not simply a behavioral choice.",
+          "Adolescence involves a normal, biologically driven delay in circadian timing, meaning many teenagers genuinely cannot fall asleep as early as younger children or adults. This is a real physiological shift, not simply a behavioral choice.",
       },
     ],
     mythsVsFacts: [
@@ -5346,22 +5346,22 @@ export const conditions: Condition[] = [
   {
     slug: "alcohol-use-disorder",
     doctorsApproach:
-      "With alcohol use disorder, safety comes first — if someone has been drinking heavily and regularly, I assess whether they need a medically supervised withdrawal rather than stopping abruptly on their own, since that can genuinely be dangerous. Beyond that acute period, I individualize the plan around what the person actually wants, whether that's complete abstinence or harm reduction, and combine counseling with medication such as naltrexone or acamprosate when it fits. I talk openly about relapse as a common part of recovery rather than a failure, since patients who expect perfection from themselves often drop out of treatment after a single setback. Family involvement, when welcomed, tends to strengthen the whole plan.",
+      "With alcohol use disorder, safety comes first. If someone has been drinking heavily and regularly, I assess whether they need a medically supervised withdrawal rather than stopping abruptly on their own, since that can genuinely be dangerous. Beyond that acute period, I individualize the plan around what the person actually wants, whether that's complete abstinence or harm reduction, and combine counseling with medication such as naltrexone or acamprosate when it fits. I talk openly about relapse as a common part of recovery rather than a failure, since patients who expect perfection from themselves often drop out of treatment after a single setback. Family involvement, when welcomed, tends to strengthen the whole plan.",
     diagram: {
       src: "/images/diagrams/alcohol-craving-relapse-cycle.webp",
       alt: "Diagram of the alcohol craving-relapse cycle: trigger or stress, craving, drinking to cope, and guilt and withdrawal looping back",
-      caption: "The craving-relapse cycle: stress or triggers produce craving, drinking relieves it temporarily, and the guilt and withdrawal that follow feed the next stressor — an unacted craving typically passes within 15-20 minutes.",
+      caption: "The craving-relapse cycle: stress or triggers produce craving, drinking relieves it temporarily, and the guilt and withdrawal that follow feed the next stressor, an unacted craving typically passes within 15-20 minutes.",
     },
     title: "Alcohol Use Disorder",
     category: "Substance Use and Addictive Disorders",
     shortDescription:
       "A problematic pattern of alcohol use leading to significant distress or impairment, ranging from mild to severe based on the number of features present.",
     overview:
-      "Alcohol Use Disorder (AUD) is a chronic, relapsing pattern of alcohol use characterized by an inability to stop or control drinking despite adverse social, occupational, or health consequences. DSM-5 combined the previously separate categories of 'alcohol abuse' and 'alcohol dependence' into a single disorder existing on a spectrum of severity — mild, moderate, or severe — based on the number of diagnostic criteria met.",
+      "Alcohol Use Disorder (AUD) is a chronic, relapsing pattern of alcohol use characterized by an inability to stop or control drinking despite adverse social, occupational, or health consequences. DSM-5 combined the previously separate categories of 'alcohol abuse' and 'alcohol dependence' into a single disorder existing on a spectrum of severity (mild, moderate, or severe) based on the number of diagnostic criteria met.",
     definition:
-      "AUD is a problematic pattern of alcohol use leading to clinically significant impairment or distress, manifested by two or more of eleven criteria within a 12-month period — including drinking more or longer than intended, unsuccessful efforts to cut down, craving, failure to fulfill major role obligations, continued use despite social or interpersonal problems, tolerance, and withdrawal. Severity is specified as mild (2–3 criteria), moderate (4–5), or severe (6 or more).",
+      "AUD is a problematic pattern of alcohol use leading to clinically significant impairment or distress, manifested by two or more of eleven criteria within a 12-month period, including drinking more or longer than intended, unsuccessful efforts to cut down, craving, failure to fulfill major role obligations, continued use despite social or interpersonal problems, tolerance, and withdrawal. Severity is specified as mild (2–3 criteria), moderate (4–5), or severe (6 or more).",
     causes:
-      "AUD has a strong genetic component, with heritability estimated at 50–60% — among the more heritable substance use disorders. Alcohol increases dopamine release in the brain's reward circuit, producing reinforcement, while chronic use produces neuroadaptation in the GABA and glutamate systems, underlying tolerance and withdrawal. Psychosocial factors — family or peer alcohol use, trauma, chronic stress, cultural drinking norms, and co-occurring psychiatric conditions such as anxiety, depression, or PTSD — commonly contribute to and complicate the disorder.",
+      "AUD has a strong genetic component, with heritability estimated at 50–60%, among the more heritable substance use disorders. Alcohol increases dopamine release in the brain's reward circuit, producing reinforcement, while chronic use produces neuroadaptation in the GABA and glutamate systems, underlying tolerance and withdrawal. Psychosocial factors (family or peer alcohol use, trauma, chronic stress, cultural drinking norms, and co-occurring psychiatric conditions such as anxiety, depression, or PTSD) commonly contribute to and complicate the disorder.",
     riskFactors: [
       "Family history of AUD (the single strongest risk factor)",
       "Early age of first alcohol use",
@@ -5372,7 +5372,7 @@ export const conditions: Condition[] = [
       "Certain genetic variants affecting alcohol metabolism",
     ],
     brainMechanisms:
-      "Acute alcohol use increases GABA activity (producing sedation and anxiety relief) while inhibiting glutamate/NMDA receptors, and triggers dopamine release in the mesolimbic reward pathway. Chronic use leads to neuroadaptation — the brain reduces GABA sensitivity and upregulates glutamate receptors — which is why abrupt cessation in a dependent person can cause a dangerous glutamate-driven hyperexcitable state, including seizure risk and delirium tremens. The prefrontal cortex's control over drinking behavior becomes impaired, while stress-related brain systems become sensitized, driving craving during withdrawal and abstinence.",
+      "Acute alcohol use increases GABA activity (producing sedation and anxiety relief) while inhibiting glutamate/NMDA receptors, and triggers dopamine release in the mesolimbic reward pathway. Chronic use leads to neuroadaptation (the brain reduces GABA sensitivity and upregulates glutamate receptors) which is why abrupt cessation in a dependent person can cause a dangerous glutamate-driven hyperexcitable state, including seizure risk and delirium tremens. The prefrontal cortex's control over drinking behavior becomes impaired, while stress-related brain systems become sensitized, driving craving during withdrawal and abstinence.",
     symptoms: [
       "Drinking more or for longer than intended",
       "Persistent desire or unsuccessful efforts to cut down",
@@ -5382,7 +5382,7 @@ export const conditions: Condition[] = [
       "Continued use despite social or relationship problems caused by drinking",
       "Giving up important activities in favor of drinking",
       "Recurrent use in physically hazardous situations",
-      "Tolerance — needing more alcohol for the same effect",
+      "Tolerance, needing more alcohol for the same effect",
       "Withdrawal symptoms (tremor, sweating, nausea, anxiety, and in severe cases seizures or delirium tremens) when not drinking",
     ],
     diagnosticCriteria: [
@@ -5392,7 +5392,7 @@ export const conditions: Condition[] = [
     differentialDiagnosis: [
       { name: "Social/moderate drinking", note: "Without significant impairment or meeting the specific pattern of diagnostic criteria." },
       { name: "Other substance use disorders", note: "Frequently co-occur and should be assessed alongside AUD." },
-      { name: "Primary psychiatric disorders with secondary heavy drinking", note: "Self-medicating anxiety or depression with alcohol — treatment of both conditions is usually needed regardless of which came first." },
+      { name: "Primary psychiatric disorders with secondary heavy drinking", note: "Self-medicating anxiety or depression with alcohol, treatment of both conditions is usually needed regardless of which came first." },
       { name: "Medical conditions causing similar presentations", note: "Liver disease from other causes should be distinguished where relevant." },
     ],
     investigations: [
@@ -5435,7 +5435,7 @@ export const conditions: Condition[] = [
       "Public health measures around alcohol availability and marketing",
     ],
     familyGuidance:
-      "Understand AUD as a chronic medical condition, not a moral failing or simple lack of willpower. Avoid enabling behaviors — covering up consequences, providing alcohol, making excuses — which can inadvertently perpetuate the disorder. Support treatment engagement without excessive pressure or ultimatums, which can backfire, and consider support groups for family members, such as Al-Anon. Prioritize safety, particularly around withdrawal, which can be medically dangerous.",
+      "Understand AUD as a chronic medical condition, not a moral failing or simple lack of willpower. Avoid enabling behaviors (covering up consequences, providing alcohol, making excuses) which can inadvertently perpetuate the disorder. Support treatment engagement without excessive pressure or ultimatums, which can backfire, and consider support groups for family members, such as Al-Anon. Prioritize safety, particularly around withdrawal, which can be medically dangerous.",
     faqs: [
       {
         question: "Is AUD the same as being an 'alcoholic'?",
@@ -5445,7 +5445,7 @@ export const conditions: Condition[] = [
       {
         question: "Is it dangerous to stop drinking suddenly if I drink heavily?",
         answer:
-          "Yes, potentially — abrupt cessation after heavy, prolonged drinking can cause dangerous withdrawal, including seizures and delirium tremens, which is why medically supervised detoxification is recommended for significant dependence.",
+          "Yes, potentially, abrupt cessation after heavy, prolonged drinking can cause dangerous withdrawal, including seizures and delirium tremens, which is why medically supervised detoxification is recommended for significant dependence.",
       },
       {
         question: "Can moderate drinking ever be part of recovery?",
@@ -5455,7 +5455,7 @@ export const conditions: Condition[] = [
       {
         question: "What are the signs of alcohol use disorder?",
         answer:
-          "Signs include drinking more or longer than intended, unsuccessful attempts to cut down, strong cravings, continuing to drink despite problems it causes, tolerance, and withdrawal symptoms when not drinking — two or more within a year suggest AUD.",
+          "Signs include drinking more or longer than intended, unsuccessful attempts to cut down, strong cravings, continuing to drink despite problems it causes, tolerance, and withdrawal symptoms when not drinking, two or more within a year suggest AUD.",
       },
       {
         question: "How is alcohol use disorder treated?",
@@ -5465,7 +5465,7 @@ export const conditions: Condition[] = [
       {
         question: "What happens during alcohol withdrawal?",
         answer:
-          "Alcohol withdrawal can cause tremor, sweating, anxiety, nausea, and in severe cases seizures or delirium tremens, a life-threatening complication — which is why medical supervision is recommended for anyone with significant, prolonged heavy drinking.",
+          "Alcohol withdrawal can cause tremor, sweating, anxiety, nausea, and in severe cases seizures or delirium tremens, a life-threatening complication, which is why medical supervision is recommended for anyone with significant, prolonged heavy drinking.",
       },
       {
         question: "Is naltrexone effective for reducing drinking?",
@@ -5495,11 +5495,11 @@ export const conditions: Condition[] = [
       },
       {
         myth: "You have to 'hit rock bottom' before you can get help.",
-        fact: "Earlier intervention, before severe consequences accumulate, generally leads to better outcomes — waiting for rock bottom is not a necessary or recommended part of recovery.",
+        fact: "Earlier intervention, before severe consequences accumulate, generally leads to better outcomes, waiting for rock bottom is not a necessary or recommended part of recovery.",
       },
       {
         myth: "Detoxing from alcohol at home without medical support is generally safe.",
-        fact: "Alcohol withdrawal can be medically dangerous, including seizure and delirium tremens risk, particularly with heavy, prolonged use — medical supervision is recommended for significant dependence.",
+        fact: "Alcohol withdrawal can be medically dangerous, including seizure and delirium tremens risk, particularly with heavy, prolonged use, medical supervision is recommended for significant dependence.",
       },
     ],
     urgentCare:
@@ -5513,33 +5513,33 @@ export const conditions: Condition[] = [
   {
     slug: "nicotine-dependence",
     doctorsApproach:
-      "For nicotine dependence, I try to shift the conversation away from willpower and toward a structured plan — a specific quit date, nicotine replacement or a medication like varenicline or bupropion, and regular check-ins, since combining counseling with medication clearly beats trying to quit alone. I'm upfront that most people need more than one attempt before quitting sticks, and I frame an earlier attempt that didn't work as useful information, not a personal failure. Because many patients are quitting for a specific reason already on their mind — pregnancy, a new diagnosis, a family member's illness — I try to build the plan around that motivation rather than a generic script.",
+      "For nicotine dependence, I try to shift the conversation away from willpower and toward a structured plan, a specific quit date, nicotine replacement or a medication like varenicline or bupropion, and regular check-ins, since combining counseling with medication clearly beats trying to quit alone. I'm upfront that most people need more than one attempt before quitting sticks, and I frame an earlier attempt that didn't work as useful information, not a personal failure. Because many patients are quitting for a specific reason already on their mind (pregnancy, a new diagnosis, a family member's illness) I try to build the plan around that motivation rather than a generic script.",
     title: "Nicotine Dependence (Tobacco Use Disorder)",
     category: "Substance Use and Addictive Disorders",
     shortDescription:
-      "A problematic pattern of tobacco or nicotine use leading to significant impairment or distress — one of the most common and lethal substance use disorders globally.",
+      "A problematic pattern of tobacco or nicotine use leading to significant impairment or distress, one of the most common and lethal substance use disorders globally.",
     overview:
       "Nicotine Dependence, formally Tobacco Use Disorder in DSM-5, is a problematic pattern of tobacco or nicotine use leading to clinically significant impairment or distress, encompassing traditional smoking, smokeless tobacco, and increasingly, vaping. It is one of the most common and most lethal substance use disorders globally, given tobacco's well-established link to numerous serious diseases.",
     definition:
-      "Tobacco Use Disorder is defined by a problematic pattern of tobacco use leading to clinically significant impairment or distress, manifested by two or more of eleven criteria within a 12-month period — a structure similar to other substance use disorders, covering impaired control, social impairment, risky use, tolerance, and withdrawal. Severity is specified as mild, moderate, or severe.",
+      "Tobacco Use Disorder is defined by a problematic pattern of tobacco use leading to clinically significant impairment or distress, manifested by two or more of eleven criteria within a 12-month period, a structure similar to other substance use disorders, covering impaired control, social impairment, risky use, tolerance, and withdrawal. Severity is specified as mild, moderate, or severe.",
     causes:
-      "Nicotine is highly and rapidly addictive, reaching the brain within seconds of inhalation and strongly activating the dopamine reward pathway. Genetic factors influence nicotine metabolism rate and addiction vulnerability, and early initiation — particularly during adolescence, when the developing brain is especially sensitive to nicotine's effects on reward circuitry — strongly predicts later dependence. Social and environmental factors, including family and peer smoking and advertising exposure, also contribute significantly.",
+      "Nicotine is highly and rapidly addictive, reaching the brain within seconds of inhalation and strongly activating the dopamine reward pathway. Genetic factors influence nicotine metabolism rate and addiction vulnerability, and early initiation (particularly during adolescence, when the developing brain is especially sensitive to nicotine's effects on reward circuitry) strongly predicts later dependence. Social and environmental factors, including family and peer smoking and advertising exposure, also contribute significantly.",
     riskFactors: [
       "Early age of first use, particularly during adolescence",
       "Family history of nicotine dependence",
-      "Co-occurring mental health conditions — smoking rates are notably higher in depression, schizophrenia, and other psychiatric conditions",
+      "Co-occurring mental health conditions, smoking rates are notably higher in depression, schizophrenia, and other psychiatric conditions",
       "Peer or family smoking",
       "Lower socioeconomic status",
       "Genetic variants affecting nicotine metabolism",
     ],
     brainMechanisms:
-      "Nicotine binds to nicotinic acetylcholine receptors, triggering dopamine release in the mesolimbic reward pathway within seconds of use. With repeated use, the brain upregulates the number of nicotinic receptors as a compensatory response, which paradoxically increases the 'need' for nicotine to feel normal and drives withdrawal symptoms when nicotine levels drop — explaining the classic pattern of needing a cigarette shortly after waking and cravings between uses.",
+      "Nicotine binds to nicotinic acetylcholine receptors, triggering dopamine release in the mesolimbic reward pathway within seconds of use. With repeated use, the brain upregulates the number of nicotinic receptors as a compensatory response, which paradoxically increases the 'need' for nicotine to feel normal and drives withdrawal symptoms when nicotine levels drop, explaining the classic pattern of needing a cigarette shortly after waking and cravings between uses.",
     symptoms: [
       "Strong urges or cravings to use tobacco",
       "Unsuccessful efforts to cut down or quit",
       "Significant time spent using tobacco",
       "Tolerance",
-      "Withdrawal symptoms when not using — irritability, anxiety, difficulty concentrating, increased appetite, restlessness, depressed mood",
+      "Withdrawal symptoms when not using, irritability, anxiety, difficulty concentrating, increased appetite, restlessness, depressed mood",
       "Continued use despite knowledge of harmful physical consequences",
       "Giving up activities that conflict with tobacco use, such as avoiding smoke-free environments",
     ],
@@ -5581,7 +5581,7 @@ export const conditions: Condition[] = [
       "Prepare for the possibility of needing multiple quit attempts before achieving lasting cessation",
     ],
     prognosis:
-      "Nicotine dependence is highly treatable, though multiple quit attempts are often needed before achieving lasting cessation — a normal, expected part of the process, not a sign of failure. Combination pharmacotherapy and behavioral support significantly improve long-term quit rates, and health benefits of quitting begin within hours to days and continue to accrue for years.",
+      "Nicotine dependence is highly treatable, though multiple quit attempts are often needed before achieving lasting cessation, a normal, expected part of the process, not a sign of failure. Combination pharmacotherapy and behavioral support significantly improve long-term quit rates, and health benefits of quitting begin within hours to days and continue to accrue for years.",
     prevention: [
       "Preventing initiation, particularly during adolescence",
       "Tobacco control policies: taxation, advertising restrictions, smoke-free environments",
@@ -5594,17 +5594,17 @@ export const conditions: Condition[] = [
       {
         question: "Is vaping safer than smoking cigarettes?",
         answer:
-          "E-cigarettes generally expose users to fewer harmful chemicals than combustible cigarettes, but they are not risk-free — they still deliver addictive nicotine, and long-term health effects are still being studied.",
+          "E-cigarettes generally expose users to fewer harmful chemicals than combustible cigarettes, but they are not risk-free. They still deliver addictive nicotine, and long-term health effects are still being studied.",
       },
       {
         question: "How many quit attempts does it usually take?",
         answer:
-          "Most successful quitters make several attempts before achieving lasting success — previous attempts are a normal part of the process, not a sign that quitting is impossible.",
+          "Most successful quitters make several attempts before achieving lasting success, previous attempts are a normal part of the process, not a sign that quitting is impossible.",
       },
       {
         question: "Is nicotine replacement therapy just replacing one addiction with another?",
         answer:
-          "No — nicotine replacement provides controlled, lower-risk nicotine delivery without the thousands of additional harmful chemicals in tobacco smoke, and is a well-established, effective, safer aid to quitting.",
+          "No, nicotine replacement provides controlled, lower-risk nicotine delivery without the thousands of additional harmful chemicals in tobacco smoke, and is a well-established, effective, safer aid to quitting.",
       },
       {
         question: "What are the symptoms of nicotine withdrawal?",
@@ -5614,7 +5614,7 @@ export const conditions: Condition[] = [
       {
         question: "What is the most effective way to quit smoking?",
         answer:
-          "Combining behavioral counseling with medication — nicotine replacement, varenicline, or bupropion — is more effective than either approach alone, and significantly improves long-term quit rates compared to trying to quit unassisted.",
+          "Combining behavioral counseling with medication (nicotine replacement, varenicline, or bupropion) is more effective than either approach alone, and significantly improves long-term quit rates compared to trying to quit unassisted.",
       },
       {
         question: "How long does nicotine withdrawal last?",
@@ -5639,7 +5639,7 @@ export const conditions: Condition[] = [
       {
         question: "Are e-cigarettes an effective way to quit smoking?",
         answer:
-          "Evidence is mixed — some smokers use vaping to reduce or quit cigarettes, but e-cigarettes are not an approved first-line cessation aid. Nicotine replacement therapy, varenicline, and bupropion have stronger evidence for long-term quitting.",
+          "Evidence is mixed, some smokers use vaping to reduce or quit cigarettes, but e-cigarettes are not an approved first-line cessation aid. Nicotine replacement therapy, varenicline, and bupropion have stronger evidence for long-term quitting.",
       },
     ],
     mythsVsFacts: [
@@ -5653,11 +5653,11 @@ export const conditions: Condition[] = [
       },
       {
         myth: "If you've failed to quit before, you probably can't quit.",
-        fact: "Most successful quitters make several attempts before achieving lasting success — previous attempts are a normal part of the process.",
+        fact: "Most successful quitters make several attempts before achieving lasting success, previous attempts are a normal part of the process.",
       },
     ],
     urgentCare:
-      "Nicotine dependence itself is not a psychiatric emergency, but seek medical evaluation for any tobacco-related health symptoms — persistent cough, chest pain, unexplained weight loss — which warrant prompt medical assessment separate from the cessation process itself.",
+      "Nicotine dependence itself is not a psychiatric emergency, but seek medical evaluation for any tobacco-related health symptoms (persistent cough, chest pain, unexplained weight loss) which warrant prompt medical assessment separate from the cessation process itself.",
     references: [
       "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR).",
       "World Health Organization Framework Convention on Tobacco Control.",
@@ -5668,17 +5668,17 @@ export const conditions: Condition[] = [
   {
     slug: "cannabis-use-disorder",
     doctorsApproach:
-      "Cannabis use disorder often comes up almost incidentally, while I'm treating something else — anxiety, low mood, poor sleep — and part of my job is helping the person see the connection between the two rather than assuming cannabis is unrelated to why they came in. Since there's no specific medication for this, I focus on structured counseling that builds motivation, identifies triggers, and plans realistic alternatives, and I treat any underlying anxiety or depression directly, since that's often what's driving the use in the first place. Withdrawal here is uncomfortable but not medically dangerous, which I explain clearly so patients aren't afraid to stop suddenly out of unfounded fear.",
+      "Cannabis use disorder often comes up almost incidentally, while I'm treating something else (anxiety, low mood, poor sleep) and part of my job is helping the person see the connection between the two rather than assuming cannabis is unrelated to why they came in. Since there's no specific medication for this, I focus on structured counseling that builds motivation, identifies triggers, and plans realistic alternatives, and I treat any underlying anxiety or depression directly, since that's often what's driving the use in the first place. Withdrawal here is uncomfortable but not medically dangerous, which I explain clearly so patients aren't afraid to stop suddenly out of unfounded fear.",
     title: "Cannabis Use Disorder",
     category: "Substance Use and Addictive Disorders",
     shortDescription:
-      "A problematic pattern of cannabis use leading to significant impairment or distress — an increasingly relevant concern given rising cannabis potency and adolescent use.",
+      "A problematic pattern of cannabis use leading to significant impairment or distress, an increasingly relevant concern given rising cannabis potency and adolescent use.",
     overview:
-      "Cannabis Use Disorder is a problematic pattern of cannabis use leading to clinically significant impairment or distress. While cannabis has a lower dependence potential than substances like nicotine or opioids, regular heavy use — especially of high-potency products, and particularly when starting in adolescence — carries genuine risks, including dependence, cognitive effects, and psychiatric complications.",
+      "Cannabis Use Disorder is a problematic pattern of cannabis use leading to clinically significant impairment or distress. While cannabis has a lower dependence potential than substances like nicotine or opioids, regular heavy use (especially of high-potency products, and particularly when starting in adolescence) carries genuine risks, including dependence, cognitive effects, and psychiatric complications.",
     definition:
       "Cannabis Use Disorder is a problematic pattern of cannabis use leading to clinically significant impairment or distress, manifested by two or more of eleven criteria within a 12-month period, covering impaired control, social impairment, risky use, tolerance, and withdrawal. Severity is specified as mild, moderate, or severe.",
     causes:
-      "Cannabis acts on the brain's endocannabinoid system (CB1 receptors), deeply involved in reward, mood, and — particularly relevant in adolescents — ongoing brain development. Heavy, frequent use of high-potency cannabis, increasingly available in many markets, is associated with a higher risk of dependence and psychiatric complications compared to lower-potency, occasional use. Adolescent-onset use carries particular risk given the still-developing brain's heightened sensitivity to cannabis's effects.",
+      "Cannabis acts on the brain's endocannabinoid system (CB1 receptors), deeply involved in reward, mood, and (particularly relevant in adolescents) ongoing brain development. Heavy, frequent use of high-potency cannabis, increasingly available in many markets, is associated with a higher risk of dependence and psychiatric complications compared to lower-potency, occasional use. Adolescent-onset use carries particular risk given the still-developing brain's heightened sensitivity to cannabis's effects.",
     riskFactors: [
       "Early age of first use, particularly adolescence",
       "High-frequency or high-potency use",
@@ -5693,8 +5693,8 @@ export const conditions: Condition[] = [
       "Strong cravings for cannabis",
       "Unsuccessful attempts to cut down or quit",
       "Significant time spent obtaining, using, or recovering from use",
-      "Tolerance — needing more for the same effect",
-      "Withdrawal symptoms when stopping after regular heavy use — irritability, anxiety, sleep difficulty, decreased appetite, restlessness, depressed mood",
+      "Tolerance, needing more for the same effect",
+      "Withdrawal symptoms when stopping after regular heavy use, irritability, anxiety, sleep difficulty, decreased appetite, restlessness, depressed mood",
       "Continued use despite awareness of physical or psychological problems it may be causing or worsening",
       "Giving up important activities in favor of use",
     ],
@@ -5741,12 +5741,12 @@ export const conditions: Condition[] = [
       "Addressing co-occurring mental health conditions that may drive self-medication",
     ],
     familyGuidance:
-      "Understand that cannabis, while often perceived as low-risk, can produce a genuine substance use disorder, particularly with frequent, high-potency use. Avoid minimizing concerns based on outdated assumptions of cannabis being 'harmless,' support treatment engagement particularly if psychiatric symptoms — especially psychotic symptoms, which warrant urgent attention — emerge alongside use, and be aware that adolescent use carries particular developmental risk.",
+      "Understand that cannabis, while often perceived as low-risk, can produce a genuine substance use disorder, particularly with frequent, high-potency use. Avoid minimizing concerns based on outdated assumptions of cannabis being 'harmless,' support treatment engagement particularly if psychiatric symptoms (especially psychotic symptoms, which warrant urgent attention) emerge alongside use, and be aware that adolescent use carries particular developmental risk.",
     faqs: [
       {
         question: "Is cannabis addictive?",
         answer:
-          "Yes — Cannabis Use Disorder is a recognized, diagnosable condition with genuine withdrawal symptoms and loss of control over use in a meaningful proportion of regular users, particularly with high-potency products.",
+          "Yes, Cannabis Use Disorder is a recognized, diagnosable condition with genuine withdrawal symptoms and loss of control over use in a meaningful proportion of regular users, particularly with high-potency products.",
       },
       {
         question: "Can cannabis cause psychosis?",
@@ -5819,7 +5819,7 @@ export const conditions: Condition[] = [
     title: "Opioid Use Disorder",
     category: "Substance Use and Addictive Disorders",
     shortDescription:
-      "A problematic pattern of opioid use — prescription painkillers, heroin, or synthetic opioids like fentanyl — carrying a high risk of overdose death.",
+      "A problematic pattern of opioid use (prescription painkillers, heroin, or synthetic opioids like fentanyl) carrying a high risk of overdose death.",
     overview:
       "Opioid Use Disorder is a problematic pattern of opioid use, encompassing prescription pain medications, illicit opioids like heroin, and increasingly dangerous synthetic opioids like fentanyl, leading to clinically significant impairment or distress. It is one of the most medically dangerous substance use disorders given its high overdose risk, and represents a major public health crisis in many parts of the world.",
     definition:
@@ -5842,7 +5842,7 @@ export const conditions: Condition[] = [
       "Unsuccessful efforts to cut down or control use",
       "Significant time spent obtaining, using, or recovering from opioids",
       "Tolerance",
-      "Withdrawal symptoms when stopping — muscle aches, sweating, anxiety, insomnia, nausea, vomiting, diarrhea, dilated pupils, goosebumps",
+      "Withdrawal symptoms when stopping, muscle aches, sweating, anxiety, insomnia, nausea, vomiting, diarrhea, dilated pupils, goosebumps",
       "Continued use despite awareness of physical or psychological harm",
       "Failure to fulfill major role obligations",
       "Giving up important activities in favor of use",
@@ -5867,7 +5867,7 @@ export const conditions: Condition[] = [
       "Hepatitis C and HIV screening where injection drug use risk is relevant",
     ],
     treatmentOverview:
-      "Medication for Opioid Use Disorder (MOUD) — buprenorphine, methadone, or naltrexone — combined with psychosocial support is the evidence-based standard of care and significantly reduces overdose mortality compared to non-medication approaches. Harm reduction measures, particularly naloxone distribution for overdose reversal, are a critical component of a comprehensive response.",
+      "Medication for Opioid Use Disorder (MOUD) (buprenorphine, methadone, or naltrexone) combined with psychosocial support is the evidence-based standard of care and significantly reduces overdose mortality compared to non-medication approaches. Harm reduction measures, particularly naloxone distribution for overdose reversal, are a critical component of a comprehensive response.",
     medications: [
       { name: "Buprenorphine", note: "A partial opioid agonist reducing cravings and withdrawal, with a ceiling effect limiting overdose risk compared to full agonists." },
       { name: "Methadone", note: "A full opioid agonist provided through regulated treatment programs, highly effective at reducing illicit use and overdose risk." },
@@ -5898,12 +5898,12 @@ export const conditions: Condition[] = [
       "Early treatment of pain and psychiatric conditions to reduce risk of progression to opioid misuse",
     ],
     familyGuidance:
-      "Understand Opioid Use Disorder as a chronic medical condition with a high risk of fatal overdose, making harm reduction and naloxone access a critical priority regardless of views on abstinence. Support engagement with medication treatment rather than viewing it as 'just replacing one drug with another' — it is an evidence-based, life-saving treatment. Understand relapse as a common part of the chronic disease course, and have naloxone available at home.",
+      "Understand Opioid Use Disorder as a chronic medical condition with a high risk of fatal overdose, making harm reduction and naloxone access a critical priority regardless of views on abstinence. Support engagement with medication treatment rather than viewing it as 'just replacing one drug with another'. It is an evidence-based, life-saving treatment. Understand relapse as a common part of the chronic disease course, and have naloxone available at home.",
     faqs: [
       {
         question: "Is medication-assisted treatment (like methadone or buprenorphine) just replacing one addiction with another?",
         answer:
-          "No — this is a persistent but inaccurate view. MOUD is an evidence-based medical treatment that normalizes brain chemistry, reduces cravings, and dramatically reduces overdose death risk, similar to how insulin treats diabetes.",
+          "No, this is a persistent but inaccurate view. MOUD is an evidence-based medical treatment that normalizes brain chemistry, reduces cravings, and dramatically reduces overdose death risk, similar to how insulin treats diabetes.",
       },
       {
         question: "How dangerous is opioid withdrawal?",
@@ -5913,12 +5913,12 @@ export const conditions: Condition[] = [
       {
         question: "What should I do if I think someone is overdosing?",
         answer:
-          "Administer naloxone if available, call emergency services immediately, and stay with the person — opioid overdose is a medical emergency requiring immediate intervention.",
+          "Administer naloxone if available, call emergency services immediately, and stay with the person, opioid overdose is a medical emergency requiring immediate intervention.",
       },
       {
         question: "What are the symptoms of opioid withdrawal?",
         answer:
-          "Symptoms include muscle aches, sweating, anxiety, insomnia, nausea, vomiting, diarrhea, dilated pupils, and goosebumps — intensely uncomfortable but generally not life-threatening the way severe alcohol withdrawal can be.",
+          "Symptoms include muscle aches, sweating, anxiety, insomnia, nausea, vomiting, diarrhea, dilated pupils, and goosebumps, intensely uncomfortable but generally not life-threatening the way severe alcohol withdrawal can be.",
       },
       {
         question: "How does buprenorphine treatment work?",
@@ -5966,7 +5966,7 @@ export const conditions: Condition[] = [
       },
     ],
     urgentCare:
-      "Signs of opioid overdose — slow or stopped breathing, blue lips or fingertips, unresponsiveness, pinpoint pupils — are a medical emergency requiring immediate naloxone administration if available and emergency medical services. Severe withdrawal with inability to keep fluids down, and any suicidal ideation, also require urgent attention.",
+      "Signs of opioid overdose (slow or stopped breathing, blue lips or fingertips, unresponsiveness, pinpoint pupils) are a medical emergency requiring immediate naloxone administration if available and emergency medical services. Severe withdrawal with inability to keep fluids down, and any suicidal ideation, also require urgent attention.",
     references: [
       "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR).",
       "Substance Abuse and Mental Health Services Administration (SAMHSA).",
@@ -5979,11 +5979,11 @@ export const conditions: Condition[] = [
       steps: [
         {
           name: "Check responsiveness and breathing",
-          text: "Try to wake the person. Look for very slow or shallow breathing, blue-tinged lips or fingertips, and pinpoint pupils — all signs of a possible opioid overdose.",
+          text: "Try to wake the person. Look for very slow or shallow breathing, blue-tinged lips or fingertips, and pinpoint pupils, all signs of a possible opioid overdose.",
         },
         {
           name: "Call for emergency medical help immediately",
-          text: "Don't wait to see if symptoms improve on their own — an opioid overdose can be fatal within minutes without treatment.",
+          text: "Don't wait to see if symptoms improve on their own, an opioid overdose can be fatal within minutes without treatment.",
         },
         {
           name: "Give naloxone if you have it",
@@ -6003,17 +6003,17 @@ export const conditions: Condition[] = [
   {
     slug: "internet-addiction",
     doctorsApproach:
-      "With problematic internet use, I don't aim for complete abstinence — that's not realistic or even desirable given how much of daily life now runs through a screen — so treatment focuses on identifying exactly what the internet is being used to escape, whether that's anxiety, boredom, or loneliness, and building healthier alternatives for that same need. CBT adapted specifically for this pattern works on triggers and structured limits, and when there's an underlying condition like depression or ADHD driving the excessive use, treating that directly often does more than any amount of willpower-based advice. Family involvement matters especially for younger patients.",
+      "With problematic internet use, I don't aim for complete abstinence (that's not realistic or even desirable given how much of daily life now runs through a screen) so treatment focuses on identifying exactly what the internet is being used to escape, whether that's anxiety, boredom, or loneliness, and building healthier alternatives for that same need. CBT adapted specifically for this pattern works on triggers and structured limits, and when there's an underlying condition like depression or ADHD driving the excessive use, treating that directly often does more than any amount of willpower-based advice. Family involvement matters especially for younger patients.",
     title: "Internet Addiction (Problematic Internet Use)",
     category: "Substance Use and Addictive Disorders",
     shortDescription:
       "A pattern of excessive, compulsive internet use causing significant impairment in daily functioning, relationships, work, or academic performance.",
     overview:
-      "Internet Addiction, or Problematic Internet Use, describes a pattern of excessive, compulsive internet use — encompassing general browsing, social media, and other online activities distinct from gaming specifically — that causes significant impairment in daily functioning. It is not yet a formally standardized diagnosis in DSM-5, unlike Gaming Disorder, but remains an area of active clinical concern and ongoing research given its real-world impact on relationships, work, sleep, and mental health.",
+      "Internet Addiction, or Problematic Internet Use, describes a pattern of excessive, compulsive internet use (encompassing general browsing, social media, and other online activities distinct from gaming specifically) that causes significant impairment in daily functioning. It is not yet a formally standardized diagnosis in DSM-5, unlike Gaming Disorder, but remains an area of active clinical concern and ongoing research given its real-world impact on relationships, work, sleep, and mental health.",
     definition:
       "While not a formally standardized DSM-5 diagnosis, problematic internet use is generally characterized by preoccupation with internet use, loss of control over time spent online, use as a means of escaping negative moods, continued excessive use despite awareness of negative consequences, unsuccessful attempts to cut back, and significant interference with daily responsibilities, relationships, sleep, or physical health.",
     causes:
-      "Problematic internet use shares overlapping mechanisms with other behavioral and substance addictions. Engagement with rewarding online content — social media validation, endless content feeds, compulsive browsing — can trigger dopamine reward pathways, particularly on platforms specifically designed, via algorithms and variable reward schedules similar to gambling, to maximize engagement time. Underlying vulnerability factors, including anxiety, depression, loneliness, ADHD, and low self-esteem, commonly co-occur and can both predispose to and result from problematic use.",
+      "Problematic internet use shares overlapping mechanisms with other behavioral and substance addictions. Engagement with rewarding online content (social media validation, endless content feeds, compulsive browsing) can trigger dopamine reward pathways, particularly on platforms specifically designed, via algorithms and variable reward schedules similar to gambling, to maximize engagement time. Underlying vulnerability factors, including anxiety, depression, loneliness, ADHD, and low self-esteem, commonly co-occur and can both predispose to and result from problematic use.",
     riskFactors: [
       "Co-occurring anxiety, depression, or ADHD",
       "Social isolation or loneliness",
@@ -6023,22 +6023,22 @@ export const conditions: Condition[] = [
       "Easy, unrestricted access to internet-connected devices",
     ],
     brainMechanisms:
-      "Variable reward schedules used by many online platforms — the unpredictable timing of likes, notifications, or new content — are understood to trigger dopamine release patterns similar to those seen in gambling, reinforcing repeated checking and engagement behaviors. Some studies show changes in brain regions involved in reward processing and impulse control in people with problematic internet use patterns, similar to, though generally less extensively studied than, patterns seen in substance use disorders.",
+      "Variable reward schedules used by many online platforms (the unpredictable timing of likes, notifications, or new content) are understood to trigger dopamine release patterns similar to those seen in gambling, reinforcing repeated checking and engagement behaviors. Some studies show changes in brain regions involved in reward processing and impulse control in people with problematic internet use patterns, similar to, though generally less extensively studied than, patterns seen in substance use disorders.",
     symptoms: [
       "Preoccupation with internet use, thinking about previous or anticipated online activity",
       "Loss of control over time spent online despite intentions to limit use",
-      "Using the internet to escape or relieve negative moods — anxiety, sadness, boredom",
+      "Using the internet to escape or relieve negative moods, anxiety, sadness, boredom",
       "Unsuccessful attempts to cut back or stop",
-      "Continuing excessive use despite awareness of negative consequences — relationship strain, missed obligations, sleep disruption",
+      "Continuing excessive use despite awareness of negative consequences, relationship strain, missed obligations, sleep disruption",
       "Neglect of previously enjoyed activities or responsibilities in favor of internet use",
       "Withdrawal-like irritability or restlessness when unable to access the internet",
     ],
     diagnosticCriteria: [
       "No single standardized DSM-5 criteria set exists for general internet addiction, unlike the more specifically defined Internet Gaming Disorder",
-      "Clinical assessment generally considers pattern, duration, and degree of functional impairment analogous to substance use disorder criteria — loss of control, continued use despite harm, preoccupation, withdrawal-like symptoms, and significant interference with daily life",
+      "Clinical assessment generally considers pattern, duration, and degree of functional impairment analogous to substance use disorder criteria, loss of control, continued use despite harm, preoccupation, withdrawal-like symptoms, and significant interference with daily life",
     ],
     differentialDiagnosis: [
-      { name: "High but non-impairing internet use", note: "For work, study, or genuine social connection — the key distinguishing factor is functional impairment, not simply hours spent online." },
+      { name: "High but non-impairing internet use", note: "For work, study, or genuine social connection, the key distinguishing factor is functional impairment, not simply hours spent online." },
       { name: "Primary anxiety or depressive disorders", note: "Where internet use is a coping behavior rather than the primary problem, though both may need to be addressed." },
       { name: "Gaming Disorder", note: "A more formally defined subtype focused specifically on gaming behavior." },
       { name: "Social Anxiety Disorder", note: "May involve preferential use of internet-based communication without necessarily meeting the broader pattern of loss of control." },
@@ -6049,7 +6049,7 @@ export const conditions: Condition[] = [
       "Screening for co-occurring anxiety, depression, ADHD, or other conditions",
     ],
     treatmentOverview:
-      "Cognitive Behavioral Therapy adapted for problematic internet use is the primary evidence-based approach, focusing on identifying triggers, building alternative coping strategies, and gradually restructuring use patterns — complete abstinence is generally neither realistic nor the goal, given the internet's necessity for modern daily life. Addressing co-occurring psychiatric conditions is often central to treatment.",
+      "Cognitive Behavioral Therapy adapted for problematic internet use is the primary evidence-based approach, focusing on identifying triggers, building alternative coping strategies, and gradually restructuring use patterns, complete abstinence is generally neither realistic nor the goal, given the internet's necessity for modern daily life. Addressing co-occurring psychiatric conditions is often central to treatment.",
     medications: [
       { name: "No medication is specifically approved", note: "Medications may treat co-occurring conditions such as depression, anxiety, or ADHD, which can substantially improve the underlying drivers of excessive use." },
     ],
@@ -6074,12 +6074,12 @@ export const conditions: Condition[] = [
       "Digital literacy education about how platforms are designed to maximize engagement",
     ],
     familyGuidance:
-      "Model healthy technology use habits yourself, and set clear, consistent household expectations around device use rather than only reactive restriction after a problem develops. Maintain open, non-judgmental conversation about what the person is seeking from online engagement — connection, escape, validation — to address underlying needs directly. Be cautious about complete, punitive removal of internet access, which can damage trust without addressing underlying drivers.",
+      "Model healthy technology use habits yourself, and set clear, consistent household expectations around device use rather than only reactive restriction after a problem develops. Maintain open, non-judgmental conversation about what the person is seeking from online engagement (connection, escape, validation) to address underlying needs directly. Be cautious about complete, punitive removal of internet access, which can damage trust without addressing underlying drivers.",
     faqs: [
       {
         question: "How much internet use is 'too much'?",
         answer:
-          "There's no fixed number of hours — the key factor is functional impairment and loss of control, not simply time spent, since many people spend significant time online for legitimate work, study, or social connection without a problematic pattern.",
+          "There's no fixed number of hours, the key factor is functional impairment and loss of control, not simply time spent, since many people spend significant time online for legitimate work, study, or social connection without a problematic pattern.",
       },
       {
         question: "Is internet addiction a 'real' diagnosis?",
@@ -6109,7 +6109,7 @@ export const conditions: Condition[] = [
       {
         question: "Does limiting screen time actually help?",
         answer:
-          "Structured, agreed time limits can help, especially combined with addressing what underlying need — connection, escape, achievement — the internet use is meeting, rather than relying on restriction alone.",
+          "Structured, agreed time limits can help, especially combined with addressing what underlying need (connection, escape, achievement) the internet use is meeting, rather than relying on restriction alone.",
       },
       {
         question: "What's the difference between internet addiction and gaming disorder?",
@@ -6119,7 +6119,7 @@ export const conditions: Condition[] = [
       {
         question: "Is problematic internet use linked to depression?",
         answer:
-          "Yes, the two frequently co-occur — internet use may be used to escape low mood, while excessive use can also worsen isolation and sleep disruption that feed depression, so both often need to be addressed together in treatment.",
+          "Yes, the two frequently co-occur, internet use may be used to escape low mood, while excessive use can also worsen isolation and sleep disruption that feed depression, so both often need to be addressed together in treatment.",
       },
       {
         question: "Does someone with internet addiction need to quit the internet completely?",
@@ -6130,7 +6130,7 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "Any significant time spent online means someone has an addiction.",
-        fact: "The key factor is functional impairment and loss of control, not simply the number of hours — many people spend significant time online for legitimate purposes without meeting criteria for a problematic pattern.",
+        fact: "The key factor is functional impairment and loss of control, not simply the number of hours, many people spend significant time online for legitimate purposes without meeting criteria for a problematic pattern.",
       },
       {
         myth: "Internet addiction isn't a real concern since it's not officially in the DSM-5 as a standalone diagnosis.",
@@ -6140,14 +6140,14 @@ export const conditions: Condition[] = [
     urgentCare:
       "Seek prompt evaluation for significant depression, anxiety, or suicidal ideation associated with internet use patterns, including cyberbullying-related distress, or severe functional impairment such as complete withdrawal from in-person life or school/work abandonment.",
     references: [
-      "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR) — Internet Gaming Disorder, related framework.",
+      "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR), Internet Gaming Disorder, related framework.",
       "World Health Organization. International Classification of Diseases, 11th Revision (ICD-11).",
     ],
   },
   {
     slug: "gaming-disorder",
     doctorsApproach:
-      "Gaming disorder usually arrives at my clinic through a worried parent rather than the person doing the gaming, so an early part of my job is getting the young person themselves genuinely engaged in the conversation rather than just their family. Like problematic internet use, the goal is controlled, healthy gaming rather than giving it up completely, so we work on specific triggers, structured time limits, and rebuilding other activities that gaming has crowded out. I check for an underlying condition — ADHD, depression, anxiety — since treating that directly often reduces the gaming pattern more than addressing the gaming alone. Family sessions are usually part of the plan.",
+      "Gaming disorder usually arrives at my clinic through a worried parent rather than the person doing the gaming, so an early part of my job is getting the young person themselves genuinely engaged in the conversation rather than just their family. Like problematic internet use, the goal is controlled, healthy gaming rather than giving it up completely, so we work on specific triggers, structured time limits, and rebuilding other activities that gaming has crowded out. I check for an underlying condition (ADHD, depression, anxiety) since treating that directly often reduces the gaming pattern more than addressing the gaming alone. Family sessions are usually part of the plan.",
     title: "Gaming Disorder",
     category: "Substance Use and Addictive Disorders",
     shortDescription:
@@ -6157,21 +6157,21 @@ export const conditions: Condition[] = [
     definition:
       "Gaming Disorder (ICD-11) is a pattern of persistent or recurrent gaming behavior evidenced by impaired control over gaming (onset, frequency, intensity, duration, termination, context), increasing priority given to gaming to the extent it takes precedence over other life interests and daily activities, and continuation or escalation of gaming despite negative consequences. The pattern must result in significant impairment in personal, family, social, educational, or occupational functioning and would normally be evident over at least 12 months, though this may be shortened if all criteria are met and symptoms are severe.",
     causes:
-      "Gaming Disorder shares overlapping mechanisms with other behavioral addictions. Modern games are often specifically designed with reward structures — loot boxes, achievement systems, social and competitive elements, variable reward schedules — that strongly engage dopamine reward pathways. Underlying vulnerability factors, including co-occurring depression, anxiety, ADHD, social difficulties, or using gaming as an escape from real-world stressors, are common contributing factors.",
+      "Gaming Disorder shares overlapping mechanisms with other behavioral addictions. Modern games are often specifically designed with reward structures (loot boxes, achievement systems, social and competitive elements, variable reward schedules) that strongly engage dopamine reward pathways. Underlying vulnerability factors, including co-occurring depression, anxiety, ADHD, social difficulties, or using gaming as an escape from real-world stressors, are common contributing factors.",
     riskFactors: [
       "Co-occurring ADHD, notably common",
       "Depression or anxiety",
       "Social difficulties or loneliness",
       "Family conflict or lack of structure",
       "Male sex, particularly among adolescent and young adult males",
-      "Specific game design features — loot boxes, competitive ranking systems, social pressure within game communities — that promote extended engagement",
+      "Specific game design features (loot boxes, competitive ranking systems, social pressure within game communities) that promote extended engagement",
     ],
     brainMechanisms:
-      "Similar to other behavioral addictions, gaming — particularly games designed with variable reward schedules, social competition, and continuous progression systems — strongly engages the mesolimbic dopamine reward pathway. Some neuroimaging studies show changes in brain regions involved in reward processing, impulse control, and craving in people with problematic gaming patterns, paralleling, though generally considered somewhat distinct from, patterns seen in substance use disorders.",
+      "Similar to other behavioral addictions, gaming (particularly games designed with variable reward schedules, social competition, and continuous progression systems) strongly engages the mesolimbic dopamine reward pathway. Some neuroimaging studies show changes in brain regions involved in reward processing, impulse control, and craving in people with problematic gaming patterns, paralleling, though generally considered somewhat distinct from, patterns seen in substance use disorders.",
     symptoms: [
-      "Impaired control over gaming — unable to reduce or stop despite attempts, or unable to limit session duration as intended",
+      "Impaired control over gaming, unable to reduce or stop despite attempts, or unable to limit session duration as intended",
       "Gaming increasingly prioritized over other interests, responsibilities, and previously enjoyed activities",
-      "Continued or escalated gaming despite awareness of negative consequences — academic or occupational decline, relationship conflict, disrupted sleep, reduced physical activity",
+      "Continued or escalated gaming despite awareness of negative consequences, academic or occupational decline, relationship conflict, disrupted sleep, reduced physical activity",
       "Preoccupation with gaming during non-gaming time",
       "Using gaming to escape or relieve negative moods",
       "Withdrawal-like irritability when unable to game",
@@ -6226,17 +6226,17 @@ export const conditions: Condition[] = [
       {
         question: "How much gaming is 'too much'?",
         answer:
-          "There's no fixed number of hours — the key diagnostic factor is significant functional impairment and impaired control, not simply hours played, since many people game extensively as a valued hobby without meeting diagnostic criteria.",
+          "There's no fixed number of hours, the key diagnostic factor is significant functional impairment and impaired control, not simply hours played, since many people game extensively as a valued hobby without meeting diagnostic criteria.",
       },
       {
         question: "Is Gaming Disorder the same as just really loving video games?",
         answer:
-          "No — the large majority of gamers, including frequent players, do not develop Gaming Disorder. It reflects a specific pattern of impaired control and functional impairment in a subset of players, often those with underlying vulnerability factors.",
+          "No, the large majority of gamers, including frequent players, do not develop Gaming Disorder. It reflects a specific pattern of impaired control and functional impairment in a subset of players, often those with underlying vulnerability factors.",
       },
       {
         question: "Should I just take away my child's access to games?",
         answer:
-          "Abrupt, punitive removal without addressing underlying needs (social connection, stress relief, co-occurring conditions) the gaming was meeting often leads to conflict and doesn't address the root issue — structured, collaborative approaches tend to be more effective.",
+          "Abrupt, punitive removal without addressing underlying needs (social connection, stress relief, co-occurring conditions) the gaming was meeting often leads to conflict and doesn't address the root issue, structured, collaborative approaches tend to be more effective.",
       },
       {
         question: "What are the symptoms of gaming disorder?",
@@ -6266,7 +6266,7 @@ export const conditions: Condition[] = [
       {
         question: "Does Gaming Disorder only apply to video games, or also mobile and online games?",
         answer:
-          "The pattern of impaired control and functional impairment can apply to any platform — console, PC, mobile, or online multiplayer games — the diagnosis is based on the behavioral pattern, not the specific device or game type.",
+          "The pattern of impaired control and functional impairment can apply to any platform (console, PC, mobile, or online multiplayer games) the diagnosis is based on the behavioral pattern, not the specific device or game type.",
       },
       {
         question: "Can gaming disorder and internet addiction occur together?",
@@ -6287,27 +6287,27 @@ export const conditions: Condition[] = [
     urgentCare:
       "Seek prompt evaluation for significant depression, anxiety, or suicidal ideation associated with gaming-related distress or conflict, or severe functional impairment such as complete withdrawal from school, work, or in-person relationships, or significant physical health neglect related to extended gaming sessions.",
     references: [
-      "World Health Organization. International Classification of Diseases, 11th Revision (ICD-11) — Gaming Disorder.",
-      "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR) — Internet Gaming Disorder (condition for further study).",
+      "World Health Organization. International Classification of Diseases, 11th Revision (ICD-11), Gaming Disorder.",
+      "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR), Internet Gaming Disorder (condition for further study).",
     ],
   },
   {
     slug: "suicide-prevention",
     doctorsApproach:
-      "When someone is in a suicidal crisis, my first priority is always immediate safety — a clear, collaborative plan covering their personal warning signs, what helps in the moment, who to call, and reducing access to any means of harm — before anything else. I treat the underlying condition driving the crisis, whether that's depression, bipolar disorder, or something else, since the crisis itself is usually time-limited even when it feels permanent in the moment. I stay in closer contact in the days after a crisis than I would otherwise, since simple, caring follow-up genuinely reduces the risk of it happening again. Family is included in the safety plan whenever possible.",
+      "When someone is in a suicidal crisis, my first priority is always immediate safety (a clear, collaborative plan covering their personal warning signs, what helps in the moment, who to call, and reducing access to any means of harm) before anything else. I treat the underlying condition driving the crisis, whether that's depression, bipolar disorder, or something else, since the crisis itself is usually time-limited even when it feels permanent in the moment. I stay in closer contact in the days after a crisis than I would otherwise, since simple, caring follow-up genuinely reduces the risk of it happening again. Family is included in the safety plan whenever possible.",
     title: "Suicide Prevention and Crisis Support",
     category: "Suicide Prevention and Crisis Support",
     titleSuffix: "Warning Signs, Risk Factors & Getting Help",
     shortDescription:
-      "How to recognize warning signs, understand risk, and get help immediately — for yourself or someone you're worried about. Suicidal crises are treatable and usually time-limited.",
+      "How to recognize warning signs, understand risk, and get help immediately, for yourself or someone you're worried about. Suicidal crises are treatable and usually time-limited.",
     overview:
-      "Suicidal thoughts are a symptom, not a fixed part of who someone is. They can arise from depression, other psychiatric conditions, or an overwhelming acute crisis, and they almost always improve with the right support and treatment. Suicidal crises tend to be intensely painful but time-limited — the intensity of the moment does not reflect how things will feel with support and time. Knowing the warning signs, having a safety plan, and knowing how to respond directly, both for yourself and for someone you care about, can be lifesaving. If you are in crisis right now, see the 'When to Seek Urgent Care' section below before reading further.",
+      "Suicidal thoughts are a symptom, not a fixed part of who someone is. They can arise from depression, other psychiatric conditions, or an overwhelming acute crisis, and they almost always improve with the right support and treatment. Suicidal crises tend to be intensely painful but time-limited, the intensity of the moment does not reflect how things will feel with support and time. Knowing the warning signs, having a safety plan, and knowing how to respond directly, both for yourself and for someone you care about, can be lifesaving. If you are in crisis right now, see the 'When to Seek Urgent Care' section below before reading further.",
     definition:
-      "Suicidal ideation exists on a spectrum, from passive thoughts of not wanting to be alive or wishing not to wake up, to active thoughts about ending one's life, to thoughts accompanied by a specific plan and intent. Clinically, the level of risk and urgency is determined by the presence of a plan, intent, access to lethal means, and any previous attempts — not simply by whether thoughts of death have occurred at all, which are more common than many people realize and do not by themselves mean someone is in imminent danger.",
+      "Suicidal ideation exists on a spectrum, from passive thoughts of not wanting to be alive or wishing not to wake up, to active thoughts about ending one's life, to thoughts accompanied by a specific plan and intent. Clinically, the level of risk and urgency is determined by the presence of a plan, intent, access to lethal means, and any previous attempts, not simply by whether thoughts of death have occurred at all, which are more common than many people realize and do not by themselves mean someone is in imminent danger.",
     causes:
       "Suicide risk arises from a complex interaction of factors rather than any single cause: an underlying psychiatric condition (depression, bipolar disorder, psychosis, substance use disorders, and borderline personality disorder all carry elevated risk), an acute crisis (relationship breakdown, financial loss, legal trouble, bereavement, a difficult diagnosis), access to lethal means, social isolation, and sometimes impulsivity combined with a triggering event. It is rarely, if ever, explained by one factor alone.",
     riskFactors: [
-      "A previous suicide attempt — the single strongest predictor of future risk",
+      "A previous suicide attempt, the single strongest predictor of future risk",
       "An underlying psychiatric condition, especially depression, bipolar disorder, psychosis, or a substance use disorder",
       "Family history of suicide",
       "Access to lethal means, including firearms, pesticides, or excess medication",
@@ -6319,7 +6319,7 @@ export const conditions: Condition[] = [
       "Recent exposure to another person's suicide",
     ],
     brainMechanisms:
-      "Research points to dysregulation in serotonin systems affecting impulse control, disruption of the body's stress-response (HPA axis) system, and altered prefrontal cortex function affecting decision-making under intense emotional distress. Acute suicidal crises often involve a state of overwhelming psychological pain combined with a narrowed, tunnel-vision perception that suicide is the only way out — a state that, while agonizing, is frequently temporary and can shift meaningfully with intervention, safety measures, and time.",
+      "Research points to dysregulation in serotonin systems affecting impulse control, disruption of the body's stress-response (HPA axis) system, and altered prefrontal cortex function affecting decision-making under intense emotional distress. Acute suicidal crises often involve a state of overwhelming psychological pain combined with a narrowed, tunnel-vision perception that suicide is the only way out, a state that, while agonizing, is frequently temporary and can shift meaningfully with intervention, safety measures, and time.",
     symptoms: [
       "Talking about wanting to die or wishing to not exist",
       "Expressing hopelessness or feeling like a burden to others",
@@ -6342,7 +6342,7 @@ export const conditions: Condition[] = [
       "These factors are combined by a clinician into an overall risk level, which guides whether outpatient safety planning or emergency, in-person psychiatric care is needed",
     ],
     differentialDiagnosis: [
-      { name: "Non-Suicidal Self-Injury (NSSI)", note: "Self-harm without suicidal intent — still requires serious clinical attention, and can co-occur with suicidal ideation, but is clinically distinct from a suicide attempt." },
+      { name: "Non-Suicidal Self-Injury (NSSI)", note: "Self-harm without suicidal intent, still requires serious clinical attention, and can co-occur with suicidal ideation, but is clinically distinct from a suicide attempt." },
       { name: "Passive death wish without active intent or plan", note: "Still warrants assessment and support, but generally carries lower acute risk than active ideation with a specific plan." },
       { name: "Suicidal ideation as a symptom of a treatable episode (e.g., depression, psychosis)", note: "Distinguished from a more chronic pattern of suicidal thoughts sometimes seen in conditions like Borderline Personality Disorder, which requires a different, longer-term management approach alongside crisis response." },
     ],
@@ -6354,7 +6354,7 @@ export const conditions: Condition[] = [
       "Assessment of access to lethal means",
     ],
     treatmentOverview:
-      "Treatment addresses both the immediate crisis — safety planning, restricting access to lethal means, and hospitalization when acute risk is high — and the underlying condition driving the suicidal thoughts, such as depression or bipolar disorder. Most people who come through an acute suicidal crisis, including those who survive an attempt, do not go on to die by suicide, particularly with appropriate follow-up care — the crisis point itself is often time-limited.",
+      "Treatment addresses both the immediate crisis (safety planning, restricting access to lethal means, and hospitalization when acute risk is high) and the underlying condition driving the suicidal thoughts, such as depression or bipolar disorder. Most people who come through an acute suicidal crisis, including those who survive an attempt, do not go on to die by suicide, particularly with appropriate follow-up care, the crisis point itself is often time-limited.",
     medications: [
       { name: "Treatment of the underlying condition", note: "Antidepressants for depression, with close monitoring especially early in treatment and in younger patients, per standard prescribing guidance." },
       { name: "Lithium", note: "Has specific, well-documented evidence for reducing suicide risk in bipolar disorder, independent of its general mood-stabilizing effect." },
@@ -6368,7 +6368,7 @@ export const conditions: Condition[] = [
       { name: "Structured follow-up contact after a crisis", note: "Brief, caring check-ins (calls or messages) after a crisis or attempt have been shown to measurably reduce the risk of a repeat attempt." },
     ],
     lifestyleAdvice: [
-      "Means restriction — temporarily limiting access to firearms, pesticides, excess medication, or other lethal means during a high-risk period is one of the single most effective suicide prevention strategies",
+      "Means restriction, temporarily limiting access to firearms, pesticides, excess medication, or other lethal means during a high-risk period is one of the single most effective suicide prevention strategies",
       "Stay connected with supportive people rather than isolating during a difficult period",
       "Keep a written safety plan accessible and easy to find",
       "Avoid alcohol or substance use during a crisis, since it impairs judgment and increases impulsivity",
@@ -6385,7 +6385,7 @@ export const conditions: Condition[] = [
       "Reducing stigma around help-seeking",
     ],
     familyGuidance:
-      "Ask directly and calmly if someone is thinking about suicide — extensive research shows this does not increase risk, and is often experienced as a relief and an opening to talk. Listen without judgment and take any disclosure seriously, no matter how it's phrased. Remove or secure access to lethal means during a crisis, and avoid leaving the person alone during acute risk. Help them connect with professional care, and accompany them if possible. Follow up consistently after the acute crisis has passed, since risk can persist quietly even once things appear calmer. Take care of your own emotional wellbeing as a supporter — this is genuinely difficult, and you don't have to carry it alone.",
+      "Ask directly and calmly if someone is thinking about suicide, extensive research shows this does not increase risk, and is often experienced as a relief and an opening to talk. Listen without judgment and take any disclosure seriously, no matter how it's phrased. Remove or secure access to lethal means during a crisis, and avoid leaving the person alone during acute risk. Help them connect with professional care, and accompany them if possible. Follow up consistently after the acute crisis has passed, since risk can persist quietly even once things appear calmer. Take care of your own emotional wellbeing as a supporter. This is genuinely difficult, and you don't have to carry it alone.",
     faqs: [
       {
         question: "Does asking someone if they're suicidal make it more likely they'll act on it?",
@@ -6400,27 +6400,27 @@ export const conditions: Condition[] = [
       {
         question: "What should I do right now if someone tells me they want to end their life?",
         answer:
-          "Stay calm, listen without judgment, ask directly whether they have a specific plan and access to means, do not leave them alone, and help them get to a hospital emergency department or contact emergency/crisis services immediately — see the urgent care guidance below.",
+          "Stay calm, listen without judgment, ask directly whether they have a specific plan and access to means, do not leave them alone, and help them get to a hospital emergency department or contact emergency/crisis services immediately, see the urgent care guidance below.",
       },
       {
         question: "Is it true that people who talk about suicide won't actually do it?",
         answer:
-          "No — this is a harmful misconception. Many people who die by suicide communicated their intent beforehand in some way. Every statement about suicide should be taken seriously.",
+          "No, this is a harmful misconception. Many people who die by suicide communicated their intent beforehand in some way. Every statement about suicide should be taken seriously.",
       },
       {
         question: "Can suicidal thoughts go away completely with treatment?",
         answer:
-          "Yes. Suicidal thoughts are a symptom of an underlying crisis or condition, not a permanent state, and with appropriate treatment — addressing both the immediate crisis and any underlying condition — most people see these thoughts resolve substantially or completely.",
+          "Yes. Suicidal thoughts are a symptom of an underlying crisis or condition, not a permanent state, and with appropriate treatment (addressing both the immediate crisis and any underlying condition) most people see these thoughts resolve substantially or completely.",
       },
       {
         question: "What is a safety plan and how does it help?",
         answer:
-          "A safety plan is a brief, personalized document developed with a clinician that lists personal warning signs, coping strategies, people to contact, and steps to limit access to lethal means — having it written down makes it easier to use during a crisis.",
+          "A safety plan is a brief, personalized document developed with a clinician that lists personal warning signs, coping strategies, people to contact, and steps to limit access to lethal means, having it written down makes it easier to use during a crisis.",
       },
       {
         question: "Why is limiting access to lethal means during a crisis so important?",
         answer:
-          "Suicidal crises are often intense but time-limited, and creating distance from lethal means during that window — even temporarily — gives the crisis time to pass and is one of the single most effective prevention strategies available.",
+          "Suicidal crises are often intense but time-limited, and creating distance from lethal means during that window (even temporarily) gives the crisis time to pass and is one of the single most effective prevention strategies available.",
       },
       {
         question: "What are the warning signs that someone may be at risk?",
@@ -6435,7 +6435,7 @@ export const conditions: Condition[] = [
       {
         question: "How can I support someone after they've had a suicidal crisis or attempt?",
         answer:
-          "Stay connected through consistent, caring follow-up contact — brief calls or messages checking in — since research shows this measurably reduces the risk of a repeat crisis. Help them engage with ongoing treatment and keep their safety plan accessible.",
+          "Stay connected through consistent, caring follow-up contact (brief calls or messages checking in) since research shows this measurably reduces the risk of a repeat crisis. Help them engage with ongoing treatment and keep their safety plan accessible.",
       },
     ],
     mythsVsFacts: [
@@ -6445,7 +6445,7 @@ export const conditions: Condition[] = [
       },
       {
         myth: "People who talk about suicide won't actually go through with it.",
-        fact: "Many people who die by suicide communicated their intent beforehand in some way — all statements should be taken seriously, not dismissed.",
+        fact: "Many people who die by suicide communicated their intent beforehand in some way, all statements should be taken seriously, not dismissed.",
       },
       {
         myth: "Suicide happens without any warning.",
@@ -6457,7 +6457,7 @@ export const conditions: Condition[] = [
       },
     ],
     urgentCare:
-      "If someone has a specific plan, access to means, and stated intent to end their life, this is a psychiatric emergency: do not leave them alone, remove access to means if you can do so safely, and go to the nearest hospital emergency department immediately, or call your local emergency services number. You can also contact Dr. Kushal Kharel's clinic directly during operating hours at +977 9861800547 for urgent psychiatric guidance. If you are in Nepal, government and NGO-run mental health helplines are also available for immediate crisis support and counseling — ask your treating doctor or nearest hospital for the current local helpline number if you don't have one on hand. If you are having thoughts of suicide right now, please reach out to one of these resources immediately rather than waiting.",
+      "If someone has a specific plan, access to means, and stated intent to end their life, this is a psychiatric emergency: do not leave them alone, remove access to means if you can do so safely, and go to the nearest hospital emergency department immediately, or call your local emergency services number. You can also contact Dr. Kushal Kharel's clinic directly during operating hours at +977 9861800547 for urgent psychiatric guidance. If you are in Nepal, government and NGO-run mental health helplines are also available for immediate crisis support and counseling, ask your treating doctor or nearest hospital for the current local helpline number if you don't have one on hand. If you are having thoughts of suicide right now, please reach out to one of these resources immediately rather than waiting.",
     references: [
       "World Health Organization. Preventing Suicide: A Global Imperative.",
       "Columbia-Suicide Severity Rating Scale (C-SSRS).",
@@ -6498,13 +6498,13 @@ export const conditions: Condition[] = [
   {
     slug: "anorexia-nervosa",
     doctorsApproach:
-      "Anorexia is a condition where I move quickly on the medical side first — checking weight, heart rate, and blood tests — because malnutrition itself affects mood and thinking, and no amount of therapy fully works while someone is still significantly underweight. For younger patients, I lean heavily on family-based treatment, where parents take an active, structured role in supporting nutrition rather than the young person managing it alone, since that approach has the strongest evidence in this age group. For adults, CBT adapted specifically for eating disorders is central. I'm direct with families that this carries real medical risk, so they understand why we act promptly rather than waiting to see if it resolves on its own.",
+      "Anorexia is a condition where I move quickly on the medical side first (checking weight, heart rate, and blood tests) because malnutrition itself affects mood and thinking, and no amount of therapy fully works while someone is still significantly underweight. For younger patients, I lean heavily on family-based treatment, where parents take an active, structured role in supporting nutrition rather than the young person managing it alone, since that approach has the strongest evidence in this age group. For adults, CBT adapted specifically for eating disorders is central. I'm direct with families that this carries real medical risk, so they understand why we act promptly rather than waiting to see if it resolves on its own.",
     title: "Anorexia Nervosa",
     category: "Eating Disorders",
     shortDescription:
-      "Persistent restriction of food intake leading to significantly low body weight, intense fear of weight gain, and a distorted body image — carrying serious medical risk.",
+      "Persistent restriction of food intake leading to significantly low body weight, intense fear of weight gain, and a distorted body image, carrying serious medical risk.",
     overview:
-      "Anorexia Nervosa is a serious psychiatric disorder involving persistent restriction of food intake, an intense fear of gaining weight, and a disturbance in how body weight or shape is experienced — often accompanied by a persistent lack of recognition of how serious the low body weight actually is. It carries the highest mortality rate of any psychiatric disorder, from both the medical complications of malnutrition and elevated suicide risk, which is why early, comprehensive treatment is critical rather than a 'wait and see' approach.",
+      "Anorexia Nervosa is a serious psychiatric disorder involving persistent restriction of food intake, an intense fear of gaining weight, and a disturbance in how body weight or shape is experienced, often accompanied by a persistent lack of recognition of how serious the low body weight actually is. It carries the highest mortality rate of any psychiatric disorder, from both the medical complications of malnutrition and elevated suicide risk, which is why early, comprehensive treatment is critical rather than a 'wait and see' approach.",
     definition:
       "Anorexia Nervosa is defined by restriction of energy intake relative to requirements, leading to a significantly low body weight in the context of age, sex, developmental trajectory, and physical health; an intense fear of gaining weight or persistent behavior that interferes with weight gain, even at a significantly low weight; and a disturbance in the way body weight or shape is experienced, undue influence of weight or shape on self-evaluation, or a persistent lack of recognition of the seriousness of the current low body weight. It is specified as restricting type or binge-eating/purging type, with severity graded from mild to extreme.",
     causes:
@@ -6513,13 +6513,13 @@ export const conditions: Condition[] = [
       "Family history of eating disorders, depression, anxiety, or OCD",
       "A perfectionistic or anxious temperament",
       "History of dieting behavior",
-      "Participation in activities emphasizing thinness or a specific body type — certain sports, dance, modeling",
+      "Participation in activities emphasizing thinness or a specific body type, certain sports, dance, modeling",
       "Adolescence, a common period of onset",
       "History of trauma or significant life transitions",
       "Co-occurring anxiety or OCD",
     ],
     brainMechanisms:
-      "Research points to altered activity in brain reward circuits in response to food, with some studies suggesting a blunted dopamine reward response that reduces the motivation to eat despite hunger. Changes in the insula — a region involved in sensing internal bodily states like hunger — may contribute to distorted perception of hunger and body signals. Chronic starvation itself produces changes in brain structure and function, some reversible with weight restoration, that help perpetuate rigid, anxious thinking about food and can create a self-sustaining cycle.",
+      "Research points to altered activity in brain reward circuits in response to food, with some studies suggesting a blunted dopamine reward response that reduces the motivation to eat despite hunger. Changes in the insula (a region involved in sensing internal bodily states like hunger) may contribute to distorted perception of hunger and body signals. Chronic starvation itself produces changes in brain structure and function, some reversible with weight restoration, that help perpetuate rigid, anxious thinking about food and can create a self-sustaining cycle.",
     symptoms: [
       "Persistent restriction of food intake leading to significantly low body weight for age, sex, and developmental context",
       "Intense fear of weight gain that doesn't diminish with weight loss",
@@ -6545,7 +6545,7 @@ export const conditions: Condition[] = [
     ],
     investigations: [
       "Comprehensive clinical and psychiatric interview",
-      "Physical examination and vital signs, assessing for bradycardia, low blood pressure, and hypothermia — signs of the body's adaptation to starvation",
+      "Physical examination and vital signs, assessing for bradycardia, low blood pressure, and hypothermia, signs of the body's adaptation to starvation",
       "Weight and growth trajectory review, particularly important in adolescents against expected growth curves",
       "Laboratory tests: electrolytes, complete blood count, liver and kidney function, thyroid function",
       "ECG, given cardiac risk from electrolyte disturbance and a slowed heart rate",
@@ -6553,7 +6553,7 @@ export const conditions: Condition[] = [
       "Menstrual history where relevant",
     ],
     treatmentOverview:
-      "A multidisciplinary team approach — psychiatry, medical monitoring, nutritional rehabilitation, and psychotherapy — is essential. Medical stabilization and weight restoration is often the necessary first priority, sometimes requiring hospitalization for careful, supervised refeeding given the risk of dangerous metabolic complications when nutrition is reintroduced too quickly after prolonged starvation. Family-Based Treatment has the strongest evidence for adolescents specifically.",
+      "A multidisciplinary team approach (psychiatry, medical monitoring, nutritional rehabilitation, and psychotherapy) is essential. Medical stabilization and weight restoration is often the necessary first priority, sometimes requiring hospitalization for careful, supervised refeeding given the risk of dangerous metabolic complications when nutrition is reintroduced too quickly after prolonged starvation. Family-Based Treatment has the strongest evidence for adolescents specifically.",
     medications: [
       { name: "No medication treats the core symptoms of anorexia itself", note: "Medication may address co-occurring depression, anxiety, or OCD, though it is generally not effective as a primary treatment while significantly underweight, since starvation itself affects mood and often improves as weight is restored." },
     ],
@@ -6571,7 +6571,7 @@ export const conditions: Condition[] = [
       "Address excessive exercise patterns under professional guidance",
     ],
     prognosis:
-      "With early, comprehensive treatment — particularly Family-Based Treatment for adolescents — a substantial proportion of people achieve full recovery. The illness can become chronic in a subset of cases, and it carries the highest mortality rate of any psychiatric disorder, from both malnutrition-related medical complications and elevated suicide risk, making prompt, thorough treatment critical.",
+      "With early, comprehensive treatment (particularly Family-Based Treatment for adolescents) a substantial proportion of people achieve full recovery. The illness can become chronic in a subset of cases, and it carries the highest mortality rate of any psychiatric disorder, from both malnutrition-related medical complications and elevated suicide risk, making prompt, thorough treatment critical.",
     prevention: [
       "Early identification and intervention, particularly in adolescents",
       "Media literacy and reduced exposure to idealized body image content during vulnerable developmental periods",
@@ -6579,7 +6579,7 @@ export const conditions: Condition[] = [
       "Prompt professional evaluation of significant unexplained weight loss or preoccupation with weight/food, especially in at-risk individuals",
     ],
     familyGuidance:
-      "For adolescents, Family-Based Treatment specifically empowers parents to take a direct, active role in supporting nutritional rehabilitation at home under professional guidance, rather than leaving the young person to manage eating independently during the acute illness. Avoid commenting on weight, shape, or specific foods in ways that could reinforce the disorder's preoccupations. Some families find it helpful to separate the illness from the person — treating the eating disorder as something distinct from your child, a common framing in FBT. Seek support for yourself given how demanding and frightening this illness can be for families, and treat any sign of medical instability — fainting, chest pain, severe weakness — as an emergency.",
+      "For adolescents, Family-Based Treatment specifically empowers parents to take a direct, active role in supporting nutritional rehabilitation at home under professional guidance, rather than leaving the young person to manage eating independently during the acute illness. Avoid commenting on weight, shape, or specific foods in ways that could reinforce the disorder's preoccupations. Some families find it helpful to separate the illness from the person, treating the eating disorder as something distinct from your child, a common framing in FBT. Seek support for yourself given how demanding and frightening this illness can be for families, and treat any sign of medical instability (fainting, chest pain, severe weakness) as an emergency.",
     faqs: [
       {
         question: "Can someone with anorexia be a normal or above-average weight?",
@@ -6589,12 +6589,12 @@ export const conditions: Condition[] = [
       {
         question: "Is anorexia a choice or about vanity?",
         answer:
-          "No — anorexia is a serious psychiatric illness involving complex genetic, psychological, and neurobiological factors, not a simple desire for a particular appearance.",
+          "No, anorexia is a serious psychiatric illness involving complex genetic, psychological, and neurobiological factors, not a simple desire for a particular appearance.",
       },
       {
         question: "How dangerous is anorexia, medically?",
         answer:
-          "Anorexia carries the highest mortality rate of any psychiatric disorder, from cardiac complications of starvation, electrolyte disturbances, and elevated suicide risk — which is why prompt, comprehensive treatment matters so much.",
+          "Anorexia carries the highest mortality rate of any psychiatric disorder, from cardiac complications of starvation, electrolyte disturbances, and elevated suicide risk, which is why prompt, comprehensive treatment matters so much.",
       },
     ],
     mythsVsFacts: [
@@ -6608,11 +6608,11 @@ export const conditions: Condition[] = [
       },
       {
         myth: "Once weight is restored, the person is fully recovered.",
-        fact: "Weight restoration is a critical, necessary step, but full psychological recovery — including changed thinking about food and body image — generally requires continued treatment beyond physical weight restoration alone.",
+        fact: "Weight restoration is a critical, necessary step, but full psychological recovery (including changed thinking about food and body image) generally requires continued treatment beyond physical weight restoration alone.",
       },
     ],
     urgentCare:
-      "Seek immediate emergency medical evaluation for signs of medical instability — fainting, chest pain, irregular heartbeat, severe weakness, or inability to keep any food or fluids down — or for significant electrolyte abnormalities identified on testing. Suicidal ideation carries markedly elevated risk in this population and requires urgent attention, as does any indication of rapid, continued weight loss despite treatment engagement.",
+      "Seek immediate emergency medical evaluation for signs of medical instability (fainting, chest pain, irregular heartbeat, severe weakness, or inability to keep any food or fluids down) or for significant electrolyte abnormalities identified on testing. Suicidal ideation carries markedly elevated risk in this population and requires urgent attention, as does any indication of rapid, continued weight loss despite treatment engagement.",
     references: [
       "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR).",
       "World Health Organization. International Classification of Diseases, 11th Revision (ICD-11).",
@@ -6627,13 +6627,13 @@ export const conditions: Condition[] = [
     title: "Bulimia Nervosa",
     category: "Eating Disorders",
     shortDescription:
-      "Recurrent binge eating followed by compensatory behaviors to prevent weight gain — often at a normal or above-average body weight, but no less medically serious.",
+      "Recurrent binge eating followed by compensatory behaviors to prevent weight gain, often at a normal or above-average body weight, but no less medically serious.",
     overview:
-      "Bulimia Nervosa involves recurrent episodes of binge eating — consuming an unusually large amount of food with a sense of loss of control — followed by compensatory behaviors intended to prevent weight gain, alongside self-evaluation unduly influenced by body shape and weight. Unlike anorexia, body weight in bulimia is often within or above the normal range, which can make the illness less visually apparent, but it carries serious, sometimes life-threatening medical risks regardless of weight.",
+      "Bulimia Nervosa involves recurrent episodes of binge eating (consuming an unusually large amount of food with a sense of loss of control) followed by compensatory behaviors intended to prevent weight gain, alongside self-evaluation unduly influenced by body shape and weight. Unlike anorexia, body weight in bulimia is often within or above the normal range, which can make the illness less visually apparent, but it carries serious, sometimes life-threatening medical risks regardless of weight.",
     definition:
-      "Bulimia Nervosa is defined by recurrent episodes of binge eating — eating, within a discrete period, an amount of food definitely larger than most people would eat in similar circumstances, with a sense of lack of control — together with recurrent inappropriate compensatory behaviors to prevent weight gain (self-induced vomiting, misuse of laxatives or diuretics, fasting, or excessive exercise). Both behaviors must occur, on average, at least once a week for three months, alongside self-evaluation unduly influenced by body shape and weight, and not occurring exclusively during episodes of anorexia nervosa.",
+      "Bulimia Nervosa is defined by recurrent episodes of binge eating (eating, within a discrete period, an amount of food definitely larger than most people would eat in similar circumstances, with a sense of lack of control) together with recurrent inappropriate compensatory behaviors to prevent weight gain (self-induced vomiting, misuse of laxatives or diuretics, fasting, or excessive exercise). Both behaviors must occur, on average, at least once a week for three months, alongside self-evaluation unduly influenced by body shape and weight, and not occurring exclusively during episodes of anorexia nervosa.",
     causes:
-      "Bulimia arises from genetic vulnerability combined with a history of dieting — restrictive dieting is a well-established trigger that often precedes binge eating episodes. Binge eating can serve as a way of coping with or numbing difficult emotions, with the subsequent compensatory behavior driven by shame and fear of weight gain. Sociocultural pressure around thinness interacts with this underlying vulnerability, and impulsivity as a temperamental trait is also implicated.",
+      "Bulimia arises from genetic vulnerability combined with a history of dieting, restrictive dieting is a well-established trigger that often precedes binge eating episodes. Binge eating can serve as a way of coping with or numbing difficult emotions, with the subsequent compensatory behavior driven by shame and fear of weight gain. Sociocultural pressure around thinness interacts with this underlying vulnerability, and impulsivity as a temperamental trait is also implicated.",
     riskFactors: [
       "Family history of eating disorders or mood disorders",
       "History of dieting or weight-based teasing",
@@ -6675,7 +6675,7 @@ export const conditions: Condition[] = [
       "Screening for co-occurring depression, anxiety, and substance use",
     ],
     treatmentOverview:
-      "Cognitive Behavioral Therapy for Eating Disorders (CBT-E) is the first-line, best-evidenced treatment. SSRIs, particularly fluoxetine, which has specific approval for bulimia, can reduce binge-purge frequency and are often used alongside therapy — a combination is often more effective than either alone.",
+      "Cognitive Behavioral Therapy for Eating Disorders (CBT-E) is the first-line, best-evidenced treatment. SSRIs, particularly fluoxetine, which has specific approval for bulimia, can reduce binge-purge frequency and are often used alongside therapy, a combination is often more effective than either alone.",
     medications: [
       { name: "Fluoxetine", note: "Specifically approved for bulimia nervosa, often at a higher dose than used for depression." },
       { name: "Other SSRIs", note: "May also be used." },
@@ -6703,17 +6703,17 @@ export const conditions: Condition[] = [
       "Media literacy around unrealistic body standards",
     ],
     familyGuidance:
-      "Approach the person with compassion rather than shock or disgust if compensatory behaviors are discovered, given the significant shame typically involved. Avoid commenting on weight or specific foods, and support professional treatment engagement. Be aware of physical warning signs — frequent bathroom trips after meals, disappearing food, dental problems — without becoming a 'food police,' which can worsen secrecy. Treat any indication of severe electrolyte disturbance (weakness, palpitations, fainting) as a medical emergency.",
+      "Approach the person with compassion rather than shock or disgust if compensatory behaviors are discovered, given the significant shame typically involved. Avoid commenting on weight or specific foods, and support professional treatment engagement. Be aware of physical warning signs (frequent bathroom trips after meals, disappearing food, dental problems) without becoming a 'food police,' which can worsen secrecy. Treat any indication of severe electrolyte disturbance (weakness, palpitations, fainting) as a medical emergency.",
     faqs: [
       {
         question: "Is bulimia the same as anorexia?",
         answer:
-          "No. Bulimia involves a binge-purge cycle typically at a normal or above-average body weight, while anorexia specifically requires significantly low body weight — they are distinct diagnoses, though they share some underlying features.",
+          "No. Bulimia involves a binge-purge cycle typically at a normal or above-average body weight, while anorexia specifically requires significantly low body weight. They are distinct diagnoses, though they share some underlying features.",
       },
       {
         question: "Can someone have bulimia at a normal or higher body weight?",
         answer:
-          "Yes — this is actually typical of bulimia, which is part of why it can be less visually obvious than anorexia despite carrying serious medical risk.",
+          "Yes, this is actually typical of bulimia, which is part of why it can be less visually obvious than anorexia despite carrying serious medical risk.",
       },
       {
         question: "How dangerous are purging behaviors?",
@@ -6750,18 +6750,18 @@ export const conditions: Condition[] = [
     diagram: {
       src: "/images/diagrams/binge-shame-cycle.webp",
       alt: "Diagram of the binge-shame cycle: restriction or stress, loss of control, shame and guilt, and renewed restriction looping back",
-      caption: "The binge-shame cycle: restriction or emotional stress leads to a loss-of-control binge, followed by shame and guilt that prompt renewed restriction — setting up the next binge.",
+      caption: "The binge-shame cycle: restriction or emotional stress leads to a loss-of-control binge, followed by shame and guilt that prompt renewed restriction, setting up the next binge.",
     },
     title: "Binge Eating Disorder",
     category: "Eating Disorders",
     shortDescription:
-      "Recurrent episodes of eating an unusually large amount of food with a sense of loss of control, without the compensatory behaviors seen in bulimia — the most common eating disorder.",
+      "Recurrent episodes of eating an unusually large amount of food with a sense of loss of control, without the compensatory behaviors seen in bulimia, the most common eating disorder.",
     overview:
       "Binge Eating Disorder involves recurrent episodes of eating an unusually large amount of food with a sense of loss of control, without the regular compensatory behaviors seen in bulimia. It is now recognized as the most common eating disorder, affecting people across the full range of body weights, and often carries significant shame and psychological distress even without dramatic weight change.",
     definition:
       "Binge Eating Disorder is defined by recurrent episodes of binge eating, associated with three or more of: eating much more rapidly than normal, eating until uncomfortably full, eating large amounts when not physically hungry, eating alone due to embarrassment about the quantity, or feeling disgusted, depressed, or guilty afterward. Marked distress about the binge eating is required, occurring on average at least once a week for three months, without the recurrent compensatory behaviors seen in bulimia.",
     causes:
-      "Binge Eating Disorder arises from genetic vulnerability combined with a history of dieting — restrictive dieting can paradoxically trigger binge eating episodes. Emotional regulation difficulties are central: binge eating often functions as a way of coping with negative emotions, stress, or boredom. Co-occurring depression and anxiety are common, and sociocultural factors around body image and dieting culture also contribute.",
+      "Binge Eating Disorder arises from genetic vulnerability combined with a history of dieting, restrictive dieting can paradoxically trigger binge eating episodes. Emotional regulation difficulties are central: binge eating often functions as a way of coping with negative emotions, stress, or boredom. Co-occurring depression and anxiety are common, and sociocultural factors around body image and dieting culture also contribute.",
     riskFactors: [
       "Family history of eating disorders, obesity, or mood disorders",
       "History of dieting or weight cycling",
@@ -6829,22 +6829,22 @@ export const conditions: Condition[] = [
       "Early treatment of co-occurring depression or anxiety",
     ],
     familyGuidance:
-      "Avoid focusing conversations on weight loss or dieting, which can worsen the underlying pattern. Approach the person with compassion given the significant shame often associated with binge eating, and support professional treatment engagement — particularly evidence-based therapy rather than weight-loss-focused programs alone. Understand Binge Eating Disorder as a genuine psychiatric condition, not a lack of discipline around food.",
+      "Avoid focusing conversations on weight loss or dieting, which can worsen the underlying pattern. Approach the person with compassion given the significant shame often associated with binge eating, and support professional treatment engagement, particularly evidence-based therapy rather than weight-loss-focused programs alone. Understand Binge Eating Disorder as a genuine psychiatric condition, not a lack of discipline around food.",
     faqs: [
       {
         question: "Is binge eating disorder just overeating?",
         answer:
-          "No — it involves a specific, recurrent pattern with a genuine sense of loss of control and significant associated distress, distinct from occasional overeating.",
+          "No, it involves a specific, recurrent pattern with a genuine sense of loss of control and significant associated distress, distinct from occasional overeating.",
       },
       {
         question: "Does someone need to be overweight to have binge eating disorder?",
         answer:
-          "No — Binge Eating Disorder occurs across the full range of body weights, and diagnosis is based on the specific eating pattern and distress, not body size.",
+          "No, Binge Eating Disorder occurs across the full range of body weights, and diagnosis is based on the specific eating pattern and distress, not body size.",
       },
       {
         question: "Will weight-loss treatment fix binge eating disorder?",
         answer:
-          "Not on its own — restrictive dieting can actually worsen binge eating. Specific evidence-based psychotherapy approaches like CBT-E are the recommended treatment.",
+          "Not on its own, restrictive dieting can actually worsen binge eating. Specific evidence-based psychotherapy approaches like CBT-E are the recommended treatment.",
       },
     ],
     mythsVsFacts: [
@@ -6872,17 +6872,17 @@ export const conditions: Condition[] = [
   {
     slug: "arfid",
     doctorsApproach:
-      "ARFID looks different from other eating disorders because there's no fear of weight gain involved — the issue is sensory sensitivity, low interest in food, or fear of choking or vomiting, and figuring out which of those is driving a particular child or adult's eating is the first real work I do. From there, treatment is gradual food exposure, introducing new foods in small steps that build on what's already accepted, alongside nutritional support and, for sensory-based cases, coordination with occupational therapy. I involve family closely, especially around structuring mealtimes without added pressure, since pressure around food tends to backfire with this particular pattern.",
+      "ARFID looks different from other eating disorders because there's no fear of weight gain involved, the issue is sensory sensitivity, low interest in food, or fear of choking or vomiting, and figuring out which of those is driving a particular child or adult's eating is the first real work I do. From there, treatment is gradual food exposure, introducing new foods in small steps that build on what's already accepted, alongside nutritional support and, for sensory-based cases, coordination with occupational therapy. I involve family closely, especially around structuring mealtimes without added pressure, since pressure around food tends to backfire with this particular pattern.",
     title: "Avoidant/Restrictive Food Intake Disorder (ARFID)",
     category: "Eating Disorders",
     shortDescription:
-      "An eating disturbance causing significant nutritional or growth impact, driven by sensory sensitivity, low interest in eating, or fear of aversive consequences — without body image disturbance.",
+      "An eating disturbance causing significant nutritional or growth impact, driven by sensory sensitivity, low interest in eating, or fear of aversive consequences, without body image disturbance.",
     overview:
       "Avoidant/Restrictive Food Intake Disorder (ARFID) involves persistent failure to meet nutritional or energy needs through avoidant or restrictive eating, without the body image disturbance or fear of weight gain central to anorexia nervosa. It is increasingly recognized, particularly in children, and can arise from extreme sensory sensitivity to food, genuinely low interest in eating, or a specific fear of aversive consequences such as choking or vomiting.",
     definition:
-      "ARFID is an eating or feeding disturbance — such as apparent lack of interest in eating, avoidance based on the sensory characteristics of food, or concern about aversive consequences of eating — manifested by persistent failure to meet nutritional or energy needs, associated with one or more of: significant weight loss or failure to achieve expected weight gain or growth in children, significant nutritional deficiency, dependence on nutritional supplements or tube feeding, or marked interference with psychosocial functioning. It is not better explained by lack of available food, a cultural practice, or another eating disorder, and there is no disturbance in the experience of body weight or shape.",
+      "ARFID is an eating or feeding disturbance (such as apparent lack of interest in eating, avoidance based on the sensory characteristics of food, or concern about aversive consequences of eating) manifested by persistent failure to meet nutritional or energy needs, associated with one or more of: significant weight loss or failure to achieve expected weight gain or growth in children, significant nutritional deficiency, dependence on nutritional supplements or tube feeding, or marked interference with psychosocial functioning. It is not better explained by lack of available food, a cultural practice, or another eating disorder, and there is no disturbance in the experience of body weight or shape.",
     causes:
-      "ARFID can arise from several distinct pathways: extreme sensory sensitivity to food textures, tastes, or smells (particularly relevant in Autism Spectrum Disorder, which frequently co-occurs), genuinely low interest in food or eating (sometimes seen alongside ADHD), or a specific fear of aversive consequences following a frightening experience — such as a choking episode, vomiting illness, or allergic reaction — that generalizes into broader food avoidance. Unlike anorexia, body image concerns and fear of weight gain are not the driving force.",
+      "ARFID can arise from several distinct pathways: extreme sensory sensitivity to food textures, tastes, or smells (particularly relevant in Autism Spectrum Disorder, which frequently co-occurs), genuinely low interest in food or eating (sometimes seen alongside ADHD), or a specific fear of aversive consequences following a frightening experience (such as a choking episode, vomiting illness, or allergic reaction) that generalizes into broader food avoidance. Unlike anorexia, body image concerns and fear of weight gain are not the driving force.",
     riskFactors: [
       "Autism Spectrum Disorder, strongly associated given shared sensory sensitivities",
       "Anxiety disorders",
@@ -6892,13 +6892,13 @@ export const conditions: Condition[] = [
       "Temperamental anxiety or rigidity",
     ],
     brainMechanisms:
-      "For the sensory-sensitivity subtype, heightened sensory processing responses to food textures, smells, and tastes overlap with broader sensory processing differences seen in autism spectrum disorder. For the fear-based subtype, classic fear conditioning following an aversive experience — similar to specific phobia mechanisms — generalizes to a broader range of feared foods or eating situations. For the low-interest subtype, differences in appetite-regulating signals or awareness of internal hunger cues are implicated.",
+      "For the sensory-sensitivity subtype, heightened sensory processing responses to food textures, smells, and tastes overlap with broader sensory processing differences seen in autism spectrum disorder. For the fear-based subtype, classic fear conditioning following an aversive experience (similar to specific phobia mechanisms) generalizes to a broader range of feared foods or eating situations. For the low-interest subtype, differences in appetite-regulating signals or awareness of internal hunger cues are implicated.",
     symptoms: [
       "Significantly limited range of accepted foods, often based on texture, color, brand, or presentation",
       "Anxiety or refusal around trying new foods",
       "Weight loss, or in children, failure to gain weight or grow as expected",
       "Nutritional deficiencies from limited dietary variety",
-      "Avoidance of eating situations — school lunches, restaurants, social eating — due to anxiety about available foods",
+      "Avoidance of eating situations (school lunches, restaurants, social eating) due to anxiety about available foods",
       "Physical symptoms of poor nutrition: fatigue, poor growth, and in severe cases needing nutritional supplementation",
       "Notably, without body image disturbance or fear of weight gain",
     ],
@@ -6910,7 +6910,7 @@ export const conditions: Condition[] = [
       "Not occurring exclusively during anorexia or bulimia",
     ],
     differentialDiagnosis: [
-      { name: "Anorexia Nervosa", note: "Distinguished by the absence of body image disturbance or fear of weight gain in ARFID — restriction stems from sensory, interest, or fear-based reasons rather than a drive for thinness." },
+      { name: "Anorexia Nervosa", note: "Distinguished by the absence of body image disturbance or fear of weight gain in ARFID, restriction stems from sensory, interest, or fear-based reasons rather than a drive for thinness." },
       { name: "Typical picky eating in childhood", note: "A very common, usually mild pattern that does not reach the nutritional or growth impact threshold required for ARFID." },
       { name: "Autism Spectrum Disorder", note: "ARFID frequently co-occurs given shared sensory sensitivities, and should be assessed alongside, not instead of, an autism evaluation when relevant." },
       { name: "Specific phobia", note: "Food-related phobias can overlap with the fear-based ARFID subtype, though ARFID specifically requires the broader nutritional or growth impact." },
@@ -6924,7 +6924,7 @@ export const conditions: Condition[] = [
       "Medical workup to exclude an underlying gastrointestinal or other cause of feeding difficulty",
     ],
     treatmentOverview:
-      "A multidisciplinary approach involving nutritional rehabilitation, gradual systematic food exposure, and addressing any co-occurring anxiety or sensory needs is central. Treatment is highly individualized based on which underlying pathway — sensory sensitivity, low interest, or fear-based avoidance — is most prominent.",
+      "A multidisciplinary approach involving nutritional rehabilitation, gradual systematic food exposure, and addressing any co-occurring anxiety or sensory needs is central. Treatment is highly individualized based on which underlying pathway (sensory sensitivity, low interest, or fear-based avoidance) is most prominent.",
     medications: [
       { name: "No medication treats ARFID directly", note: "Medications may address co-occurring anxiety, and treating co-occurring ADHD may help where inattention to hunger cues contributes to low food interest." },
     ],
@@ -6939,7 +6939,7 @@ export const conditions: Condition[] = [
       "Work with a feeding specialist or dietitian experienced in ARFID",
       "Maintain regular mealtime structure and routine",
       "Address underlying sensory environment factors that may affect eating comfort",
-      "Be patient — progress is often gradual",
+      "Be patient, progress is often gradual",
     ],
     prognosis:
       "With appropriate, individualized treatment addressing the specific underlying pathway, meaningful improvement in dietary variety and nutritional status is achievable for most people. The disorder can persist into adulthood if untreated, particularly with co-occurring autism spectrum disorder, though functional improvement remains possible at any age with appropriate intervention.",
@@ -6950,22 +6950,22 @@ export const conditions: Condition[] = [
       "Screening for ARFID in children with autism spectrum disorder or significant anxiety, given the frequent overlap",
     ],
     familyGuidance:
-      "Avoid pressuring, bribing, or punishing a child around eating, which tends to increase anxiety and entrench food avoidance rather than resolve it. Work with a professional to understand which underlying pathway — sensory, fear, or low interest — is most relevant for your child's specific presentation. Maintain a calm, low-pressure mealtime environment, celebrate small steps of progress in trying new foods, and seek professional support given the genuine stress ARFID can create for families around mealtimes.",
+      "Avoid pressuring, bribing, or punishing a child around eating, which tends to increase anxiety and entrench food avoidance rather than resolve it. Work with a professional to understand which underlying pathway (sensory, fear, or low interest) is most relevant for your child's specific presentation. Maintain a calm, low-pressure mealtime environment, celebrate small steps of progress in trying new foods, and seek professional support given the genuine stress ARFID can create for families around mealtimes.",
     faqs: [
       {
         question: "Is ARFID just extreme picky eating?",
         answer:
-          "ARFID goes beyond typical picky eating — it involves significant nutritional, growth, or psychosocial impact that usually requires active, structured treatment rather than simply waiting for it to resolve.",
+          "ARFID goes beyond typical picky eating. It involves significant nutritional, growth, or psychosocial impact that usually requires active, structured treatment rather than simply waiting for it to resolve.",
       },
       {
         question: "Is ARFID the same as anorexia in someone who happens to also be autistic?",
         answer:
-          "No — ARFID is specifically distinguished by the absence of body image disturbance or fear of weight gain, and the underlying drivers and treatment approach differ meaningfully from anorexia.",
+          "No, ARFID is specifically distinguished by the absence of body image disturbance or fear of weight gain, and the underlying drivers and treatment approach differ meaningfully from anorexia.",
       },
       {
         question: "Can adults have ARFID?",
         answer:
-          "Yes — while often identified in childhood, ARFID can persist into or, less commonly, first present in adulthood, and responds to the same individualized treatment approaches.",
+          "Yes, while often identified in childhood, ARFID can persist into or, less commonly, first present in adulthood, and responds to the same individualized treatment approaches.",
       },
     ],
     mythsVsFacts: [
@@ -6975,7 +6975,7 @@ export const conditions: Condition[] = [
       },
       {
         myth: "Anyone with limited food intake and low weight has anorexia.",
-        fact: "ARFID is specifically distinguished by the absence of body image disturbance or fear of weight gain — the underlying drivers and appropriate treatment differ meaningfully from anorexia.",
+        fact: "ARFID is specifically distinguished by the absence of body image disturbance or fear of weight gain, the underlying drivers and appropriate treatment differ meaningfully from anorexia.",
       },
     ],
     urgentCare:
@@ -6989,17 +6989,17 @@ export const conditions: Condition[] = [
   {
     slug: "somatic-symptom-disorder",
     doctorsApproach:
-      "With somatic symptom disorder, my approach is deliberately collaborative rather than dismissive — I don't tell patients their pain or fatigue isn't real, because it is, and I work to be one consistent point of contact rather than adding to a pattern of repeated tests and different opinions from different doctors. CBT focused on the worry and behaviors around the symptoms, not on disproving the symptoms themselves, is where I put most of the therapeutic work, and medication helps when anxiety or depression is clearly part of the picture. I coordinate directly with a patient's other treating physicians so everyone is working from the same understanding.",
+      "With somatic symptom disorder, my approach is deliberately collaborative rather than dismissive. I don't tell patients their pain or fatigue isn't real, because it is, and I work to be one consistent point of contact rather than adding to a pattern of repeated tests and different opinions from different doctors. CBT focused on the worry and behaviors around the symptoms, not on disproving the symptoms themselves, is where I put most of the therapeutic work, and medication helps when anxiety or depression is clearly part of the picture. I coordinate directly with a patient's other treating physicians so everyone is working from the same understanding.",
     title: "Somatic Symptom Disorder",
     category: "Somatic Symptom and Related Disorders",
     shortDescription:
-      "One or more distressing physical symptoms accompanied by excessive thoughts, feelings, or behaviors about those symptoms — regardless of whether a medical cause is found.",
+      "One or more distressing physical symptoms accompanied by excessive thoughts, feelings, or behaviors about those symptoms, regardless of whether a medical cause is found.",
     overview:
-      "Somatic Symptom Disorder involves one or more physical symptoms that are distressing or significantly disrupt daily life, accompanied by excessive thoughts, feelings, or behaviors related to those symptoms — such as persistent, high anxiety about their seriousness, or disproportionate time and energy devoted to health concerns. Importantly, the diagnosis does not require symptoms to be medically unexplained: a person can have a genuine medical condition alongside a disproportionate psychological response to it.",
+      "Somatic Symptom Disorder involves one or more physical symptoms that are distressing or significantly disrupt daily life, accompanied by excessive thoughts, feelings, or behaviors related to those symptoms, such as persistent, high anxiety about their seriousness, or disproportionate time and energy devoted to health concerns. Importantly, the diagnosis does not require symptoms to be medically unexplained: a person can have a genuine medical condition alongside a disproportionate psychological response to it.",
     definition:
-      "Somatic Symptom Disorder is defined by one or more somatic symptoms that are distressing or disrupt daily life, together with excessive thoughts, feelings, or behaviors related to the symptoms or associated health concerns — evidenced by disproportionate and persistent thoughts about their seriousness, persistently high health-related anxiety, or excessive time and energy devoted to symptoms or health concerns. Although any single symptom may not be continuously present, the symptomatic state itself is typically persistent, usually more than six months.",
+      "Somatic Symptom Disorder is defined by one or more somatic symptoms that are distressing or disrupt daily life, together with excessive thoughts, feelings, or behaviors related to the symptoms or associated health concerns, evidenced by disproportionate and persistent thoughts about their seriousness, persistently high health-related anxiety, or excessive time and energy devoted to symptoms or health concerns. Although any single symptom may not be continuously present, the symptomatic state itself is typically persistent, usually more than six months.",
     causes:
-      "Somatic Symptom Disorder reflects a genetic vulnerability toward heightened bodily awareness and anxiety, often shaped by childhood experiences of illness — one's own or a family member's — that influence how bodily sensations are later interpreted. A tendency toward heightened interoceptive sensitivity (increased awareness of and attention to internal bodily sensations) is central, and co-occurring anxiety or depression can amplify the perceived intensity or threat of physical symptoms.",
+      "Somatic Symptom Disorder reflects a genetic vulnerability toward heightened bodily awareness and anxiety, often shaped by childhood experiences of illness (one's own or a family member's) that influence how bodily sensations are later interpreted. A tendency toward heightened interoceptive sensitivity (increased awareness of and attention to internal bodily sensations) is central, and co-occurring anxiety or depression can amplify the perceived intensity or threat of physical symptoms.",
     riskFactors: [
       "Family history of somatic symptom disorder or significant childhood illness exposure",
       "Co-occurring anxiety or depressive disorders",
@@ -7009,12 +7009,12 @@ export const conditions: Condition[] = [
       "Personality traits involving heightened anxiety sensitivity",
     ],
     brainMechanisms:
-      "Heightened activity in brain regions involved in interoceptive processing and threat appraisal — including the insula and anterior cingulate cortex — is implicated, causing normal bodily sensations to be perceived as more intense, threatening, or significant than they objectively are. This reflects a genuine difference in how the brain processes and interprets bodily signals, not a conscious choice to exaggerate symptoms.",
+      "Heightened activity in brain regions involved in interoceptive processing and threat appraisal (including the insula and anterior cingulate cortex) is implicated, causing normal bodily sensations to be perceived as more intense, threatening, or significant than they objectively are. This reflects a genuine difference in how the brain processes and interprets bodily signals, not a conscious choice to exaggerate symptoms.",
     symptoms: [
-      "One or more persistent physical symptoms — pain, fatigue, gastrointestinal complaints, or others — causing distress or functional impairment",
+      "One or more persistent physical symptoms (pain, fatigue, gastrointestinal complaints, or others) causing distress or functional impairment",
       "Disproportionate and persistent worry about the seriousness of the symptoms",
       "High health-related anxiety",
-      "Excessive time and energy spent on symptoms or health concerns — frequent doctor visits, extensive symptom research, repeated self-checking",
+      "Excessive time and energy spent on symptoms or health concerns, frequent doctor visits, extensive symptom research, repeated self-checking",
       "Symptoms persisting for 6 months or more, even if the specific symptom varies over time",
     ],
     diagnosticCriteria: [
@@ -7023,7 +7023,7 @@ export const conditions: Condition[] = [
       "A persistently symptomatic state, typically over 6+ months",
     ],
     differentialDiagnosis: [
-      { name: "Illness Anxiety Disorder", note: "Health anxiety is present with minimal or no actual somatic symptoms — the worry itself, rather than the symptom burden, is the primary feature." },
+      { name: "Illness Anxiety Disorder", note: "Health anxiety is present with minimal or no actual somatic symptoms, the worry itself, rather than the symptom burden, is the primary feature." },
       { name: "Genuine, undiagnosed medical conditions", note: "Should always be appropriately investigated and ruled out or identified, since a real medical condition can coexist alongside a disproportionate psychological response." },
       { name: "Panic Disorder", note: "Physical symptoms occur specifically during discrete panic episodes rather than as a persistent pattern." },
       { name: "Factitious Disorder", note: "Symptoms are intentionally produced or feigned, unlike the genuine subjective distress in Somatic Symptom Disorder." },
@@ -7059,7 +7059,7 @@ export const conditions: Condition[] = [
       "Early treatment of co-occurring anxiety or depression",
     ],
     familyGuidance:
-      "Take the person's distress seriously — the symptoms and worry are genuinely experienced, not fabricated or dismissively 'all in their head.' Avoid reinforcing excessive health-related behaviors, such as constant reassurance-seeking or repeated symptom-checking, while still providing appropriate support. Encourage engagement with a single, consistent healthcare provider rather than doctor-shopping, and support psychotherapy engagement as a genuine, evidence-based treatment.",
+      "Take the person's distress seriously, the symptoms and worry are genuinely experienced, not fabricated or dismissively 'all in their head.' Avoid reinforcing excessive health-related behaviors, such as constant reassurance-seeking or repeated symptom-checking, while still providing appropriate support. Encourage engagement with a single, consistent healthcare provider rather than doctor-shopping, and support psychotherapy engagement as a genuine, evidence-based treatment.",
     faqs: [
       {
         question: "Does somatic symptom disorder mean my physical symptoms aren't real?",
@@ -7069,17 +7069,17 @@ export const conditions: Condition[] = [
       {
         question: "Can I have a real medical condition and somatic symptom disorder at the same time?",
         answer:
-          "Yes — the diagnosis does not require symptoms to be medically unexplained. A genuine medical condition can coexist alongside a disproportionate psychological response to it.",
+          "Yes, the diagnosis does not require symptoms to be medically unexplained. A genuine medical condition can coexist alongside a disproportionate psychological response to it.",
       },
       {
         question: "Why do I feel so anxious about my health even when tests come back normal?",
         answer:
-          "This reflects heightened activity in the brain's interoceptive and threat-appraisal circuits, causing normal bodily sensations to be interpreted as more significant or threatening than they objectively are — a genuine processing difference, not a character flaw.",
+          "This reflects heightened activity in the brain's interoceptive and threat-appraisal circuits, causing normal bodily sensations to be interpreted as more significant or threatening than they objectively are, a genuine processing difference, not a character flaw.",
       },
       {
         question: "What's the difference between somatic symptom disorder and just being health-conscious?",
         answer:
-          "Being attentive to your health and noticing symptoms is normal. Somatic symptom disorder involves a level of preoccupation, health-related anxiety, or symptom-focused behavior that is disproportionate and persistent enough to significantly disrupt daily life, relationships, or work — not simply paying reasonable attention to your body.",
+          "Being attentive to your health and noticing symptoms is normal. Somatic symptom disorder involves a level of preoccupation, health-related anxiety, or symptom-focused behavior that is disproportionate and persistent enough to significantly disrupt daily life, relationships, or work, not simply paying reasonable attention to your body.",
       },
       {
         question: "Can therapy help even if my physical symptoms don't go away completely?",
@@ -7102,7 +7102,7 @@ export const conditions: Condition[] = [
       },
       {
         myth: "Being referred to a psychiatrist means your doctor thinks your symptoms are 'not real' or 'just in your head.'",
-        fact: "Referral to psychiatry reflects an evidence-based, collaborative approach to a condition involving genuine physical distress and a disproportionate psychological response — not a dismissal of your symptoms.",
+        fact: "Referral to psychiatry reflects an evidence-based, collaborative approach to a condition involving genuine physical distress and a disproportionate psychological response, not a dismissal of your symptoms.",
       },
     ],
     urgentCare:
@@ -7117,13 +7117,13 @@ export const conditions: Condition[] = [
   {
     slug: "illness-anxiety-disorder",
     doctorsApproach:
-      "Illness anxiety often means a patient has already seen several doctors and had reassuring results each time, yet the worry returns within days — so I spend time explaining why reassurance alone doesn't fix this, since the anxiety itself, not the absence of information, is the real target of treatment. CBT addresses the catastrophic interpretation of normal body sensations and gradually reduces both excessive checking and, for some patients, complete avoidance of medical care in the other direction. An SSRI can help meaningfully here given how closely this overlaps with anxiety and OCD-type mechanisms. I try to be the one steady, coordinated point of contact rather than one more appointment in a long list.",
+      "Illness anxiety often means a patient has already seen several doctors and had reassuring results each time, yet the worry returns within days, so I spend time explaining why reassurance alone doesn't fix this, since the anxiety itself, not the absence of information, is the real target of treatment. CBT addresses the catastrophic interpretation of normal body sensations and gradually reduces both excessive checking and, for some patients, complete avoidance of medical care in the other direction. An SSRI can help meaningfully here given how closely this overlaps with anxiety and OCD-type mechanisms. I try to be the one steady, coordinated point of contact rather than one more appointment in a long list.",
     title: "Illness Anxiety Disorder",
     category: "Somatic Symptom and Related Disorders",
     shortDescription:
-      "Preoccupation with having or acquiring a serious illness, with minimal or no actual physical symptoms — the anxiety itself, not the symptom burden, is the central feature.",
+      "Preoccupation with having or acquiring a serious illness, with minimal or no actual physical symptoms, the anxiety itself, not the symptom burden, is the central feature.",
     overview:
-      "Illness Anxiety Disorder involves a preoccupation with having or acquiring a serious, undiagnosed illness, in the absence of significant somatic symptoms, or with only mild symptoms — distinguishing it from Somatic Symptom Disorder, where the symptom burden itself is prominent. The anxiety itself, rather than the physical symptoms, is the central feature, and reassurance from medical evaluation typically provides only brief relief before the worry returns.",
+      "Illness Anxiety Disorder involves a preoccupation with having or acquiring a serious, undiagnosed illness, in the absence of significant somatic symptoms, or with only mild symptoms, distinguishing it from Somatic Symptom Disorder, where the symptom burden itself is prominent. The anxiety itself, rather than the physical symptoms, is the central feature, and reassurance from medical evaluation typically provides only brief relief before the worry returns.",
     definition:
       "Illness Anxiety Disorder is defined by preoccupation with having or acquiring a serious illness, with somatic symptoms absent or only mild in intensity, a high level of anxiety about health that is easily triggered by health-related information, and excessive health-related behaviors (repeated self-checking, excessive research) or maladaptive avoidance (avoiding medical appointments). The preoccupation must be present for six months or more, though the specific illness feared may change, and is specified as care-seeking or care-avoidant type.",
     causes:
@@ -7137,12 +7137,12 @@ export const conditions: Condition[] = [
       "Co-occurring anxiety or depressive disorders",
     ],
     brainMechanisms:
-      "Similar to Somatic Symptom Disorder, Illness Anxiety Disorder involves heightened activity in interoceptive and threat-appraisal brain circuits — the insula, anterior cingulate cortex, and amygdala — causing normal bodily sensations to be interpreted with catastrophic, illness-related meaning. It overlaps significantly with the cognitive-behavioral models underlying OCD, given the repetitive checking behaviors and difficulty tolerating uncertainty about health status.",
+      "Similar to Somatic Symptom Disorder, Illness Anxiety Disorder involves heightened activity in interoceptive and threat-appraisal brain circuits (the insula, anterior cingulate cortex, and amygdala) causing normal bodily sensations to be interpreted with catastrophic, illness-related meaning. It overlaps significantly with the cognitive-behavioral models underlying OCD, given the repetitive checking behaviors and difficulty tolerating uncertainty about health status.",
     symptoms: [
       "Persistent preoccupation with having or developing a serious illness",
       "Minimal or no actual physical symptoms, or only mild ones",
       "High health-related anxiety and being easily alarmed by health-related information",
-      "Excessive health-checking behaviors — repeated self-examination, researching symptoms online — in the care-seeking subtype",
+      "Excessive health-checking behaviors (repeated self-examination, researching symptoms online) in the care-seeking subtype",
       "Avoidance of medical care, doctors, or hospitals out of fear, in the care-avoidant subtype",
       "Reassurance from medical evaluation providing only brief, temporary relief before worry returns",
     ],
@@ -7184,7 +7184,7 @@ export const conditions: Condition[] = [
       "Engage in regular physical activity and stress management",
     ],
     prognosis:
-      "With CBT and/or medication, many people achieve significant reduction in health-related anxiety and improved functioning. Without treatment, the condition tends to be chronic and can significantly affect quality of life and healthcare utilization patterns — either excessive use in the care-seeking type or dangerous avoidance in the care-avoidant type.",
+      "With CBT and/or medication, many people achieve significant reduction in health-related anxiety and improved functioning. Without treatment, the condition tends to be chronic and can significantly affect quality of life and healthcare utilization patterns, either excessive use in the care-seeking type or dangerous avoidance in the care-avoidant type.",
     prevention: [
       "Addressing childhood exposure to frightening illness experiences with appropriate support",
       "Limiting excessive health-information consumption",
@@ -7192,7 +7192,7 @@ export const conditions: Condition[] = [
       "Media literacy around health information online",
     ],
     familyGuidance:
-      "Avoid providing excessive reassurance repeatedly, which can inadvertently reinforce the anxiety cycle — a brief, calm response is more helpful than lengthy repeated reassurance. Support engagement with a single, consistent healthcare provider, and encourage professional psychiatric treatment specifically targeting the health anxiety pattern. For the care-avoidant subtype, gentle encouragement toward appropriate medical care when genuinely needed is also important.",
+      "Avoid providing excessive reassurance repeatedly, which can inadvertently reinforce the anxiety cycle, a brief, calm response is more helpful than lengthy repeated reassurance. Support engagement with a single, consistent healthcare provider, and encourage professional psychiatric treatment specifically targeting the health anxiety pattern. For the care-avoidant subtype, gentle encouragement toward appropriate medical care when genuinely needed is also important.",
     faqs: [
       {
         question: "Is illness anxiety disorder the same as hypochondria?",
@@ -7202,12 +7202,12 @@ export const conditions: Condition[] = [
       {
         question: "Why doesn't a normal test result reassure me for long?",
         answer:
-          "Reassurance-seeking tends to provide only brief relief because it doesn't address the underlying anxiety pattern — the worry typically returns and can even be reinforced by the cycle of checking and temporary relief.",
+          "Reassurance-seeking tends to provide only brief relief because it doesn't address the underlying anxiety pattern, the worry typically returns and can even be reinforced by the cycle of checking and temporary relief.",
       },
       {
         question: "Is it bad to avoid the doctor if I'm anxious about what they might find?",
         answer:
-          "This care-avoidant pattern carries its own risk, since it can lead to missing a genuinely important new medical issue — treatment aims to reduce the underlying anxiety so appropriate care can be accessed when needed.",
+          "This care-avoidant pattern carries its own risk, since it can lead to missing a genuinely important new medical issue, treatment aims to reduce the underlying anxiety so appropriate care can be accessed when needed.",
       },
     ],
     mythsVsFacts: [
@@ -7230,15 +7230,15 @@ export const conditions: Condition[] = [
   {
     slug: "conversion-disorder",
     doctorsApproach:
-      "Functional neurological symptoms — a limb that won't move, seizure-like episodes without the usual test findings — are genuinely real and involuntary, and the first thing I do is say that plainly, since many patients arrive having been told, directly or indirectly, that nothing is actually wrong with them. I work closely with a neurologist so the diagnosis is explained consistently by both of us, then bring in physiotherapy specifically adapted for these symptoms alongside psychotherapy addressing whatever stress is maintaining the pattern. Clear, respectful communication about the diagnosis is often the single most therapeutic thing that happens in the whole process.",
+      "Functional neurological symptoms (a limb that won't move, seizure-like episodes without the usual test findings) are genuinely real and involuntary, and the first thing I do is say that plainly, since many patients arrive having been told, directly or indirectly, that nothing is actually wrong with them. I work closely with a neurologist so the diagnosis is explained consistently by both of us, then bring in physiotherapy specifically adapted for these symptoms alongside psychotherapy addressing whatever stress is maintaining the pattern. Clear, respectful communication about the diagnosis is often the single most therapeutic thing that happens in the whole process.",
     title: "Conversion Disorder (Functional Neurological Symptom Disorder)",
     category: "Somatic Symptom and Related Disorders",
     shortDescription:
-      "Neurological symptoms — weakness, abnormal movements, non-epileptic seizures, or sensory changes — that are genuine and involuntary but incompatible with recognized neurological disease.",
+      "Neurological symptoms (weakness, abnormal movements, non-epileptic seizures, or sensory changes) that are genuine and involuntary but incompatible with recognized neurological disease.",
     overview:
-      "Conversion Disorder involves neurological symptoms — such as weakness, abnormal movements, non-epileptic seizures, or sensory disturbances — that are incompatible with recognized neurological or medical conditions upon careful examination, causing genuine distress and impairment. The symptoms are not intentionally produced; the condition reflects a genuine disturbance in how the nervous system functions, often, though not always, triggered or associated with psychological stress.",
+      "Conversion Disorder involves neurological symptoms (such as weakness, abnormal movements, non-epileptic seizures, or sensory disturbances) that are incompatible with recognized neurological or medical conditions upon careful examination, causing genuine distress and impairment. The symptoms are not intentionally produced; the condition reflects a genuine disturbance in how the nervous system functions, often, though not always, triggered or associated with psychological stress.",
     definition:
-      "Conversion Disorder requires one or more symptoms of altered voluntary motor or sensory function, with clinical findings providing evidence of incompatibility between the symptom and recognized neurological or medical conditions — based on specific, well-established clinical examination signs, not merely the absence of a positive test. The symptom is not better explained by another medical or mental disorder and causes significant distress, impairment, or warrants medical evaluation. It is specified by symptom type (weakness/paralysis, abnormal movement, seizures/attacks, sensory loss, and others) and whether a psychological stressor is present.",
+      "Conversion Disorder requires one or more symptoms of altered voluntary motor or sensory function, with clinical findings providing evidence of incompatibility between the symptom and recognized neurological or medical conditions, based on specific, well-established clinical examination signs, not merely the absence of a positive test. The symptom is not better explained by another medical or mental disorder and causes significant distress, impairment, or warrants medical evaluation. It is specified by symptom type (weakness/paralysis, abnormal movement, seizures/attacks, sensory loss, and others) and whether a psychological stressor is present.",
     causes:
       "Conversion Disorder is thought to involve a genuine disruption in the brain's processing and integration of voluntary movement or sensory signals, sometimes triggered by significant psychological stress, trauma, or a preceding physical injury or illness that the nervous system does not fully 'reset' from even after physical recovery. A history of trauma, particularly childhood trauma, is a recognized risk factor in a substantial proportion of cases, though the disorder can also arise without an identifiable psychological trigger.",
     riskFactors: [
@@ -7257,7 +7257,7 @@ export const conditions: Condition[] = [
       "Episodes resembling seizures but without the characteristic EEG changes of epilepsy (functional/non-epileptic seizures)",
       "Sensory disturbances (numbness, vision or hearing changes) not following expected anatomical patterns",
       "Speech or swallowing difficulties",
-      "Specific clinical examination findings — such as inconsistency of the deficit with voluntary effort — support the diagnosis",
+      "Specific clinical examination findings (such as inconsistency of the deficit with voluntary effort) support the diagnosis",
     ],
     diagnosticCriteria: [
       "One or more symptoms of altered voluntary motor or sensory function",
@@ -7267,7 +7267,7 @@ export const conditions: Condition[] = [
       "Specified by symptom type and presence of a psychological stressor",
     ],
     differentialDiagnosis: [
-      { name: "Genuine neurological disease", note: "Must be carefully and thoroughly excluded through appropriate neurological examination and testing — this diagnosis is made based on specific positive clinical findings, not simply the absence of a test abnormality." },
+      { name: "Genuine neurological disease", note: "Must be carefully and thoroughly excluded through appropriate neurological examination and testing. This diagnosis is made based on specific positive clinical findings, not simply the absence of a test abnormality." },
       { name: "Factitious Disorder", note: "Symptoms are intentionally produced or feigned, unlike the genuine, involuntary nature of conversion disorder symptoms." },
       { name: "Malingering", note: "Symptoms are intentionally produced for a specific external incentive, such as financial compensation, distinct from the genuine subjective experience in conversion disorder." },
       { name: "Somatic Symptom Disorder", note: "Conversion disorder specifically involves neurological-type symptoms with characteristic clinical incompatibility findings, distinguishing it from the broader symptom pattern of somatic symptom disorder." },
@@ -7302,17 +7302,17 @@ export const conditions: Condition[] = [
       "Coordinated neurology-psychiatry care pathways to support early, effective intervention",
     ],
     familyGuidance:
-      "Understand conversion disorder as a genuine, involuntary condition — the person is not choosing or faking the symptoms, even though no structural disease is found on scans. Support engagement with the recommended treatment approach, often combining physiotherapy and psychotherapy, rather than continuing to seek repeated additional medical opinions beyond what's clinically indicated. Encourage a gradual return to normal activity as guided by the treatment team, and be patient given that recovery is often gradual.",
+      "Understand conversion disorder as a genuine, involuntary condition, the person is not choosing or faking the symptoms, even though no structural disease is found on scans. Support engagement with the recommended treatment approach, often combining physiotherapy and psychotherapy, rather than continuing to seek repeated additional medical opinions beyond what's clinically indicated. Encourage a gradual return to normal activity as guided by the treatment team, and be patient given that recovery is often gradual.",
     faqs: [
       {
         question: "Does conversion disorder mean the symptoms are 'fake' or 'all in my head'?",
         answer:
-          "No. The symptoms are genuinely experienced and involuntary — they reflect a real functional disturbance in how the brain generates movement or processes sensation, not fabrication.",
+          "No. The symptoms are genuinely experienced and involuntary. They reflect a real functional disturbance in how the brain generates movement or processes sensation, not fabrication.",
       },
       {
         question: "Why don't scans show anything wrong if my symptoms are real?",
         answer:
-          "The disturbance is functional rather than structural — it affects how the brain processes and controls movement or sensation without causing visible structural damage on standard imaging.",
+          "The disturbance is functional rather than structural. It affects how the brain processes and controls movement or sensation without causing visible structural damage on standard imaging.",
       },
       {
         question: "Can functional neurological symptoms be cured?",
@@ -7323,7 +7323,7 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "If tests are normal, the symptoms must be fake or imagined.",
-        fact: "Conversion disorder reflects a genuine functional disturbance in how the brain generates movement or processes sensation — the symptoms are real and involuntary, even without structural disease visible on scans.",
+        fact: "Conversion disorder reflects a genuine functional disturbance in how the brain generates movement or processes sensation, the symptoms are real and involuntary, even without structural disease visible on scans.",
       },
       {
         myth: "Conversion disorder only happens after severe trauma.",
@@ -7341,17 +7341,17 @@ export const conditions: Condition[] = [
   {
     slug: "factitious-disorder",
     doctorsApproach:
-      "Factitious disorder is difficult precisely because the presenting problem is the deception itself, so I try not to lead with confrontation, which almost always ends contact immediately — instead I focus on whatever genuine psychological need seems to be underneath the behavior, while being honest about the limits of what I can address if someone isn't ready to acknowledge it. When a child or other dependent is involved, protecting their safety takes priority over everything else, including any treatment I might otherwise offer the person responsible. Coordinating with a patient's other doctors, rather than each of us working in isolation, reduces unnecessary and sometimes risky procedures.",
+      "Factitious disorder is difficult precisely because the presenting problem is the deception itself, so I try not to lead with confrontation, which almost always ends contact immediately, instead I focus on whatever genuine psychological need seems to be underneath the behavior, while being honest about the limits of what I can address if someone isn't ready to acknowledge it. When a child or other dependent is involved, protecting their safety takes priority over everything else, including any treatment I might otherwise offer the person responsible. Coordinating with a patient's other doctors, rather than each of us working in isolation, reduces unnecessary and sometimes risky procedures.",
     title: "Factitious Disorder",
     category: "Somatic Symptom and Related Disorders",
     shortDescription:
-      "Intentional falsification or induction of illness or injury without an obvious external reward — either imposed on oneself, or, more seriously, imposed on a dependent such as a child.",
+      "Intentional falsification or induction of illness or injury without an obvious external reward, either imposed on oneself, or, more seriously, imposed on a dependent such as a child.",
     overview:
-      "Factitious Disorder involves the intentional falsification, exaggeration, or induction of physical or psychological symptoms or injury, associated with identified deception, in the absence of obvious external rewards such as financial gain or avoiding work — which would instead suggest malingering. It can be imposed on oneself, or, in a distinct and particularly serious form, imposed on another person, such as a child or dependent adult, which raises significant safety and child protection concerns.",
+      "Factitious Disorder involves the intentional falsification, exaggeration, or induction of physical or psychological symptoms or injury, associated with identified deception, in the absence of obvious external rewards such as financial gain or avoiding work, which would instead suggest malingering. It can be imposed on oneself, or, in a distinct and particularly serious form, imposed on another person, such as a child or dependent adult, which raises significant safety and child protection concerns.",
     definition:
-      "Factitious Disorder Imposed on Self involves falsification of physical or psychological signs or symptoms, or induction of injury or disease, associated with identified deception, with the individual presenting themselves as ill, impaired, or injured, evident even without obvious external rewards. Factitious Disorder Imposed on Another involves the same pattern of falsification directed at another person — importantly, it is the perpetrator, not the victim, who receives this diagnosis.",
+      "Factitious Disorder Imposed on Self involves falsification of physical or psychological signs or symptoms, or induction of injury or disease, associated with identified deception, with the individual presenting themselves as ill, impaired, or injured, evident even without obvious external rewards. Factitious Disorder Imposed on Another involves the same pattern of falsification directed at another person, importantly, it is the perpetrator, not the victim, who receives this diagnosis.",
     causes:
-      "The causes of Factitious Disorder are not fully understood. Proposed contributing factors include a history of childhood illness — one's own or witnessing a family member's — that shaped an association between being ill and receiving care or attention, and an underlying need to occupy the 'sick role' for psychological reasons unrelated to external material gain. In Factitious Disorder Imposed on Another, complex psychological dynamics in the perpetrator often involve a need for attention or sympathy through the identified role of caring for a sick dependent.",
+      "The causes of Factitious Disorder are not fully understood. Proposed contributing factors include a history of childhood illness (one's own or witnessing a family member's) that shaped an association between being ill and receiving care or attention, and an underlying need to occupy the 'sick role' for psychological reasons unrelated to external material gain. In Factitious Disorder Imposed on Another, complex psychological dynamics in the perpetrator often involve a need for attention or sympathy through the identified role of caring for a sick dependent.",
     riskFactors: [
       "History of significant childhood illness or hospitalization",
       "Family or personal history of healthcare-related work or exposure",
@@ -7377,7 +7377,7 @@ export const conditions: Condition[] = [
       "Specified as imposed on self or imposed on another (with the perpetrator receiving the diagnosis in the latter case)",
     ],
     differentialDiagnosis: [
-      { name: "Malingering", note: "Intentional symptom production is driven by a clear external incentive — such as avoiding work or obtaining financial compensation — the key distinguishing feature from factitious disorder." },
+      { name: "Malingering", note: "Intentional symptom production is driven by a clear external incentive (such as avoiding work or obtaining financial compensation) the key distinguishing feature from factitious disorder." },
       { name: "Conversion Disorder / Somatic Symptom Disorder", note: "Symptoms are genuinely, involuntarily experienced rather than intentionally fabricated or induced." },
       { name: "Genuine medical or psychiatric illness", note: "Must always be carefully considered and appropriately evaluated, given the risk of missing true co-occurring illness." },
     ],
@@ -7410,7 +7410,7 @@ export const conditions: Condition[] = [
       "Appropriate professional training in recognizing warning signs, particularly for Factitious Disorder Imposed on Another given the serious safety implications",
     ],
     familyGuidance:
-      "For suspected Factitious Disorder Imposed on Another, the safety of the victim — often a child — is the immediate priority, requiring involvement of appropriate child protection or safeguarding services. A non-confrontational, professionally guided approach is generally recommended when addressing suspected factitious disorder in a family member, given the risk of the person becoming defensive or seeking care elsewhere if confronted directly. Support from professionals experienced in this specific, complex condition is important given how difficult and emotionally charged these situations are for families.",
+      "For suspected Factitious Disorder Imposed on Another, the safety of the victim (often a child) is the immediate priority, requiring involvement of appropriate child protection or safeguarding services. A non-confrontational, professionally guided approach is generally recommended when addressing suspected factitious disorder in a family member, given the risk of the person becoming defensive or seeking care elsewhere if confronted directly. Support from professionals experienced in this specific, complex condition is important given how difficult and emotionally charged these situations are for families.",
     faqs: [
       {
         question: "How is factitious disorder different from malingering?",
@@ -7448,40 +7448,40 @@ export const conditions: Condition[] = [
   {
     slug: "delirium",
     doctorsApproach:
-      "Delirium is a medical emergency dressed up as a psychiatric one, so my first move is always making sure the underlying cause — an infection, a medication, dehydration — is being actively treated by the right specialist, since no amount of psychiatric care fixes confusion caused by an unaddressed physical problem. While that's happening, I focus on simple, practical measures: keeping the person oriented with clear reminders of time and place, involving family for a familiar presence, and using medication only cautiously and briefly if agitation or hallucinations pose a genuine safety risk. My role is coordinating closely with the treating physician rather than working in isolation, and I explain to families early that this is usually reversible.",
+      "Delirium is a medical emergency dressed up as a psychiatric one, so my first move is always making sure the underlying cause (an infection, a medication, dehydration) is being actively treated by the right specialist, since no amount of psychiatric care fixes confusion caused by an unaddressed physical problem. While that's happening, I focus on simple, practical measures: keeping the person oriented with clear reminders of time and place, involving family for a familiar presence, and using medication only cautiously and briefly if agitation or hallucinations pose a genuine safety risk. My role is coordinating closely with the treating physician rather than working in isolation, and I explain to families early that this is usually reversible.",
     title: "Delirium",
     category: "Psychiatric Emergencies",
     titleSuffix: "Causes, Warning Signs & Emergency Care",
     shortDescription:
-      "An acute, fluctuating disturbance in attention and awareness developing over hours to days, usually caused by an underlying medical problem — a medical emergency requiring urgent evaluation.",
+      "An acute, fluctuating disturbance in attention and awareness developing over hours to days, usually caused by an underlying medical problem, a medical emergency requiring urgent evaluation.",
     overview:
-      "Delirium is an acute, often frightening disturbance in attention, awareness, and cognition that develops over a short period — hours to days — and tends to fluctuate in severity throughout the day. Unlike dementia, which is a chronic, gradually progressive condition, delirium is typically caused by an underlying, often reversible medical problem — infection, medication effects, withdrawal, organ dysfunction — and constitutes a medical emergency requiring urgent evaluation to identify and treat the underlying cause.",
+      "Delirium is an acute, often frightening disturbance in attention, awareness, and cognition that develops over a short period (hours to days) and tends to fluctuate in severity throughout the day. Unlike dementia, which is a chronic, gradually progressive condition, delirium is typically caused by an underlying, often reversible medical problem (infection, medication effects, withdrawal, organ dysfunction) and constitutes a medical emergency requiring urgent evaluation to identify and treat the underlying cause.",
     definition:
       "Delirium is defined by a disturbance in attention and awareness developing over a short period, representing a change from baseline and tending to fluctuate in severity during the day, together with an additional disturbance in cognition (memory, disorientation, language, or perception). It is not better explained by another neurocognitive disorder and does not occur in the context of severely reduced arousal such as coma, and there must be evidence the disturbance is a direct physiological consequence of a medical condition, substance intoxication or withdrawal, medication, or multiple causes.",
     causes:
-      "Common causes include infection (particularly urinary tract infections and pneumonia, especially in older adults), medication effects or interactions — particularly anticholinergic medications, opioids, benzodiazepines, and polypharmacy — substance intoxication or withdrawal (alcohol withdrawal delirium is a specific, dangerous cause), metabolic disturbances (electrolyte imbalance, dehydration, low blood sugar, organ failure), surgery and anesthesia, severe pain, sleep deprivation, uncorrected sensory impairment, and unfamiliar hospital environments.",
+      "Common causes include infection (particularly urinary tract infections and pneumonia, especially in older adults), medication effects or interactions (particularly anticholinergic medications, opioids, benzodiazepines, and polypharmacy) substance intoxication or withdrawal (alcohol withdrawal delirium is a specific, dangerous cause), metabolic disturbances (electrolyte imbalance, dehydration, low blood sugar, organ failure), surgery and anesthesia, severe pain, sleep deprivation, uncorrected sensory impairment, and unfamiliar hospital environments.",
     riskFactors: [
       "Older age",
       "Pre-existing dementia or cognitive impairment",
       "Multiple medications (polypharmacy)",
       "Severe or multiple medical illnesses, or recent surgery",
-      "Sensory impairment — uncorrected vision or hearing loss",
+      "Sensory impairment, uncorrected vision or hearing loss",
       "Severe pain or sleep deprivation",
       "Alcohol use disorder, given withdrawal risk",
       "Dehydration or malnutrition",
       "An unfamiliar or overstimulating environment, such as an ICU",
     ],
     brainMechanisms:
-      "Delirium reflects a global, acute dysfunction of brain networks involved in attention and arousal, thought to result from a combination of neurotransmitter imbalance — particularly reduced acetylcholine activity and excess dopamine — neuroinflammation triggered by the underlying medical illness, and disrupted connectivity between brain regions. Unlike the structural, progressive brain changes of dementia, the changes in delirium are generally considered functional and reversible once the underlying cause is treated, though recovery can take time, and delirium can sometimes accelerate underlying cognitive decline.",
+      "Delirium reflects a global, acute dysfunction of brain networks involved in attention and arousal, thought to result from a combination of neurotransmitter imbalance (particularly reduced acetylcholine activity and excess dopamine) neuroinflammation triggered by the underlying medical illness, and disrupted connectivity between brain regions. Unlike the structural, progressive brain changes of dementia, the changes in delirium are generally considered functional and reversible once the underlying cause is treated, though recovery can take time, and delirium can sometimes accelerate underlying cognitive decline.",
     symptoms: [
       "Sudden onset of confusion and disorientation to time, place, or person",
       "Reduced ability to focus, sustain, or shift attention",
-      "Fluctuating alertness — ranging from drowsy to agitated, sometimes within the same day",
+      "Fluctuating alertness, ranging from drowsy to agitated, sometimes within the same day",
       "Disorganized thinking or rambling speech",
       "Memory difficulties",
       "Perceptual disturbances, including hallucinations in some cases",
       "Disrupted sleep-wake cycle",
-      "Emotional lability — rapid, unpredictable mood shifts",
+      "Emotional lability, rapid, unpredictable mood shifts",
       "Hypoactive subtype: withdrawal, reduced activity, sluggishness (often under-recognized and mistaken for depression or fatigue)",
       "Hyperactive subtype: agitation, restlessness, combativeness",
     ],
@@ -7499,14 +7499,14 @@ export const conditions: Condition[] = [
       { name: "Non-convulsive status epilepticus", note: "A seizure-related cause of acute confusion that can mimic delirium, sometimes requiring EEG to distinguish." },
     ],
     investigations: [
-      "Urgent, thorough medical workup to identify the underlying cause — physical examination and vital signs",
+      "Urgent, thorough medical workup to identify the underlying cause, physical examination and vital signs",
       "Blood tests: infection markers, electrolytes, glucose, kidney/liver function, thyroid function",
       "Urinalysis, oxygen saturation, and review of all medications for potential culprits",
       "Further tests as clinically indicated: brain imaging, chest X-ray, or lumbar puncture",
       "Validated screening tools such as the Confusion Assessment Method (CAM) to identify and track delirium at the bedside",
     ],
     treatmentOverview:
-      "Identifying and treating the underlying medical cause is the essential first priority — delirium is a symptom of an underlying problem, not a standalone psychiatric illness treated with psychiatric medication alone. Supportive, non-pharmacological measures — reorientation, ensuring glasses/hearing aids are available, minimizing unnecessary noise, maintaining a normal day-night light cycle, family presence — are central to management, and medication is used cautiously and only when necessary for safety.",
+      "Identifying and treating the underlying medical cause is the essential first priority, delirium is a symptom of an underlying problem, not a standalone psychiatric illness treated with psychiatric medication alone. Supportive, non-pharmacological measures (reorientation, ensuring glasses/hearing aids are available, minimizing unnecessary noise, maintaining a normal day-night light cycle, family presence) are central to management, and medication is used cautiously and only when necessary for safety.",
     medications: [
       { name: "Low-dose antipsychotics (e.g., haloperidol, risperidone, quetiapine)", note: "May be used cautiously and briefly for severe agitation or distressing hallucinations posing a safety risk, alongside treatment of the underlying cause." },
       { name: "Benzodiazepines", note: "Generally avoided except specifically for alcohol or benzodiazepine withdrawal delirium, since they can worsen delirium from other causes." },
@@ -7519,7 +7519,7 @@ export const conditions: Condition[] = [
     ],
     lifestyleAdvice: [
       "Maintain hydration and nutrition",
-      "Ensure sensory aids — glasses, hearing aids — are used",
+      "Ensure sensory aids (glasses, hearing aids) are used",
       "Promote normal sleep-wake cycles: natural light during the day, dark and quiet at night",
       "Encourage early mobilization after surgery or illness where medically appropriate",
       "Minimize unnecessary medications",
@@ -7528,7 +7528,7 @@ export const conditions: Condition[] = [
     prognosis:
       "Delirium is generally reversible once the underlying cause is identified and treated, though recovery can take days to weeks. In older adults or those with pre-existing cognitive impairment, full recovery to baseline is not always achieved, and delirium can be associated with accelerated cognitive decline. Delirium is associated with significantly increased risk of complications, longer hospital stays, and increased mortality if not promptly recognized and treated.",
     prevention: [
-      "Proactive, multicomponent prevention protocols in hospital settings — reorientation, sleep protocols, early mobilization, addressing sensory impairment, minimizing unnecessary medications and restraints",
+      "Proactive, multicomponent prevention protocols in hospital settings, reorientation, sleep protocols, early mobilization, addressing sensory impairment, minimizing unnecessary medications and restraints",
       "Careful medication review in older adults to avoid high-risk drugs where possible",
       "Prompt treatment of infections and other acute illnesses",
     ],
@@ -7538,7 +7538,7 @@ export const conditions: Condition[] = [
       {
         question: "Is delirium the same as dementia?",
         answer:
-          "No. Delirium has an acute onset and fluctuating course from an identifiable, often reversible cause, while dementia is a chronic, gradually progressive condition — though the two can occur together, especially in older adults.",
+          "No. Delirium has an acute onset and fluctuating course from an identifiable, often reversible cause, while dementia is a chronic, gradually progressive condition, though the two can occur together, especially in older adults.",
       },
       {
         question: "Will my loved one fully recover from delirium?",
@@ -7548,17 +7548,17 @@ export const conditions: Condition[] = [
       {
         question: "Why does confusion get worse at night (sundowning)?",
         answer:
-          "Reduced light and sensory cues, disrupted sleep-wake cycles, and unfamiliar nighttime hospital environments can worsen disorientation in the evening — a pattern often seen in both delirium and dementia, sometimes called 'sundowning.'",
+          "Reduced light and sensory cues, disrupted sleep-wake cycles, and unfamiliar nighttime hospital environments can worsen disorientation in the evening, a pattern often seen in both delirium and dementia, sometimes called 'sundowning.'",
       },
       {
         question: "What causes delirium in hospitalized patients?",
         answer:
-          "Common causes include infection, medication side effects or interactions, dehydration, electrolyte imbalance, surgery and anesthesia, severe pain, and sleep deprivation — often multiple factors combined in an already vulnerable, typically older, patient.",
+          "Common causes include infection, medication side effects or interactions, dehydration, electrolyte imbalance, surgery and anesthesia, severe pain, and sleep deprivation, often multiple factors combined in an already vulnerable, typically older, patient.",
       },
       {
         question: "Can delirium be prevented?",
         answer:
-          "Yes, to a significant degree. Multicomponent prevention protocols — reorientation, sleep protocols, early mobilization, sensory aid use, and minimizing unnecessary medications — meaningfully reduce delirium incidence, particularly in hospitalized older adults.",
+          "Yes, to a significant degree. Multicomponent prevention protocols (reorientation, sleep protocols, early mobilization, sensory aid use, and minimizing unnecessary medications) meaningfully reduce delirium incidence, particularly in hospitalized older adults.",
       },
       {
         question: "How long does delirium last?",
@@ -7573,7 +7573,7 @@ export const conditions: Condition[] = [
       {
         question: "What's the difference between hyperactive and hypoactive delirium?",
         answer:
-          "Hyperactive delirium involves agitation and restlessness, while hypoactive delirium involves withdrawal and reduced activity — the hypoactive type is often under-recognized and mistaken for depression or fatigue rather than a medical emergency.",
+          "Hyperactive delirium involves agitation and restlessness, while hypoactive delirium involves withdrawal and reduced activity, the hypoactive type is often under-recognized and mistaken for depression or fatigue rather than a medical emergency.",
       },
       {
         question: "Can delirium cause lasting brain damage?",
@@ -7589,7 +7589,7 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "Delirium is just a normal part of being sick or getting old.",
-        fact: "Delirium is a specific, urgent medical condition requiring prompt evaluation to find and treat an underlying cause — it is not a normal or expected consequence of illness or aging.",
+        fact: "Delirium is a specific, urgent medical condition requiring prompt evaluation to find and treat an underlying cause. It is not a normal or expected consequence of illness or aging.",
       },
       {
         myth: "Delirium and dementia are basically the same thing.",
@@ -7611,7 +7611,7 @@ export const conditions: Condition[] = [
       steps: [
         {
           name: "Alert the medical team right away",
-          text: "Tell the nurses or doctors immediately about any sudden confusion, drowsiness, or change in alertness — this needs prompt evaluation for an underlying cause, not a wait-and-see approach.",
+          text: "Tell the nurses or doctors immediately about any sudden confusion, drowsiness, or change in alertness. This needs prompt evaluation for an underlying cause, not a wait-and-see approach.",
         },
         {
           name: "Help reorient them",
@@ -7635,14 +7635,14 @@ export const conditions: Condition[] = [
   {
     slug: "serotonin-syndrome",
     doctorsApproach:
-      "Serotonin syndrome is one of the situations where speed matters more than anything else I do — recognizing it, stopping every serotonergic medication involved, and arranging emergency medical care immediately, since this can escalate from mild tremor to a genuine medical emergency within hours. Once the acute episode is over, I go through a patient's full medication list carefully with them to understand exactly which combination caused it, so we can avoid it going forward, and I document that clearly for any other prescriber involved in their care. This is a case where careful prescribing matters as much as treating the episode itself.",
+      "Serotonin syndrome is one of the situations where speed matters more than anything else I do, recognizing it, stopping every serotonergic medication involved, and arranging emergency medical care immediately, since this can escalate from mild tremor to a genuine medical emergency within hours. Once the acute episode is over, I go through a patient's full medication list carefully with them to understand exactly which combination caused it, so we can avoid it going forward, and I document that clearly for any other prescriber involved in their care. This is a case where careful prescribing matters as much as treating the episode itself.",
     title: "Serotonin Syndrome",
     category: "Psychiatric Emergencies",
     titleSuffix: "Causes, Warning Signs & Emergency Care",
     shortDescription:
-      "A potentially life-threatening reaction to excess serotonin activity, usually from combining serotonergic medications — requires immediate recognition and treatment.",
+      "A potentially life-threatening reaction to excess serotonin activity, usually from combining serotonergic medications, requires immediate recognition and treatment.",
     overview:
-      "Serotonin Syndrome is a potentially life-threatening condition caused by excess serotonin activity in the nervous system, most commonly resulting from a combination of serotonergic medications — such as certain antidepressants — taken together, an overdose, or, less commonly, a single serotonergic agent in a sensitive individual. It requires prompt recognition and, in significant cases, emergency medical treatment.",
+      "Serotonin Syndrome is a potentially life-threatening condition caused by excess serotonin activity in the nervous system, most commonly resulting from a combination of serotonergic medications (such as certain antidepressants) taken together, an overdose, or, less commonly, a single serotonergic agent in a sensitive individual. It requires prompt recognition and, in significant cases, emergency medical treatment.",
     definition:
       "Serotonin Syndrome is not a formal DSM-5 psychiatric diagnosis but an important medication-induced medical emergency relevant to psychiatric practice, since many psychiatric medications are serotonergic. It is diagnosed clinically, commonly using the Hunter Serotonin Toxicity Criteria, based on recent use of a serotonergic agent combined with characteristic clinical findings across neuromuscular, autonomic, and mental status domains.",
     causes:
@@ -7702,27 +7702,27 @@ export const conditions: Condition[] = [
       "Patient education about early warning symptoms so treatment can be sought promptly",
     ],
     familyGuidance:
-      "Know the early warning signs — agitation, tremor, sweating, rapid heart rate — especially after a medication change, and seek prompt medical attention if these develop. Always inform all healthcare providers, including emergency department staff, about the person's full current medication list. Take confusion or high fever after a medication change seriously as a potential emergency.",
+      "Know the early warning signs (agitation, tremor, sweating, rapid heart rate) especially after a medication change, and seek prompt medical attention if these develop. Always inform all healthcare providers, including emergency department staff, about the person's full current medication list. Take confusion or high fever after a medication change seriously as a potential emergency.",
     faqs: [
       {
         question: "Which medications commonly cause serotonin syndrome?",
         answer:
-          "Most commonly, combinations involving SSRIs, SNRIs, MAOIs, tramadol, triptans (used for migraines), or certain supplements like St. John's Wort — the risk is highest when serotonergic agents are combined rather than used alone.",
+          "Most commonly, combinations involving SSRIs, SNRIs, MAOIs, tramadol, triptans (used for migraines), or certain supplements like St. John's Wort, the risk is highest when serotonergic agents are combined rather than used alone.",
       },
       {
         question: "How is serotonin syndrome different from a normal side effect?",
         answer:
-          "Serotonin syndrome involves a specific combination of neuromuscular, autonomic, and mental status changes — such as clonus, fever, and agitation together — rather than an isolated, milder side effect like nausea or mild drowsiness.",
+          "Serotonin syndrome involves a specific combination of neuromuscular, autonomic, and mental status changes (such as clonus, fever, and agitation together) rather than an isolated, milder side effect like nausea or mild drowsiness.",
       },
       {
         question: "Can serotonin syndrome happen from just one medication?",
         answer:
-          "It's uncommon but possible, particularly with an overdose or in a sensitive individual — most cases result from combining two or more serotonergic agents.",
+          "It's uncommon but possible, particularly with an overdose or in a sensitive individual, most cases result from combining two or more serotonergic agents.",
       },
       {
         question: "What are the first signs of serotonin syndrome?",
         answer:
-          "Early signs include tremor, restlessness, sweating, diarrhea, and a mild increase in heart rate — mild symptoms that can progress to agitation, muscle twitching, and fever if the causative medication isn't stopped promptly.",
+          "Early signs include tremor, restlessness, sweating, diarrhea, and a mild increase in heart rate, mild symptoms that can progress to agitation, muscle twitching, and fever if the causative medication isn't stopped promptly.",
       },
       {
         question: "How is serotonin syndrome treated?",
@@ -7737,7 +7737,7 @@ export const conditions: Condition[] = [
       {
         question: "How soon after starting medication does serotonin syndrome occur?",
         answer:
-          "Symptoms typically develop within hours of starting a new serotonergic medication, increasing a dose, or combining serotonergic drugs — much faster than Neuroleptic Malignant Syndrome, which usually develops over 1-3 days.",
+          "Symptoms typically develop within hours of starting a new serotonergic medication, increasing a dose, or combining serotonergic drugs, much faster than Neuroleptic Malignant Syndrome, which usually develops over 1-3 days.",
       },
       {
         question: "Can antidepressants alone cause serotonin syndrome?",
@@ -7747,12 +7747,12 @@ export const conditions: Condition[] = [
       {
         question: "Is there a blood test that diagnoses serotonin syndrome?",
         answer:
-          "No single test confirms it — diagnosis is clinical, based on recent serotonergic medication exposure combined with the characteristic pattern of neuromuscular, autonomic, and mental status changes, not a specific lab result.",
+          "No single test confirms it, diagnosis is clinical, based on recent serotonergic medication exposure combined with the characteristic pattern of neuromuscular, autonomic, and mental status changes, not a specific lab result.",
       },
       {
         question: "Is serotonin syndrome the same as antidepressant discontinuation syndrome?",
         answer:
-          "No. Serotonin syndrome results from too much serotonergic activity, usually from starting or combining medications, while discontinuation syndrome results from stopping a serotonergic medication too abruptly — they have different causes and different management.",
+          "No. Serotonin syndrome results from too much serotonergic activity, usually from starting or combining medications, while discontinuation syndrome results from stopping a serotonergic medication too abruptly. They have different causes and different management.",
       },
     ],
     mythsVsFacts: [
@@ -7762,7 +7762,7 @@ export const conditions: Condition[] = [
       },
       {
         myth: "Any agitation on antidepressants means serotonin syndrome.",
-        fact: "Serotonin syndrome has a specific characteristic pattern — the diagnosis requires the combination of neuromuscular, autonomic, and mental status changes together, not simply feeling agitated.",
+        fact: "Serotonin syndrome has a specific characteristic pattern, the diagnosis requires the combination of neuromuscular, autonomic, and mental status changes together, not simply feeling agitated.",
       },
     ],
     urgentCare:
@@ -7781,13 +7781,13 @@ export const conditions: Condition[] = [
     category: "Psychiatric Emergencies",
     titleSuffix: "Causes, Warning Signs & Emergency Care",
     shortDescription:
-      "A rare but life-threatening reaction to antipsychotic medications, causing severe muscle rigidity, high fever, and autonomic instability — a medical emergency.",
+      "A rare but life-threatening reaction to antipsychotic medications, causing severe muscle rigidity, high fever, and autonomic instability, a medical emergency.",
     overview:
       "Neuroleptic Malignant Syndrome is a rare but life-threatening reaction to antipsychotic medications, or, less commonly, abrupt withdrawal of dopamine-enhancing medications used for Parkinson's disease, characterized by severe muscle rigidity, high fever, autonomic instability, and altered mental status. It is a psychiatric and medical emergency requiring immediate recognition and treatment.",
     definition:
       "NMS is not a formal DSM-5 diagnosis but a critical medication-induced emergency, diagnosed clinically based on recent exposure to a dopamine-blocking agent, typically an antipsychotic, combined with the characteristic clinical picture of severe muscle rigidity, high fever, autonomic instability, and altered consciousness, along with elevated creatine kinase, a muscle enzyme, on blood testing.",
     causes:
-      "NMS results from use of antipsychotic medications, particularly with rapid dose increases, high doses, or use of multiple antipsychotics together — first-generation antipsychotics carry somewhat higher risk. Less commonly, abrupt discontinuation of dopamine agonist medications used for Parkinson's disease can trigger a similar syndrome.",
+      "NMS results from use of antipsychotic medications, particularly with rapid dose increases, high doses, or use of multiple antipsychotics together, first-generation antipsychotics carry somewhat higher risk. Less commonly, abrupt discontinuation of dopamine agonist medications used for Parkinson's disease can trigger a similar syndrome.",
     riskFactors: [
       "Recent initiation or dose increase of an antipsychotic medication",
       "Use of high-potency first-generation antipsychotics",
@@ -7850,7 +7850,7 @@ export const conditions: Condition[] = [
       "Prompt attention to early warning signs before they progress",
     ],
     familyGuidance:
-      "Know the early warning signs — new muscle stiffness, fever, confusion — especially after starting or changing an antipsychotic medication dose, and seek urgent medical attention if these develop rather than waiting. Always inform any new treating doctor about a prior history of NMS, since this significantly changes future medication decisions. Understand this as a rare but serious medication reaction requiring emergency care, not something to manage at home.",
+      "Know the early warning signs (new muscle stiffness, fever, confusion) especially after starting or changing an antipsychotic medication dose, and seek urgent medical attention if these develop rather than waiting. Always inform any new treating doctor about a prior history of NMS, since this significantly changes future medication decisions. Understand this as a rare but serious medication reaction requiring emergency care, not something to manage at home.",
     faqs: [
       {
         question: "How common is neuroleptic malignant syndrome?",
@@ -7860,7 +7860,7 @@ export const conditions: Condition[] = [
       {
         question: "Can someone take antipsychotics again after having NMS?",
         answer:
-          "This requires very careful specialist evaluation and caution, but it is not always absolutely contraindicated — the decision is made individually with a psychiatrist weighing risks and benefits.",
+          "This requires very careful specialist evaluation and caution, but it is not always absolutely contraindicated, the decision is made individually with a psychiatrist weighing risks and benefits.",
       },
       {
         question: "How is NMS different from normal antipsychotic side effects?",
@@ -7870,7 +7870,7 @@ export const conditions: Condition[] = [
       {
         question: "What are the first signs of NMS?",
         answer:
-          "Early signs include new or worsening muscle stiffness, a rising temperature, and subtle confusion — recognizing these early, before they progress to severe rigidity and high fever, allows treatment to start sooner and safer.",
+          "Early signs include new or worsening muscle stiffness, a rising temperature, and subtle confusion, recognizing these early, before they progress to severe rigidity and high fever, allows treatment to start sooner and safer.",
       },
       {
         question: "How is NMS treated?",
@@ -7880,7 +7880,7 @@ export const conditions: Condition[] = [
       {
         question: "Can NMS be fatal?",
         answer:
-          "Yes, if not promptly identified and treated, NMS can be fatal, particularly from complications such as kidney failure, blood clots, or cardiac events — which is why it requires immediate emergency evaluation.",
+          "Yes, if not promptly identified and treated, NMS can be fatal, particularly from complications such as kidney failure, blood clots, or cardiac events, which is why it requires immediate emergency evaluation.",
       },
       {
         question: "How soon after starting an antipsychotic does NMS occur?",
@@ -7900,7 +7900,7 @@ export const conditions: Condition[] = [
       {
         question: "Can NMS occur after months of stable antipsychotic use?",
         answer:
-          "It's uncommon but possible, particularly after a dose increase, adding another dopamine-blocking medication, dehydration, or physical illness — most cases occur soon after starting or increasing a dose, but ongoing vigilance is still warranted.",
+          "It's uncommon but possible, particularly after a dose increase, adding another dopamine-blocking medication, dehydration, or physical illness, most cases occur soon after starting or increasing a dose, but ongoing vigilance is still warranted.",
       },
     ],
     mythsVsFacts: [
@@ -7924,14 +7924,14 @@ export const conditions: Condition[] = [
   {
     slug: "acute-agitation-behavioral-emergency",
     doctorsApproach:
-      "When someone arrives acutely agitated, my first move is always calm, non-confrontational de-escalation — lowering stimulation, giving choices, speaking slowly — before considering any medication, and that approach resolves more situations than people often expect. Medication is reserved for when de-escalation alone isn't enough and there's a genuine safety concern for the person or people around them. Just as important is figuring out what's actually driving the agitation — psychosis, substance withdrawal, dementia, an untreated medical problem — since treating that directly prevents the same crisis from repeating. I also spend time afterward with family or caregivers on recognizing early warning signs, so we can intervene sooner next time.",
+      "When someone arrives acutely agitated, my first move is always calm, non-confrontational de-escalation (lowering stimulation, giving choices, speaking slowly) before considering any medication, and that approach resolves more situations than people often expect. Medication is reserved for when de-escalation alone isn't enough and there's a genuine safety concern for the person or people around them. Just as important is figuring out what's actually driving the agitation (psychosis, substance withdrawal, dementia, an untreated medical problem) since treating that directly prevents the same crisis from repeating. I also spend time afterward with family or caregivers on recognizing early warning signs, so we can intervene sooner next time.",
     title: "Acute Agitation and Behavioral Emergency",
     category: "Psychiatric Emergencies",
     titleSuffix: "Warning Signs, Causes & Getting Help",
     shortDescription:
-      "Escalating restlessness, irritability, and unpredictable behavior that can pose a risk to safety — resulting from psychiatric, medical, or substance-related causes.",
+      "Escalating restlessness, irritability, and unpredictable behavior that can pose a risk to safety, resulting from psychiatric, medical, or substance-related causes.",
     overview:
-      "Acute agitation refers to a state of excessive motor and verbal activity, often accompanied by irritability, distress, and unpredictability, that can escalate to a behavioral emergency posing risk of harm to the person or others. It can result from a wide range of underlying causes — psychiatric illness, substance intoxication or withdrawal, an underlying medical condition including delirium, or a combination — and requires prompt, careful assessment to identify the cause and ensure safety.",
+      "Acute agitation refers to a state of excessive motor and verbal activity, often accompanied by irritability, distress, and unpredictability, that can escalate to a behavioral emergency posing risk of harm to the person or others. It can result from a wide range of underlying causes (psychiatric illness, substance intoxication or withdrawal, an underlying medical condition including delirium, or a combination) and requires prompt, careful assessment to identify the cause and ensure safety.",
     definition:
       "Acute agitation is not a single DSM-5 diagnosis but a clinical presentation and behavioral emergency that can occur across many underlying psychiatric and medical conditions, characterized by escalating restlessness, irritability, and potentially aggressive or unpredictable behavior that poses a risk to the safety of the person or those around them, requiring urgent assessment and de-escalation.",
     causes:
@@ -7943,7 +7943,7 @@ export const conditions: Condition[] = [
       "History of previous agitation or aggression episodes",
       "Untreated pain or discomfort",
       "Overstimulating or unfamiliar environments",
-      "Communication difficulties — including autism, intellectual disability, or aphasia after a stroke — that make it hard to express distress or needs verbally",
+      "Communication difficulties (including autism, intellectual disability, or aphasia after a stroke) that make it hard to express distress or needs verbally",
     ],
     brainMechanisms:
       "Acute agitation reflects an overwhelmed state of the brain's stress and threat-response systems, whether driven by primary psychiatric illness, a substance's direct pharmacological effect, or an underlying medical or delirium process disrupting normal brain function broadly. Regardless of the specific cause, the common final pathway involves impaired capacity for the prefrontal cortex to regulate and calm more primitive threat-response systems, driving escalating, poorly controlled behavior.",
@@ -7958,7 +7958,7 @@ export const conditions: Condition[] = [
     ],
     diagnosticCriteria: [
       "Not a formal diagnostic category itself",
-      "Assessment focuses on identifying the underlying cause — psychiatric, substance-related, medical/delirium, or situational — through history, examination, and collateral information where safely possible",
+      "Assessment focuses on identifying the underlying cause (psychiatric, substance-related, medical/delirium, or situational) through history, examination, and collateral information where safely possible",
       "Immediate safety for the person and those around them is assessed simultaneously",
     ],
     differentialDiagnosis: [
@@ -7977,7 +7977,7 @@ export const conditions: Condition[] = [
       "Collateral history from family or caregivers when the person cannot reliably provide it themselves",
     ],
     treatmentOverview:
-      "De-escalation techniques — calm, non-confrontational communication, reducing environmental stimulation, offering choices and a sense of control — are the first-line approach and should be attempted before medication in most situations. Addressing any underlying identifiable cause is essential, and medication is used when de-escalation alone is insufficient and there is significant risk to safety.",
+      "De-escalation techniques (calm, non-confrontational communication, reducing environmental stimulation, offering choices and a sense of control) are the first-line approach and should be attempted before medication in most situations. Addressing any underlying identifiable cause is essential, and medication is used when de-escalation alone is insufficient and there is significant risk to safety.",
     medications: [
       { name: "Antipsychotics (oral or short-acting injectable when necessary)", note: "Used for agitation associated with psychosis or mania." },
       { name: "Benzodiazepines", note: "Particularly for agitation related to anxiety or alcohol withdrawal, or when a rapid calming effect is needed." },
@@ -8013,7 +8013,7 @@ export const conditions: Condition[] = [
       {
         question: "Is agitation always a sign of a psychiatric emergency?",
         answer:
-          "Not always — it can also stem from an underlying medical cause like delirium, pain, or an unmet need, particularly in people with dementia or communication difficulties, which is why prompt assessment matters.",
+          "Not always, it can also stem from an underlying medical cause like delirium, pain, or an unmet need, particularly in people with dementia or communication difficulties, which is why prompt assessment matters.",
       },
       {
         question: "How can I help calm someone without making things worse?",
@@ -8023,7 +8023,7 @@ export const conditions: Condition[] = [
       {
         question: "What causes sudden agitation in older adults?",
         answer:
-          "Sudden agitation in older adults is often caused by delirium from an underlying infection, medication effect, pain, or dehydration, rather than a primary psychiatric condition — making urgent medical evaluation important, not just behavioral management.",
+          "Sudden agitation in older adults is often caused by delirium from an underlying infection, medication effect, pain, or dehydration, rather than a primary psychiatric condition, making urgent medical evaluation important, not just behavioral management.",
       },
       {
         question: "When is agitation a medical emergency?",
@@ -8067,7 +8067,7 @@ export const conditions: Condition[] = [
       },
     ],
     urgentCare:
-      "Any agitation with immediate risk of serious harm to the person or others requires urgent professional help — call emergency services or go to the nearest emergency department. Do not attempt to physically restrain someone yourself unless there is no other option to prevent immediate serious harm, and prioritize your own safety while seeking professional help.",
+      "Any agitation with immediate risk of serious harm to the person or others requires urgent professional help, call emergency services or go to the nearest emergency department. Do not attempt to physically restrain someone yourself unless there is no other option to prevent immediate serious harm, and prioritize your own safety while seeking professional help.",
     references: [
       "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR).",
       "American Association for Emergency Psychiatry. BETA de-escalation guidelines.",
@@ -8092,7 +8092,7 @@ export const conditions: Condition[] = [
         },
         {
           name: "Don't argue, threaten, or issue ultimatums",
-          text: "Acknowledge their distress rather than trying to reason intensely in the moment — confrontation tends to escalate agitation rather than resolve it.",
+          text: "Acknowledge their distress rather than trying to reason intensely in the moment, confrontation tends to escalate agitation rather than resolve it.",
         },
         {
           name: "Get medical help if there is danger or it isn't settling",
@@ -8104,17 +8104,17 @@ export const conditions: Condition[] = [
   {
     slug: "erectile-dysfunction",
     doctorsApproach:
-      "With erectile dysfunction, I start by mapping out which factors are actually contributing for that particular patient — performance anxiety, a medication side effect, an underlying health condition like diabetes, or some combination — rather than assuming it's purely psychological or purely physical. If a psychiatric medication seems to be the cause, I review it together with the patient rather than having them stop it abruptly, since that can risk relapse of whatever we were originally treating. Where anxiety or the fear of 'failing again' is central, CBT and structured couples work address that directly, and I coordinate with urology or endocrinology when a medical cause needs its own specialist input.",
+      "With erectile dysfunction, I start by mapping out which factors are actually contributing for that particular patient (performance anxiety, a medication side effect, an underlying health condition like diabetes, or some combination) rather than assuming it's purely psychological or purely physical. If a psychiatric medication seems to be the cause, I review it together with the patient rather than having them stop it abruptly, since that can risk relapse of whatever we were originally treating. Where anxiety or the fear of 'failing again' is central, CBT and structured couples work address that directly, and I coordinate with urology or endocrinology when a medical cause needs its own specialist input.",
     title: "Erectile Dysfunction (ED)",
     category: "Sexual Dysfunctions",
     shortDescription:
       "Persistent difficulty achieving or maintaining an erection sufficient for satisfactory sexual activity, arising from psychological factors, medication side effects, or underlying physical illness.",
     overview:
-      "Erectile Dysfunction (ED) is the persistent or recurrent inability to achieve or maintain an erection sufficient for satisfactory sexual performance, causing personal distress. It is extremely common and has both psychological and physical roots that frequently overlap in the same person. From a psychiatric perspective, performance anxiety, depression, chronic stress, and relationship difficulties are major contributors, and ED is also a well-recognized side effect of several psychiatric medications, particularly SSRIs and some antipsychotics, as well as of alcohol and other substance use. At the same time, ED is often an early warning sign of vascular disease, diabetes, or low testosterone, so a careful medical work-up matters as much as addressing the psychological side. A psychiatrist's role is to assess and treat the psychological and medication-related contributors and to coordinate with, or refer to, urology or endocrinology whenever an organic cause is suspected — ED is rarely managed by a single specialty in isolation.",
+      "Erectile Dysfunction (ED) is the persistent or recurrent inability to achieve or maintain an erection sufficient for satisfactory sexual performance, causing personal distress. It is extremely common and has both psychological and physical roots that frequently overlap in the same person. From a psychiatric perspective, performance anxiety, depression, chronic stress, and relationship difficulties are major contributors, and ED is also a well-recognized side effect of several psychiatric medications, particularly SSRIs and some antipsychotics, as well as of alcohol and other substance use. At the same time, ED is often an early warning sign of vascular disease, diabetes, or low testosterone, so a careful medical work-up matters as much as addressing the psychological side. A psychiatrist's role is to assess and treat the psychological and medication-related contributors and to coordinate with, or refer to, urology or endocrinology whenever an organic cause is suspected, ED is rarely managed by a single specialty in isolation.",
     definition:
       "ED is characterized by at least one of: marked difficulty obtaining an erection, marked difficulty maintaining an erection until completion of sexual activity, or a marked decrease in erectile rigidity, occurring on almost all or all occasions of sexual activity for a minimum of approximately six months, and causing clinically significant distress. Erectile difficulty that is fully explained by a non-sexual mental disorder, severe relationship distress, another significant stressor, a substance or medication, or another medical condition is coded and managed according to that cause rather than as a primary sexual disorder, though the practical management approach still needs to address it directly.",
     causes:
-      "ED usually arises from a combination of factors rather than one single cause. Psychological contributors include performance anxiety (worry about sexual adequacy that itself interferes with the physiological arousal response), depression, chronic stress, and relationship conflict or poor communication with a partner. Medication-related causes are common in psychiatric practice — SSRIs, some antipsychotics, and certain antihypertensives can all impair erectile function. Physical causes include diabetes, atherosclerosis and other cardiovascular disease, low testosterone or other endocrine problems, neurological conditions, pelvic surgery or injury, and lifestyle factors such as smoking, heavy alcohol use, obesity, and a sedentary lifestyle. Many men experience an overlap — for example, an initial physical or medication-related episode that then triggers performance anxiety, which independently maintains the problem even after the original cause is addressed.",
+      "ED usually arises from a combination of factors rather than one single cause. Psychological contributors include performance anxiety (worry about sexual adequacy that itself interferes with the physiological arousal response), depression, chronic stress, and relationship conflict or poor communication with a partner. Medication-related causes are common in psychiatric practice, SSRIs, some antipsychotics, and certain antihypertensives can all impair erectile function. Physical causes include diabetes, atherosclerosis and other cardiovascular disease, low testosterone or other endocrine problems, neurological conditions, pelvic surgery or injury, and lifestyle factors such as smoking, heavy alcohol use, obesity, and a sedentary lifestyle. Many men experience an overlap, for example, an initial physical or medication-related episode that then triggers performance anxiety, which independently maintains the problem even after the original cause is addressed.",
     riskFactors: [
       "Diabetes mellitus and cardiovascular disease, including hypertension and high cholesterol",
       "Obesity, physical inactivity, and smoking",
@@ -8127,7 +8127,7 @@ export const conditions: Condition[] = [
       "Increasing age, though ED is not an inevitable part of aging",
     ],
     brainMechanisms:
-      "Erection depends on a coordinated interplay between psychological arousal (processed through brain regions including the hypothalamus and limbic system) and the parasympathetic nervous system, which triggers nitric-oxide-mediated relaxation of penile blood vessels to allow blood flow in. Anxiety and stress activate the sympathetic ('fight-or-flight') nervous system, which directly opposes this relaxation response — this is the physiological basis of performance anxiety, where worry about erectile failure itself makes erection physically harder to achieve, creating a self-reinforcing cycle. SSRIs and some antipsychotics affect serotonin and dopamine pathways involved in sexual arousal and can directly impair erectile function and libido, independent of any psychological factor.",
+      "Erection depends on a coordinated interplay between psychological arousal (processed through brain regions including the hypothalamus and limbic system) and the parasympathetic nervous system, which triggers nitric-oxide-mediated relaxation of penile blood vessels to allow blood flow in. Anxiety and stress activate the sympathetic ('fight-or-flight') nervous system, which directly opposes this relaxation response. This is the physiological basis of performance anxiety, where worry about erectile failure itself makes erection physically harder to achieve, creating a self-reinforcing cycle. SSRIs and some antipsychotics affect serotonin and dopamine pathways involved in sexual arousal and can directly impair erectile function and libido, independent of any psychological factor.",
     symptoms: [
       "Difficulty achieving an erection sufficient for penetration",
       "Difficulty maintaining an erection through to completion of sexual activity",
@@ -8143,7 +8143,7 @@ export const conditions: Condition[] = [
       "Present on almost all or all (approximately 75–100%) occasions of sexual activity",
       "Present for a minimum of approximately six months (shorter duration may still warrant assessment and support)",
       "Causes clinically significant distress",
-      "Not better explained by a non-sexual mental disorder, severe relationship distress, another stressor, the effects of a substance or medication, or another medical condition — though these causes still require identification and treatment",
+      "Not better explained by a non-sexual mental disorder, severe relationship distress, another stressor, the effects of a substance or medication, or another medical condition, though these causes still require identification and treatment",
     ],
     differentialDiagnosis: [
       { name: "Diabetes mellitus or cardiovascular disease", note: "A leading physical cause; ED can be an early warning sign of underlying vascular disease and warrants cardiovascular risk assessment." },
@@ -8164,9 +8164,9 @@ export const conditions: Condition[] = [
       "Referral to urology for further evaluation (such as penile Doppler ultrasound) when an organic cause is suspected or initial treatment is not effective",
     ],
     treatmentOverview:
-      "Treatment is tailored to the mix of contributing factors identified. Where performance anxiety, depression, chronic stress, or relationship difficulty are significant contributors, psychosexual counselling and CBT, together with treatment of any underlying depression or anxiety disorder, are often highly effective. Where a psychiatric medication appears to be contributing, the medication is reviewed together with the prescribing doctor — this may mean adjusting the dose or switching to an alternative with a lower sexual side-effect profile, but a psychiatric medication should never be stopped abruptly or without medical supervision, since doing so can risk relapse of the underlying condition. Where an organic cause such as diabetes, cardiovascular disease, or low testosterone is suspected, coordinated referral to urology or endocrinology is arranged, since a psychiatrist alone does not manage every case of ED. Lifestyle factors — smoking, alcohol, weight, exercise, and sleep — are addressed alongside the psychological and medical work. PDE5 inhibitors (such as sildenafil or tadalafil) are a well-established, widely used medical treatment for ED, factually prescribed by a treating physician after appropriate cardiovascular and medical assessment; this is a medical decision made case by case rather than a universal recommendation.",
+      "Treatment is tailored to the mix of contributing factors identified. Where performance anxiety, depression, chronic stress, or relationship difficulty are significant contributors, psychosexual counselling and CBT, together with treatment of any underlying depression or anxiety disorder, are often highly effective. Where a psychiatric medication appears to be contributing, the medication is reviewed together with the prescribing doctor. This may mean adjusting the dose or switching to an alternative with a lower sexual side-effect profile, but a psychiatric medication should never be stopped abruptly or without medical supervision, since doing so can risk relapse of the underlying condition. Where an organic cause such as diabetes, cardiovascular disease, or low testosterone is suspected, coordinated referral to urology or endocrinology is arranged, since a psychiatrist alone does not manage every case of ED. Lifestyle factors (smoking, alcohol, weight, exercise, and sleep) are addressed alongside the psychological and medical work. PDE5 inhibitors (such as sildenafil or tadalafil) are a well-established, widely used medical treatment for ED, factually prescribed by a treating physician after appropriate cardiovascular and medical assessment; this is a medical decision made case by case rather than a universal recommendation.",
     medications: [
-      { name: "Review and adjustment of causative psychiatric medication", note: "Done collaboratively with the prescribing doctor — options include dose adjustment, timing changes, or switching to an agent with a lower sexual side-effect profile. Never stop a psychiatric medication abruptly or without medical supervision." },
+      { name: "Review and adjustment of causative psychiatric medication", note: "Done collaboratively with the prescribing doctor, options include dose adjustment, timing changes, or switching to an agent with a lower sexual side-effect profile. Never stop a psychiatric medication abruptly or without medical supervision." },
       { name: "PDE5 inhibitors (e.g., sildenafil, tadalafil)", note: "A recognized, effective medical treatment for ED, prescribed after cardiovascular and medical assessment to confirm they are safe for the individual, particularly regarding heart disease and interacting medications such as nitrates." },
       { name: "Testosterone replacement", note: "Considered by an endocrinologist only where blood testing confirms clinically low testosterone." },
       { name: "Management of underlying diabetes, hypertension, or cholesterol", note: "Treating the underlying vascular or metabolic condition, coordinated with the relevant physician, often improves erectile function over time." },
@@ -8190,14 +8190,14 @@ export const conditions: Condition[] = [
     prognosis:
       "The outlook for ED is generally good with appropriate treatment. Psychologically driven ED often responds well to counselling and CBT, sometimes within weeks. ED linked to an organic cause improves as the underlying condition (diabetes, cardiovascular disease, low testosterone) is medically managed, often alongside psychological support to rebuild confidence. Medication-induced ED frequently improves once the medication is adjusted under medical guidance. Because ED often involves overlapping psychological and physical contributors, addressing both together generally gives the best outcome.",
     prevention: [
-      "Managing cardiovascular risk factors — blood pressure, cholesterol, blood sugar — proactively",
+      "Managing cardiovascular risk factors (blood pressure, cholesterol, blood sugar) proactively",
       "Avoiding smoking and limiting alcohol intake",
       "Maintaining regular physical activity and a healthy weight",
       "Addressing depression, anxiety, or chronic stress early rather than letting it become entrenched",
       "Discussing sexual side effects openly with your doctor when starting a new psychiatric medication, so it can be anticipated and managed proactively",
     ],
     familyGuidance:
-      "Partners play an important role in recovery. Avoid framing ED as a reflection of attraction or commitment — it very often has a physical, medication-related, or anxiety-driven cause that has nothing to do with the relationship itself. Reduce pressure around sexual performance, since anxiety about 'succeeding' tends to worsen the problem. Open, non-blaming conversation about the difficulty, and willingness to participate in couples counselling or sensate focus exercises if recommended, meaningfully improves outcomes. Encourage the person to seek assessment rather than avoiding the topic out of embarrassment, since ED can also be an early signal of a treatable underlying medical condition.",
+      "Partners play an important role in recovery. Avoid framing ED as a reflection of attraction or commitment. It very often has a physical, medication-related, or anxiety-driven cause that has nothing to do with the relationship itself. Reduce pressure around sexual performance, since anxiety about 'succeeding' tends to worsen the problem. Open, non-blaming conversation about the difficulty, and willingness to participate in couples counselling or sensate focus exercises if recommended, meaningfully improves outcomes. Encourage the person to seek assessment rather than avoiding the topic out of embarrassment, since ED can also be an early signal of a treatable underlying medical condition.",
     faqs: [
       {
         question: "Is erectile dysfunction always a psychological problem?",
@@ -8207,7 +8207,7 @@ export const conditions: Condition[] = [
       {
         question: "Can antidepressants cause erectile dysfunction?",
         answer:
-          "Yes. SSRIs and some other psychiatric medications are a well-recognized cause of sexual side effects, including ED. This can usually be managed by reviewing the dose or switching medications with your prescribing doctor — never by stopping the medication on your own.",
+          "Yes. SSRIs and some other psychiatric medications are a well-recognized cause of sexual side effects, including ED. This can usually be managed by reviewing the dose or switching medications with your prescribing doctor, never by stopping the medication on your own.",
       },
       {
         question: "Should I stop my antidepressant if it's causing erectile dysfunction?",
@@ -8217,7 +8217,7 @@ export const conditions: Condition[] = [
       {
         question: "Can erectile dysfunction be a sign of a serious health problem?",
         answer:
-          "Yes. Because the blood vessels involved in erections are small and sensitive to damage, ED can be an early warning sign of cardiovascular disease or diabetes, sometimes appearing before other symptoms — which is why medical evaluation matters, not just psychological treatment.",
+          "Yes. Because the blood vessels involved in erections are small and sensitive to damage, ED can be an early warning sign of cardiovascular disease or diabetes, sometimes appearing before other symptoms, which is why medical evaluation matters, not just psychological treatment.",
       },
       {
         question: "Does a psychiatrist treat erectile dysfunction, or should I see a urologist?",
@@ -8232,7 +8232,7 @@ export const conditions: Condition[] = [
       {
         question: "Are PDE5 inhibitors like sildenafil safe?",
         answer:
-          "PDE5 inhibitors are a well-established, widely used medical treatment for ED, but they aren't right for everyone — they can interact dangerously with nitrate medications and need caution in certain heart conditions. They should only be used after appropriate medical assessment and prescription.",
+          "PDE5 inhibitors are a well-established, widely used medical treatment for ED, but they aren't right for everyone. They can interact dangerously with nitrate medications and need caution in certain heart conditions. They should only be used after appropriate medical assessment and prescription.",
       },
       {
         question: "Can lifestyle changes improve erectile dysfunction?",
@@ -8257,7 +8257,7 @@ export const conditions: Condition[] = [
       },
       {
         myth: "ED means a man is no longer attracted to his partner.",
-        fact: "ED very often reflects anxiety, medication side effects, stress, or a physical health condition — not a lack of attraction or commitment.",
+        fact: "ED very often reflects anxiety, medication side effects, stress, or a physical health condition, not a lack of attraction or commitment.",
       },
       {
         myth: "Nothing can be done about erectile dysfunction caused by medication.",
@@ -8281,17 +8281,17 @@ export const conditions: Condition[] = [
   {
     slug: "premature-ejaculation",
     doctorsApproach:
-      "Premature ejaculation responds well to fairly straightforward, practical work, and I say that clearly upfront since so many men have quietly lived with this for years assuming nothing could be done. We usually start with structured behavioral techniques — the stop-start and squeeze methods — practiced deliberately rather than left to chance, and I address the performance anxiety that almost always accompanies and worsens the pattern. When a partner is willing to be involved, working with the couple together tends to produce faster, more complete improvement than working with the individual alone. Medical options exist for men who need additional help, decided case by case.",
+      "Premature ejaculation responds well to fairly straightforward, practical work, and I say that clearly upfront since so many men have quietly lived with this for years assuming nothing could be done. We usually start with structured behavioral techniques (the stop-start and squeeze methods) practiced deliberately rather than left to chance, and I address the performance anxiety that almost always accompanies and worsens the pattern. When a partner is willing to be involved, working with the couple together tends to produce faster, more complete improvement than working with the individual alone. Medical options exist for men who need additional help, decided case by case.",
     title: "Premature Ejaculation (PE)",
     category: "Sexual Dysfunctions",
     shortDescription:
-      "Ejaculation that consistently happens sooner than a man wishes during partnered sexual activity, causing distress — strongly linked to performance anxiety and often very responsive to treatment.",
+      "Ejaculation that consistently happens sooner than a man wishes during partnered sexual activity, causing distress, strongly linked to performance anxiety and often very responsive to treatment.",
     overview:
-      "Premature Ejaculation (PE) is a pattern of ejaculation occurring sooner than a man wishes during partnered sexual activity, causing personal distress or relationship difficulty. It is one of the most common male sexual concerns, and while it can have physical contributors, it is very strongly linked to performance anxiety and, in some men, an underlying generalized anxiety disorder — worry about ejaculating too quickly can itself heighten arousal and hasten ejaculation, creating a self-perpetuating cycle. PE is highly responsive to a combination of behavioral techniques, psychosexual counselling, and, where appropriate, medical treatment, and addressing it usually also means looking at the couple's communication and any broader anxiety the person is carrying.",
+      "Premature Ejaculation (PE) is a pattern of ejaculation occurring sooner than a man wishes during partnered sexual activity, causing personal distress or relationship difficulty. It is one of the most common male sexual concerns, and while it can have physical contributors, it is very strongly linked to performance anxiety and, in some men, an underlying generalized anxiety disorder, worry about ejaculating too quickly can itself heighten arousal and hasten ejaculation, creating a self-perpetuating cycle. PE is highly responsive to a combination of behavioral techniques, psychosexual counselling, and, where appropriate, medical treatment, and addressing it usually also means looking at the couple's communication and any broader anxiety the person is carrying.",
     definition:
       "PE (lifelong type) is defined as a persistent or recurrent pattern of ejaculation occurring during partnered sexual activity within approximately one minute following vaginal penetration and before the person wishes it, present since first sexual experiences, occurring on almost all or all (approximately 75–100%) occasions of sexual activity, present for a minimum of approximately six months, and causing clinically significant distress. An acquired form, in which a previously normal ejaculatory pattern becomes premature, is also recognized and often points more strongly toward a new anxiety, relationship, or medical trigger.",
     causes:
-      "Lifelong PE is thought to have a biological component involving heightened penile sensitivity and serotonin receptor sensitivity affecting the ejaculatory reflex threshold. Acquired PE more often reflects new performance anxiety, a new relationship, generalized anxiety or stress, relationship difficulty, or occasionally a physical cause such as prostatitis or thyroid dysfunction. In both types, anxiety about the problem itself — anticipating early ejaculation before or during sex — commonly becomes a maintaining factor independent of the original cause, since heightened anxious arousal lowers the ejaculatory threshold further.",
+      "Lifelong PE is thought to have a biological component involving heightened penile sensitivity and serotonin receptor sensitivity affecting the ejaculatory reflex threshold. Acquired PE more often reflects new performance anxiety, a new relationship, generalized anxiety or stress, relationship difficulty, or occasionally a physical cause such as prostatitis or thyroid dysfunction. In both types, anxiety about the problem itself (anticipating early ejaculation before or during sex) commonly becomes a maintaining factor independent of the original cause, since heightened anxious arousal lowers the ejaculatory threshold further.",
     riskFactors: [
       "Performance anxiety or generalized anxiety disorder",
       "New or early-stage relationships, where anxiety about a new partner is common",
@@ -8302,7 +8302,7 @@ export const conditions: Condition[] = [
       "Infrequent sexual activity, which can heighten sensitivity and reduce ejaculatory control",
     ],
     brainMechanisms:
-      "Ejaculation is coordinated by a spinal reflex under the modulating control of the brain, particularly serotonin pathways — higher serotonin activity generally raises the ejaculatory threshold (delays ejaculation), while lower activity lowers it. This is why serotonergic medications, including SSRIs, characteristically delay ejaculation as a side effect, and why this mechanism has been adapted therapeutically for PE. Anxiety further lowers the ejaculatory threshold through heightened sympathetic nervous system arousal, which is the physiological basis for why performance anxiety so directly worsens PE, and why anxiety reduction is a core part of effective treatment.",
+      "Ejaculation is coordinated by a spinal reflex under the modulating control of the brain, particularly serotonin pathways, higher serotonin activity generally raises the ejaculatory threshold (delays ejaculation), while lower activity lowers it. This is why serotonergic medications, including SSRIs, characteristically delay ejaculation as a side effect, and why this mechanism has been adapted therapeutically for PE. Anxiety further lowers the ejaculatory threshold through heightened sympathetic nervous system arousal, which is the physiological basis for why performance anxiety so directly worsens PE, and why anxiety reduction is a core part of effective treatment.",
     symptoms: [
       "Ejaculation consistently occurring sooner than desired during partnered sex",
       "A sense of little or no control over the timing of ejaculation",
@@ -8317,7 +8317,7 @@ export const conditions: Condition[] = [
       "Present on almost all or all (approximately 75–100%) occasions of partnered sexual activity",
       "Present for a minimum of approximately six months",
       "Causes clinically significant distress",
-      "Not better explained by a non-sexual mental disorder, severe relationship distress, another significant stressor, a substance/medication, or another medical condition — though these still require identification and appropriate treatment",
+      "Not better explained by a non-sexual mental disorder, severe relationship distress, another significant stressor, a substance/medication, or another medical condition, though these still require identification and appropriate treatment",
     ],
     differentialDiagnosis: [
       { name: "Erectile Dysfunction", note: "Some men rush toward ejaculation out of fear of losing an erection; treating the ED directly often improves the ejaculatory pattern too." },
@@ -8334,7 +8334,7 @@ export const conditions: Condition[] = [
       "Partner's perspective and relationship context, where available and appropriate",
     ],
     treatmentOverview:
-      "PE is very treatable, usually through a combination of behavioral techniques and psychosexual counselling, with medical options available for men who need additional help. Behavioral techniques — the stop-start technique and the squeeze technique — retrain ejaculatory control through structured practice and are often taught within CBT-based psychosexual counselling that also addresses performance anxiety directly. Where PE occurs alongside generalized anxiety disorder or significant relationship distress, treating the underlying anxiety or working with the couple together substantially improves outcomes. Topical anesthetic agents and certain pharmacological options exist and can help in individual cases, but these require individualized medical assessment and are prescribed on a case-by-case basis rather than as a universal first step.",
+      "PE is very treatable, usually through a combination of behavioral techniques and psychosexual counselling, with medical options available for men who need additional help. Behavioral techniques (the stop-start technique and the squeeze technique) retrain ejaculatory control through structured practice and are often taught within CBT-based psychosexual counselling that also addresses performance anxiety directly. Where PE occurs alongside generalized anxiety disorder or significant relationship distress, treating the underlying anxiety or working with the couple together substantially improves outcomes. Topical anesthetic agents and certain pharmacological options exist and can help in individual cases, but these require individualized medical assessment and are prescribed on a case-by-case basis rather than as a universal first step.",
     medications: [
       { name: "Topical anesthetic creams or sprays", note: "Reduce penile sensitivity to help delay ejaculation; used under guidance since excessive numbing can also reduce sensation for both partners." },
       { name: "SSRIs or other serotonergic agents", note: "Delayed ejaculation is a well-recognized side effect of serotonergic medications, which has been adapted therapeutically for PE in some cases; whether and which agent is appropriate is an individualized medical decision made with a prescribing doctor." },
@@ -8363,7 +8363,7 @@ export const conditions: Condition[] = [
       "Managing overall stress and anxiety through regular healthy coping strategies",
     ],
     familyGuidance:
-      "A partner's response matters a great deal — patience, reassurance, and a willingness to participate in behavioral techniques together substantially improve outcomes, while criticism or visible frustration tends to increase performance anxiety and worsen the pattern. Framing PE as a common, treatable difficulty rather than a personal failing helps reduce the shame that often delays men from seeking help. Couples counselling can be genuinely useful where PE has created ongoing tension or avoidance in the relationship.",
+      "A partner's response matters a great deal, patience, reassurance, and a willingness to participate in behavioral techniques together substantially improve outcomes, while criticism or visible frustration tends to increase performance anxiety and worsen the pattern. Framing PE as a common, treatable difficulty rather than a personal failing helps reduce the shame that often delays men from seeking help. Couples counselling can be genuinely useful where PE has created ongoing tension or avoidance in the relationship.",
     faqs: [
       {
         question: "Is premature ejaculation a sign of a psychological problem?",
@@ -8373,7 +8373,7 @@ export const conditions: Condition[] = [
       {
         question: "What is the stop-start technique?",
         answer:
-          "It's a behavioral method where sexual stimulation is paused just before the point of feeling ejaculation is inevitable, allowing arousal to subside before resuming — practiced repeatedly, it builds greater control over time.",
+          "It's a behavioral method where sexual stimulation is paused just before the point of feeling ejaculation is inevitable, allowing arousal to subside before resuming, practiced repeatedly, it builds greater control over time.",
       },
       {
         question: "Can premature ejaculation be treated without medication?",
@@ -8388,12 +8388,12 @@ export const conditions: Condition[] = [
       {
         question: "Does premature ejaculation get worse with anxiety?",
         answer:
-          "Yes. Anxiety heightens the body's arousal response and lowers the ejaculatory threshold, so worrying about ejaculating too quickly can itself make it happen sooner — a cycle that treatment specifically aims to break.",
+          "Yes. Anxiety heightens the body's arousal response and lowers the ejaculatory threshold, so worrying about ejaculating too quickly can itself make it happen sooner, a cycle that treatment specifically aims to break.",
       },
       {
         question: "Should my partner be involved in treatment?",
         answer:
-          "Involving a partner, when appropriate and comfortable for both people, generally improves outcomes — many of the most effective behavioral techniques are practiced together, and reduced pressure from a supportive partner meaningfully helps.",
+          "Involving a partner, when appropriate and comfortable for both people, generally improves outcomes, many of the most effective behavioral techniques are practiced together, and reduced pressure from a supportive partner meaningfully helps.",
       },
       {
         question: "How common is premature ejaculation?",
@@ -8413,13 +8413,13 @@ export const conditions: Condition[] = [
       {
         question: "When should I see a doctor about premature ejaculation?",
         answer:
-          "It's worth seeking assessment if the pattern is persistent, distressing, or affecting your relationship — effective treatments exist, and an assessment can also identify whether an underlying anxiety disorder or medical cause is contributing.",
+          "It's worth seeking assessment if the pattern is persistent, distressing, or affecting your relationship, effective treatments exist, and an assessment can also identify whether an underlying anxiety disorder or medical cause is contributing.",
       },
     ],
     mythsVsFacts: [
       {
         myth: "Premature ejaculation means something is fundamentally wrong with a man.",
-        fact: "PE is a common, well-understood, and highly treatable condition, strongly linked to performance anxiety and ejaculatory reflex sensitivity — not a reflection of a man's worth or masculinity.",
+        fact: "PE is a common, well-understood, and highly treatable condition, strongly linked to performance anxiety and ejaculatory reflex sensitivity, not a reflection of a man's worth or masculinity.",
       },
       {
         myth: "Only medication can fix premature ejaculation.",
@@ -8427,7 +8427,7 @@ export const conditions: Condition[] = [
       },
       {
         myth: "Talking about it will just make a partner think less of you.",
-        fact: "Open communication about PE, and involving a partner in treatment, generally improves both the outcome and the relationship — silence and avoidance tend to increase pressure and worsen the pattern instead.",
+        fact: "Open communication about PE, and involving a partner in treatment, generally improves both the outcome and the relationship, silence and avoidance tend to increase pressure and worsen the pattern instead.",
       },
       {
         myth: "Premature ejaculation always requires seeing a urologist, not a psychiatrist.",
@@ -8447,17 +8447,17 @@ export const conditions: Condition[] = [
   {
     slug: "intermittent-explosive-disorder",
     doctorsApproach:
-      "For anger that's become disproportionate to whatever triggered it, I start by helping patients identify their own specific early warning signs — the tension, the racing thoughts — since most have never actually mapped out what happens in their body and mind in the moments just before an outburst. From there we build a structured anger management approach: relaxation techniques practiced regularly rather than only in the heat of the moment, and restructuring the hostile assumptions about others' intentions that often fuel the reaction. Where anger is clearly secondary to something else — depression, PTSD, ADHD — treating that condition directly is usually where the real, lasting improvement comes from.",
+      "For anger that's become disproportionate to whatever triggered it, I start by helping patients identify their own specific early warning signs (the tension, the racing thoughts) since most have never actually mapped out what happens in their body and mind in the moments just before an outburst. From there we build a structured anger management approach: relaxation techniques practiced regularly rather than only in the heat of the moment, and restructuring the hostile assumptions about others' intentions that often fuel the reaction. Where anger is clearly secondary to something else (depression, PTSD, ADHD) treating that condition directly is usually where the real, lasting improvement comes from.",
     title: "Anger Management & Intermittent Explosive Disorder (IED)",
     category: "Disruptive, Impulse-Control, and Conduct Disorders",
     shortDescription:
-      "Recurrent, out-of-proportion outbursts of anger or aggression reflecting a failure to control aggressive impulses — and, more broadly, structured counseling support for anger that is damaging relationships, work, or wellbeing.",
+      "Recurrent, out-of-proportion outbursts of anger or aggression reflecting a failure to control aggressive impulses, and, more broadly, structured counseling support for anger that is damaging relationships, work, or wellbeing.",
     overview:
-      "Anger itself is a normal, healthy emotion, and most people who struggle with it do not meet full criteria for a psychiatric diagnosis — they simply need structured support to understand their triggers and respond differently. Intermittent Explosive Disorder (IED) describes a more specific and severe pattern: recurrent behavioral outbursts representing a failure to control aggressive impulses, grossly out of proportion to whatever provoked them, and not premeditated. Between episodes, the person often feels regret, embarrassment, or genuine confusion about their own reaction. This page covers both ends of that spectrum — the formal diagnosis of IED, and the broader, very common presenting complaint of anger that is damaging relationships, work, or physical and mental health, which structured anger-management counseling addresses directly and effectively regardless of whether full IED criteria are met.",
+      "Anger itself is a normal, healthy emotion, and most people who struggle with it do not meet full criteria for a psychiatric diagnosis. They simply need structured support to understand their triggers and respond differently. Intermittent Explosive Disorder (IED) describes a more specific and severe pattern: recurrent behavioral outbursts representing a failure to control aggressive impulses, grossly out of proportion to whatever provoked them, and not premeditated. Between episodes, the person often feels regret, embarrassment, or genuine confusion about their own reaction. This page covers both ends of that spectrum, the formal diagnosis of IED, and the broader, very common presenting complaint of anger that is damaging relationships, work, or physical and mental health, which structured anger-management counseling addresses directly and effectively regardless of whether full IED criteria are met.",
     definition:
       "IED is defined by recurrent behavioral outbursts representing a failure to control aggressive impulses, manifested as either frequent, lower-intensity outbursts (verbal aggression or non-destructive physical aggression occurring twice weekly on average for three months) or less frequent, higher-intensity outbursts (three episodes involving damage to property or physical injury within a twelve-month period). The degree of aggressiveness expressed is grossly out of proportion to the provocation or precipitating stressor, the outbursts are not premeditated and are not committed to achieve a tangible objective, and they cause significant distress, impairment, or financial or legal consequences. The person must be at least six years old, and the pattern must not be better explained by another mental disorder or attributable to a substance or medical condition.",
     causes:
-      "IED and significant anger difficulties typically arise from a combination of biological vulnerability toward impulsive aggression, early learning environments (including exposure to harsh discipline, family violence, or inconsistent parenting during childhood), and current stressors that lower the threshold for an outburst — poor sleep, alcohol or substance use, high life stress, and chronic irritability from an underlying mood, trauma, or attention condition. Anger is very often a secondary symptom rather than a standalone problem: it commonly presents alongside depression (as irritability rather than sadness), PTSD (as hyperarousal and a lowered threshold for perceived threat), ADHD (as low frustration tolerance and impulsivity), substance use (both intoxication and withdrawal), and bipolar disorder (during manic or mixed episodes). Identifying whether anger is primary or secondary to one of these conditions is central to effective treatment.",
+      "IED and significant anger difficulties typically arise from a combination of biological vulnerability toward impulsive aggression, early learning environments (including exposure to harsh discipline, family violence, or inconsistent parenting during childhood), and current stressors that lower the threshold for an outburst, poor sleep, alcohol or substance use, high life stress, and chronic irritability from an underlying mood, trauma, or attention condition. Anger is very often a secondary symptom rather than a standalone problem: it commonly presents alongside depression (as irritability rather than sadness), PTSD (as hyperarousal and a lowered threshold for perceived threat), ADHD (as low frustration tolerance and impulsivity), substance use (both intoxication and withdrawal), and bipolar disorder (during manic or mixed episodes). Identifying whether anger is primary or secondary to one of these conditions is central to effective treatment.",
     riskFactors: [
       "Childhood exposure to family violence, harsh discipline, or inconsistent parenting",
       "History of trauma, including childhood abuse or neglect",
@@ -8513,7 +8513,7 @@ export const conditions: Condition[] = [
       { name: "Treatment of the underlying condition", note: "Appropriate medication for ADHD, PTSD, depression, or bipolar disorder when anger is identified as secondary to one of these, which often improves the anger substantially." },
     ],
     psychotherapy: [
-      { name: "CBT-based anger management counseling", note: "The primary, actively offered treatment — structured sessions build trigger and early-warning-sign awareness, relaxation and de-escalation skills, and cognitive restructuring of hostile or catastrophic interpretations of others' behavior." },
+      { name: "CBT-based anger management counseling", note: "The primary, actively offered treatment, structured sessions build trigger and early-warning-sign awareness, relaxation and de-escalation skills, and cognitive restructuring of hostile or catastrophic interpretations of others' behavior." },
       { name: "Relaxation and physiological self-regulation training", note: "Breathing techniques, progressive muscle relaxation, and 'time-out' strategies practiced regularly, not only in the heat of the moment, so they're available when needed." },
       { name: "Family or couples counseling", note: "Repairs relationship strain caused by outbursts and involves family members constructively in recognizing early warning signs and supporting de-escalation." },
       { name: "Treatment of the underlying primary condition", note: "Therapy targeted at depression, PTSD, ADHD, or substance use when anger is secondary to one of these." },
@@ -8524,7 +8524,7 @@ export const conditions: Condition[] = [
       "Prioritize consistent, adequate sleep, since sleep deprivation substantially lowers frustration tolerance",
       "Limit or avoid alcohol, which reduces inhibition and increases the likelihood of an outburst",
       "Build in regular physical activity as a healthy outlet for tension and stress",
-      "Use a planned 'time-out' — stepping away from a triggering situation briefly and safely — rather than staying in an escalating interaction",
+      "Use a planned 'time-out' (stepping away from a triggering situation briefly and safely) rather than staying in an escalating interaction",
       "Keep a simple anger log (trigger, intensity, response) to build awareness of your own pattern over time",
     ],
     prognosis:
@@ -8537,7 +8537,7 @@ export const conditions: Condition[] = [
       "Family environments that model calm conflict resolution rather than harsh discipline or unpredictable outbursts",
     ],
     familyGuidance:
-      "It helps to distinguish the person from the outburst — most people with significant anger difficulties feel genuine regret afterward and are not choosing to lose control. Avoid escalating a confrontation once you notice early warning signs; a calm, non-provoking response, or agreeing in advance on a 'time-out' signal, is more effective than arguing back. Support consistent engagement with anger-management counseling and treatment of any underlying condition, and consider joining family or couples sessions if the relationship has been significantly affected. If there is ever a risk of harm to you or others during an outburst, prioritize your own safety and seek help rather than trying to manage the situation alone.",
+      "It helps to distinguish the person from the outburst, most people with significant anger difficulties feel genuine regret afterward and are not choosing to lose control. Avoid escalating a confrontation once you notice early warning signs; a calm, non-provoking response, or agreeing in advance on a 'time-out' signal, is more effective than arguing back. Support consistent engagement with anger-management counseling and treatment of any underlying condition, and consider joining family or couples sessions if the relationship has been significantly affected. If there is ever a risk of harm to you or others during an outburst, prioritize your own safety and seek help rather than trying to manage the situation alone.",
     faqs: [
       {
         question: "Do I need to meet full criteria for IED to get anger management help?",
@@ -8547,7 +8547,7 @@ export const conditions: Condition[] = [
       {
         question: "Is IED the same as just having a bad temper?",
         answer:
-          "No. IED involves a specific, recurrent pattern of outbursts that are clearly out of proportion to the trigger, not premeditated, and cause real distress or consequences — a general 'short fuse' that doesn't reach this frequency or severity would not meet the diagnosis, though it can still benefit from anger management support.",
+          "No. IED involves a specific, recurrent pattern of outbursts that are clearly out of proportion to the trigger, not premeditated, and cause real distress or consequences, a general 'short fuse' that doesn't reach this frequency or severity would not meet the diagnosis, though it can still benefit from anger management support.",
       },
       {
         question: "Can depression cause anger instead of sadness?",
@@ -8562,12 +8562,12 @@ export const conditions: Condition[] = [
       {
         question: "Can alcohol make anger problems worse?",
         answer:
-          "Yes. Alcohol reduces inhibition and impairs the brain's capacity to regulate aggressive impulses, making outbursts more likely and often more severe — reducing or eliminating alcohol use is frequently an important part of treatment.",
+          "Yes. Alcohol reduces inhibition and impairs the brain's capacity to regulate aggressive impulses, making outbursts more likely and often more severe, reducing or eliminating alcohol use is frequently an important part of treatment.",
       },
       {
         question: "Should someone with anger problems avoid all conflict?",
         answer:
-          "No — the goal isn't to eliminate anger or avoid all conflict, since anger is a normal emotion. The goal is learning to recognize triggers early and respond in a controlled, proportionate way rather than through an impulsive outburst.",
+          "No, the goal isn't to eliminate anger or avoid all conflict, since anger is a normal emotion. The goal is learning to recognize triggers early and respond in a controlled, proportionate way rather than through an impulsive outburst.",
       },
       {
         question: "Can children or teenagers be diagnosed with IED?",
@@ -8582,7 +8582,7 @@ export const conditions: Condition[] = [
       {
         question: "What triggers anger outbursts in IED?",
         answer:
-          "Triggers are often minor, everyday frustrations, and the hallmark of IED is that the reaction is grossly out of proportion to the actual trigger — the outburst reflects a difficulty regulating the aggressive impulse itself, more than the severity of the provocation.",
+          "Triggers are often minor, everyday frustrations, and the hallmark of IED is that the reaction is grossly out of proportion to the actual trigger, the outburst reflects a difficulty regulating the aggressive impulse itself, more than the severity of the provocation.",
       },
       {
         question: "How long does anger management counseling take to work?",
@@ -8593,7 +8593,7 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "People with anger problems are just choosing to be violent or difficult.",
-        fact: "Significant anger difficulties, including IED, reflect a genuine difficulty regulating aggressive impulses, often layered on top of trauma, depression, ADHD, or other conditions — most people feel real regret afterward rather than having wanted the outburst to happen.",
+        fact: "Significant anger difficulties, including IED, reflect a genuine difficulty regulating aggressive impulses, often layered on top of trauma, depression, ADHD, or other conditions, most people feel real regret afterward rather than having wanted the outburst to happen.",
       },
       {
         myth: "Anger management is only for people who have been violent.",
@@ -8604,12 +8604,12 @@ export const conditions: Condition[] = [
         fact: "Venting anger through outbursts tends to reinforce the pattern rather than resolve it. Effective anger management instead teaches recognizing triggers early and responding with regulated, proportionate skills.",
       },
       {
-        myth: "Anger issues can't really be treated — it's just someone's personality.",
+        myth: "Anger issues can't really be treated, it's just someone's personality.",
         fact: "Anger difficulties, including IED, respond well to structured CBT-based counseling, with most people seeing meaningful improvement in outburst frequency and severity within weeks to months of consistent engagement.",
       },
     ],
     urgentCare:
-      "Seek immediate help if there is any risk of serious harm to yourself, a family member, or another person during an outburst — this may mean calling emergency services or removing yourself and others from the situation. Seek urgent psychiatric assessment if anger is accompanied by thoughts of harming yourself or someone else, or if outbursts are escalating in frequency or severity despite attempts to manage them.",
+      "Seek immediate help if there is any risk of serious harm to yourself, a family member, or another person during an outburst. This may mean calling emergency services or removing yourself and others from the situation. Seek urgent psychiatric assessment if anger is accompanied by thoughts of harming yourself or someone else, or if outbursts are escalating in frequency or severity despite attempts to manage them.",
     references: [
       "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR).",
       "World Health Organization. International Classification of Diseases, 11th Revision (ICD-11).",
@@ -8620,17 +8620,17 @@ export const conditions: Condition[] = [
   {
     slug: "depersonalization-derealization-disorder",
     doctorsApproach:
-      "Patients describing depersonalization almost always start by asking me if they're going crazy, and being able to tell them clearly — no, this is a recognized and treatable condition, not psychosis — is often the single most relieving thing that happens in the first session. From there, treatment focuses on reducing the fear and over-attention to the sensations themselves, since that fear is part of what keeps the episodes going, alongside grounding techniques for use in the moment. Where an underlying anxiety disorder, depression, or trauma history is present, which is common, treating that directly is usually central to real improvement.",
+      "Patients describing depersonalization almost always start by asking me if they're going crazy, and being able to tell them clearly (no, this is a recognized and treatable condition, not psychosis) is often the single most relieving thing that happens in the first session. From there, treatment focuses on reducing the fear and over-attention to the sensations themselves, since that fear is part of what keeps the episodes going, alongside grounding techniques for use in the moment. Where an underlying anxiety disorder, depression, or trauma history is present, which is common, treating that directly is usually central to real improvement.",
     title: "Depersonalization-Derealization Disorder",
     category: "Dissociative Disorders",
     shortDescription:
-      "Persistent or recurring episodes of feeling detached from your own thoughts, body, or surroundings, as though observing yourself from outside or living in a dream — frightening but not a sign of 'going crazy,' and genuinely treatable.",
+      "Persistent or recurring episodes of feeling detached from your own thoughts, body, or surroundings, as though observing yourself from outside or living in a dream, frightening but not a sign of 'going crazy,' and genuinely treatable.",
     overview:
-      "Depersonalization-Derealization Disorder involves persistent or recurrent episodes of depersonalization (feeling detached from, or like an outside observer of, your own thoughts, feelings, body, or actions), derealization (feeling that your surroundings are unreal, dreamlike, foggy, or visually distorted), or both. Throughout these episodes, reality testing stays intact — the person knows, even while it's happening, that the experience is a feeling rather than an actual change in reality. This is a crucial and reassuring distinguishing feature from psychosis. The experience is often deeply unsettling, and many people fear they are 'going crazy,' developing a serious brain condition, or losing touch with reality permanently — none of which is what is actually happening. With the right assessment and treatment, this condition responds well, and understanding what is happening physiologically is itself often a meaningful first step toward feeling less afraid of the symptoms.",
+      "Depersonalization-Derealization Disorder involves persistent or recurrent episodes of depersonalization (feeling detached from, or like an outside observer of, your own thoughts, feelings, body, or actions), derealization (feeling that your surroundings are unreal, dreamlike, foggy, or visually distorted), or both. Throughout these episodes, reality testing stays intact, the person knows, even while it's happening, that the experience is a feeling rather than an actual change in reality. This is a crucial and reassuring distinguishing feature from psychosis. The experience is often deeply unsettling, and many people fear they are 'going crazy,' developing a serious brain condition, or losing touch with reality permanently, none of which is what is actually happening. With the right assessment and treatment, this condition responds well, and understanding what is happening physiologically is itself often a meaningful first step toward feeling less afraid of the symptoms.",
     definition:
-      "The disorder is defined by persistent or recurrent episodes of depersonalization, derealization, or both. During these episodes, reality testing remains intact — insight is preserved throughout. The symptoms cause clinically significant distress or impairment in social, occupational, or other important areas of functioning, are not attributable to the physiological effects of a substance or another medical condition (such as a seizure disorder), and are not better explained by another mental disorder such as schizophrenia, panic disorder, major depressive disorder, PTSD, or another dissociative disorder.",
+      "The disorder is defined by persistent or recurrent episodes of depersonalization, derealization, or both. During these episodes, reality testing remains intact, insight is preserved throughout. The symptoms cause clinically significant distress or impairment in social, occupational, or other important areas of functioning, are not attributable to the physiological effects of a substance or another medical condition (such as a seizure disorder), and are not better explained by another mental disorder such as schizophrenia, panic disorder, major depressive disorder, PTSD, or another dissociative disorder.",
     causes:
-      "The disorder often develops in the context of severe stress, trauma (including childhood emotional abuse or neglect), panic attacks, or significant sleep deprivation, and can also emerge without an identifiable trigger. It is understood as a protective, if unwanted, response of the brain's stress and threat systems — a kind of psychological 'circuit breaker' that creates emotional distance from overwhelming experience. Substances, particularly cannabis, hallucinogens, and, in some people, high doses of caffeine or certain other substances, can trigger depersonalization/derealization episodes, and these substance-induced states are common and important to identify separately, since they are managed by addressing the substance use itself.",
+      "The disorder often develops in the context of severe stress, trauma (including childhood emotional abuse or neglect), panic attacks, or significant sleep deprivation, and can also emerge without an identifiable trigger. It is understood as a protective, if unwanted, response of the brain's stress and threat systems, a kind of psychological 'circuit breaker' that creates emotional distance from overwhelming experience. Substances, particularly cannabis, hallucinogens, and, in some people, high doses of caffeine or certain other substances, can trigger depersonalization/derealization episodes, and these substance-induced states are common and important to identify separately, since they are managed by addressing the substance use itself.",
     riskFactors: [
       "History of significant trauma, particularly childhood emotional abuse or neglect",
       "Co-occurring anxiety disorders, especially panic disorder",
@@ -8641,13 +8641,13 @@ export const conditions: Condition[] = [
       "A tendency toward high anxiety sensitivity or a strongly introspective, self-monitoring cognitive style",
     ],
     brainMechanisms:
-      "Depersonalization and derealization are thought to arise from a kind of protective 'dampening' of the brain's normal emotional processing, involving reduced activity in the amygdala and limbic emotional circuits alongside increased activity in the prefrontal cortex regions responsible for cognitive control and self-monitoring. This altered balance is thought to blunt the felt intensity of emotional and sensory experience, producing the characteristic sense of detachment, while explicitly leaving intact the cognitive systems responsible for reality testing — which is exactly why insight remains preserved even during an episode. This is a genuine, measurable shift in brain function, not a sign of psychosis or a 'break' from reality.",
+      "Depersonalization and derealization are thought to arise from a kind of protective 'dampening' of the brain's normal emotional processing, involving reduced activity in the amygdala and limbic emotional circuits alongside increased activity in the prefrontal cortex regions responsible for cognitive control and self-monitoring. This altered balance is thought to blunt the felt intensity of emotional and sensory experience, producing the characteristic sense of detachment, while explicitly leaving intact the cognitive systems responsible for reality testing, which is exactly why insight remains preserved even during an episode. This is a genuine, measurable shift in brain function, not a sign of psychosis or a 'break' from reality.",
     symptoms: [
       "Feeling detached from your own thoughts, feelings, body, or actions, as though observing yourself from outside or watching a movie of your own life",
       "A sense of being emotionally numb or that your own voice or movements don't feel like they belong to you",
       "Surroundings feeling unreal, dreamlike, foggy, lifeless, or visually distorted (derealization)",
       "A sense of altered distance, size, or clarity of objects and people around you",
-      "Time feeling distorted — too fast, too slow, or somehow disconnected",
+      "Time feeling distorted, too fast, too slow, or somehow disconnected",
       "Preserved awareness throughout that this is a subjective feeling, not an actual change in reality",
       "Significant distress, anxiety, or fear about the experience itself, including fear of 'going crazy' or of permanent brain damage",
       "Episodes that can last minutes, hours, or in some cases persist almost continuously",
@@ -8662,9 +8662,9 @@ export const conditions: Condition[] = [
     differentialDiagnosis: [
       { name: "Panic Disorder", note: "Depersonalization/derealization frequently occurs during panic attacks; the separate diagnosis applies when these experiences are persistent or recurrent independent of, or beyond, discrete panic episodes." },
       { name: "PTSD", note: "Dissociative symptoms, including depersonalization and derealization, are a recognized specifier within PTSD and should be assessed alongside trauma history and other PTSD symptoms." },
-      { name: "Psychotic disorders", note: "A key distinguishing feature is that reality testing remains fully intact in depersonalization-derealization disorder — the person knows the experience is a feeling, not an actual change in reality, unlike in psychosis." },
+      { name: "Psychotic disorders", note: "A key distinguishing feature is that reality testing remains fully intact in depersonalization-derealization disorder, the person knows the experience is a feeling, not an actual change in reality, unlike in psychosis." },
       { name: "Substance intoxication or withdrawal", note: "Cannabis and hallucinogens in particular can produce depersonalization/derealization; a clear temporal link to use points toward a substance-induced cause rather than the primary disorder." },
-      { name: "Seizure disorders, particularly temporal lobe epilepsy", note: "Can produce brief episodes of altered perception or unreality; these tend to be much briefer, stereotyped, and may include other seizure features — neurological evaluation is warranted if this is suspected." },
+      { name: "Seizure disorders, particularly temporal lobe epilepsy", note: "Can produce brief episodes of altered perception or unreality; these tend to be much briefer, stereotyped, and may include other seizure features, neurological evaluation is warranted if this is suspected." },
       { name: "Migraine", note: "Some people experience depersonalization or derealization-like sensations as part of migraine aura; the relationship to headache and other migraine features helps distinguish this." },
       { name: "Major Depressive Disorder", note: "Emotional numbing in depression can resemble depersonalization, though depersonalization-derealization disorder involves the more specific sense of detachment or unreality described above." },
     ],
@@ -8676,14 +8676,14 @@ export const conditions: Condition[] = [
       "Use of a validated tool such as the Cambridge Depersonalization Scale to assess severity where helpful",
     ],
     treatmentOverview:
-      "The first, genuinely therapeutic step is often simply a clear, validating explanation of what depersonalization and derealization are and are not — many people feel considerable relief just from understanding that this is a recognized, treatable condition and not a sign of psychosis or permanent damage. Psychotherapy, particularly CBT adapted for dissociative symptoms, is the primary evidence-based treatment, focusing on reducing the fear and catastrophic interpretation of the symptoms (which paradoxically tends to worsen and prolong them), alongside grounding techniques to reduce episode intensity in the moment. Where the condition is secondary to an underlying anxiety disorder, depression, or trauma, treating that underlying condition is central to recovery.",
+      "The first, genuinely therapeutic step is often simply a clear, validating explanation of what depersonalization and derealization are and are not, many people feel considerable relief just from understanding that this is a recognized, treatable condition and not a sign of psychosis or permanent damage. Psychotherapy, particularly CBT adapted for dissociative symptoms, is the primary evidence-based treatment, focusing on reducing the fear and catastrophic interpretation of the symptoms (which paradoxically tends to worsen and prolong them), alongside grounding techniques to reduce episode intensity in the moment. Where the condition is secondary to an underlying anxiety disorder, depression, or trauma, treating that underlying condition is central to recovery.",
     medications: [
       { name: "No medication is specifically approved for the core disorder", note: "Medication is not the primary treatment, but SSRIs or other agents may help when there is significant co-occurring anxiety, depression, or PTSD." },
       { name: "Lamotrigine", note: "Has some evidence as an add-on treatment in persistent cases, used under specialist psychiatric guidance." },
     ],
     psychotherapy: [
       { name: "Cognitive Behavioral Therapy (CBT) adapted for dissociative symptoms", note: "Addresses catastrophic fears about the symptoms ('I'm going crazy,' 'my brain is damaged') and reduces the anxious hypervigilance to the sensations that tends to prolong them." },
-      { name: "Grounding techniques", note: "Practical, in-the-moment strategies — engaging the senses (naming what you see, hear, and touch) — to reduce the intensity of an episode and reconnect with the present." },
+      { name: "Grounding techniques", note: "Practical, in-the-moment strategies, engaging the senses (naming what you see, hear, and touch), to reduce the intensity of an episode and reconnect with the present." },
       { name: "Trauma-focused therapy", note: "Where a trauma history is a significant contributor, therapies such as trauma-focused CBT or EMDR address the underlying trauma directly." },
       { name: "Treatment of underlying anxiety or depression", note: "Since depersonalization-derealization disorder very often occurs alongside, or secondary to, panic disorder, generalized anxiety, or depression." },
     ],
@@ -8704,12 +8704,12 @@ export const conditions: Condition[] = [
       "Prompt, accurate psychoeducation after a first episode to reduce the anxious hypervigilance that can otherwise prolong and worsen the pattern",
     ],
     familyGuidance:
-      "Understand that what the person is describing is a real, recognized, and treatable experience — not psychosis, and not something they are imagining or exaggerating. Reassure them calmly that this does not mean they are 'going crazy' or that something catastrophic is happening to their brain, since fear about the symptom itself tends to make it worse. Support engagement with therapy and grounding techniques, encourage continued participation in normal daily activities rather than withdrawal, and be patient, since improvement is often gradual.",
+      "Understand that what the person is describing is a real, recognized, and treatable experience, not psychosis, and not something they are imagining or exaggerating. Reassure them calmly that this does not mean they are 'going crazy' or that something catastrophic is happening to their brain, since fear about the symptom itself tends to make it worse. Support engagement with therapy and grounding techniques, encourage continued participation in normal daily activities rather than withdrawal, and be patient, since improvement is often gradual.",
     faqs: [
       {
         question: "Does depersonalization mean I'm developing psychosis or schizophrenia?",
         answer:
-          "No. A key feature of depersonalization-derealization disorder is that reality testing stays fully intact throughout — you know the experience is a feeling, not an actual change in reality. This is fundamentally different from psychosis, where that awareness is lost.",
+          "No. A key feature of depersonalization-derealization disorder is that reality testing stays fully intact throughout. You know the experience is a feeling, not an actual change in reality. This is fundamentally different from psychosis, where that awareness is lost.",
       },
       {
         question: "Am I going crazy or losing my mind?",
@@ -8719,12 +8719,12 @@ export const conditions: Condition[] = [
       {
         question: "Is this permanent brain damage?",
         answer:
-          "No. Depersonalization-derealization disorder involves a functional shift in how the brain processes emotional and sensory information, not structural damage, and it is genuinely treatable — many people see significant improvement or full remission with appropriate treatment.",
+          "No. Depersonalization-derealization disorder involves a functional shift in how the brain processes emotional and sensory information, not structural damage, and it is genuinely treatable, many people see significant improvement or full remission with appropriate treatment.",
       },
       {
         question: "Why do I feel like I'm in a dream or watching myself from outside?",
         answer:
-          "This reflects altered activity in brain circuits that generate the normal, automatic sense of emotional immediacy and ownership over your thoughts and body — a genuine, measurable shift in brain function that produces the characteristic sense of detachment or unreality.",
+          "This reflects altered activity in brain circuits that generate the normal, automatic sense of emotional immediacy and ownership over your thoughts and body, a genuine, measurable shift in brain function that produces the characteristic sense of detachment or unreality.",
       },
       {
         question: "Can anxiety or panic attacks cause this?",
@@ -8739,12 +8739,12 @@ export const conditions: Condition[] = [
       {
         question: "How long do depersonalization episodes usually last?",
         answer:
-          "This varies considerably — episodes can last minutes, hours, or in some people persist almost continuously over a longer period. Treatment focuses on reducing both the frequency and intensity of episodes and the distress they cause.",
+          "This varies considerably, episodes can last minutes, hours, or in some people persist almost continuously over a longer period. Treatment focuses on reducing both the frequency and intensity of episodes and the distress they cause.",
       },
       {
         question: "Will grounding techniques actually help during an episode?",
         answer:
-          "Yes, for many people. Deliberately engaging your senses — naming what you can see, hear, and physically feel — helps reconnect attention with the present moment and can meaningfully reduce the intensity of an episode while it's happening.",
+          "Yes, for many people. Deliberately engaging your senses (naming what you can see, hear, and physically feel) helps reconnect attention with the present moment and can meaningfully reduce the intensity of an episode while it's happening.",
       },
       {
         question: "Can depersonalization-derealization disorder be fully treated?",
@@ -8754,20 +8754,20 @@ export const conditions: Condition[] = [
       {
         question: "Should I get a brain scan or EEG for this?",
         answer:
-          "Not routinely, but your doctor may recommend neurological evaluation, including EEG, if your history suggests a seizure disorder or another medical cause needs to be excluded — this is a normal, careful part of a thorough assessment, not a sign that something is necessarily medically wrong.",
+          "Not routinely, but your doctor may recommend neurological evaluation, including EEG, if your history suggests a seizure disorder or another medical cause needs to be excluded. This is a normal, careful part of a thorough assessment, not a sign that something is necessarily medically wrong.",
       },
     ],
     mythsVsFacts: [
       {
         myth: "Feeling detached from yourself or your surroundings means you're psychotic.",
-        fact: "In depersonalization-derealization disorder, reality testing remains fully intact — you know the experience is a feeling, not an actual change in reality. This is fundamentally different from psychosis.",
+        fact: "In depersonalization-derealization disorder, reality testing remains fully intact. You know the experience is a feeling, not an actual change in reality. This is fundamentally different from psychosis.",
       },
       {
         myth: "This is a sign of serious, permanent brain damage.",
         fact: "The condition reflects a functional shift in brain activity, not structural damage, and responds well to treatment, with many people achieving significant improvement or full remission.",
       },
       {
-        myth: "There's nothing that can be done about it — you just have to wait it out.",
+        myth: "There's nothing that can be done about it. You just have to wait it out.",
         fact: "CBT adapted for dissociative symptoms, grounding techniques, and treatment of underlying anxiety, depression, or trauma are effective, evidence-based treatments that meaningfully reduce both frequency and distress.",
       },
       {
@@ -8776,7 +8776,7 @@ export const conditions: Condition[] = [
       },
     ],
     urgentCare:
-      "Seek prompt medical evaluation if episodes are accompanied by other neurological symptoms — such as loss of consciousness, convulsions, or focal weakness — since these warrant assessment for a seizure disorder or another medical cause rather than being assumed to be dissociative. Seek urgent psychiatric evaluation if the distress associated with these symptoms is accompanied by thoughts of self-harm or suicide, or if the symptoms are markedly worsening or becoming continuous.",
+      "Seek prompt medical evaluation if episodes are accompanied by other neurological symptoms (such as loss of consciousness, convulsions, or focal weakness) since these warrant assessment for a seizure disorder or another medical cause rather than being assumed to be dissociative. Seek urgent psychiatric evaluation if the distress associated with these symptoms is accompanied by thoughts of self-harm or suicide, or if the symptoms are markedly worsening or becoming continuous.",
     references: [
       "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR).",
       "World Health Organization. International Classification of Diseases, 11th Revision (ICD-11).",
@@ -8787,18 +8787,18 @@ export const conditions: Condition[] = [
   {
     slug: "migraine-and-headache-disorders",
     doctorsApproach:
-      "Because migraine and mood so often travel together, I frequently end up managing headache prevention alongside anxiety or depression treatment rather than treating them as separate problems — amitriptyline, for instance, is something I prescribe at headache-appropriate doses while also watching how it affects mood and sleep. I coordinate closely with a neurologist for acute treatment and any physical work-up, while my part focuses on stress-management, relaxation training, and treating any coexisting mood or anxiety disorder, since all of these measurably reduce headache frequency on their own. I also watch carefully for medication-overuse patterns, since that can quietly turn an occasional headache into a daily one.",
+      "Because migraine and mood so often travel together, I frequently end up managing headache prevention alongside anxiety or depression treatment rather than treating them as separate problems, amitriptyline, for instance, is something I prescribe at headache-appropriate doses while also watching how it affects mood and sleep. I coordinate closely with a neurologist for acute treatment and any physical work-up, while my part focuses on stress-management, relaxation training, and treating any coexisting mood or anxiety disorder, since all of these measurably reduce headache frequency on their own. I also watch carefully for medication-overuse patterns, since that can quietly turn an occasional headache into a daily one.",
     title: "Migraine & Tension-Type Headache",
     category: "Headache Disorders",
     titleSuffix: "Causes, Triggers, Stress Links & Treatment",
     shortDescription:
-      "Recurrent migraine and tension-type headache, with a focus on the strong bidirectional link to stress, anxiety and depression, and the psychiatric treatments — including several medications also used for mood and anxiety — that reduce frequency and severity.",
+      "Recurrent migraine and tension-type headache, with a focus on the strong bidirectional link to stress, anxiety and depression, and the psychiatric treatments (including several medications also used for mood and anxiety) that reduce frequency and severity.",
     overview:
-      "Migraine and tension-type headache are primarily neurological conditions, and their initial diagnosis and work-up belong with a neurologist or general physician, especially when headaches are new, changing in pattern, or accompanied by any warning sign. At the same time, headache disorders and psychiatric conditions overlap heavily: chronic stress, anxiety and depression are among the strongest known triggers and aggravating factors for both migraine and tension-type headache, the relationship runs in both directions (frequent headache also increases the risk of developing anxiety and depression over time), sleep disruption and muscle tension link the two closely, and several of the best-evidenced preventive medications for migraine — including certain tricyclic antidepressants and anticonvulsants — are medications a psychiatrist prescribes and monitors routinely. This page focuses on that overlap: recognizing when headache has a significant stress or psychiatric component, what a psychiatrist can and cannot appropriately manage, and evidence-based psychological and lifestyle approaches that reduce headache frequency and severity, alongside close coordination with neurology or general medicine for the physical work-up and any headache with warning features.",
+      "Migraine and tension-type headache are primarily neurological conditions, and their initial diagnosis and work-up belong with a neurologist or general physician, especially when headaches are new, changing in pattern, or accompanied by any warning sign. At the same time, headache disorders and psychiatric conditions overlap heavily: chronic stress, anxiety and depression are among the strongest known triggers and aggravating factors for both migraine and tension-type headache, the relationship runs in both directions (frequent headache also increases the risk of developing anxiety and depression over time), sleep disruption and muscle tension link the two closely, and several of the best-evidenced preventive medications for migraine (including certain tricyclic antidepressants and anticonvulsants) are medications a psychiatrist prescribes and monitors routinely. This page focuses on that overlap: recognizing when headache has a significant stress or psychiatric component, what a psychiatrist can and cannot appropriately manage, and evidence-based psychological and lifestyle approaches that reduce headache frequency and severity, alongside close coordination with neurology or general medicine for the physical work-up and any headache with warning features.",
     definition:
       "Migraine is a primary headache disorder typically presenting as recurrent moderate-to-severe, often one-sided, throbbing headache attacks lasting 4–72 hours if untreated, commonly accompanied by nausea, vomiting, and sensitivity to light and sound, sometimes preceded by an aura of visual or sensory disturbance. Tension-type headache is typically a bilateral, pressing or tightening, mild-to-moderate headache without the nausea, light/sound sensitivity or functional disability seen in migraine, though it can still be frequent and disabling when chronic (occurring 15 or more days a month). Both are diagnosed clinically, based on headache pattern and the exclusion of secondary causes, rather than by a single test.",
     causes:
-      "Migraine involves genetic vulnerability interacting with changes in brainstem and trigeminovascular pathway activity, with well-recognized triggers including stress (both during a stressful period and, characteristically, in the let-down period right after it), irregular sleep, skipped meals, dehydration, hormonal changes, certain foods or alcohol, and sensory stimuli such as bright light or strong smells. Tension-type headache is strongly linked to muscular tension in the head, neck and shoulders, psychological stress, poor posture, and disrupted sleep. In both conditions, anxiety and depression can lower the threshold for an attack, and frequent pain itself becomes a chronic stressor that worsens mood — a cycle that benefits from being addressed on both fronts at once rather than treating either the headache or the mood symptoms in isolation.",
+      "Migraine involves genetic vulnerability interacting with changes in brainstem and trigeminovascular pathway activity, with well-recognized triggers including stress (both during a stressful period and, characteristically, in the let-down period right after it), irregular sleep, skipped meals, dehydration, hormonal changes, certain foods or alcohol, and sensory stimuli such as bright light or strong smells. Tension-type headache is strongly linked to muscular tension in the head, neck and shoulders, psychological stress, poor posture, and disrupted sleep. In both conditions, anxiety and depression can lower the threshold for an attack, and frequent pain itself becomes a chronic stressor that worsens mood, a cycle that benefits from being addressed on both fronts at once rather than treating either the headache or the mood symptoms in isolation.",
     riskFactors: [
       "Family history of migraine",
       "Female sex (migraine is roughly two to three times more common in women, particularly related to hormonal fluctuation)",
@@ -8810,12 +8810,12 @@ export const conditions: Condition[] = [
       "Hormonal changes, including the menstrual cycle, pregnancy, and menopause",
     ],
     brainMechanisms:
-      "Migraine involves episodic dysfunction of brainstem pathways that normally regulate sensory processing, with activation of the trigeminovascular system leading to the release of inflammatory neuropeptides (including CGRP) around blood vessels in the meninges, producing the throbbing pain and associated sensory sensitivity. Central sensitization — where pain-processing neurons become progressively more reactive — helps explain why frequent attacks tend to become more frequent and treatment-resistant over time, and why prompt, adequate treatment of individual attacks matters. Tension-type headache is thought to involve a combination of peripheral muscular tenderness and, in chronic cases, similar central sensitization of pain pathways. The same serotonergic and noradrenergic systems implicated in mood and anxiety regulation are also involved in the brain's pain-modulating pathways, which is part of why antidepressant medications can reduce headache frequency independent of any effect on mood.",
+      "Migraine involves episodic dysfunction of brainstem pathways that normally regulate sensory processing, with activation of the trigeminovascular system leading to the release of inflammatory neuropeptides (including CGRP) around blood vessels in the meninges, producing the throbbing pain and associated sensory sensitivity. Central sensitization (where pain-processing neurons become progressively more reactive) helps explain why frequent attacks tend to become more frequent and treatment-resistant over time, and why prompt, adequate treatment of individual attacks matters. Tension-type headache is thought to involve a combination of peripheral muscular tenderness and, in chronic cases, similar central sensitization of pain pathways. The same serotonergic and noradrenergic systems implicated in mood and anxiety regulation are also involved in the brain's pain-modulating pathways, which is part of why antidepressant medications can reduce headache frequency independent of any effect on mood.",
     symptoms: [
       "Migraine: moderate-to-severe, often one-sided, throbbing headache lasting hours to a few days",
       "Nausea, vomiting, or loss of appetite during a migraine attack",
       "Sensitivity to light (photophobia) and sound (phonophobia) during a migraine attack",
-      "An aura — visual disturbances (zigzag lines, flashing lights, blind spots) or sensory/speech changes — in some people, usually before the headache",
+      "An aura, visual disturbances (zigzag lines, flashing lights, blind spots) or sensory/speech changes, in some people, usually before the headache",
       "Migraine worsened by routine physical activity",
       "Tension-type headache: bilateral, pressing or tightening, mild-to-moderate pain without significant nausea or light/sound sensitivity",
       "Neck and shoulder muscle tenderness, often alongside tension-type headache",
@@ -8829,16 +8829,16 @@ export const conditions: Condition[] = [
     ],
     differentialDiagnosis: [
       { name: "Medication-overuse headache", note: "Frequent use of acute pain relief (including simple analgesics, triptans, or combination painkillers) can itself perpetuate near-daily headache; identifying and addressing overuse is essential before other treatment can work." },
-      { name: "Cluster headache and other trigeminal autonomic cephalalgias", note: "Severe, strictly one-sided pain with prominent eye tearing, redness or nasal symptoms and a pattern of short, clustered attacks — a distinct diagnosis needing specific treatment." },
+      { name: "Cluster headache and other trigeminal autonomic cephalalgias", note: "Severe, strictly one-sided pain with prominent eye tearing, redness or nasal symptoms and a pattern of short, clustered attacks, a distinct diagnosis needing specific treatment." },
       { name: "Secondary headache (raised intracranial pressure, vascular event, infection, giant cell arteritis)", note: "Sudden ('thunderclap') onset, new headache after age 50, headache with fever/neck stiffness, new neurological signs, or a changed pattern requires urgent medical evaluation to exclude a dangerous secondary cause." },
-      { name: "Cervicogenic headache", note: "Headache referred from neck joint or muscle pathology, often with restricted neck movement — may overlap with or mimic tension-type headache." },
+      { name: "Cervicogenic headache", note: "Headache referred from neck joint or muscle pathology, often with restricted neck movement, may overlap with or mimic tension-type headache." },
       { name: "Depression and anxiety presenting with headache", note: "Headache can be a prominent somatic symptom of an underlying mood or anxiety disorder; the headache and the mood symptoms are then treated as one connected clinical picture rather than two separate problems." },
     ],
     investigations: [
       "Detailed headache history is the primary basis for diagnosis: onset, frequency, duration, location, quality, triggers, associated symptoms and response to previous treatment",
       "A headache diary tracking frequency, severity, triggers, medication use and menstrual correlation, kept for several weeks, meaningfully improves diagnosis and treatment planning",
       "Neurological examination to check for any findings suggesting a secondary cause",
-      "Neuroimaging (MRI or CT) is not routinely needed for typical migraine or tension-type headache, but is indicated for red-flag features — sudden severe onset, new headache after age 50, abnormal neurological findings, headache with fever or neck stiffness, or a significant change in headache pattern — and should be arranged through a neurologist or physician",
+      "Neuroimaging (MRI or CT) is not routinely needed for typical migraine or tension-type headache, but is indicated for red-flag features (sudden severe onset, new headache after age 50, abnormal neurological findings, headache with fever or neck stiffness, or a significant change in headache pattern) and should be arranged through a neurologist or physician",
       "Screening for anxiety, depression and sleep disturbance, given how commonly these coexist with and aggravate frequent headache",
     ],
     treatmentOverview:
@@ -8846,7 +8846,7 @@ export const conditions: Condition[] = [
     medications: [
       { name: "Amitriptyline (tricyclic antidepressant)", note: "One of the best-evidenced preventive medications for both migraine and chronic tension-type headache, typically used at lower doses than for depression; a psychiatrist is well placed to prescribe and monitor this." },
       { name: "Topiramate or sodium valproate (anticonvulsants)", note: "Evidence-based migraine-preventive options, also used in psychiatric practice as mood stabilizers; require individualized assessment of tolerability and, for valproate, are avoided in pregnancy." },
-      { name: "Propranolol (beta-blocker)", note: "A first-line migraine preventive that is also sometimes used for physical symptoms of anxiety, making it a useful option when the two coexist — prescribing requires review of cardiac and respiratory history." },
+      { name: "Propranolol (beta-blocker)", note: "A first-line migraine preventive that is also sometimes used for physical symptoms of anxiety, making it a useful option when the two coexist, prescribing requires review of cardiac and respiratory history." },
       { name: "SSRIs or SNRIs", note: "Not primary headache-preventive agents, but appropriate when significant coexisting depression or anxiety is driving or worsening headache frequency." },
       { name: "Acute treatments (simple analgesics, triptans, anti-nausea medication)", note: "Directed by a neurologist or physician; a psychiatrist's role is to help monitor for medication-overuse patterns rather than to initiate these." },
     ],
@@ -8857,7 +8857,7 @@ export const conditions: Condition[] = [
       { name: "Treatment of coexisting anxiety or depression", note: "When present, treating the coexisting mood or anxiety disorder directly often reduces headache frequency and severity as well." },
     ],
     lifestyleAdvice: [
-      "Keep a consistent sleep schedule — both too little and irregular sleep are common migraine triggers",
+      "Keep a consistent sleep schedule, both too little and irregular sleep are common migraine triggers",
       "Eat regular meals and stay well hydrated; do not skip meals",
       "Keep caffeine intake consistent day to day rather than fluctuating, since both excess intake and withdrawal can trigger headache",
       "Track personal triggers with a headache diary rather than assuming generic triggers apply",
@@ -8876,7 +8876,7 @@ export const conditions: Condition[] = [
       "Starting preventive medication or structured behavioral treatment when headaches are frequent enough to affect daily functioning, rather than waiting for a crisis point",
     ],
     familyGuidance:
-      "Family members can help by taking headache pain seriously rather than dismissing it as minor or 'just stress,' since frequent migraine can be genuinely disabling. Supporting a predictable sleep and meal routine, reducing pressure during a known high-stress period, and encouraging use of a headache diary are practical, low-cost ways to help. If headache and mood symptoms are both present, encouraging treatment for both together — rather than treating them as separate, competing problems — generally leads to better outcomes.",
+      "Family members can help by taking headache pain seriously rather than dismissing it as minor or 'just stress,' since frequent migraine can be genuinely disabling. Supporting a predictable sleep and meal routine, reducing pressure during a known high-stress period, and encouraging use of a headache diary are practical, low-cost ways to help. If headache and mood symptoms are both present, encouraging treatment for both together (rather than treating them as separate, competing problems) generally leads to better outcomes.",
     faqs: [
       {
         question: "Is migraine a psychiatric condition?",
@@ -8891,22 +8891,22 @@ export const conditions: Condition[] = [
       {
         question: "Why would a psychiatrist prescribe medication for headache?",
         answer:
-          "Several of the best-evidenced preventive medications for migraine and chronic tension-type headache — including amitriptyline, topiramate and propranolol — are medications psychiatrists prescribe routinely for mood and anxiety conditions, so a psychiatrist is often well placed to manage this overlap, especially when depression or anxiety coexist.",
+          "Several of the best-evidenced preventive medications for migraine and chronic tension-type headache (including amitriptyline, topiramate and propranolol) are medications psychiatrists prescribe routinely for mood and anxiety conditions, so a psychiatrist is often well placed to manage this overlap, especially when depression or anxiety coexist.",
       },
       {
         question: "When should I see a neurologist instead of, or in addition to, a psychiatrist?",
         answer:
-          "See a neurologist or seek urgent medical care for any new, sudden ('thunderclap'), or rapidly worsening headache, headache with fever or neck stiffness, new weakness, vision or speech changes, or a new headache pattern after age 50 — these need physical evaluation and should not be assumed to be stress-related.",
+          "See a neurologist or seek urgent medical care for any new, sudden ('thunderclap'), or rapidly worsening headache, headache with fever or neck stiffness, new weakness, vision or speech changes, or a new headache pattern after age 50. These need physical evaluation and should not be assumed to be stress-related.",
       },
       {
         question: "Can headache cause anxiety or depression, not just the other way around?",
         answer:
-          "Yes, the relationship runs both ways — living with frequent, unpredictable headache pain is itself a significant stressor and is linked to a higher risk of developing anxiety and depression over time, which is why addressing both together tends to work better than treating either alone.",
+          "Yes, the relationship runs both ways, living with frequent, unpredictable headache pain is itself a significant stressor and is linked to a higher risk of developing anxiety and depression over time, which is why addressing both together tends to work better than treating either alone.",
       },
       {
         question: "Is it safe to take painkillers every day for frequent headaches?",
         answer:
-          "No — frequent use of acute pain medication (including simple analgesics and migraine-specific drugs) can itself cause medication-overuse headache, creating a cycle of near-daily pain. If you are using pain medication more than a couple of days a week, this should be discussed with a clinician.",
+          "No, frequent use of acute pain medication (including simple analgesics and migraine-specific drugs) can itself cause medication-overuse headache, creating a cycle of near-daily pain. If you are using pain medication more than a couple of days a week, this should be discussed with a clinician.",
       },
       {
         question: "Do relaxation techniques and therapy actually help migraine, or only medication?",
@@ -8916,13 +8916,13 @@ export const conditions: Condition[] = [
       {
         question: "Who is the best neurologist in Kathmandu for migraine?",
         answer:
-          "Dr. Kushal Kharel is a psychiatrist, not a neurologist, and doesn't claim to be one — for the initial diagnosis and physical work-up of migraine or headache, a neurologist is the right first point of contact, particularly for new, severe or unusual headache patterns. Where stress, anxiety or depression are clearly tangled up with frequent migraine or tension-type headache, or where an accurate psychiatric assessment would help alongside neurological care, that overlap is where a psychiatrist's involvement genuinely adds value — often working alongside, not instead of, a neurologist.",
+          "Dr. Kushal Kharel is a psychiatrist, not a neurologist, and doesn't claim to be one, for the initial diagnosis and physical work-up of migraine or headache, a neurologist is the right first point of contact, particularly for new, severe or unusual headache patterns. Where stress, anxiety or depression are clearly tangled up with frequent migraine or tension-type headache, or where an accurate psychiatric assessment would help alongside neurological care, that overlap is where a psychiatrist's involvement genuinely adds value, often working alongside, not instead of, a neurologist.",
       },
     ],
     mythsVsFacts: [
       {
         myth: "Migraine is just a bad headache and not a real medical condition.",
-        fact: "Migraine is a well-defined neurological disorder with a distinct biological basis, recognized diagnostic criteria, and evidence-based treatment — it is not simply a severe version of an ordinary headache.",
+        fact: "Migraine is a well-defined neurological disorder with a distinct biological basis, recognized diagnostic criteria, and evidence-based treatment. It is not simply a severe version of an ordinary headache.",
       },
       {
         myth: "If stress triggers your migraines, it means the problem is 'all in your head' psychologically rather than physical.",
@@ -8930,7 +8930,7 @@ export const conditions: Condition[] = [
       },
       {
         myth: "You should just push through and take more painkillers when headaches get more frequent.",
-        fact: "Increasing use of acute pain medication for frequent headache can itself cause medication-overuse headache, worsening the underlying pattern rather than fixing it — frequent headache needs a preventive plan, not just more acute treatment.",
+        fact: "Increasing use of acute pain medication for frequent headache can itself cause medication-overuse headache, worsening the underlying pattern rather than fixing it, frequent headache needs a preventive plan, not just more acute treatment.",
       },
       {
         myth: "Antidepressant or anti-seizure medication prescribed for migraine means the doctor thinks it's 'a mental problem.'",
@@ -8938,7 +8938,7 @@ export const conditions: Condition[] = [
       },
     ],
     urgentCare:
-      "Seek urgent medical care for a sudden, severe ('thunderclap') headache unlike any before, headache with fever, neck stiffness or rash, headache with new weakness, numbness, confusion, vision loss or difficulty speaking, headache following a head injury, or a new headache pattern after age 50 — these require prompt neurological or emergency evaluation and should not be assumed to be migraine, tension-type headache, or stress-related.",
+      "Seek urgent medical care for a sudden, severe ('thunderclap') headache unlike any before, headache with fever, neck stiffness or rash, headache with new weakness, numbness, confusion, vision loss or difficulty speaking, headache following a head injury, or a new headache pattern after age 50. These require prompt neurological or emergency evaluation and should not be assumed to be migraine, tension-type headache, or stress-related.",
     references: [
       "International Headache Society. International Classification of Headache Disorders, 3rd Edition (ICHD-3).",
       "National Institute for Health and Care Excellence (NICE). Headaches in over 16s: diagnosis and management.",
@@ -8950,18 +8950,18 @@ export const conditions: Condition[] = [
   {
     slug: "major-neurocognitive-disorder-dementia",
     doctorsApproach:
-      "With dementia, one of my most important conversations happens early, while the person can still take part in it — talking honestly with the family about what medication can and can't do, since nothing currently reverses the underlying decline, and framing our goals around function, comfort, and safety rather than a cure. I use cholinesterase inhibitors or memantine where appropriate, but I spend just as much time on structured routines, environmental safety changes, and direct support for the family caregiver, who in Nepal usually carries most of the daily burden. Medication for agitation or distressing symptoms is used cautiously and only after non-drug approaches have been tried first.",
+      "With dementia, one of my most important conversations happens early, while the person can still take part in it, talking honestly with the family about what medication can and can't do, since nothing currently reverses the underlying decline, and framing our goals around function, comfort, and safety rather than a cure. I use cholinesterase inhibitors or memantine where appropriate, but I spend just as much time on structured routines, environmental safety changes, and direct support for the family caregiver, who in Nepal usually carries most of the daily burden. Medication for agitation or distressing symptoms is used cautiously and only after non-drug approaches have been tried first.",
     title: "Major Neurocognitive Disorder (Dementia)",
     category: "Neurocognitive Disorders",
     titleSuffix: "Symptoms, Causes, Diagnosis & Treatment",
     shortDescription:
-      "A progressive decline in memory, thinking and daily functioning severe enough to affect independence — causes, warning signs, diagnosis, and how medication, structured routines and family support are used to manage symptoms and plan ahead.",
+      "A progressive decline in memory, thinking and daily functioning severe enough to affect independence, causes, warning signs, diagnosis, and how medication, structured routines and family support are used to manage symptoms and plan ahead.",
     overview:
-      "Major neurocognitive disorder, commonly known as dementia, is a decline in one or more cognitive abilities — most often memory, but also language, attention, planning or visuospatial skills — significant enough to interfere with independence in daily activities such as managing money, medications or household tasks. It is not a single disease but a clinical syndrome with several possible underlying causes, the most common being Alzheimer's disease, followed by vascular, Lewy body and frontotemporal causes, and mixed presentations combining more than one. Dementia is not a normal part of ageing, and while it is more common in older adults, forgetfulness alone is not the same as dementia — a proper assessment distinguishes normal age-related change, mild cognitive impairment, and dementia, because the treatment, prognosis and family planning differ substantially between them. Families in Nepal frequently delay assessment, attributing early changes to normal old age or assuming nothing can be done, when in fact earlier diagnosis allows more treatable causes to be identified, medication to be started when appropriate, and practical safety and legal planning to happen while the person can still take part in decisions.",
+      "Major neurocognitive disorder, commonly known as dementia, is a decline in one or more cognitive abilities (most often memory, but also language, attention, planning or visuospatial skills) significant enough to interfere with independence in daily activities such as managing money, medications or household tasks. It is not a single disease but a clinical syndrome with several possible underlying causes, the most common being Alzheimer's disease, followed by vascular, Lewy body and frontotemporal causes, and mixed presentations combining more than one. Dementia is not a normal part of ageing, and while it is more common in older adults, forgetfulness alone is not the same as dementia, a proper assessment distinguishes normal age-related change, mild cognitive impairment, and dementia, because the treatment, prognosis and family planning differ substantially between them. Families in Nepal frequently delay assessment, attributing early changes to normal old age or assuming nothing can be done, when in fact earlier diagnosis allows more treatable causes to be identified, medication to be started when appropriate, and practical safety and legal planning to happen while the person can still take part in decisions.",
     definition:
       "Major neurocognitive disorder is defined by evidence of significant cognitive decline from a previous level of performance in one or more cognitive domains, based on both the person's or a reliable informant's concern and objective assessment, where the deficits are severe enough to interfere with independence in everyday activities. This distinguishes it from mild neurocognitive disorder (mild cognitive impairment), where decline is present but independence is largely preserved, and from normal ageing, where occasional forgetfulness does not affect daily functioning.",
     causes:
-      "Alzheimer's disease, the most common cause, involves progressive accumulation of amyloid plaques and tau tangles leading to neuronal loss, typically starting in memory-related structures before spreading. Vascular dementia results from cumulative damage from strokes or chronic small-vessel disease, often producing a stepwise rather than smoothly progressive decline, and shares risk factors with cardiovascular disease. Lewy body dementia involves abnormal protein deposits linked to fluctuating cognition, visual hallucinations and parkinsonism. Frontotemporal dementia, which can begin at a younger age, primarily affects personality, behaviour or language before memory. A minority of cases have a reversible or partly reversible contributing cause — including thyroid disease, vitamin B12 deficiency, depression mimicking dementia (sometimes called pseudodementia), medication side effects, or normal-pressure hydrocephalus — which is exactly why a proper medical work-up matters before assuming a diagnosis is fixed and untreatable.",
+      "Alzheimer's disease, the most common cause, involves progressive accumulation of amyloid plaques and tau tangles leading to neuronal loss, typically starting in memory-related structures before spreading. Vascular dementia results from cumulative damage from strokes or chronic small-vessel disease, often producing a stepwise rather than smoothly progressive decline, and shares risk factors with cardiovascular disease. Lewy body dementia involves abnormal protein deposits linked to fluctuating cognition, visual hallucinations and parkinsonism. Frontotemporal dementia, which can begin at a younger age, primarily affects personality, behaviour or language before memory. A minority of cases have a reversible or partly reversible contributing cause, including thyroid disease, vitamin B12 deficiency, depression mimicking dementia (sometimes called pseudodementia), medication side effects, or normal-pressure hydrocephalus, which is exactly why a proper medical work-up matters before assuming a diagnosis is fixed and untreatable.",
     riskFactors: [
       "Increasing age, the single strongest risk factor",
       "Family history of dementia, particularly early-onset cases",
@@ -8973,7 +8973,7 @@ export const conditions: Condition[] = [
       "Social isolation and untreated depression in later life",
     ],
     brainMechanisms:
-      "In Alzheimer's disease, extracellular amyloid-beta plaques and intracellular tau neurofibrillary tangles disrupt neuronal communication and eventually cause cell death, with early involvement of the hippocampus and entorhinal cortex explaining the prominent early memory impairment, before spreading to other cortical regions. Cholinergic neurons, important for memory and attention, are disproportionately affected early on, which is the rationale for cholinesterase inhibitor medications. In vascular dementia, cumulative ischaemic injury disrupts white-matter connections between brain regions, often producing more prominent slowing of processing speed and executive dysfunction than pure memory loss. Regardless of the underlying cause, progressive neuronal loss reduces the brain's cognitive reserve, and factors that support brain health across life — cardiovascular fitness, cognitive engagement, and treatment of hearing loss and depression — are thought to build reserve that can delay the clinical onset of symptoms even when underlying pathology is present.",
+      "In Alzheimer's disease, extracellular amyloid-beta plaques and intracellular tau neurofibrillary tangles disrupt neuronal communication and eventually cause cell death, with early involvement of the hippocampus and entorhinal cortex explaining the prominent early memory impairment, before spreading to other cortical regions. Cholinergic neurons, important for memory and attention, are disproportionately affected early on, which is the rationale for cholinesterase inhibitor medications. In vascular dementia, cumulative ischaemic injury disrupts white-matter connections between brain regions, often producing more prominent slowing of processing speed and executive dysfunction than pure memory loss. Regardless of the underlying cause, progressive neuronal loss reduces the brain's cognitive reserve, and factors that support brain health across life (cardiovascular fitness, cognitive engagement, and treatment of hearing loss and depression) are thought to build reserve that can delay the clinical onset of symptoms even when underlying pathology is present.",
     symptoms: [
       "Progressive memory loss that disrupts daily life, particularly for recent events",
       "Difficulty planning, organising or solving problems, such as managing bills or medications",
@@ -9009,11 +9009,11 @@ export const conditions: Condition[] = [
       "Functional assessment of activities of daily living to establish severity and care needs",
     ],
     treatmentOverview:
-      "Treatment begins with identifying and addressing any reversible contributors, then focuses on slowing symptom progression where medication is appropriate, managing behavioural and psychological symptoms, and — just as importantly — structured support for the person and family to maintain safety, dignity and quality of life. There is currently no cure for the neurodegenerative dementias, so treatment goals are realistically framed around function, comfort and safety rather than reversal, and this framing is discussed openly and compassionately with the family from the outset. A care plan typically combines medication where indicated, structured daily routines, environmental adaptations for safety, and family psychoeducation, with periodic review as needs change over time.",
+      "Treatment begins with identifying and addressing any reversible contributors, then focuses on slowing symptom progression where medication is appropriate, managing behavioural and psychological symptoms, and (just as importantly) structured support for the person and family to maintain safety, dignity and quality of life. There is currently no cure for the neurodegenerative dementias, so treatment goals are realistically framed around function, comfort and safety rather than reversal, and this framing is discussed openly and compassionately with the family from the outset. A care plan typically combines medication where indicated, structured daily routines, environmental adaptations for safety, and family psychoeducation, with periodic review as needs change over time.",
     medications: [
       { name: "Cholinesterase inhibitors (donepezil, rivastigmine, galantamine)", note: "First-line for mild-to-moderate Alzheimer's disease and often used in Lewy body and Parkinson's disease dementia; can modestly slow symptom progression, with gastrointestinal side effects being the most common limiting factor." },
       { name: "Memantine", note: "Used for moderate-to-severe Alzheimer's disease, sometimes combined with a cholinesterase inhibitor; works through a different mechanism (NMDA receptor modulation) and is generally well tolerated." },
-      { name: "Cautious, targeted use of antidepressants or low-dose antipsychotics", note: "Considered only for specific, distressing behavioural or psychological symptoms (such as significant agitation, depression or psychosis) after non-drug approaches, given the higher sensitivity to side effects and safety considerations in this population — always individualised and reviewed regularly by a psychiatrist." },
+      { name: "Cautious, targeted use of antidepressants or low-dose antipsychotics", note: "Considered only for specific, distressing behavioural or psychological symptoms (such as significant agitation, depression or psychosis) after non-drug approaches, given the higher sensitivity to side effects and safety considerations in this population, always individualised and reviewed regularly by a psychiatrist." },
     ],
     psychotherapy: [
       { name: "Cognitive stimulation therapy", note: "Structured group or individual activities designed to actively engage thinking, memory and language, with evidence for modest cognitive and quality-of-life benefit in mild-to-moderate dementia." },
@@ -9026,14 +9026,14 @@ export const conditions: Condition[] = [
       "Ensure good sleep, hydration and nutrition, and review medications that can worsen confusion",
       "Simplify the home environment: reduce clutter, ensure good lighting, and add safety measures such as stove and door safeguards where needed",
       "Encourage social contact and meaningful, achievable activities rather than withdrawal",
-      "Use memory aids — calendars, labelled rooms, written routines — while independence allows",
+      "Use memory aids (calendars, labelled rooms, written routines) while independence allows",
       "Treat hearing and vision problems promptly, since uncorrected sensory loss worsens confusion and social withdrawal",
       "Address caregiver wellbeing directly; caregiver burnout is common and affects the quality of care provided",
     ],
     prognosis:
       "The course depends on the underlying cause: Alzheimer's disease and most neurodegenerative dementias progress gradually over years, vascular dementia can progress in a stepwise pattern linked to further vascular events, and dementias with a reversible or partly reversible contributor (such as thyroid disease or B12 deficiency) may improve significantly once that cause is treated. Earlier diagnosis allows medication to be started when it is likely to help most, gives the person a chance to participate in decisions about future care and legal or financial planning while capacity allows, and gives the family time to plan and access support rather than reacting in crisis. While cognitive decline in the neurodegenerative dementias cannot currently be reversed, quality of life, safety and family coping can be meaningfully improved with a structured, ongoing care plan.",
     prevention: [
-      "Manage cardiovascular risk factors — blood pressure, blood sugar, cholesterol and weight — across mid-life",
+      "Manage cardiovascular risk factors (blood pressure, blood sugar, cholesterol and weight) across mid-life",
       "Stay physically active and cognitively and socially engaged throughout adulthood",
       "Treat hearing loss and vision problems promptly rather than assuming they are an inevitable part of ageing",
       "Avoid heavy or prolonged alcohol use and smoking",
@@ -9042,7 +9042,7 @@ export const conditions: Condition[] = [
       "Seek assessment early for any noticeable, persistent change in memory or thinking rather than waiting",
     ],
     familyGuidance:
-      "Families are central to dementia care in Nepal, and their involvement from the point of diagnosis makes a real difference. It helps to learn about the specific type of dementia diagnosed, since the expected course and best strategies differ between causes. Communication techniques matter: keeping instructions simple, allowing extra time, avoiding arguing about false beliefs or confused statements, and instead gently redirecting, tend to reduce distress for everyone. Safety planning — for wandering, medication management, cooking and driving — should be addressed proactively rather than after an incident. Legal and financial planning, including power of attorney arrangements, is best discussed while the person can still participate meaningfully in the decision. Caregiver burnout is common and is not a sign of failure; arranging respite, sharing responsibilities among family members, and seeking the caregiver's own medical and emotional support are a legitimate and necessary part of the overall care plan.",
+      "Families are central to dementia care in Nepal, and their involvement from the point of diagnosis makes a real difference. It helps to learn about the specific type of dementia diagnosed, since the expected course and best strategies differ between causes. Communication techniques matter: keeping instructions simple, allowing extra time, avoiding arguing about false beliefs or confused statements, and instead gently redirecting, tend to reduce distress for everyone. Safety planning (for wandering, medication management, cooking and driving) should be addressed proactively rather than after an incident. Legal and financial planning, including power of attorney arrangements, is best discussed while the person can still participate meaningfully in the decision. Caregiver burnout is common and is not a sign of failure; arranging respite, sharing responsibilities among family members, and seeking the caregiver's own medical and emotional support are a legitimate and necessary part of the overall care plan.",
     faqs: [
       { question: "Is dementia just a normal part of getting old?", answer: "No. Some slowing of processing speed and occasional forgetfulness is a normal part of ageing, but dementia involves a decline severe enough to interfere with independence in daily activities, and it always warrants assessment rather than being assumed to be normal ageing." },
       { question: "Can dementia be cured?", answer: "Most causes of dementia, including Alzheimer's disease, cannot currently be reversed, though a minority of cases have a treatable or partly reversible contributor such as thyroid disease or vitamin B12 deficiency, which is one reason a full medical work-up matters. Treatment focuses on slowing progression where possible and maximising function, safety and quality of life." },
@@ -9069,24 +9069,24 @@ export const conditions: Condition[] = [
     diagram: {
       src: "/images/diagrams/aging-mci-dementia-spectrum.webp",
       alt: "Diagram comparing normal aging, mild cognitive impairment and dementia across memory, daily functioning, insight and progression risk",
-      caption: "Normal aging, MCI and dementia sit on a continuum — this compares memory, daily functioning, insight and progression risk across all three.",
+      caption: "Normal aging, MCI and dementia sit on a continuum. This compares memory, daily functioning, insight and progression risk across all three.",
     },
   },
   {
     slug: "mild-cognitive-impairment",
     doctorsApproach:
-      "When someone comes in with memory changes that are more than expected for their age but not yet affecting their independence, I focus first on finding anything reversible — thyroid problems, vitamin deficiencies, untreated depression or sleep apnea — since addressing those can sometimes improve or stabilize the picture considerably. There's no medication approved specifically for MCI itself, so I build a monitoring plan with reassessment every six to twelve months, and I use this window, while judgment and decision-making are still largely intact, to have honest, unhurried conversations with the person and family about future planning. Some people stay stable for years; I explain that variability clearly rather than assuming decline is inevitable.",
+      "When someone comes in with memory changes that are more than expected for their age but not yet affecting their independence, I focus first on finding anything reversible (thyroid problems, vitamin deficiencies, untreated depression or sleep apnea) since addressing those can sometimes improve or stabilize the picture considerably. There's no medication approved specifically for MCI itself, so I build a monitoring plan with reassessment every six to twelve months, and I use this window, while judgment and decision-making are still largely intact, to have honest, unhurried conversations with the person and family about future planning. Some people stay stable for years; I explain that variability clearly rather than assuming decline is inevitable.",
     title: "Mild Cognitive Impairment (MCI)",
     category: "Neurocognitive Disorders",
     titleSuffix: "Symptoms, Causes, Diagnosis & Treatment",
     shortDescription:
-      "A noticeable decline in memory or thinking that is greater than expected for age but does not yet significantly affect independence — what raises or lowers the risk of progression to dementia, and how it is monitored and managed.",
+      "A noticeable decline in memory or thinking that is greater than expected for age but does not yet significantly affect independence. What raises or lowers the risk of progression to dementia, and how it is monitored and managed.",
     overview:
-      "Mild cognitive impairment (MCI) sits between normal age-related cognitive change and dementia: there is a measurable decline in memory or another cognitive domain, noticeable to the person or people around them, but independence in daily activities is largely preserved, distinguishing it from major neurocognitive disorder. MCI matters clinically because it identifies a group of people who need monitoring and risk-factor management, since some — though not all — will progress to dementia over time, while others remain stable or even improve, particularly when a treatable contributing cause such as depression, poor sleep or a medication side effect is identified and addressed. A diagnosis of MCI is not a diagnosis of dementia, and framing it that way to patients and families, while still taking it seriously, is an important part of good care.",
+      "Mild cognitive impairment (MCI) sits between normal age-related cognitive change and dementia: there is a measurable decline in memory or another cognitive domain, noticeable to the person or people around them, but independence in daily activities is largely preserved, distinguishing it from major neurocognitive disorder. MCI matters clinically because it identifies a group of people who need monitoring and risk-factor management, since some (though not all) will progress to dementia over time, while others remain stable or even improve, particularly when a treatable contributing cause such as depression, poor sleep or a medication side effect is identified and addressed. A diagnosis of MCI is not a diagnosis of dementia, and framing it that way to patients and families, while still taking it seriously, is an important part of good care.",
     definition:
       "Mild neurocognitive disorder is defined as modest cognitive decline from a previous level of performance in one or more cognitive domains, based on concern from the individual, a knowledgeable informant, or the clinician, along with objective evidence of impairment, where the deficits do not interfere with the capacity for independence in everyday activities, though greater effort, compensatory strategies or accommodation may be required.",
     causes:
-      "MCI can be an early stage of an underlying neurodegenerative process, most often Alzheimer's disease pathology, in which case it may progress to dementia over subsequent years. It can also result from vascular risk factors, depression, chronic sleep deprivation, certain medications, thyroid dysfunction, vitamin B12 deficiency, or excessive alcohol use — causes that are often at least partly modifiable or reversible. Distinguishing between a likely neurodegenerative and a likely reversible or vascular cause, through history, examination and targeted investigation, shapes both the monitoring plan and realistic expectations for the person and family.",
+      "MCI can be an early stage of an underlying neurodegenerative process, most often Alzheimer's disease pathology, in which case it may progress to dementia over subsequent years. It can also result from vascular risk factors, depression, chronic sleep deprivation, certain medications, thyroid dysfunction, vitamin B12 deficiency, or excessive alcohol use, causes that are often at least partly modifiable or reversible. Distinguishing between a likely neurodegenerative and a likely reversible or vascular cause, through history, examination and targeted investigation, shapes both the monitoring plan and realistic expectations for the person and family.",
     riskFactors: [
       "Increasing age",
       "Family history of dementia",
@@ -9097,14 +9097,14 @@ export const conditions: Condition[] = [
       "Carrying certain genetic risk factors, where known and tested",
     ],
     brainMechanisms:
-      "In cases progressing toward Alzheimer's disease, MCI is thought to reflect early accumulation of amyloid and tau pathology, initially affecting medial temporal lobe structures involved in memory formation, before compensatory brain networks are overwhelmed and clinical impairment becomes more pronounced and independence is affected. In vascular-related MCI, small-vessel disease disrupts white-matter connections important for processing speed and executive function. Cognitive reserve — built through education, ongoing mental stimulation, and cardiovascular health — is thought to explain why people with similar amounts of underlying brain change can show quite different levels of clinical impairment, and why lifestyle measures remain relevant even after a diagnosis of MCI.",
+      "In cases progressing toward Alzheimer's disease, MCI is thought to reflect early accumulation of amyloid and tau pathology, initially affecting medial temporal lobe structures involved in memory formation, before compensatory brain networks are overwhelmed and clinical impairment becomes more pronounced and independence is affected. In vascular-related MCI, small-vessel disease disrupts white-matter connections important for processing speed and executive function. Cognitive reserve (built through education, ongoing mental stimulation, and cardiovascular health) is thought to explain why people with similar amounts of underlying brain change can show quite different levels of clinical impairment, and why lifestyle measures remain relevant even after a diagnosis of MCI.",
     symptoms: [
       "Noticeably more forgetful than before, such as misplacing items more often or repeating questions",
       "Difficulty following complex conversations, instructions or plots of a story",
       "Taking longer to complete familiar tasks, or needing more effort to concentrate",
       "Occasional lapses in judgment, though generally intact insight",
       "Mild word-finding difficulty",
-      "The person and/or family notice a change, but daily independence — managing money, medications, cooking — is largely preserved",
+      "The person and/or family notice a change, but daily independence (managing money, medications, cooking) is largely preserved",
     ],
     diagnosticCriteria: [
       "Evidence of modest cognitive decline from a previous level in one or more cognitive domains, based on concern from the individual, an informant, or the clinician",
@@ -9163,7 +9163,7 @@ export const conditions: Condition[] = [
       { question: "Should someone with MCI stop working or driving?", answer: "Not automatically. By definition, independence in daily activities is preserved in MCI, so decisions about work or driving are individualised based on the specific cognitive domains affected and a practical assessment of safety, not made from the diagnosis label alone." },
       { question: "Can lifestyle changes really make a difference at this stage?", answer: "Yes. Physical activity, cardiovascular risk management, social and cognitive engagement, and treating sleep and mood problems are among the most evidence-supported ways to support cognitive health once MCI is identified." },
       { question: "How often should follow-up happen after an MCI diagnosis?", answer: "This is individualised, but roughly every six to twelve months is a common starting point, with earlier review if new symptoms or concerns arise." },
-      { question: "Is MCI a normal part of ageing?", answer: "No — MCI represents a decline greater than expected for a person's age and education, confirmed by testing, and it warrants assessment and monitoring rather than being dismissed as ordinary ageing." },
+      { question: "Is MCI a normal part of ageing?", answer: "No, MCI represents a decline greater than expected for a person's age and education, confirmed by testing, and it warrants assessment and monitoring rather than being dismissed as ordinary ageing." },
     ],
     mythsVsFacts: [
       { myth: "A diagnosis of MCI means dementia is inevitable.", fact: "MCI increases risk but does not guarantee progression; many people remain stable for years, and some improve, particularly when a reversible contributor is identified." },
@@ -9182,7 +9182,7 @@ export const conditions: Condition[] = [
     diagram: {
       src: "/images/diagrams/aging-mci-dementia-spectrum.webp",
       alt: "Diagram comparing normal aging, mild cognitive impairment and dementia across memory, daily functioning, insight and progression risk",
-      caption: "MCI sits between normal aging and dementia — this compares memory, daily functioning, insight and progression risk across all three.",
+      caption: "MCI sits between normal aging and dementia. This compares memory, daily functioning, insight and progression risk across all three.",
     },
   },
   {
@@ -9191,17 +9191,17 @@ export const conditions: Condition[] = [
       "Postpartum psychosis is one of the few situations where I move toward hospital admission quickly rather than trying outpatient treatment first, because symptoms can escalate within days and the safety of both mother and baby has to come first. Treatment usually combines an antipsychotic with a mood stabilizer, chosen with breastfeeding considered where relevant, and I involve family closely in supporting infant care while the mother recovers. Once the acute episode has resolved, I talk with the family about the meaningfully higher chance of this recurring in a future pregnancy, since planning ahead changes how that pregnancy is managed. With prompt treatment, recovery is usually full within weeks to months, and I make a point of telling frightened families that early.",
     title: "Postpartum Psychosis",
     category: "Psychiatric Emergencies",
-    titleSuffix: "A Postnatal Psychiatric Emergency — Symptoms & Treatment",
+    titleSuffix: "A Postnatal Psychiatric Emergency, Symptoms & Treatment",
     shortDescription:
-      "A rare but severe psychiatric emergency that can develop within days to weeks of childbirth, with rapid-onset confusion, mood swings, delusions or hallucinations — why it requires urgent treatment, and how it differs from the more common postpartum depression.",
+      "A rare but severe psychiatric emergency that can develop within days to weeks of childbirth, with rapid-onset confusion, mood swings, delusions or hallucinations, why it requires urgent treatment, and how it differs from the more common postpartum depression.",
     overview:
-      "Postpartum psychosis is a rare, severe psychiatric emergency that typically develops within the first two to four weeks after childbirth, sometimes within days, presenting with a rapid onset of confusion, extreme mood swings, disorganised behaviour, and delusions or hallucinations, often centred on the baby. It is distinct from — and far less common but considerably more dangerous than — postpartum depression and the very common, mild and self-limiting 'baby blues.' Because symptoms can escalate within hours and carry a genuine risk of harm to the mother or infant, postpartum psychosis is always a psychiatric emergency requiring urgent inpatient assessment, not a condition to be managed by watching and waiting at home. With prompt treatment, most women make a full recovery, and family awareness of the early warning signs is one of the most important factors in getting help quickly.",
+      "Postpartum psychosis is a rare, severe psychiatric emergency that typically develops within the first two to four weeks after childbirth, sometimes within days, presenting with a rapid onset of confusion, extreme mood swings, disorganised behaviour, and delusions or hallucinations, often centred on the baby. It is distinct from (and far less common but considerably more dangerous than) postpartum depression and the very common, mild and self-limiting 'baby blues.' Because symptoms can escalate within hours and carry a genuine risk of harm to the mother or infant, postpartum psychosis is always a psychiatric emergency requiring urgent inpatient assessment, not a condition to be managed by watching and waiting at home. With prompt treatment, most women make a full recovery, and family awareness of the early warning signs is one of the most important factors in getting help quickly.",
     definition:
-      "Postpartum psychosis is not a standalone DSM-5 diagnosis but a clinical presentation, most often representing a manic or mixed episode of bipolar disorder, or occasionally a brief psychotic episode, triggered in the postpartum period and specified with a peripartum onset — within four weeks of delivery. It is characterised by an acute onset of psychotic symptoms (delusions, hallucinations or severely disorganised thinking or behaviour) together with mood disturbance, marked confusion, and significant fluctuation in presentation over hours to days.",
+      "Postpartum psychosis is not a standalone DSM-5 diagnosis but a clinical presentation, most often representing a manic or mixed episode of bipolar disorder, or occasionally a brief psychotic episode, triggered in the postpartum period and specified with a peripartum onset, within four weeks of delivery. It is characterised by an acute onset of psychotic symptoms (delusions, hallucinations or severely disorganised thinking or behaviour) together with mood disturbance, marked confusion, and significant fluctuation in presentation over hours to days.",
     causes:
-      "The dramatic hormonal shifts following delivery — particularly the rapid fall in oestrogen and progesterone — interact with an underlying biological vulnerability, most strongly a personal or family history of bipolar disorder, to trigger an acute episode. Severe sleep deprivation in the days after birth is a significant contributing and aggravating factor. A first psychotic or manic episode can occur even without any prior psychiatric history, though the strongest predictor is a personal or family history of bipolar disorder or a previous episode of postpartum psychosis, which carries a substantially elevated risk of recurrence in future pregnancies.",
+      "The dramatic hormonal shifts following delivery (particularly the rapid fall in oestrogen and progesterone) interact with an underlying biological vulnerability, most strongly a personal or family history of bipolar disorder, to trigger an acute episode. Severe sleep deprivation in the days after birth is a significant contributing and aggravating factor. A first psychotic or manic episode can occur even without any prior psychiatric history, though the strongest predictor is a personal or family history of bipolar disorder or a previous episode of postpartum psychosis, which carries a substantially elevated risk of recurrence in future pregnancies.",
     riskFactors: [
-      "Personal history of bipolar disorder — by far the strongest risk factor",
+      "Personal history of bipolar disorder, by far the strongest risk factor",
       "Family history of bipolar disorder or postpartum psychosis",
       "A previous episode of postpartum psychosis (high recurrence risk in subsequent pregnancies)",
       "First pregnancy",
@@ -9213,17 +9213,17 @@ export const conditions: Condition[] = [
       "Postpartum psychosis is understood as an extreme sensitivity, in a biologically vulnerable brain, to the abrupt postpartum drop in reproductive hormones, which interact with the same neurotransmitter and circadian systems implicated in bipolar disorder. Severe sleep deprivation independently disrupts circadian regulation and can itself trigger manic or psychotic symptoms in a vulnerable individual, which is part of why protecting sleep is both a treatment and, where a high-risk pregnancy is identified in advance, a preventive strategy.",
     symptoms: [
       "Rapid onset of confusion or disorientation within days to a few weeks of delivery",
-      "Extreme mood swings — elation, irritability or severe depression, sometimes alternating",
+      "Extreme mood swings, elation, irritability or severe depression, sometimes alternating",
       "Delusions, often centred on the baby (such as believing the baby is unwell, in danger, or not really theirs)",
       "Hallucinations, commonly auditory (hearing voices, sometimes instructing harmful action)",
       "Severe insomnia or a marked reduction in the need for sleep",
       "Disorganised, uncharacteristic or erratic behaviour",
       "Paranoia or suspiciousness toward family members or care providers",
-      "Rapidly fluctuating presentation — appearing relatively well at times and acutely unwell shortly after",
+      "Rapidly fluctuating presentation, appearing relatively well at times and acutely unwell shortly after",
     ],
     diagnosticCriteria: [
       "Onset of psychotic symptoms (delusions, hallucinations, or grossly disorganised thinking or behaviour) within four weeks of delivery (peripartum onset)",
-      "Frequently accompanied by prominent mood symptoms — mania, depression, or rapidly mixed states",
+      "Frequently accompanied by prominent mood symptoms, mania, depression, or rapidly mixed states",
       "Marked confusion or fluctuating level of awareness is common and should raise urgency, not be dismissed as ordinary postpartum exhaustion",
       "Symptoms represent a clear, acute change from the woman's usual functioning",
       "Underlying medical causes (infection, eclampsia, thyroid storm, substance-related states) must be excluded as part of urgent assessment",
@@ -9262,7 +9262,7 @@ export const conditions: Condition[] = [
       "Gradual, supported return to daily activities rather than an abrupt resumption of full responsibilities",
     ],
     prognosis:
-      "With prompt treatment, the great majority of women recover fully from an episode of postpartum psychosis, often within weeks to a few months, though recovery timelines vary. The risk of recurrence in a future pregnancy is substantially elevated — roughly a large minority to around half in some studies — which makes proactive psychiatric planning before and during any subsequent pregnancy an important part of long-term care, alongside monitoring for an underlying bipolar disorder that may need ongoing management beyond the postpartum period.",
+      "With prompt treatment, the great majority of women recover fully from an episode of postpartum psychosis, often within weeks to a few months, though recovery timelines vary. The risk of recurrence in a future pregnancy is substantially elevated (roughly a large minority to around half in some studies) which makes proactive psychiatric planning before and during any subsequent pregnancy an important part of long-term care, alongside monitoring for an underlying bipolar disorder that may need ongoing management beyond the postpartum period.",
     prevention: [
       "Identify high-risk women (personal or family history of bipolar disorder or previous postpartum psychosis) during pregnancy for proactive psychiatric planning",
       "Discuss a specific postpartum monitoring and, where appropriate, preventive medication plan with a psychiatrist before delivery in high-risk cases",
@@ -9271,14 +9271,14 @@ export const conditions: Condition[] = [
       "Maintain continuity of psychiatric care through pregnancy and the postpartum period for women with a known bipolar or psychotic disorder",
     ],
     familyGuidance:
-      "Family recognition of the early warning signs — confusion, marked mood swings, unusual beliefs about the baby, severe insomnia, or erratic behaviour in the first weeks after delivery — is often what gets a woman to urgent care in time, since her own insight is frequently impaired during the episode. This is a medical emergency, not something to manage at home or attribute to normal new-parent stress or the baby blues; urgent assessment should be sought the same day symptoms are noticed. During treatment and recovery, practical support with infant care, household tasks and protected sleep for the mother make a real difference, and reducing stigma within the family — understanding this as a treatable medical emergency rather than a personal or moral failing — supports both recovery and the woman's willingness to seek help early with any future pregnancy.",
+      "Family recognition of the early warning signs (confusion, marked mood swings, unusual beliefs about the baby, severe insomnia, or erratic behaviour in the first weeks after delivery) is often what gets a woman to urgent care in time, since her own insight is frequently impaired during the episode. This is a medical emergency, not something to manage at home or attribute to normal new-parent stress or the baby blues; urgent assessment should be sought the same day symptoms are noticed. During treatment and recovery, practical support with infant care, household tasks and protected sleep for the mother make a real difference, and reducing stigma within the family (understanding this as a treatable medical emergency rather than a personal or moral failing) supports both recovery and the woman's willingness to seek help early with any future pregnancy.",
     faqs: [
       { question: "How is postpartum psychosis different from the baby blues or postpartum depression?", answer: "The baby blues are very common, mild and resolve within about two weeks without treatment. Postpartum depression is more common, develops gradually, and does not usually involve psychosis. Postpartum psychosis is rare, has a rapid, dramatic onset with confusion and delusions or hallucinations, and is always a medical emergency." },
       { question: "How soon after delivery can postpartum psychosis start?", answer: "Most commonly within the first two to four weeks after delivery, sometimes within just a few days, and occasionally slightly later. Any dramatic mental state change in the early postpartum weeks warrants urgent assessment." },
-      { question: "Does a woman with postpartum psychosis pose a danger to her baby?", answer: "There is a real, recognised risk related to delusional beliefs or severe confusion, which is exactly why urgent, usually inpatient, treatment with close monitoring is standard care rather than home management — this is about safety and treatment, not blame." },
+      { question: "Does a woman with postpartum psychosis pose a danger to her baby?", answer: "There is a real, recognised risk related to delusional beliefs or severe confusion, which is exactly why urgent, usually inpatient, treatment with close monitoring is standard care rather than home management. This is about safety and treatment, not blame." },
       { question: "Will this happen again with a future pregnancy?", answer: "The risk of recurrence in a subsequent pregnancy is significantly elevated compared with the general population, which is why proactive psychiatric planning before and during any future pregnancy is strongly recommended for women with a prior episode." },
       { question: "Can a woman fully recover from postpartum psychosis?", answer: "Yes. With prompt treatment, most women recover fully. Ongoing psychiatric follow-up is important both to support full recovery and to monitor for an underlying bipolar disorder that some women are subsequently diagnosed with." },
-      { question: "Is postpartum psychosis caused by something the mother did wrong?", answer: "No. It is a biologically driven psychiatric emergency related to hormonal shifts, sleep deprivation and underlying vulnerability, most strongly to bipolar disorder — it is not caused by parenting choices, weakness, or lack of love for the baby." },
+      { question: "Is postpartum psychosis caused by something the mother did wrong?", answer: "No. It is a biologically driven psychiatric emergency related to hormonal shifts, sleep deprivation and underlying vulnerability, most strongly to bipolar disorder. It is not caused by parenting choices, weakness, or lack of love for the baby." },
     ],
     mythsVsFacts: [
       { myth: "Postpartum psychosis is just a severe form of the baby blues.", fact: "It is a distinct and much more serious psychiatric emergency involving psychosis and marked confusion, unrelated in severity to the very common and self-limiting baby blues." },
@@ -9287,9 +9287,9 @@ export const conditions: Condition[] = [
       { myth: "It's safer to wait and see if symptoms settle on their own before seeking help.", fact: "Because symptoms can escalate within hours and carry real safety risk, postpartum psychosis should always prompt same-day urgent psychiatric assessment rather than a period of watching and waiting." },
     ],
     urgentCare:
-      "Postpartum psychosis is always a psychiatric emergency. Seek immediate emergency assessment for any new confusion, dramatic mood swings, unusual beliefs about the baby, hallucinations, severe insomnia, or erratic behaviour appearing within weeks of delivery — do not wait to see if it passes. If there is any concern about immediate safety to the mother or infant, seek emergency medical attention right away rather than arranging a routine outpatient appointment.",
+      "Postpartum psychosis is always a psychiatric emergency. Seek immediate emergency assessment for any new confusion, dramatic mood swings, unusual beliefs about the baby, hallucinations, severe insomnia, or erratic behaviour appearing within weeks of delivery, do not wait to see if it passes. If there is any concern about immediate safety to the mother or infant, seek emergency medical attention right away rather than arranging a routine outpatient appointment.",
     references: [
-      "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR) — peripartum onset specifier.",
+      "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR), peripartum onset specifier.",
       "Royal College of Psychiatrists. Postpartum psychosis patient information.",
       "National Institute for Health and Care Excellence (NICE). Antenatal and postnatal mental health: clinical management.",
       "Action on Postpartum Psychosis (APP) clinical resources.",
@@ -9304,13 +9304,13 @@ export const conditions: Condition[] = [
     category: "Depressive Disorders",
     titleSuffix: "Symptoms, Causes, Diagnosis & Treatment",
     shortDescription:
-      "A severe, cyclical mood disorder tied to the menstrual cycle — how it differs from ordinary PMS, why it is under-recognised, and the tracking-based diagnosis and treatment approaches that bring real relief.",
+      "A severe, cyclical mood disorder tied to the menstrual cycle, how it differs from ordinary PMS, why it is under-recognised, and the tracking-based diagnosis and treatment approaches that bring real relief.",
     overview:
       "Premenstrual dysphoric disorder (PMDD) is a severe, cyclical mood disorder in which significant depression, irritability, anxiety or mood swings appear in the week or so before menstruation and improve within a few days of its onset, following a pattern that repeats most cycles. It is far more disabling than ordinary premenstrual syndrome (PMS): where PMS involves mild physical and emotional discomfort that most women manage without difficulty, PMDD causes symptoms severe enough to significantly disrupt work, relationships and daily functioning, and is associated with a meaningfully elevated risk of suicidal thinking during the symptomatic window. PMDD is frequently under-recognised, in Nepal and elsewhere, because symptoms are dismissed as 'just PMS' or attributed to a difficult personality, when in fact it is a diagnosable psychiatric condition with a specific, evidence-based treatment approach, and confirming the cyclical pattern through symptom tracking is central to getting an accurate diagnosis.",
     definition:
-      "PMDD is diagnosed when at least five of eleven specified symptoms — including marked affective lability, irritability, depressed mood, anxiety, and physical symptoms such as breast tenderness or bloating — are present in the final week before menses in most menstrual cycles over the preceding year, begin to improve within a few days after menses starts, and are minimal or absent in the week after menses, with at least one core mood symptom (marked lability, irritability, depressed mood, or anxiety) required, and the symptoms causing clinically significant distress or functional impairment.",
+      "PMDD is diagnosed when at least five of eleven specified symptoms (including marked affective lability, irritability, depressed mood, anxiety, and physical symptoms such as breast tenderness or bloating) are present in the final week before menses in most menstrual cycles over the preceding year, begin to improve within a few days after menses starts, and are minimal or absent in the week after menses, with at least one core mood symptom (marked lability, irritability, depressed mood, or anxiety) required, and the symptoms causing clinically significant distress or functional impairment.",
     causes:
-      "PMDD is understood as an abnormal sensitivity of the brain to normal cyclical hormonal fluctuations — particularly the fall in oestrogen and progesterone in the luteal phase — rather than an abnormality of hormone levels themselves, which are typically normal on testing. This heightened sensitivity affects neurotransmitter systems, particularly serotonin, which explains both the mood symptoms and the effectiveness of serotonergic medication. Genetic vulnerability, a personal history of depression or anxiety, and high stress can all increase the likelihood or severity of PMDD.",
+      "PMDD is understood as an abnormal sensitivity of the brain to normal cyclical hormonal fluctuations (particularly the fall in oestrogen and progesterone in the luteal phase) rather than an abnormality of hormone levels themselves, which are typically normal on testing. This heightened sensitivity affects neurotransmitter systems, particularly serotonin, which explains both the mood symptoms and the effectiveness of serotonergic medication. Genetic vulnerability, a personal history of depression or anxiety, and high stress can all increase the likelihood or severity of PMDD.",
     riskFactors: [
       "Personal history of depression, anxiety, or postpartum depression",
       "Family history of PMDD or mood disorders",
@@ -9320,7 +9320,7 @@ export const conditions: Condition[] = [
       "Underlying, less severe premenstrual syndrome that intensifies over time",
     ],
     brainMechanisms:
-      "In women with PMDD, the normal luteal-phase decline in oestrogen and progesterone — and specifically the neurosteroid allopregnanolone, a progesterone metabolite that acts on GABA receptors — appears to trigger an abnormal response in mood-regulating brain circuits, rather than reflecting any abnormal hormone level itself. Serotonergic pathways are strongly implicated, since serotonergic antidepressants are effective even when dosed only during the luteal phase, faster-acting than their typical onset in standard depression treatment — a distinctive pharmacological feature that supports the theory of an acute neurosteroid-triggered mechanism rather than a slower monoamine-depletion process.",
+      "In women with PMDD, the normal luteal-phase decline in oestrogen and progesterone (and specifically the neurosteroid allopregnanolone, a progesterone metabolite that acts on GABA receptors) appears to trigger an abnormal response in mood-regulating brain circuits, rather than reflecting any abnormal hormone level itself. Serotonergic pathways are strongly implicated, since serotonergic antidepressants are effective even when dosed only during the luteal phase, faster-acting than their typical onset in standard depression treatment, a distinctive pharmacological feature that supports the theory of an acute neurosteroid-triggered mechanism rather than a slower monoamine-depletion process.",
     symptoms: [
       "Marked mood swings (suddenly feeling sad, tearful, or sensitive to rejection)",
       "Marked irritability, anger, or increased conflict with others",
@@ -9330,7 +9330,7 @@ export const conditions: Condition[] = [
       "Difficulty concentrating",
       "Fatigue or low energy",
       "Change in appetite, food cravings, or overeating",
-      "Sleep disturbance — sleeping too much or too little",
+      "Sleep disturbance, sleeping too much or too little",
       "A sense of being overwhelmed or out of control",
       "Physical symptoms: breast tenderness, bloating, joint or muscle pain, weight gain sensation",
     ],
@@ -9348,7 +9348,7 @@ export const conditions: Condition[] = [
       { name: "Thyroid dysfunction", note: "Can cause mood and energy symptoms that may be mistaken for a cyclical pattern; thyroid function should be checked if symptoms don't clearly follow the classic premenstrual timing." },
     ],
     investigations: [
-      "Prospective daily symptom tracking across at least two menstrual cycles using a structured symptom diary — the central diagnostic tool",
+      "Prospective daily symptom tracking across at least two menstrual cycles using a structured symptom diary, the central diagnostic tool",
       "Clinical interview covering psychiatric history, current mood symptoms across the whole cycle, and functional impact",
       "Screening for comorbid depression, anxiety and trauma history",
       "Basic evaluation to exclude thyroid or other medical contributors when the pattern is unclear",
@@ -9356,7 +9356,7 @@ export const conditions: Condition[] = [
     treatmentOverview:
       "First-line treatment for PMDD is an SSRI antidepressant, which can be taken either continuously or, distinctively, only during the luteal phase (the two weeks before menses), often working faster than in standard depression treatment. Hormonal approaches, including certain combined oral contraceptives, are an alternative or additional option for some women. Lifestyle measures, structured symptom tracking to anticipate and plan around difficult days, and psychological support for the relationship and functional strain PMDD can cause are useful complements to medical treatment. Because symptoms are cyclical, treatment plans are often adjusted around the individual's own confirmed pattern rather than following a fixed daily regimen used for other depressive disorders.",
     medications: [
-      { name: "SSRIs (e.g. sertraline, fluoxetine, escitalopram)", note: "First-line treatment, effective when taken either continuously or only during the luteal phase for many women — a dosing flexibility distinctive to PMDD compared with standard depression treatment." },
+      { name: "SSRIs (e.g. sertraline, fluoxetine, escitalopram)", note: "First-line treatment, effective when taken either continuously or only during the luteal phase for many women, a dosing flexibility distinctive to PMDD compared with standard depression treatment." },
       { name: "Combined hormonal contraceptives", note: "Certain formulations, particularly continuous or extended-cycle regimens, can reduce PMDD symptoms for some women by minimising hormonal fluctuation, though response varies and some women feel worse on hormonal contraception." },
       { name: "GnRH agonists (specialist use)", note: "Reserved for severe, treatment-resistant cases under specialist supervision, given their significant side-effect profile and typical use as an add-back regimen." },
     ],
@@ -9365,7 +9365,7 @@ export const conditions: Condition[] = [
       { name: "Psychoeducation and cycle-based planning", note: "Using confirmed symptom-tracking data to anticipate difficult days and plan workload, communication and self-care accordingly reduces both symptom impact and the sense of unpredictability many women describe." },
     ],
     lifestyleAdvice: [
-      "Keep a consistent daily symptom diary across cycles — this is both diagnostic and useful for anticipating difficult days",
+      "Keep a consistent daily symptom diary across cycles. This is both diagnostic and useful for anticipating difficult days",
       "Prioritise regular sleep, moderate exercise and consistent meals, particularly in the luteal phase",
       "Reduce caffeine, alcohol and added salt in the days before menses, which some women find eases physical symptoms",
       "Plan lower-demand scheduling where possible around known symptomatic days",
@@ -9383,12 +9383,12 @@ export const conditions: Condition[] = [
     familyGuidance:
       "PMDD is a real, biologically driven psychiatric condition, not a matter of a woman being 'too sensitive' or intentionally difficult, and it is important that partners and family understand this rather than adding blame or dismissal to an already distressing cyclical pattern. Support can include understanding the symptom-tracking process, being flexible around confirmed difficult days, and encouraging treatment rather than expecting the person to simply manage it alone each month. Because PMDD carries a real elevated risk of suicidal thinking during symptomatic days, family awareness of warning signs and encouragement to seek psychiatric care is genuinely protective, not an overreaction.",
     faqs: [
-      { question: "How is PMDD different from regular PMS?", answer: "PMS involves mild-to-moderate physical and emotional symptoms most women manage without major disruption. PMDD involves severe mood symptoms — significant depression, irritability, anxiety or mood swings — that meaningfully impair work, relationships or daily functioning, along with a required core mood symptom and a confirmed cyclical pattern." },
+      { question: "How is PMDD different from regular PMS?", answer: "PMS involves mild-to-moderate physical and emotional symptoms most women manage without major disruption. PMDD involves severe mood symptoms (significant depression, irritability, anxiety or mood swings) that meaningfully impair work, relationships or daily functioning, along with a required core mood symptom and a confirmed cyclical pattern." },
       { question: "How is PMDD actually diagnosed?", answer: "Diagnosis relies on prospective daily symptom tracking across at least two menstrual cycles to confirm the specific luteal-phase pattern, rather than on a single conversation or blood test, since hormone levels themselves are typically normal in PMDD." },
       { question: "Do I need a blood test to diagnose PMDD?", answer: "No routine blood test diagnoses PMDD, since hormone levels are usually normal; the diagnosis rests on the pattern of symptoms confirmed through tracking. Blood tests may be used to exclude other contributing conditions like thyroid dysfunction." },
-      { question: "Does birth control help or worsen PMDD?", answer: "It varies by individual — some women improve significantly on certain hormonal contraceptive regimens, particularly continuous or extended-cycle options, while others find their mood symptoms worsen on hormonal contraception, so this is an individualised decision made with a clinician." },
+      { question: "Does birth control help or worsen PMDD?", answer: "It varies by individual, some women improve significantly on certain hormonal contraceptive regimens, particularly continuous or extended-cycle options, while others find their mood symptoms worsen on hormonal contraception, so this is an individualised decision made with a clinician." },
       { question: "Will PMDD go away on its own?", answer: "PMDD does not typically resolve without treatment while regular menstrual cycles continue, though it does resolve after menopause once ovulation stops. Effective treatments are available in the meantime and most women see substantial improvement." },
-      { question: "Is it normal to have thoughts of self-harm only before my period?", answer: "This pattern, while distressing, is a recognised feature of severe PMDD and should be taken seriously and discussed directly with a psychiatrist — it is a treatable symptom of the condition, not something to manage silently each month." },
+      { question: "Is it normal to have thoughts of self-harm only before my period?", answer: "This pattern, while distressing, is a recognised feature of severe PMDD and should be taken seriously and discussed directly with a psychiatrist. It is a treatable symptom of the condition, not something to manage silently each month." },
     ],
     mythsVsFacts: [
       { myth: "PMDD is just severe PMS, so it doesn't need real psychiatric treatment.", fact: "PMDD is a distinct, diagnosable psychiatric condition with its own DSM-5 criteria and evidence-based treatment, and it is associated with a meaningfully elevated risk of suicidal thinking, unlike ordinary PMS." },
@@ -9413,18 +9413,18 @@ export const conditions: Condition[] = [
   {
     slug: "gambling-disorder",
     doctorsApproach:
-      "Gambling disorder usually arrives at my clinic wrapped in a lot of shame, often once debt or a relationship crisis has already happened, so I try to make the first conversation about understanding the pattern rather than judgment. CBT is where I focus treatment, working on the specific distorted beliefs that keep gambling going — like feeling 'due' for a win — and building concrete relapse-prevention plans, often alongside financial counseling and structured limits on access to money. I also check carefully for a co-occurring condition like depression or alcohol use, since treating that directly often reduces the gambling as well. I tell patients plainly that earlier treatment, before things escalate further, tends to go better.",
+      "Gambling disorder usually arrives at my clinic wrapped in a lot of shame, often once debt or a relationship crisis has already happened, so I try to make the first conversation about understanding the pattern rather than judgment. CBT is where I focus treatment, working on the specific distorted beliefs that keep gambling going (like feeling 'due' for a win) and building concrete relapse-prevention plans, often alongside financial counseling and structured limits on access to money. I also check carefully for a co-occurring condition like depression or alcohol use, since treating that directly often reduces the gambling as well. I tell patients plainly that earlier treatment, before things escalate further, tends to go better.",
     title: "Gambling Disorder",
     category: "Substance Use and Addictive Disorders",
     titleSuffix: "Symptoms, Causes, Diagnosis & Treatment",
     shortDescription:
-      "A behavioural addiction involving persistent, problematic gambling that continues despite serious financial, relationship and personal harm — recognised warning signs, and why it shares treatment approaches with substance addictions.",
+      "A behavioural addiction involving persistent, problematic gambling that continues despite serious financial, relationship and personal harm, recognised warning signs, and why it shares treatment approaches with substance addictions.",
     overview:
-      "Gambling disorder is a behavioural addiction — the first non-substance addiction formally recognised in the same diagnostic category as substance use disorders — involving persistent, recurrent gambling that causes significant distress or impairment, continuing despite mounting financial, relationship, occupational or legal problems. It shares much of its underlying brain circuitry, pattern of loss of control, and treatment approach with substance addictions, even though no substance is involved. In Nepal, easier access to online betting and card-game apps alongside traditional card and card-room gambling has made this an increasingly common and increasingly hidden problem, often concealed from family for a long time because of shame and the significant risk of financial harm to the household, which frequently delays people from seeking help until debt or family conflict has already become severe.",
+      "Gambling disorder is a behavioural addiction (the first non-substance addiction formally recognised in the same diagnostic category as substance use disorders) involving persistent, recurrent gambling that causes significant distress or impairment, continuing despite mounting financial, relationship, occupational or legal problems. It shares much of its underlying brain circuitry, pattern of loss of control, and treatment approach with substance addictions, even though no substance is involved. In Nepal, easier access to online betting and card-game apps alongside traditional card and card-room gambling has made this an increasingly common and increasingly hidden problem, often concealed from family for a long time because of shame and the significant risk of financial harm to the household, which frequently delays people from seeking help until debt or family conflict has already become severe.",
     definition:
-      "Gambling disorder is defined as persistent and recurrent problematic gambling behaviour leading to clinically significant impairment or distress, indicated by four or more of nine specified features occurring within a 12-month period — including needing to gamble with increasing amounts of money to achieve the desired excitement, restlessness or irritability when attempting to cut down, repeated unsuccessful efforts to control or stop gambling, and continuing to gamble despite it having caused serious relationship, financial or occupational problems.",
+      "Gambling disorder is defined as persistent and recurrent problematic gambling behaviour leading to clinically significant impairment or distress, indicated by four or more of nine specified features occurring within a 12-month period, including needing to gamble with increasing amounts of money to achieve the desired excitement, restlessness or irritability when attempting to cut down, repeated unsuccessful efforts to control or stop gambling, and continuing to gamble despite it having caused serious relationship, financial or occupational problems.",
     causes:
-      "Gambling disorder develops through the same reward-pathway mechanisms implicated in substance addiction: intermittent, unpredictable rewards during gambling produce strong dopamine release, and the brain's reward circuitry adapts over repeated exposure in ways that drive craving and diminish the ability to resist urges. Psychological factors — including chasing losses in an attempt to recover money already lost, cognitive distortions about odds and 'due' wins, and using gambling to escape stress, boredom or difficult emotions — reinforce the pattern. Easy access (online platforms available at any hour, card rooms, informal betting networks) substantially increases risk, as does a family history of addiction of any kind.",
+      "Gambling disorder develops through the same reward-pathway mechanisms implicated in substance addiction: intermittent, unpredictable rewards during gambling produce strong dopamine release, and the brain's reward circuitry adapts over repeated exposure in ways that drive craving and diminish the ability to resist urges. Psychological factors (including chasing losses in an attempt to recover money already lost, cognitive distortions about odds and 'due' wins, and using gambling to escape stress, boredom or difficult emotions) reinforce the pattern. Easy access (online platforms available at any hour, card rooms, informal betting networks) substantially increases risk, as does a family history of addiction of any kind.",
     riskFactors: [
       "Family history of gambling disorder or other addictions",
       "Early exposure to gambling, including informal family or social gambling in adolescence",
@@ -9435,14 +9435,14 @@ export const conditions: Condition[] = [
       "Concurrent alcohol or substance use, which lowers inhibition and impairs judgment during gambling",
     ],
     brainMechanisms:
-      "Gambling engages the same mesolimbic dopamine reward pathway activated by substances of abuse, and near-miss outcomes — a hallmark of many gambling games — activate reward circuitry almost as strongly as an actual win, reinforcing continued play even during losing streaks. Repeated engagement produces tolerance-like adaptation, requiring larger bets for the same emotional payoff, alongside blunted prefrontal cortex regulation of impulse control, which explains the loss of control and continued gambling despite clear negative consequences that characterise the disorder, much as with substance addictions.",
+      "Gambling engages the same mesolimbic dopamine reward pathway activated by substances of abuse, and near-miss outcomes (a hallmark of many gambling games) activate reward circuitry almost as strongly as an actual win, reinforcing continued play even during losing streaks. Repeated engagement produces tolerance-like adaptation, requiring larger bets for the same emotional payoff, alongside blunted prefrontal cortex regulation of impulse control, which explains the loss of control and continued gambling despite clear negative consequences that characterise the disorder, much as with substance addictions.",
     symptoms: [
-      "Preoccupation with gambling — reliving past experiences, planning the next gambling episode, or thinking about ways to get money to gamble",
+      "Preoccupation with gambling, reliving past experiences, planning the next gambling episode, or thinking about ways to get money to gamble",
       "Needing to gamble with increasing amounts of money to achieve the desired excitement",
       "Repeated unsuccessful efforts to control, cut down or stop gambling",
       "Restlessness or irritability when attempting to cut down or stop",
       "Gambling as a way to escape problems or relieve a dysphoric mood",
-      "Chasing losses — returning to gamble again after losing money to try to win it back",
+      "Chasing losses, returning to gamble again after losing money to try to win it back",
       "Lying to family members or others to conceal the extent of gambling",
       "Jeopardising or losing a significant relationship, job, or educational opportunity because of gambling",
       "Relying on others to provide money to relieve a financial situation caused by gambling",
@@ -9469,7 +9469,7 @@ export const conditions: Condition[] = [
     treatmentOverview:
       "Cognitive behavioural therapy is the best-established treatment, addressing the cognitive distortions that sustain gambling (such as beliefs about being 'due' a win), building alternative coping strategies, and structuring practical relapse-prevention plans, often combined with financial counselling and structured limits on access to money and gambling platforms. Motivational approaches are useful given the shame and ambivalence that frequently delay treatment-seeking. Medication is not first-line for gambling disorder itself but may be used to treat a co-occurring condition such as depression or ADHD that is contributing to the pattern.",
     medications: [
-      { name: "No medication is specifically approved for gambling disorder", note: "Treatment of a co-occurring condition — depression, anxiety, ADHD or a substance use disorder — is pursued where relevant, since treating these can meaningfully reduce gambling behaviour as well." },
+      { name: "No medication is specifically approved for gambling disorder", note: "Treatment of a co-occurring condition (depression, anxiety, ADHD or a substance use disorder) is pursued where relevant, since treating these can meaningfully reduce gambling behaviour as well." },
       { name: "Naltrexone (off-label, specialist use)", note: "Some evidence supports its use, particularly for individuals with strong urge-driven gambling or a co-occurring alcohol use disorder, used under specialist psychiatric guidance." },
     ],
     psychotherapy: [
@@ -9480,7 +9480,7 @@ export const conditions: Condition[] = [
     lifestyleAdvice: [
       "Use formal self-exclusion tools on gambling apps and platforms where available",
       "Hand financial control, at least temporarily, to a trusted family member during early recovery",
-      "Identify and plan around specific triggers — stress, boredom, certain social settings, or financial anxiety",
+      "Identify and plan around specific triggers, stress, boredom, certain social settings, or financial anxiety",
       "Build alternative activities that provide a comparable sense of engagement or excitement",
       "Avoid alcohol use during high-risk periods, since it further reduces impulse control",
       "Engage with peer support (such as Gamblers Anonymous-style groups where available) for ongoing accountability",
@@ -9495,26 +9495,26 @@ export const conditions: Condition[] = [
       "Address co-occurring depression, anxiety or substance use, which increase vulnerability",
     ],
     familyGuidance:
-      "Family members often discover gambling disorder only after significant debt or a serious breach of trust has already occurred, given how commonly it is concealed. It helps to approach the person without shame or blame, since guilt tends to entrench secrecy rather than support honesty, while still setting firm, practical boundaries around household finances during treatment. Family-based financial safeguards — shared account oversight, involvement of a trusted third party for major financial decisions — are a legitimate and often necessary part of early recovery, not a punishment. Because problem gambling carries a genuine elevated suicide risk tied to financial desperation and shame, family awareness of warning signs and encouragement toward treatment is protective and should be taken seriously.",
+      "Family members often discover gambling disorder only after significant debt or a serious breach of trust has already occurred, given how commonly it is concealed. It helps to approach the person without shame or blame, since guilt tends to entrench secrecy rather than support honesty, while still setting firm, practical boundaries around household finances during treatment. Family-based financial safeguards (shared account oversight, involvement of a trusted third party for major financial decisions) are a legitimate and often necessary part of early recovery, not a punishment. Because problem gambling carries a genuine elevated suicide risk tied to financial desperation and shame, family awareness of warning signs and encouragement toward treatment is protective and should be taken seriously.",
     faqs: [
       { question: "How is gambling disorder different from just enjoying gambling occasionally?", answer: "Occasional, budgeted gambling without escalating amounts, loss of control, or negative consequences to finances, relationships or work is not a disorder. Gambling disorder involves a persistent pattern that continues despite serious harm, alongside features like chasing losses and lying to conceal the extent of gambling." },
       { question: "Can gambling disorder be treated without medication?", answer: "Yes. Cognitive behavioural therapy is the best-established treatment and is often effective on its own; medication is generally reserved for treating a co-occurring condition such as depression or ADHD, rather than the gambling itself." },
-      { question: "Why does someone keep gambling even after losing a lot of money?", answer: "This is a hallmark feature called 'chasing losses' — an attempt to win back what has been lost that is driven by the same reward-pathway mechanisms seen in substance addiction, not a simple lack of willpower or common sense." },
-      { question: "Is online betting more addictive than traditional gambling?", answer: "Online platforms remove many natural barriers — travel, opening hours, visible cash — that otherwise limit gambling, and their constant availability and rapid betting cycles are associated with faster escalation to problematic patterns for vulnerable individuals." },
+      { question: "Why does someone keep gambling even after losing a lot of money?", answer: "This is a hallmark feature called 'chasing losses', an attempt to win back what has been lost that is driven by the same reward-pathway mechanisms seen in substance addiction, not a simple lack of willpower or common sense." },
+      { question: "Is online betting more addictive than traditional gambling?", answer: "Online platforms remove many natural barriers (travel, opening hours, visible cash) that otherwise limit gambling, and their constant availability and rapid betting cycles are associated with faster escalation to problematic patterns for vulnerable individuals." },
       { question: "Should family take over someone's finances if they have a gambling problem?", answer: "Temporary, agreed financial oversight by a trusted family member is a commonly recommended practical safeguard during early treatment, ideally set up collaboratively with the person rather than imposed unilaterally where possible, and discussed as part of the treatment plan." },
       { question: "Can someone recover fully from gambling disorder?", answer: "Yes, many people achieve lasting recovery with treatment, though like other addictions it is best approached as an ongoing process with attention to relapse prevention rather than a single fix, particularly in the first year." },
     ],
     mythsVsFacts: [
-      { myth: "Gambling disorder is a financial problem, not a mental health condition.", fact: "It is a recognised behavioural addiction with a specific pattern of loss of control and continued use despite harm, sharing brain mechanisms and treatment approaches with substance use disorders — the financial harm is a consequence, not the core problem." },
+      { myth: "Gambling disorder is a financial problem, not a mental health condition.", fact: "It is a recognised behavioural addiction with a specific pattern of loss of control and continued use despite harm, sharing brain mechanisms and treatment approaches with substance use disorders, the financial harm is a consequence, not the core problem." },
       { myth: "Someone with a gambling problem just needs more willpower or discipline.", fact: "Gambling disorder involves genuine changes in reward-pathway brain function that impair the ability to stop despite a real desire to do so, which is why structured treatment, not willpower alone, is the effective approach." },
-      { myth: "Only people who gamble large amounts of money have a problem.", fact: "The amount of money is less important diagnostically than the pattern — loss of control, chasing losses, lying about it, and continuing despite harm — since these patterns can occur at various financial scales." },
+      { myth: "Only people who gamble large amounts of money have a problem.", fact: "The amount of money is less important diagnostically than the pattern (loss of control, chasing losses, lying about it, and continuing despite harm) since these patterns can occur at various financial scales." },
       { myth: "Once the debt is paid off, the problem is solved.", fact: "Paying off debt addresses a consequence, not the underlying addictive pattern; without treatment addressing the gambling behaviour itself, relapse and renewed debt are common." },
     ],
     urgentCare:
       "Seek urgent psychiatric assessment if gambling-related financial desperation is accompanied by thoughts of self-harm or suicide, which is a recognised and serious risk in severe gambling disorder and should always be treated as an emergency rather than only a financial crisis.",
     references: [
       "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR).",
-      "World Health Organization. International Classification of Diseases, 11th Revision (ICD-11) — gambling disorder.",
+      "World Health Organization. International Classification of Diseases, 11th Revision (ICD-11), gambling disorder.",
       "National Council on Problem Gambling / International Center for Responsible Gaming clinical resources.",
     ],
     extraKeywords: ["gambling addiction treatment Nepal", "problem gambling psychiatrist Kathmandu", "online betting addiction Nepal"],
@@ -9522,18 +9522,18 @@ export const conditions: Condition[] = [
   {
     slug: "oppositional-defiant-disorder",
     doctorsApproach:
-      "With ODD, most of my actual work happens with the parents, not just the child — teaching specific, structured ways of reinforcing wanted behavior and responding to defiance that interrupt the cycle where both parent and child escalate against each other. I usually meet the whole family together at the clinic for the first session, then see the child individually too, building frustration tolerance and problem-solving skills. I'm honest with families that consistency at home predicts good outcomes more than anything I do in the room, and where ADHD is also present, treating that directly often takes some of the pressure off the oppositional behavior too.",
+      "With ODD, most of my actual work happens with the parents, not just the child, teaching specific, structured ways of reinforcing wanted behavior and responding to defiance that interrupt the cycle where both parent and child escalate against each other. I usually meet the whole family together at the clinic for the first session, then see the child individually too, building frustration tolerance and problem-solving skills. I'm honest with families that consistency at home predicts good outcomes more than anything I do in the room, and where ADHD is also present, treating that directly often takes some of the pressure off the oppositional behavior too.",
     title: "Oppositional Defiant Disorder (ODD)",
     category: "Disruptive, Impulse-Control, and Conduct Disorders",
     titleSuffix: "Symptoms, Causes, Diagnosis & Treatment",
     shortDescription:
-      "A persistent pattern of angry, defiant and argumentative behaviour toward authority figures in children and teenagers — how it differs from normal developmental defiance, and the family-focused approaches that work best.",
+      "A persistent pattern of angry, defiant and argumentative behaviour toward authority figures in children and teenagers, how it differs from normal developmental defiance, and the family-focused approaches that work best.",
     overview:
       "Oppositional defiant disorder (ODD) is a persistent pattern of angry or irritable mood, argumentative or defiant behaviour, and vindictiveness toward parents, teachers or other authority figures, lasting at least six months and clearly beyond what is developmentally typical for the child's age. Some degree of testing limits and pushing back against authority is a completely normal part of child development, particularly in toddlers and early adolescents, which is exactly why ODD requires a pattern that is more frequent, more intense and more persistent than typical for the child's developmental stage, and that causes real difficulty at home, school or with peers, rather than simply being a strong-willed or independent-minded child. Early, structured, family-focused intervention has good evidence for improving both the child's behaviour and the family relationships strained by it, and is generally more effective than approaches focused on the child alone.",
     definition:
       "ODD is defined by a pattern of angry/irritable mood, argumentative/defiant behaviour, or vindictiveness lasting at least six months, evidenced by at least four symptoms from specified categories, exhibited during interaction with at least one individual who is not a sibling, and severe enough to be associated with distress in the individual or others, or to negatively impact functioning at school, home or with peers.",
     causes:
-      "ODD arises from an interaction between a child's temperament — often including high emotional reactivity and difficulty with frustration tolerance from an early age — and environmental factors, including inconsistent or harsh discipline, family conflict, parental mental health difficulties, and, in some cases, undiagnosed ADHD or a learning difficulty that leads to chronic frustration at school. A coercive cycle often develops and maintains the pattern: a child's defiant behaviour leads to an inconsistent or overly reactive parental response, which the child learns can end an unwanted demand, reinforcing the defiant behaviour over time — understanding this cycle is central to effective family-based treatment.",
+      "ODD arises from an interaction between a child's temperament (often including high emotional reactivity and difficulty with frustration tolerance from an early age) and environmental factors, including inconsistent or harsh discipline, family conflict, parental mental health difficulties, and, in some cases, undiagnosed ADHD or a learning difficulty that leads to chronic frustration at school. A coercive cycle often develops and maintains the pattern: a child's defiant behaviour leads to an inconsistent or overly reactive parental response, which the child learns can end an unwanted demand, reinforcing the defiant behaviour over time, understanding this cycle is central to effective family-based treatment.",
     riskFactors: [
       "Difficult temperament or high emotional reactivity from early childhood",
       "Inconsistent, harsh, or overly punitive discipline",
@@ -9564,7 +9564,7 @@ export const conditions: Condition[] = [
     ],
     differentialDiagnosis: [
       { name: "Normal developmental defiance", note: "Occasional limit-testing, especially in toddlers and early adolescents, is developmentally typical and does not by itself meet criteria for ODD, which requires a pattern outside the normal range in frequency, intensity and persistence." },
-      { name: "Conduct disorder", note: "Involves more serious violations of others' basic rights or societal norms — aggression toward people or animals, destruction of property, theft, or serious rule violations — beyond the argumentative/defiant pattern of ODD; ODD can sometimes progress to conduct disorder if untreated." },
+      { name: "Conduct disorder", note: "Involves more serious violations of others' basic rights or societal norms (aggression toward people or animals, destruction of property, theft, or serious rule violations) beyond the argumentative/defiant pattern of ODD; ODD can sometimes progress to conduct disorder if untreated." },
       { name: "ADHD", note: "Impulsivity and difficulty following instructions in ADHD can resemble defiance, but ADHD is primarily driven by attention and impulse-control difficulties rather than deliberate opposition; the two conditions frequently co-occur and both should be assessed for." },
       { name: "Mood or anxiety disorder", note: "Irritability can be a prominent feature of depression or anxiety in children; a broader mood assessment helps clarify whether irritability is primarily oppositional or reflects an underlying mood disorder." },
     ],
@@ -9578,7 +9578,7 @@ export const conditions: Condition[] = [
     treatmentOverview:
       "Family-focused behavioural interventions are the first-line and best-evidenced treatment for ODD, particularly parent management training, which teaches caregivers structured, consistent techniques for reinforcing positive behaviour, setting clear limits, and responding to defiance in ways that interrupt the coercive cycle rather than escalating it. Individual therapy for the child, focused on emotional regulation and problem-solving skills, is often used alongside family work. Medication is not a first-line treatment for ODD itself but may be considered for a significant co-occurring condition, such as ADHD, once that is properly assessed.",
     medications: [
-      { name: "No medication is specifically approved for ODD itself", note: "Medication decisions are guided by any co-occurring condition — most commonly ADHD — which, when treated, often meaningfully improves oppositional behaviour as well." },
+      { name: "No medication is specifically approved for ODD itself", note: "Medication decisions are guided by any co-occurring condition (most commonly ADHD) which, when treated, often meaningfully improves oppositional behaviour as well." },
       { name: "Stimulant or non-stimulant ADHD medication (where ADHD co-occurs)", note: "Treating a genuinely co-occurring ADHD can reduce the frustration and impulsivity that fuel oppositional behaviour, considered after careful individual assessment by a psychiatrist." },
     ],
     psychotherapy: [
@@ -9604,11 +9604,11 @@ export const conditions: Condition[] = [
       "Seek assessment early rather than waiting for behaviour to become severe, since earlier intervention is more effective",
     ],
     familyGuidance:
-      "Parenting a child with ODD is genuinely exhausting, and it is common for parents to feel blamed, judged or like they have failed, which is neither accurate nor helpful. Structured parent management training works specifically because it gives caregivers concrete, learnable tools rather than asking them to simply try harder with the same approaches that haven't worked. Consistency between caregivers, and between home and school, matters more than any single technique, and progress is often gradual rather than immediate, which can be discouraging without the right expectations set in advance. Seeking support for parental stress and, where relevant, couple conflict is not a distraction from treating the child — it is often a necessary part of it, since a calmer, more consistent home environment directly supports the child's improvement.",
+      "Parenting a child with ODD is genuinely exhausting, and it is common for parents to feel blamed, judged or like they have failed, which is neither accurate nor helpful. Structured parent management training works specifically because it gives caregivers concrete, learnable tools rather than asking them to simply try harder with the same approaches that haven't worked. Consistency between caregivers, and between home and school, matters more than any single technique, and progress is often gradual rather than immediate, which can be discouraging without the right expectations set in advance. Seeking support for parental stress and, where relevant, couple conflict is not a distraction from treating the child. It is often a necessary part of it, since a calmer, more consistent home environment directly supports the child's improvement.",
     faqs: [
-      { question: "Is my child just going through a normal defiant phase, or is this ODD?", answer: "Some testing of limits is normal at every age, especially in toddlers and early adolescents. ODD involves a pattern that is clearly more frequent, intense and persistent than typical for the child's age, lasting at least six months, and causing real difficulty at home, school or with peers — a professional assessment can help clarify where a specific child's behaviour falls." },
+      { question: "Is my child just going through a normal defiant phase, or is this ODD?", answer: "Some testing of limits is normal at every age, especially in toddlers and early adolescents. ODD involves a pattern that is clearly more frequent, intense and persistent than typical for the child's age, lasting at least six months, and causing real difficulty at home, school or with peers, a professional assessment can help clarify where a specific child's behaviour falls." },
       { question: "Is ODD the same as conduct disorder?", answer: "No. ODD involves argumentative, defiant and irritable behaviour, while conduct disorder involves more serious violations such as aggression toward people or animals, property destruction, theft or serious rule-breaking. Untreated ODD can sometimes progress toward conduct disorder, which is one reason early treatment matters." },
-      { question: "Can ODD be treated without medication?", answer: "Yes — family-focused behavioural treatment, particularly parent management training, is the first-line, best-evidenced treatment for ODD itself. Medication is considered only for a significant co-occurring condition such as ADHD, not for ODD directly." },
+      { question: "Can ODD be treated without medication?", answer: "Yes, family-focused behavioural treatment, particularly parent management training, is the first-line, best-evidenced treatment for ODD itself. Medication is considered only for a significant co-occurring condition such as ADHD, not for ODD directly." },
       { question: "Is ODD caused by bad parenting?", answer: "No single cause explains ODD; it develops from an interaction between a child's temperament and environmental factors, and while parenting approaches are part of an effective treatment plan, having a child with ODD is not evidence of parental failure." },
       { question: "Will my child grow out of ODD?", answer: "Outcomes vary. With early, consistent treatment many children improve substantially. Without treatment, some children continue to struggle or, in a minority of cases, develop more serious behavioural problems, which is why assessment and intervention are recommended rather than waiting to see." },
       { question: "How is ADHD related to ODD?", answer: "ODD and ADHD frequently co-occur, and untreated ADHD-related impulsivity and frustration can fuel oppositional behaviour. A full assessment usually screens for both, since treating a co-occurring ADHD can meaningfully improve oppositional symptoms as well." },
@@ -9631,18 +9631,18 @@ export const conditions: Condition[] = [
   {
     slug: "conduct-disorder",
     doctorsApproach:
-      "Conduct disorder is one where I move quickly to bring in the whole family and, often, the school, rather than treating the young person alone, since addressing behavior across every setting works better than addressing it in an office once a week. I focus on structured family therapy and building the young person's own skills in problem-solving and managing frustration, and I check thoroughly for a co-occurring condition — ADHD, depression, a trauma history — since treating that directly can meaningfully shift the trajectory. I'm honest with families that earlier intervention, before patterns become entrenched or legal problems begin, makes a real difference to the outcome.",
+      "Conduct disorder is one where I move quickly to bring in the whole family and, often, the school, rather than treating the young person alone, since addressing behavior across every setting works better than addressing it in an office once a week. I focus on structured family therapy and building the young person's own skills in problem-solving and managing frustration, and I check thoroughly for a co-occurring condition (ADHD, depression, a trauma history) since treating that directly can meaningfully shift the trajectory. I'm honest with families that earlier intervention, before patterns become entrenched or legal problems begin, makes a real difference to the outcome.",
     title: "Conduct Disorder",
     category: "Disruptive, Impulse-Control, and Conduct Disorders",
     titleSuffix: "Symptoms, Causes, Diagnosis & Treatment",
     shortDescription:
-      "A repetitive pattern of behaviour in children and adolescents that seriously violates the rights of others or age-appropriate social norms — aggression, destruction, deceit or serious rule-breaking — and the structured, family-involved treatment that improves outcomes.",
+      "A repetitive pattern of behaviour in children and adolescents that seriously violates the rights of others or age-appropriate social norms (aggression, destruction, deceit or serious rule-breaking) and the structured, family-involved treatment that improves outcomes.",
     overview:
-      "Conduct disorder involves a repetitive, persistent pattern of behaviour in which the basic rights of others or major age-appropriate societal norms or rules are violated, spanning categories such as aggression to people or animals, destruction of property, deceitfulness or theft, and serious rule violations. It is more serious than oppositional defiant disorder, with which it is sometimes confused, and requires prompt, structured assessment and treatment given both the impact on others and the significant long-term risks — including school failure, legal involvement, and substance use — associated with an untreated pattern, particularly when onset is in childhood rather than adolescence. Family involvement, early intervention, and identifying and treating co-occurring conditions such as ADHD or trauma give the best chance of changing the trajectory.",
+      "Conduct disorder involves a repetitive, persistent pattern of behaviour in which the basic rights of others or major age-appropriate societal norms or rules are violated, spanning categories such as aggression to people or animals, destruction of property, deceitfulness or theft, and serious rule violations. It is more serious than oppositional defiant disorder, with which it is sometimes confused, and requires prompt, structured assessment and treatment given both the impact on others and the significant long-term risks (including school failure, legal involvement, and substance use) associated with an untreated pattern, particularly when onset is in childhood rather than adolescence. Family involvement, early intervention, and identifying and treating co-occurring conditions such as ADHD or trauma give the best chance of changing the trajectory.",
     definition:
-      "Conduct disorder is defined as a repetitive and persistent pattern of behaviour violating the basic rights of others or major age-appropriate societal norms, evidenced by at least three of fifteen specified criteria across four categories — aggression to people and animals, destruction of property, deceitfulness or theft, and serious rule violations — occurring in the past 12 months, with at least one criterion present in the past 6 months, and causing clinically significant impairment in social, academic or occupational functioning.",
+      "Conduct disorder is defined as a repetitive and persistent pattern of behaviour violating the basic rights of others or major age-appropriate societal norms, evidenced by at least three of fifteen specified criteria across four categories (aggression to people and animals, destruction of property, deceitfulness or theft, and serious rule violations) occurring in the past 12 months, with at least one criterion present in the past 6 months, and causing clinically significant impairment in social, academic or occupational functioning.",
     causes:
-      "Conduct disorder arises from a combination of individual factors — including difficult temperament, impulsivity, and in some cases reduced sensitivity to punishment or others' distress — and environmental factors, including harsh, inconsistent or abusive parenting, exposure to violence, chronic family conflict, poverty-related stress, and association with antisocial peers. Childhood-onset conduct disorder (before age 10) is associated with a stronger biological/temperamental contribution and a higher risk of persisting into adulthood, while adolescent-onset conduct disorder is more strongly associated with peer influence and tends to have a better long-term prognosis. Undiagnosed ADHD, learning difficulties, trauma, and untreated depression can all present with or worsen conduct problems and should always be assessed for.",
+      "Conduct disorder arises from a combination of individual factors (including difficult temperament, impulsivity, and in some cases reduced sensitivity to punishment or others' distress) and environmental factors, including harsh, inconsistent or abusive parenting, exposure to violence, chronic family conflict, poverty-related stress, and association with antisocial peers. Childhood-onset conduct disorder (before age 10) is associated with a stronger biological/temperamental contribution and a higher risk of persisting into adulthood, while adolescent-onset conduct disorder is more strongly associated with peer influence and tends to have a better long-term prognosis. Undiagnosed ADHD, learning difficulties, trauma, and untreated depression can all present with or worsen conduct problems and should always be assessed for.",
     riskFactors: [
       "Harsh, inconsistent, or abusive parenting, and exposure to family violence",
       "Family history of antisocial behaviour, substance use, or conduct disorder",
@@ -9677,7 +9677,7 @@ export const conditions: Condition[] = [
       "Specified as childhood-onset (before age 10) or adolescent-onset, and with or without limited prosocial emotions (reduced empathy, guilt or remorse)",
     ],
     differentialDiagnosis: [
-      { name: "Oppositional defiant disorder (ODD)", note: "ODD involves argumentative, defiant and irritable behaviour but not the serious rights violations — aggression to people/animals, property destruction, theft, serious rule-breaking — that define conduct disorder." },
+      { name: "Oppositional defiant disorder (ODD)", note: "ODD involves argumentative, defiant and irritable behaviour but not the serious rights violations (aggression to people/animals, property destruction, theft, serious rule-breaking) that define conduct disorder." },
       { name: "ADHD", note: "Impulsivity in ADHD can lead to rule-breaking or conflict, but is not driven by the same pattern of intentional rights violation; the two conditions frequently co-occur and both should be assessed and treated." },
       { name: "Adjustment disorder", note: "Behavioural problems that arise clearly in response to an identifiable stressor and are proportionate to it may better fit adjustment disorder than the more persistent, pervasive pattern of conduct disorder." },
       { name: "Antisocial personality disorder", note: "Only diagnosed from age 18, and requires evidence of conduct disorder before age 15; conduct disorder is the childhood/adolescent precursor category, not used once ASPD criteria are met in an adult." },
@@ -9693,7 +9693,7 @@ export const conditions: Condition[] = [
     treatmentOverview:
       "Multimodal, family-involved treatment is most effective, combining structured parent-management and family therapy approaches, individual skills-based therapy for the young person (problem-solving, anger management, social skills), school-based support, and treatment of any co-occurring condition such as ADHD, depression or trauma. Multisystemic therapy and similar intensive, family- and community-based models have strong evidence for more severe presentations. Medication is not a treatment for conduct disorder itself but can meaningfully help when a co-occurring condition, particularly ADHD, is identified and treated. Earlier intervention, before entrenched patterns and legal involvement develop, is associated with meaningfully better outcomes.",
     medications: [
-      { name: "No medication is specifically approved for conduct disorder itself", note: "Treatment of a genuinely co-occurring condition — most often ADHD, but also depression, anxiety or trauma-related symptoms — is pursued individually, since this can meaningfully reduce associated behavioural difficulties." },
+      { name: "No medication is specifically approved for conduct disorder itself", note: "Treatment of a genuinely co-occurring condition (most often ADHD, but also depression, anxiety or trauma-related symptoms) is pursued individually, since this can meaningfully reduce associated behavioural difficulties." },
       { name: "Stimulant or non-stimulant ADHD medication (where ADHD co-occurs)", note: "Can reduce impulsivity that contributes to conduct problems, considered after careful individual psychiatric assessment." },
       { name: "Short-term, targeted use of other medication for severe aggression (specialist use)", note: "Occasionally considered in severe, high-risk cases under close specialist supervision, always alongside, never instead of, structured behavioural and family treatment." },
     ],
@@ -9720,20 +9720,20 @@ export const conditions: Condition[] = [
       "Seek assessment and intervention at the first signs of a persistent pattern, rather than waiting for legal or school-disciplinary involvement",
     ],
     familyGuidance:
-      "A conduct disorder diagnosis is understandably frightening for families, but it is important to know that structured, sustained, family-involved treatment meaningfully changes outcomes, particularly the earlier it starts. Families benefit from consistent expectations and consequences applied calmly rather than punitively, active monitoring and involvement in the young person's life, and close coordination with school. It is also important for families to look after their own wellbeing and, where relevant, address their own mental health or relationship difficulties, since a calmer, more consistent home environment is one of the most powerful supports for a young person's recovery. Avoiding shame and hopelessness — while still taking the behaviour and its impact on others seriously — supports both engagement in treatment and the young person's own motivation to change.",
+      "A conduct disorder diagnosis is understandably frightening for families, but it is important to know that structured, sustained, family-involved treatment meaningfully changes outcomes, particularly the earlier it starts. Families benefit from consistent expectations and consequences applied calmly rather than punitively, active monitoring and involvement in the young person's life, and close coordination with school. It is also important for families to look after their own wellbeing and, where relevant, address their own mental health or relationship difficulties, since a calmer, more consistent home environment is one of the most powerful supports for a young person's recovery. Avoiding shame and hopelessness (while still taking the behaviour and its impact on others seriously) supports both engagement in treatment and the young person's own motivation to change.",
     faqs: [
-      { question: "Is conduct disorder the same as being a 'bad kid'?", answer: "No. Conduct disorder is a recognised clinical condition arising from an interaction of temperament and environment, with specific, effective, evidence-based treatments — framing it as a fixed character flaw is both inaccurate and unhelpful for engaging the young person and family in treatment." },
-      { question: "How is conduct disorder different from ODD?", answer: "ODD involves argumentative, defiant and irritable behaviour, while conduct disorder involves more serious violations of others' rights — aggression, property destruction, theft or serious rule-breaking. Conduct disorder is the more severe diagnosis, and ODD can sometimes, though not always, precede it." },
-      { question: "Does conduct disorder mean my child will become a criminal as an adult?", answer: "No — this is not inevitable. Outcomes vary considerably, particularly by age of onset and treatment; adolescent-onset presentations without limited prosocial emotions often improve substantially by adulthood, especially with early, sustained, family-involved treatment." },
-      { question: "What is the single most effective treatment for conduct disorder?", answer: "There is no single fix; the strongest evidence supports comprehensive, family-involved approaches — parent management training, family therapy, and for more severe presentations, intensive multisystemic models — combined with treatment of any co-occurring condition such as ADHD." },
+      { question: "Is conduct disorder the same as being a 'bad kid'?", answer: "No. Conduct disorder is a recognised clinical condition arising from an interaction of temperament and environment, with specific, effective, evidence-based treatments, framing it as a fixed character flaw is both inaccurate and unhelpful for engaging the young person and family in treatment." },
+      { question: "How is conduct disorder different from ODD?", answer: "ODD involves argumentative, defiant and irritable behaviour, while conduct disorder involves more serious violations of others' rights, aggression, property destruction, theft or serious rule-breaking. Conduct disorder is the more severe diagnosis, and ODD can sometimes, though not always, precede it." },
+      { question: "Does conduct disorder mean my child will become a criminal as an adult?", answer: "No, this is not inevitable. Outcomes vary considerably, particularly by age of onset and treatment; adolescent-onset presentations without limited prosocial emotions often improve substantially by adulthood, especially with early, sustained, family-involved treatment." },
+      { question: "What is the single most effective treatment for conduct disorder?", answer: "There is no single fix; the strongest evidence supports comprehensive, family-involved approaches (parent management training, family therapy, and for more severe presentations, intensive multisystemic models) combined with treatment of any co-occurring condition such as ADHD." },
       { question: "Can medication fix conduct disorder?", answer: "No medication is approved to treat conduct disorder itself. Medication is used only to treat a genuinely co-occurring condition, such as ADHD, and always alongside, not instead of, structured behavioural and family treatment." },
-      { question: "Should I involve the school in treatment?", answer: "Yes — consistent expectations and communication between home and school meaningfully improve outcomes, and schools can often provide additional behavioural support and monitoring as part of a coordinated plan." },
+      { question: "Should I involve the school in treatment?", answer: "Yes, consistent expectations and communication between home and school meaningfully improve outcomes, and schools can often provide additional behavioural support and monitoring as part of a coordinated plan." },
     ],
     mythsVsFacts: [
       { myth: "Children with conduct disorder don't feel guilt or empathy at all.", fact: "Reduced empathy and guilt (the 'limited prosocial emotions' specifier) applies to only a subset of cases and represents one severity marker, not a universal feature of conduct disorder." },
-      { myth: "Conduct disorder can't really be treated, only managed with discipline or the legal system.", fact: "Structured, evidence-based treatment — particularly family-involved and multisystemic approaches — meaningfully changes behaviour and long-term trajectory, especially when started early." },
-      { myth: "Conduct disorder is caused entirely by bad parenting.", fact: "It arises from an interaction of temperament, family environment, peer influence and, sometimes, untreated co-occurring conditions like ADHD or trauma — while family approaches are a key part of treatment, blame is neither accurate nor useful." },
-      { myth: "There's no point treating conduct disorder in adolescence — it's too late by then.", fact: "While earlier intervention generally has stronger outcomes, structured treatment in adolescence, including intensive family- and community-based models, still meaningfully improves outcomes and is worth pursuing at any age." },
+      { myth: "Conduct disorder can't really be treated, only managed with discipline or the legal system.", fact: "Structured, evidence-based treatment (particularly family-involved and multisystemic approaches) meaningfully changes behaviour and long-term trajectory, especially when started early." },
+      { myth: "Conduct disorder is caused entirely by bad parenting.", fact: "It arises from an interaction of temperament, family environment, peer influence and, sometimes, untreated co-occurring conditions like ADHD or trauma, while family approaches are a key part of treatment, blame is neither accurate nor useful." },
+      { myth: "There's no point treating conduct disorder in adolescence, it's too late by then.", fact: "While earlier intervention generally has stronger outcomes, structured treatment in adolescence, including intensive family- and community-based models, still meaningfully improves outcomes and is worth pursuing at any age." },
     ],
     urgentCare:
       "Seek urgent assessment for any serious violence toward people or animals, use of a weapon, fire-setting, or any behaviour posing an immediate safety risk to the young person or others, and seek emergency help immediately if there is any concern about imminent danger.",
@@ -9745,17 +9745,17 @@ export const conditions: Condition[] = [
     extraKeywords: ["conduct disorder Nepal", "child behaviour disorder psychiatrist Kathmandu", "teenage aggression treatment Nepal"],
   },
   {
-    nepaliMeaning: { term: "OCPD / जिद्दी पूर्णतावादी व्यक्तित्व समस्या", meaning: "नियम, व्यवस्था र पूर्णतामा अत्यधिक जोड दिने स्वभावगत समस्या — यो OCD (Obsessive-Compulsive Disorder) भन्दा फरक हो।" },
+    nepaliMeaning: { term: "OCPD / जिद्दी पूर्णतावादी व्यक्तित्व समस्या", meaning: "नियम, व्यवस्था र पूर्णतामा अत्यधिक जोड दिने स्वभावगत समस्या, यो OCD (Obsessive-Compulsive Disorder) भन्दा फरक हो।" },
     slug: "obsessive-compulsive-personality-disorder",
     doctorsApproach:
-      "OCPD is unusual among the conditions I treat because most patients don't experience their own perfectionism or need for control as a problem — it's often a spouse, a burned-out feeling, or a stalled project that eventually brings them in, not the traits themselves. I focus therapy on building tolerance for imperfection and flexibility in very concrete, practiced ways, like deliberately delegating a task and sitting with the discomfort of it, rather than a general conversation about being 'less rigid.' There's no medication for OCPD itself, though I treat any co-occurring depression, anxiety, or OCD directly. I measure progress over months, since motivation here tends to build slowly rather than arrive all at once.",
+      "OCPD is unusual among the conditions I treat because most patients don't experience their own perfectionism or need for control as a problem, it's often a spouse, a burned-out feeling, or a stalled project that eventually brings them in, not the traits themselves. I focus therapy on building tolerance for imperfection and flexibility in very concrete, practiced ways, like deliberately delegating a task and sitting with the discomfort of it, rather than a general conversation about being 'less rigid.' There's no medication for OCPD itself, though I treat any co-occurring depression, anxiety, or OCD directly. I measure progress over months, since motivation here tends to build slowly rather than arrive all at once.",
     title: "Obsessive-Compulsive Personality Disorder (OCPD)",
     category: "Personality Disorders",
     titleSuffix: "Symptoms, Causes, Diagnosis & Treatment",
     shortDescription:
-      "A lifelong pattern of preoccupation with orderliness, perfectionism and control that interferes with flexibility and relationships — how it differs from OCD despite the similar name, and the therapy approaches that help.",
+      "A lifelong pattern of preoccupation with orderliness, perfectionism and control that interferes with flexibility and relationships, how it differs from OCD despite the similar name, and the therapy approaches that help.",
     overview:
-      "Obsessive-compulsive personality disorder (OCPD) is a pervasive, lifelong pattern of preoccupation with orderliness, perfectionism, and mental and interpersonal control, at the expense of flexibility, openness and efficiency. Despite the similar name, OCPD is a distinct condition from obsessive-compulsive disorder (OCD) — OCPD involves rigid personality traits the person often experiences as reasonable or even a point of pride (ego-syntonic), rather than the unwanted, distressing intrusive thoughts and compulsions of OCD, which the person typically recognises as excessive and wants to be free of. People with OCPD often function very well by conventional external measures — reliable, hard-working, detail-oriented — which is part of why the condition frequently goes unrecognised despite causing real strain in relationships, rigidity that limits flexibility at work, and, for many, chronic dissatisfaction or difficulty relaxing and enjoying life.",
+      "Obsessive-compulsive personality disorder (OCPD) is a pervasive, lifelong pattern of preoccupation with orderliness, perfectionism, and mental and interpersonal control, at the expense of flexibility, openness and efficiency. Despite the similar name, OCPD is a distinct condition from obsessive-compulsive disorder (OCD), OCPD involves rigid personality traits the person often experiences as reasonable or even a point of pride (ego-syntonic), rather than the unwanted, distressing intrusive thoughts and compulsions of OCD, which the person typically recognises as excessive and wants to be free of. People with OCPD often function very well by conventional external measures (reliable, hard-working, detail-oriented) which is part of why the condition frequently goes unrecognised despite causing real strain in relationships, rigidity that limits flexibility at work, and, for many, chronic dissatisfaction or difficulty relaxing and enjoying life.",
     definition:
       "OCPD is defined as a pervasive pattern of preoccupation with orderliness, perfectionism, and mental and interpersonal control, beginning by early adulthood and present in a variety of contexts, indicated by at least four of eight specified features, including preoccupation with details/rules/lists to the extent the point of an activity is lost, perfectionism that interferes with task completion, excessive devotion to work at the expense of leisure and relationships, and rigidity and stubbornness.",
     causes:
@@ -9799,14 +9799,14 @@ export const conditions: Condition[] = [
       "Collateral history from family or partners, since insight into the pattern's impact on others is often limited",
     ],
     treatmentOverview:
-      "Psychotherapy is the primary treatment for OCPD, focused on building flexibility, tolerance of imperfection and uncertainty, and awareness of the pattern's impact on relationships and quality of life, since the traits themselves are often experienced by the person as reasonable rather than as a problem to be fixed. Treatment tends to be most effective when the person seeks it because of a specific consequence they recognise — relationship strain, burnout, or persistent dissatisfaction — rather than being pushed into it, given the ego-syntonic nature of the traits. There is no medication for OCPD itself, though medication may treat a co-occurring condition such as depression, anxiety or OCD.",
+      "Psychotherapy is the primary treatment for OCPD, focused on building flexibility, tolerance of imperfection and uncertainty, and awareness of the pattern's impact on relationships and quality of life, since the traits themselves are often experienced by the person as reasonable rather than as a problem to be fixed. Treatment tends to be most effective when the person seeks it because of a specific consequence they recognise (relationship strain, burnout, or persistent dissatisfaction) rather than being pushed into it, given the ego-syntonic nature of the traits. There is no medication for OCPD itself, though medication may treat a co-occurring condition such as depression, anxiety or OCD.",
     medications: [
       { name: "No medication is specifically approved for OCPD itself", note: "Medication is used only for a genuinely co-occurring condition, such as depression, an anxiety disorder, or comorbid OCD, following individual psychiatric assessment." },
     ],
     psychotherapy: [
       { name: "Cognitive behavioural therapy (CBT)", note: "Targets rigid beliefs about perfection, control and rules, and builds behavioural flexibility through structured practice with imperfection and delegation." },
       { name: "Schema therapy", note: "Addresses the deeper beliefs, often rooted in a demanding or conditional-approval upbringing, that drive the need for control and perfection, useful for more entrenched, longstanding patterns." },
-      { name: "Couples or family therapy", note: "Addresses the specific relational strain OCPD traits often cause — rigidity, difficulty relaxing together, or conflict over control and standards — directly and practically." },
+      { name: "Couples or family therapy", note: "Addresses the specific relational strain OCPD traits often cause (rigidity, difficulty relaxing together, or conflict over control and standards) directly and practically." },
     ],
     lifestyleAdvice: [
       "Deliberately practise leaving small tasks 'good enough' rather than perfect, as a structured exercise",
@@ -9825,20 +9825,20 @@ export const conditions: Condition[] = [
       "Model flexibility and self-compassion in response to imperfection or unexpected change",
     ],
     familyGuidance:
-      "Living or working closely with someone with OCPD can be genuinely frustrating, since their standards, need for control, and difficulty relaxing often affect those around them directly, even though the person themselves may not see it as a problem. It helps for family members to give specific, concrete feedback about impact rather than general criticism, and to recognise that change, when it happens, tends to be gradual and motivated more by the person's own recognition of a cost than by external pressure. Couples or family therapy can create a structured, less confrontational space to address these dynamics directly. It is also worth recognising the genuine strengths that often accompany OCPD traits — reliability, high standards, thoroughness — while still supporting movement toward more flexibility and balance.",
+      "Living or working closely with someone with OCPD can be genuinely frustrating, since their standards, need for control, and difficulty relaxing often affect those around them directly, even though the person themselves may not see it as a problem. It helps for family members to give specific, concrete feedback about impact rather than general criticism, and to recognise that change, when it happens, tends to be gradual and motivated more by the person's own recognition of a cost than by external pressure. Couples or family therapy can create a structured, less confrontational space to address these dynamics directly. It is also worth recognising the genuine strengths that often accompany OCPD traits (reliability, high standards, thoroughness) while still supporting movement toward more flexibility and balance.",
     faqs: [
       { question: "Is OCPD the same as OCD?", answer: "No, despite the similar name. OCD involves distressing, unwanted intrusive thoughts and compulsions the person wants to resist. OCPD involves a lifelong personality pattern of perfectionism, order and control that the person often views as reasonable or correct rather than as a problem. They can co-occur but need different treatment approaches." },
       { question: "Is being a perfectionist the same as having OCPD?", answer: "No. Many people have perfectionistic tendencies without meeting criteria for a personality disorder. OCPD is diagnosed only when the pattern is pervasive, longstanding, and causes real interference with completing tasks, relationships or flexibility across multiple areas of life." },
-      { question: "Why would someone with OCPD seek treatment if they don't see their traits as a problem?", answer: "People with OCPD often seek help because of a specific consequence — a relationship at risk, burnout, chronic dissatisfaction, or a partner/family member urging it — rather than viewing the underlying traits themselves as the problem, and treatment often starts from that specific, recognised cost." },
+      { question: "Why would someone with OCPD seek treatment if they don't see their traits as a problem?", answer: "People with OCPD often seek help because of a specific consequence (a relationship at risk, burnout, chronic dissatisfaction, or a partner/family member urging it) rather than viewing the underlying traits themselves as the problem, and treatment often starts from that specific, recognised cost." },
       { question: "Can OCPD traits actually be helpful at work?", answer: "In moderation, conscientiousness, attention to detail and high standards can be genuinely valuable professionally. OCPD becomes a clinical concern when the rigidity is severe enough to interfere with completing tasks, working with others, or maintaining any balance with rest and relationships." },
       { question: "Does OCPD respond to therapy even though the person doesn't feel distressed by it?", answer: "Yes, though engagement can take longer to build since the traits are often experienced as reasonable. Therapy tends to be most effective once the person connects the pattern to a specific outcome they do want to change, such as relationship strain or persistent dissatisfaction." },
       { question: "Is medication used to treat OCPD?", answer: "No medication is approved for OCPD itself. Medication is only used to treat a separate, genuinely co-occurring condition, such as depression, anxiety, or comorbid OCD." },
     ],
     mythsVsFacts: [
-      { myth: "OCPD and OCD are basically the same condition with different names.", fact: "They are distinct conditions — OCD involves distressing, unwanted intrusive thoughts and compulsions, while OCPD is a personality pattern of perfectionism and control that the person often experiences as reasonable rather than distressing." },
+      { myth: "OCPD and OCD are basically the same condition with different names.", fact: "They are distinct conditions, OCD involves distressing, unwanted intrusive thoughts and compulsions, while OCPD is a personality pattern of perfectionism and control that the person often experiences as reasonable rather than distressing." },
       { myth: "Someone with OCPD just needs to relax more.", fact: "The pattern is a deeply ingrained personality style, not a simple habit; meaningful change usually requires structured therapy addressing the underlying beliefs about control, imperfection and uncertainty, not just an instruction to relax." },
       { myth: "High standards and hard work always mean someone has OCPD.", fact: "Conscientiousness and high standards are common, often adaptive traits; OCPD is diagnosed only when the pattern is rigid and pervasive enough to genuinely interfere with completing tasks, relationships or life balance." },
-      { myth: "People with OCPD know their behaviour bothers others and just don't care.", fact: "Many people with OCPD have limited insight into how their standards and need for control affect others, rather than knowingly disregarding it, which is why specific, concrete feedback — not blame — tends to be more useful." },
+      { myth: "People with OCPD know their behaviour bothers others and just don't care.", fact: "Many people with OCPD have limited insight into how their standards and need for control affect others, rather than knowingly disregarding it, which is why specific, concrete feedback (not blame) tends to be more useful." },
     ],
     urgentCare:
       "OCPD itself is not an emergency, but seek psychiatric assessment if perfectionism or control difficulties are accompanied by significant depression, severe anxiety, or any thoughts of self-harm, since these warrant direct evaluation and treatment in their own right.",
