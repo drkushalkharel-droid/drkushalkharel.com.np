@@ -10,7 +10,7 @@ const siteUrl = "https://drkushalkharel.com.np";
 const pageUrl = `${siteUrl}/psychiatric-care-for-family-in-nepal`;
 const title = seoTitle("/psychiatric-care-for-family-in-nepal/", "Psychiatric Care for Family in Nepal, Arranged From Abroad");
 const description =
-  seoDescription("/psychiatric-care-for-family-in-nepal/", "A practical guide for Nepalis living abroad arranging mental health care for a parent, sibling or relative in Nepal — how to start, home visits, confidentiality and staying involved.");
+  seoDescription("/psychiatric-care-for-family-in-nepal/", "A practical guide for Nepalis living abroad arranging mental health care for a parent, sibling or relative in Nepal, how to start, home visits, confidentiality and staying involved.");
 
 export const metadata: Metadata = {
   title,
@@ -57,7 +57,7 @@ const faqs = [
   {
     question: "Can I contact the clinic on behalf of a parent or family member in Nepal, before they speak to anyone themselves?",
     answer:
-      "Yes. Many families first reach out describing the situation, the symptoms they've noticed, and their own concerns. This helps Dr. Kushal Kharel advise on the best next step — whether that's a home visit, a clinic appointment, or a gentle first conversation that eases a reluctant family member toward accepting help.",
+      "Yes. Many families first reach out describing the situation, the symptoms they've noticed, and their own concerns. This helps Dr. Kushal Kharel advise on the best next step, whether that's a home visit, a clinic appointment, or a gentle first conversation that eases a reluctant family member toward accepting help.",
   },
   {
     question: "Will you tell me what's discussed in my family member's sessions?",
@@ -72,7 +72,7 @@ const faqs = [
   {
     question: "What if my parent or relative refuses to see a psychiatrist?",
     answer:
-      "This is common, and it rarely helps to push directly. A softer opening — framing a first visit as a general health check-up, having a family member they trust make the first call, or starting with a home visit rather than an unfamiliar clinic — often eases the way more effectively than insisting. Dr. Kushal Kharel can also talk through the specific situation with you before any contact is made with your relative.",
+      "This is common, and it rarely helps to push directly. A softer opening (framing a first visit as a general health check-up, having a family member they trust make the first call, or starting with a home visit rather than an unfamiliar clinic) often eases the way more effectively than insisting. Dr. Kushal Kharel can also talk through the specific situation with you before any contact is made with your relative.",
   },
   {
     question: "Can a home visit be arranged for an elderly or immobile family member?",
@@ -129,7 +129,7 @@ export default function PsychiatricCareForFamilyPage() {
     steps: [
       {
         name: "Describe the situation to the clinic",
-        text: "Call, WhatsApp or email with what you've noticed, how long it's been going on, your relative's location, and any safety concerns — even before your relative has agreed to anything.",
+        text: "Call, WhatsApp or email with what you've noticed, how long it's been going on, your relative's location, and any safety concerns, even before your relative has agreed to anything.",
       },
       {
         name: "Discuss the right first step together",
@@ -164,14 +164,7 @@ export default function PsychiatricCareForFamilyPage() {
           <h1 className="mt-5 text-4xl font-bold leading-tight text-stone-950 md:text-6xl">
             Psychiatric care for family in Nepal, arranged from abroad
           </h1>
-          <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-600">
-            Living abroad doesn't mean you're powerless to help a parent,
-            sibling or relative in Nepal who is struggling. You can describe
-            the situation to Dr. Kushal Kharel, help arrange the right kind
-            of first appointment — including a home visit — and coordinate
-            logistics from wherever you are, while your family member's care
-            stays confidentially between them and their psychiatrist.
-          </p>
+          <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-600"> Living abroad doesn't mean you're powerless to help a parent, sibling or relative in Nepal who is struggling. You can describe the situation to Dr. Kushal Kharel, help arrange the right kind of first appointment (including a home visit) and coordinate logistics from wherever you are, while your family member's care stays confidentially between them and their psychiatrist. </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
               href="tel:+9779861800547"
@@ -229,12 +222,7 @@ export default function PsychiatricCareForFamilyPage() {
           <ol className="mt-8 space-y-6">
             <li className="flex gap-4">
               <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-700 font-bold text-white">1</span>
-              <p className="leading-7 text-stone-700">
-                Call, WhatsApp or email the clinic and describe what you've
-                noticed, how long it's been going on, your relative's
-                location in Nepal, and any safety concerns — even before
-                your relative has agreed to anything.
-              </p>
+              <p className="leading-7 text-stone-700"> Call, WhatsApp or email the clinic and describe what you've noticed, how long it's been going on, your relative's location in Nepal, and any safety concerns, even before your relative has agreed to anything. </p>
             </li>
             <li className="flex gap-4">
               <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-700 font-bold text-white">2</span>
@@ -247,12 +235,7 @@ export default function PsychiatricCareForFamilyPage() {
             </li>
             <li className="flex gap-4">
               <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-700 font-bold text-white">3</span>
-              <p className="leading-7 text-stone-700">
-                Once your relative is willing, an assessment is arranged —
-                at the Kalanki, Kathmandu clinic, as a home visit where
-                appropriate, or by video call if that's more comfortable for
-                them.
-              </p>
+              <p className="leading-7 text-stone-700"> Once your relative is willing, an assessment is arranged, at the Kalanki, Kathmandu clinic, as a home visit where appropriate, or by video call if that's more comfortable for them. </p>
             </li>
             <li className="flex gap-4">
               <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-700 font-bold text-white">4</span>
@@ -273,17 +256,7 @@ export default function PsychiatricCareForFamilyPage() {
             <h2 className="text-2xl font-bold text-stone-950">
               If your family member doesn't want to see a psychiatrist
             </h2>
-            <p className="mt-4 leading-7 text-stone-700">
-              Reluctance is common, especially among older parents who grew
-              up with heavy stigma around psychiatric care, and it rarely
-              helps to push directly. A softer opening — framing a first
-              visit as a general health check-up, having the family member
-              they trust most make the first call, or starting with a home
-              visit rather than an unfamiliar clinic — often eases the way
-              more effectively than insisting. Dr. Kushal Kharel can talk
-              through the specific situation with you first, before any
-              contact is made with your relative.
-            </p>
+            <p className="mt-4 leading-7 text-stone-700"> Reluctance is common, especially among older parents who grew up with heavy stigma around psychiatric care, and it rarely helps to push directly. A softer opening (framing a first visit as a general health check-up, having the family member they trust most make the first call, or starting with a home visit rather than an unfamiliar clinic) often eases the way more effectively than insisting. Dr. Kushal Kharel can talk through the specific situation with you first, before any contact is made with your relative. </p>
           </div>
           <div className="rounded-lg border border-stone-200 bg-white p-7 shadow-sm">
             <h2 className="text-2xl font-bold text-stone-950">

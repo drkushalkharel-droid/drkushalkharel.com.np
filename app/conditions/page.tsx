@@ -7,7 +7,7 @@ import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
 
 const siteUrl = "https://drkushalkharel.com.np";
 
-const meta = metaFor("/conditions/", { title: "Psychiatric Conditions Library A-Z", description: "A growing, evidence-based library of psychiatric disorders — causes, symptoms, diagnosis, treatment, medications, therapy and family guidance, by Dr. Kushal Kharel, Consultant Psychiatrist in Kathmandu, Nepal." });
+const meta = metaFor("/conditions/", { title: "Psychiatric Conditions Library A-Z", description: "A growing, evidence-based library of psychiatric disorders, causes, symptoms, diagnosis, treatment, medications, therapy and family guidance, by Dr. Kushal Kharel, Consultant Psychiatrist in Kathmandu, Nepal." });
 
 export const metadata: Metadata = {
   title: meta.title,
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Psychiatric Conditions Library A-Z | Dr. Kushal Kharel",
     description:
-      "Evidence-based, patient-friendly guides to psychiatric disorders — causes, symptoms, diagnosis and treatment.",
+      "Evidence-based, patient-friendly guides to psychiatric disorders, causes, symptoms, diagnosis and treatment.",
     url: `${siteUrl}/conditions`,
     siteName: "Dr. Kushal Kharel",
     images: [{ url: "/images/doctor.png", width: 1200, height: 630 }],
@@ -50,12 +50,7 @@ export default function ConditionsLibraryPage() {
           <h1 className="mt-5 max-w-4xl text-4xl font-bold leading-tight md:text-6xl">
             A comprehensive, evidence-based guide to psychiatric conditions
           </h1>
-          <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-600">
-            Each entry covers causes, brain mechanisms, symptoms, diagnosis,
-            treatment, medications, psychotherapy, lifestyle advice, prognosis,
-            family guidance and frequently asked questions. This library is
-            being expanded continuously — new conditions are added regularly.
-          </p>
+          <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-600"> Each entry covers causes, brain mechanisms, symptoms, diagnosis, treatment, medications, psychotherapy, lifestyle advice, prognosis, family guidance and frequently asked questions. This library is being expanded continuously, new conditions are added regularly. </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="tel:+9779861800547" className="rounded-lg bg-sage-700 px-6 py-3 font-semibold text-white transition hover:bg-sage-800">
               Book Appointment
@@ -73,10 +68,7 @@ export default function ConditionsLibraryPage() {
       <section className="border-t border-stone-200 bg-white">
         <div className="mx-auto max-w-7xl px-6 py-14 lg:px-8">
           <h2 className="text-3xl font-bold text-stone-950">Conditions at a Glance</h2>
-          <p className="mt-4 max-w-3xl leading-8 text-stone-600">
-            A quick-reference summary of every condition in this library —
-            category, a key symptom and the primary treatment approach.
-          </p>
+          <p className="mt-4 max-w-3xl leading-8 text-stone-600"> A quick-reference summary of every condition in this library, category, a key symptom and the primary treatment approach. </p>
           <div className="mt-8 overflow-x-auto rounded-lg border border-stone-200">
             <table className="w-full min-w-[720px] text-left text-sm">
               <thead className="bg-stone-100 text-stone-700">

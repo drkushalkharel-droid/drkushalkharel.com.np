@@ -90,11 +90,7 @@ export default function ResourcesPage() {
       <section className="bg-sage-950 py-16 text-white">
         <div className="mx-auto max-w-4xl px-6 text-center lg:px-8">
           <h2 className="text-3xl font-bold">Have questions about a resource?</h2>
-          <p className="mt-4 text-lg leading-8 text-sage-100">
-            These materials are for education and support — they don&apos;t
-            replace individualized medical advice. Contact Dr. Kushal Kharel
-            for guidance specific to your situation.
-          </p>
+          <p className="mt-4 text-lg leading-8 text-sage-100"> These materials are for education and support. They don&apos;t replace individualized medical advice. Contact Dr. Kushal Kharel for guidance specific to your situation. </p>
           <a
             href="tel:+9779861800547"
             className="mt-8 inline-block rounded-lg bg-white px-8 py-4 font-semibold text-sage-950"

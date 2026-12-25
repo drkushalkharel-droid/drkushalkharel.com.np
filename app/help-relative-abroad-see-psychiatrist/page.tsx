@@ -10,7 +10,7 @@ const siteUrl = "https://drkushalkharel.com.np";
 const pageUrl = `${siteUrl}/help-relative-abroad-see-psychiatrist`;
 const title = seoTitle("/help-relative-abroad-see-psychiatrist/", "Getting a Family Member Who Lives Abroad to See a Psychiatrist");
 const description =
-  seoDescription("/help-relative-abroad-see-psychiatrist/", "A practical guide for families trying to help a relative living abroad access psychiatric care — recognizing warning signs from a distance, starting the conversation, and what online or local consultation actually involves.");
+  seoDescription("/help-relative-abroad-see-psychiatrist/", "A practical guide for families trying to help a relative living abroad access psychiatric care, recognizing warning signs from a distance, starting the conversation, and what online or local consultation actually involves.");
 
 export const metadata: Metadata = {
   title,
@@ -56,9 +56,9 @@ const situations = [
 
 const faqs = [
   {
-    question: "My relative lives abroad — can Dr. Kushal Kharel actually help them from Nepal?",
+    question: "My relative lives abroad, can Dr. Kushal Kharel actually help them from Nepal?",
     answer:
-      "It depends on what's needed. An initial online consultation in Nepali or English can be genuinely useful for psychoeducation, an initial assessment, and helping your relative and family understand what's going on and what to do next — especially when a shared language and cultural context makes it easier to open up. For ongoing prescribing, monitoring or urgent care, your relative may need a locally licensed clinician in their own country; Dr. Kharel will discuss this honestly rather than promising more than is safe or appropriate across borders.",
+      "It depends on what's needed. An initial online consultation in Nepali or English can be genuinely useful for psychoeducation, an initial assessment, and helping your relative and family understand what's going on and what to do next, especially when a shared language and cultural context makes it easier to open up. For ongoing prescribing, monitoring or urgent care, your relative may need a locally licensed clinician in their own country; Dr. Kharel will discuss this honestly rather than promising more than is safe or appropriate across borders.",
   },
   {
     question: "Can I contact the clinic myself before my relative is willing to talk to anyone?",
@@ -68,12 +68,12 @@ const faqs = [
   {
     question: "How do I even bring this up without my relative feeling accused or judged?",
     answer:
-      "Lead with concern rather than diagnosis — something like \"I've noticed you seem really exhausted lately and I'm worried about you\" lands very differently from \"I think you need to see a psychiatrist.\" Pick a calm moment, not immediately after an argument or a bad day at work, and be prepared for the first conversation to just plant a seed rather than end in an appointment.",
+      "Lead with concern rather than diagnosis, something like \"I've noticed you seem really exhausted lately and I'm worried about you\" lands very differently from \"I think you need to see a psychiatrist.\" Pick a calm moment, not immediately after an argument or a bad day at work, and be prepared for the first conversation to just plant a seed rather than end in an appointment.",
   },
   {
     question: "What if my relative refuses to consider any kind of help?",
     answer:
-      "This is common, and pushing harder rarely works. Reducing stigma often takes more than one conversation — framing it as a general check-in, sharing that you've been worried rather than that something is 'wrong' with them, or suggesting they just talk to someone once with no commitment, can lower the barrier. Dr. Kushal Kharel can also talk through your specific situation with you before any contact is made with your relative.",
+      "This is common, and pushing harder rarely works. Reducing stigma often takes more than one conversation, framing it as a general check-in, sharing that you've been worried rather than that something is 'wrong' with them, or suggesting they just talk to someone once with no commitment, can lower the barrier. Dr. Kushal Kharel can also talk through your specific situation with you before any contact is made with your relative.",
   },
   {
     question: "Is my relative's prescription from Nepal usable abroad, or vice versa?",
@@ -130,7 +130,7 @@ export default function HelpRelativeAbroadPage() {
     steps: [
       {
         name: "Notice and name what's changed",
-        text: "Pay attention to shifts in mood, sleep, drinking, energy or how often your relative is in touch — you don't need a diagnosis in mind, just a clear sense of what's different.",
+        text: "Pay attention to shifts in mood, sleep, drinking, energy or how often your relative is in touch. You don't need a diagnosis in mind, just a clear sense of what's different.",
       },
       {
         name: "Start the conversation gently",
@@ -138,7 +138,7 @@ export default function HelpRelativeAbroadPage() {
       },
       {
         name: "Reach out to the clinic, with or without your relative",
-        text: "Call, WhatsApp or email Dr. Kushal Kharel to describe the situation — even before your relative has agreed to anything — to think through the most realistic next step.",
+        text: "Call, WhatsApp or email Dr. Kushal Kharel to describe the situation (even before your relative has agreed to anything) to think through the most realistic next step.",
       },
       {
         name: "Arrange the right kind of first contact",
@@ -230,11 +230,7 @@ export default function HelpRelativeAbroadPage() {
           <ol className="mt-8 space-y-6">
             <li className="flex gap-4">
               <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-700 font-bold text-white">1</span>
-              <p className="leading-7 text-stone-700">
-                Notice and name what's actually changed — mood, sleep,
-                drinking, energy, how often they're in touch — rather than
-                starting from a label or diagnosis.
-              </p>
+              <p className="leading-7 text-stone-700"> Notice and name what's actually changed (mood, sleep, drinking, energy, how often they're in touch) rather than starting from a label or diagnosis. </p>
             </li>
             <li className="flex gap-4">
               <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-700 font-bold text-white">2</span>
@@ -247,11 +243,7 @@ export default function HelpRelativeAbroadPage() {
             </li>
             <li className="flex gap-4">
               <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-700 font-bold text-white">3</span>
-              <p className="leading-7 text-stone-700">
-                Call, WhatsApp or email the clinic and describe the
-                situation, your relative's country, and any safety concerns
-                — even before your relative has agreed to anything.
-              </p>
+              <p className="leading-7 text-stone-700"> Call, WhatsApp or email the clinic and describe the situation, your relative's country, and any safety concerns, even before your relative has agreed to anything. </p>
             </li>
             <li className="flex gap-4">
               <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-700 font-bold text-white">4</span>
@@ -296,7 +288,7 @@ export default function HelpRelativeAbroadPage() {
               useful first step for psychoeducation and initial assessment.
               Depending on what's needed, ongoing prescribing, monitoring or
               urgent care may require a locally licensed clinician in your
-              relative's own country — this is discussed openly rather than
+              relative's own country. This is discussed openly rather than
               assumed either way.
             </p>
           </div>

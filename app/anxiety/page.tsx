@@ -61,7 +61,7 @@ const anxietyFaqs: [string, string][] = [
   ["Will I need medicine forever?", "Usually not. Duration depends on severity, recurrence and response. Medication decisions should be reviewed with a psychiatrist."],
   ["Can I consult online?", "Yes. Dr. Kushal Kharel is a Consultant Psychiatrist and certified CBT therapist. Counselling is included in every case; structured CBT and medication for anxiety are considered when clinically appropriate. Online consultations are available through Google Meet in Nepali or English, including for Nepalis living abroad."],
   ["Who treats anxiety in Kathmandu?", "Dr. Kushal Kharel, a Consultant Psychiatrist in Kathmandu, treats anxiety disorders including generalized anxiety disorder, panic disorder, social anxiety and phobias, using evidence-based CBT and medication when appropriate, in person or online."],
-  ["Who is the best psychiatrist for anxiety in Kathmandu?", "There is no single certified 'best' psychiatrist — look for a registered specialist with relevant experience. Dr. Kushal Kharel is a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu who treats anxiety disorders using evidence-based CBT and medication, in person or online."],
+  ["Who is the best psychiatrist for anxiety in Kathmandu?", "There is no single certified 'best' psychiatrist, look for a registered specialist with relevant experience. Dr. Kushal Kharel is a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu who treats anxiety disorders using evidence-based CBT and medication, in person or online."],
 ];
 
 const anxietyLinks: [string, string][] = [

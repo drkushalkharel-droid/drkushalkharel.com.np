@@ -33,9 +33,9 @@ const treatments = [
     en: "How Dr. Kharel approaches this",
     np: "डा. खरेलको उपचार शैली",
     descEn:
-      "When someone comes to me with anxiety, I spend the first session understanding their particular pattern — constant worry, panic attacks, or fear tied to specific situations — because the plan differs for each. Most people start with CBT; I only bring medication into the conversation if symptoms are more severe or CBT alone isn't enough, and I explain what to expect at every step, in person at Kalanki or by Google Meet.",
+      "When someone comes to me with anxiety, I spend the first session understanding their particular pattern (constant worry, panic attacks, or fear tied to specific situations) because the plan differs for each. Most people start with CBT; I only bring medication into the conversation if symptoms are more severe or CBT alone isn't enough, and I explain what to expect at every step, in person at Kalanki or by Google Meet.",
     descNp:
-      "कसैलाई चिन्ताको समस्या भएर आउँदा, म पहिलो भेटमा नै उनको समस्याको किसिम बुझ्ने प्रयास गर्छु — निरन्तर चिन्ता हो, panic attack हो, वा कुनै खास परिस्थितिसँग जोडिएको डर हो — किनभने उपचार योजना फरक हुन्छ। धेरैजसो बिरामीलाई पहिले CBT बाट सुरु गरिन्छ; लक्षण गम्भीर भएमा वा CBT मात्र पर्याप्त नभएमा मात्र औषधि थपिन्छ, र हरेक चरणमा के हुनेछ भनेर स्पष्ट रूपमा बुझाइन्छ, चाहे कालंकीको क्लिनिकमा होस् वा Google Meet मार्फत।",
+      "कसैलाई चिन्ताको समस्या भएर आउँदा, म पहिलो भेटमा नै उनको समस्याको किसिम बुझ्ने प्रयास गर्छु (निरन्तर चिन्ता हो, panic attack हो, वा कुनै खास परिस्थितिसँग जोडिएको डर हो) किनभने उपचार योजना फरक हुन्छ। धेरैजसो बिरामीलाई पहिले CBT बाट सुरु गरिन्छ; लक्षण गम्भीर भएमा वा CBT मात्र पर्याप्त नभएमा मात्र औषधि थपिन्छ, र हरेक चरणमा के हुनेछ भनेर स्पष्ट रूपमा बुझाइन्छ, चाहे कालंकीको क्लिनिकमा होस् वा Google Meet मार्फत।",
   },
   {
     en: "Assessment and diagnosis",
@@ -298,8 +298,8 @@ export default function AnxietyGuide({ lang, extraSections }: { lang: "en" | "np
               [
                 isEnglish ? "Who is the best psychiatrist for anxiety in Kathmandu?" : "काठमाडौंमा चिन्ता रोगको लागि उत्तम मनोचिकित्सक को हो?",
                 isEnglish
-                  ? "There is no single certified 'best' psychiatrist — look for a registered specialist with relevant experience. Dr. Kushal Kharel is a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu who treats anxiety disorders using evidence-based CBT and medication, in person or online."
-                  : "कुनै एउटै प्रमाणित 'उत्तम' मनोचिकित्सक हुँदैन — दर्ता भएको र सान्दर्भिक अनुभव भएको विशेषज्ञ खोज्नुहोस्। डा. कुशल खरेल नेपाल मेडिकल काउन्सिलमा दर्ता भएका काठमाडौंका कन्सल्टेन्ट साइकाइट्रिस्ट हुन्, जसले प्रमाण-आधारित CBT र औषधिद्वारा चिन्ता रोगको उपचार व्यक्तिगत रूपमा वा अनलाइनमार्फत गर्नुहुन्छ।",
+                  ? "There is no single certified 'best' psychiatrist, look for a registered specialist with relevant experience. Dr. Kushal Kharel is a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu who treats anxiety disorders using evidence-based CBT and medication, in person or online."
+                  : "कुनै एउटै प्रमाणित 'उत्तम' मनोचिकित्सक हुँदैन, दर्ता भएको र सान्दर्भिक अनुभव भएको विशेषज्ञ खोज्नुहोस्। डा. कुशल खरेल नेपाल मेडिकल काउन्सिलमा दर्ता भएका काठमाडौंका कन्सल्टेन्ट साइकाइट्रिस्ट हुन्, जसले प्रमाण-आधारित CBT र औषधिद्वारा चिन्ता रोगको उपचार व्यक्तिगत रूपमा वा अनलाइनमार्फत गर्नुहुन्छ।",
               ],
             ].map(([question, answer]) => (
               <div key={question} className="rounded-lg bg-white p-6 shadow-sm">

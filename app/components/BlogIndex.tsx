@@ -56,7 +56,7 @@ export default function BlogIndex({ groups }: { groups: Group[] }) {
               type="search"
               value={query}
               onChange={(event) => setQuery(event.target.value)}
-              placeholder="Search articles — e.g. panic attacks, alcohol, marriage pressure"
+              placeholder="Search articles, e.g. panic attacks, alcohol, marriage pressure"
               aria-label="Search articles"
               className="w-full rounded-lg border border-stone-300 bg-white py-3 pl-11 pr-4 text-stone-900 shadow-sm focus:border-sage-500 focus:outline-none focus:ring-2 focus:ring-sage-200"
             />

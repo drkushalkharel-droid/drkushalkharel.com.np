@@ -9,7 +9,7 @@ import RelatedContent from "../components/RelatedContent";
 import { seoDescription, seoTitle } from "../lib/seoText";
 
 const siteUrl = "https://drkushalkharel.com.np";
-const title = seoTitle("/about/", "About Dr. Kushal Kharel — Consultant Psychiatrist, Kathmandu");
+const title = seoTitle("/about/", "About Dr. Kushal Kharel, Consultant Psychiatrist, Kathmandu");
 const description =
   seoDescription("/about/", "Dr. Kushal Kharel's professional background: MD Psychiatry, Nepal Medical Council registration #27199, clinical experience, credentials and areas of clinical focus.");
 
@@ -41,13 +41,13 @@ const credentials = [
 ];
 
 const verifiedProfiles = [
-  { label: "Nagarik News — author profile", href: "https://nagariknews.nagariknetwork.com/author/dr.kushal-kharel" },
-  { label: "TherapyMantra — therapist profile", href: "https://therapists.therapymantra.co/list/therapist/268690/dr-kushal-kharel" },
-  { label: "Therapy O'Clock — psychiatrist and CBT therapist profile", href: "https://therapyoclock.com/therapists/dr-kushal-k-psychiatrist-400/" },
-  { label: "UpchaarNepal — doctor profile", href: "https://www.upchaarnepal.com/find/doctors/CjxZEz8BmbNtVtVl3kz38wbCRAv1" },
-  { label: "Kathmandu Mental Health Clinic — doctor profile", href: "https://kathmandumentalhealth.com.np/doctors/dr-kushal-kharel/" },
+  { label: "Nagarik News, author profile", href: "https://nagariknews.nagariknetwork.com/author/dr.kushal-kharel" },
+  { label: "TherapyMantra, therapist profile", href: "https://therapists.therapymantra.co/list/therapist/268690/dr-kushal-kharel" },
+  { label: "Therapy O'Clock, psychiatrist and CBT therapist profile", href: "https://therapyoclock.com/therapists/dr-kushal-k-psychiatrist-400/" },
+  { label: "UpchaarNepal, doctor profile", href: "https://www.upchaarnepal.com/find/doctors/CjxZEz8BmbNtVtVl3kz38wbCRAv1" },
+  { label: "Kathmandu Mental Health Clinic, doctor profile", href: "https://kathmandumentalhealth.com.np/doctors/dr-kushal-kharel/" },
   { label: "about.me profile", href: "https://about.me/dr.kushalkharelpsychiatrist" },
-  { label: "Yandex Maps — clinic listing & reviews", href: "https://yandex.com/maps/org/dr_kushal_kharel/209638868435/reviews/" },
+  { label: "Yandex Maps, clinic listing & reviews", href: "https://yandex.com/maps/org/dr_kushal_kharel/209638868435/reviews/" },
   { label: "Quora profile", href: "https://www.quora.com/profile/Dr-Kushal-Kharel" },
 ];
 
@@ -120,12 +120,7 @@ export default function AboutPage() {
             <p className="text-sm font-semibold uppercase tracking-[3px] text-sage-700">About the author</p>
             <h1 className="mt-5 text-4xl font-bold leading-tight text-stone-950 md:text-5xl">Dr. Kushal Kharel, Consultant Psychiatrist in Kathmandu</h1>
             <p className="mt-2 text-xl font-semibold text-sage-800">Consultant Psychiatrist · Certified CBT Therapist</p>
-            <p className="mt-6 max-w-xl text-lg leading-8 text-stone-600">
-              Dr. Kushal Kharel is a Consultant Psychiatrist based in Kalanki, Kathmandu, providing evidence-based
-              psychiatric assessment, diagnosis and treatment for children, adolescents, adults and older adults —
-              including anxiety disorders, depression, mood disorders, psychotic disorders and substance addiction,
-              with a particular interest in the overlap between neurological and psychiatric conditions.
-            </p>
+            <p className="mt-6 max-w-xl text-lg leading-8 text-stone-600"> Dr. Kushal Kharel is a Consultant Psychiatrist based in Kalanki, Kathmandu, providing evidence-based psychiatric assessment, diagnosis and treatment for children, adolescents, adults and older adults, including anxiety disorders, depression, mood disorders, psychotic disorders and substance addiction, with a particular interest in the overlap between neurological and psychiatric conditions. </p>
             <p className="mt-4 max-w-xl leading-8 text-stone-600">
               In addition to in-person consultations at the Kalanki clinic, he offers telepsychiatry and online
               consultation for patients across Nepal and Nepali communities abroad. Dr. Kushal does online video

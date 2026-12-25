@@ -48,7 +48,7 @@ export const treatedSummary =
 // booking. If a fee or a specific payment platform is added later, change it
 // here and every abroad page, FAQ and llms.txt follows.
 export const paymentStatement =
-  "By card, bank transfer, or by having a family member in Nepal pay locally on your behalf — whichever is easiest from your country. The clinic confirms the fee and the payment options when you book.";
+  "By card, bank transfer, or by having a family member in Nepal pay locally on your behalf, whichever is easiest from your country. The clinic confirms the fee and the payment options when you book.";
 
 export const publishedClinicHours =
   "Sunday–Friday, 8:00 AM–10:00 PM; Saturday, 10:00 AM–4:00 PM Nepal time";
@@ -215,7 +215,7 @@ function buildAllAbroadFaqs(country?: string): OnlineFaq[] {
     {
       question: "Can I have the consultation over WhatsApp video call instead of Google Meet?",
       answer:
-        "Yes. Both are offered — use whichever app is more reliable on your connection. Say which you prefer when you book.",
+        "Yes. Both are offered, use whichever app is more reliable on your connection. Say which you prefer when you book.",
     },
     {
       question: country
@@ -226,7 +226,7 @@ function buildAllAbroadFaqs(country?: string): OnlineFaq[] {
     {
       question: "What if my situation is urgent?",
       answer:
-        "Say so when you message. Same-day consultation is available for urgent needs, and every session is confidential — please don't feel hesitant to reach out. The only exception is genuine immediate danger to life, which needs local emergency services first rather than waiting for a scheduled appointment.",
+        "Say so when you message. Same-day consultation is available for urgent needs, and every session is confidential, please don't feel hesitant to reach out. The only exception is genuine immediate danger to life, which needs local emergency services first rather than waiting for a scheduled appointment.",
     },
     {
       question: "What happens about my prescription if I'm not in Nepal?",

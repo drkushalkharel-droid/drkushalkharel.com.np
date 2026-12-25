@@ -14,12 +14,7 @@ export default function CounsellingSeoSection() {
               <h2 className="text-2xl font-bold text-stone-950">
                 Looking for a counselor or counselling doctor in Nepal?
               </h2>
-              <p className="mt-2 max-w-2xl leading-7 text-stone-600">
-                Counselling, psychotherapy and psychiatric consultation are
-                related but different — learn who provides counselling in
-                Nepal, how it differs from seeing a psychiatrist, and how to
-                get confidential support from Dr. Kushal Kharel.
-              </p>
+              <p className="mt-2 max-w-2xl leading-7 text-stone-600"> Counselling, psychotherapy and psychiatric consultation are related but different, learn who provides counselling in Nepal, how it differs from seeing a psychiatrist, and how to get confidential support from Dr. Kushal Kharel. </p>
             </div>
           </div>
           <Link
