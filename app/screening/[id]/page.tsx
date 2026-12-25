@@ -90,7 +90,7 @@ export default async function ScreeningToolPage({
     {
       question: "Is this screening test free and confidential?",
       answer:
-        "Yes. This screening tool is free to use, and your answers stay in your browser — nothing is sent to a server or stored.",
+        "Yes. This screening tool is free to use, and your answers stay in your browser, nothing is sent to a server or stored.",
     },
   ];
 
@@ -146,7 +146,7 @@ export default async function ScreeningToolPage({
             {tool.searchQuestion}
           </h1>
           <p id="tool-quick-answer" className="mt-6 max-w-3xl text-lg leading-8 text-stone-600">
-            {`${tool.description} Answer each item honestly to get a score and general interpretation — this is for awareness only and doesn't replace a psychiatric assessment.`}
+            {`${tool.description} Answer each item honestly to get a score and general interpretation. This is for awareness only and doesn't replace a psychiatric assessment.`}
           </p>
           <div className="mt-6 rounded-lg border border-amber-200 bg-amber-50 p-5 leading-7 text-amber-950">
             If you have thoughts of suicide, self-harm, overdose, violence,

@@ -168,9 +168,7 @@ export default async function ResourceDetailPage({
             diagnosis or treatment plan, consult Dr. Kushal Kharel or a
             qualified mental health professional.
           </p>
-          <p className="mt-2 font-semibold text-stone-800">
-            Dr. Kushal Kharel, MD Psychiatry — Consultant Psychiatrist, Kathmandu, Nepal
-          </p>
+          <p className="mt-2 font-semibold text-stone-800"> Dr. Kushal Kharel, MD Psychiatry, Consultant Psychiatrist, Kathmandu, Nepal </p>
           <p>Phone: +977 9861800547 · drkushalkharel@gmail.com · drkushalkharel.com.np</p>
         </div>
 

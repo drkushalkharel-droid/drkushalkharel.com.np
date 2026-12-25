@@ -127,7 +127,7 @@ const faqs = [
   {
     question: "What is counselling?",
     answer:
-      "Counselling is a supportive, talk-based process where a trained professional listens to your concerns, helps you understand what's contributing to your stress, and helps you build practical coping strategies — often the first step people take during a difficult time.",
+      "Counselling is a supportive, talk-based process where a trained professional listens to your concerns, helps you understand what's contributing to your stress, and helps you build practical coping strategies, often the first step people take during a difficult time.",
   },
   {
     question: "Who provides counselling in Nepal?",
@@ -152,7 +152,7 @@ const faqs = [
   {
     question: "Does counselling mean I am mentally ill?",
     answer:
-      "No. Many people seek counselling for everyday stress, grief, relationship difficulties or a major life change, not only for a diagnosed psychiatric condition — seeking support early is a sign of self-awareness, not illness.",
+      "No. Many people seek counselling for everyday stress, grief, relationship difficulties or a major life change, not only for a diagnosed psychiatric condition, seeking support early is a sign of self-awareness, not illness.",
   },
   {
     question: "Is counselling confidential?",
@@ -167,7 +167,7 @@ const faqs = [
   {
     question: "How many sessions are required?",
     answer:
-      "This varies by person and concern — some people benefit from just a few sessions of support during a stressful period, while others with a diagnosed condition may need a longer, structured course of treatment.",
+      "This varies by person and concern, some people benefit from just a few sessions of support during a stressful period, while others with a diagnosed condition may need a longer, structured course of treatment.",
   },
   {
     question: "Can counselling be done online?",
@@ -232,13 +232,7 @@ export default function CounsellingInNepalPage() {
           <h1 className="mt-5 text-4xl font-bold leading-tight text-stone-950 md:text-6xl">
             Counselling and Psychiatric Services in Nepal
           </h1>
-          <p id="counselling-quick-answer" className="mt-6 max-w-3xl text-lg leading-8 text-stone-600">
-            Many people searching for a &ldquo;counselor,&rdquo; &ldquo;counselling doctor&rdquo; or
-            &ldquo;stress counseling&rdquo; in Nepal are really looking for help with anxiety, depression
-            or overwhelming stress — and aren&apos;t sure whether they need a counsellor, a psychologist
-            or a psychiatrist. This guide explains what counselling is, who provides it, how it differs
-            from psychiatric consultation, and how to get started in Kathmandu, Nepal.
-          </p>
+          <p id="counselling-quick-answer" className="mt-6 max-w-3xl text-lg leading-8 text-stone-600"> Many people searching for a &ldquo;counselor,&rdquo; &ldquo;counselling doctor&rdquo; or &ldquo;stress counseling&rdquo; in Nepal are really looking for help with anxiety, depression or overwhelming stress, and aren&apos;t sure whether they need a counsellor, a psychologist or a psychiatrist. This guide explains what counselling is, who provides it, how it differs from psychiatric consultation, and how to get started in Kathmandu, Nepal. </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
               href="tel:+9779861800547"
@@ -268,15 +262,7 @@ export default function CounsellingInNepalPage() {
 
       <article className="mx-auto max-w-5xl space-y-6 px-6 py-14 lg:px-8">
         <Section title="What is Counselling?">
-          <p>
-            Counselling is a supportive, talk-based process where a trained
-            professional listens to your concerns, helps you understand
-            what&apos;s contributing to your stress, and helps you develop
-            practical coping strategies. It&apos;s often the first step
-            people take when going through a difficult time — such as
-            stress, worry, grief, relationship difficulties or a major life
-            change — even before a formal diagnosis is needed.
-          </p>
+          <p> Counselling is a supportive, talk-based process where a trained professional listens to your concerns, helps you understand what&apos;s contributing to your stress, and helps you develop practical coping strategies. It&apos;s often the first step people take when going through a difficult time (such as stress, worry, grief, relationship difficulties or a major life change) even before a formal diagnosis is needed. </p>
         </Section>
 
         <Section title="Who Provides Counselling?">

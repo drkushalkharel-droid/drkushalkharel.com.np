@@ -7,7 +7,7 @@ import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
 
 const siteUrl = "https://drkushalkharel.com.np";
 
-const meta = metaFor("/medications/", { title: "Psychiatric Medication Information", description: "Educational information on psychiatric medications — what they treat, common side effects, precautions, time to effect and safe discontinuation — by Dr. Kushal Kharel, Consultant Psychiatrist in Kathmandu, Nepal." });
+const meta = metaFor("/medications/", { title: "Psychiatric Medication Information", description: "Educational information on psychiatric medications (what they treat, common side effects, precautions, time to effect and safe discontinuation) by Dr. Kushal Kharel, Consultant Psychiatrist in Kathmandu, Nepal." });
 
 export const metadata: Metadata = {
   title: meta.title,
@@ -49,11 +49,7 @@ export default function MedicationsIndexPage() {
           <h1 className="mt-5 max-w-4xl text-4xl font-bold leading-tight md:text-6xl">
             Psychiatric medications explained
           </h1>
-          <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-600">
-            General educational information on common classes of psychiatric medication — what they treat, common
-            side effects, precautions, and safe discontinuation. This is education, not an individual prescription;
-            what's right for you is decided in a personal consultation.
-          </p>
+          <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-600"> General educational information on common classes of psychiatric medication. What they treat, common side effects, precautions, and safe discontinuation. This is education, not an individual prescription; what's right for you is decided in a personal consultation. </p>
           <p className="mt-4">
             <Link href="/ne/resources/" lang="ne" hrefLang="ne" className="font-semibold text-sage-700 hover:underline">औषधि मार्गदर्शन नेपालीमा पढ्नुहोस् &rarr;</Link>
           </p>
@@ -133,9 +129,7 @@ export default function MedicationsIndexPage() {
           >
             <p className="mt-0 text-sm font-semibold uppercase tracking-[2px] text-sage-700">Patient FAQ</p>
             <h2 className="mt-2 text-2xl font-bold text-stone-950">Common Side Effects of Psychiatric Medications</h2>
-            <p className="mt-3 leading-7 text-stone-600">
-              Sertraline, escitalopram, fluoxetine, amitriptyline, olanzapine, clonazepam, lorazepam and propranolol — explained one by one.
-            </p>
+            <p className="mt-3 leading-7 text-stone-600"> Sertraline, escitalopram, fluoxetine, amitriptyline, olanzapine, clonazepam, lorazepam and propranolol, explained one by one. </p>
             <p className="mt-5 font-semibold text-sage-700">Read the FAQ</p>
           </Link>
 

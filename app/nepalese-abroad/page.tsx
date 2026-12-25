@@ -87,7 +87,7 @@ const faqs = [
 const bookingSteps = [
   {
     name: "Message with your country, time zone and shift",
-    text: "Send a WhatsApp message to +977 9861800547 with your country of residence and a time (and work shift, if relevant) that suits you, so a slot can be arranged — say if it's urgent.",
+    text: "Send a WhatsApp message to +977 9861800547 with your country of residence and a time (and work shift, if relevant) that suits you, so a slot can be arranged, say if it's urgent.",
   },
   {
     name: "Confirm the time and payment",
@@ -199,16 +199,7 @@ export default function NepaleseAbroadHubPage() {
           <h1 className="mt-4 text-4xl font-bold leading-tight text-stone-950 md:text-6xl">
             Nepali consultant psychiatrist and online therapy for Nepalis abroad
           </h1>
-          <p id="abroad-hub-quick-answer" className="mt-6 max-w-3xl text-lg leading-8 text-stone-600">
-            Yes, you can see a Nepali psychiatrist online from abroad. Dr. Kushal
-            Kharel, a Nepal Medical Council-registered Consultant Psychiatrist
-            in Kathmandu, offers online therapy and video consultation for
-            Nepalis abroad through Google Meet or WhatsApp video call, in
-            Nepali or English, arranged around your time zone and work shift —
-            including urgent requests. He treats constant worry, anxiety,
-            intrusive thoughts, sleep problems and depression, and every
-            session is confidential.
-          </p>
+          <p id="abroad-hub-quick-answer" className="mt-6 max-w-3xl text-lg leading-8 text-stone-600"> Yes, you can see a Nepali psychiatrist online from abroad. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, offers online therapy and video consultation for Nepalis abroad through Google Meet or WhatsApp video call, in Nepali or English, arranged around your time zone and work shift, including urgent requests. He treats constant worry, anxiety, intrusive thoughts, sleep problems and depression, and every session is confidential. </p>
           <p className="mt-3 leading-7 text-stone-600">
             <Link href="/online-psychiatrist-nepal/" className="font-semibold text-sage-800 underline">
               Online consultation: how a video session works
@@ -255,14 +246,7 @@ export default function NepaleseAbroadHubPage() {
               <h2 className="mt-3 text-2xl font-bold text-stone-950 md:text-3xl">
                 Need help urgently while abroad?
               </h2>
-              <p className="mt-3 max-w-2xl leading-7 text-stone-600">
-                For an urgent psychiatric concern from abroad — a sudden
-                relapse, a medication question, or a family member in
-                distress — call, WhatsApp or email Dr. Kushal Kharel directly
-                and mention your country and time zone. For any immediate
-                danger to life, contact local emergency services first; this
-                help desk is for urgent guidance, not emergency response.
-              </p>
+              <p className="mt-3 max-w-2xl leading-7 text-stone-600"> For an urgent psychiatric concern from abroad (a sudden relapse, a medication question, or a family member in distress) call, WhatsApp or email Dr. Kushal Kharel directly and mention your country and time zone. For any immediate danger to life, contact local emergency services first; this help desk is for urgent guidance, not emergency response. </p>
             </div>
             <div className="flex shrink-0 flex-col gap-3 sm:w-64">
               <a
@@ -335,16 +319,7 @@ export default function NepaleseAbroadHubPage() {
 
       <section lang="ne" className="mx-auto max-w-5xl px-6 py-14 lg:px-8">
         <h2 className="text-3xl font-bold text-stone-950">विदेशमा बस्ने नेपालीका लागि अनलाइन मनोचिकित्सक</h2>
-        <p className="mt-4 leading-8 text-stone-700">
-          डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले विदेशमा बस्ने
-          नेपालीहरूलाई Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ
-          — निरन्तर चिन्ता (constant worry), एन्जाइटी र प्यानिक, बारम्बार आउने
-          विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। डिप्रेसन र चिन्तामा
-          CBT र औषधि सँगै, OCD मा ERP र औषधि सँगै उपचार गरिन्छ। परामर्श नेपाली वा अंग्रेजी,
-          जुन भाषामा सहज लाग्छ त्यसैमा हुन्छ, समय तपाईंको देशको समयअनुसार
-          मिलाइन्छ, र सबै कुरा गोप्य राखिन्छ। तपाईंको सहमतिमा परिवारका सदस्य
-          पनि सामेल हुन सक्छन्। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ।
-        </p>
+        <p className="mt-4 leading-8 text-stone-700"> डा. कुशल खरेल (कन्सल्टेन्ट साइकाइट्रिस्ट, काठमाडौं) ले विदेशमा बस्ने नेपालीहरूलाई Google Meet भिडियोमार्फत अनलाइन थेरापी र परामर्श दिनुहुन्छ, निरन्तर चिन्ता (constant worry), एन्जाइटी र प्यानिक, बारम्बार आउने विचार (OCD), निद्राको समस्या र डिप्रेसनको उपचार। डिप्रेसन र चिन्तामा CBT र औषधि सँगै, OCD मा ERP र औषधि सँगै उपचार गरिन्छ। परामर्श नेपाली वा अंग्रेजी, जुन भाषामा सहज लाग्छ त्यसैमा हुन्छ, समय तपाईंको देशको समयअनुसार मिलाइन्छ, र सबै कुरा गोप्य राखिन्छ। तपाईंको सहमतिमा परिवारका सदस्य पनि सामेल हुन सक्छन्। भुक्तानी कार्ड, बैंक ट्रान्सफर वा अन्य तरिकाले गर्न सकिन्छ। </p>
       </section>
 
       <section id="regions" className="mx-auto max-w-7xl px-6 pt-14 lg:px-8">
@@ -397,9 +372,7 @@ export default function NepaleseAbroadHubPage() {
         <div className="mt-10 rounded-lg border border-sage-200 bg-sage-50 p-6 sm:flex sm:items-center sm:justify-between">
           <div>
             <h3 className="text-xl font-bold text-stone-950">Recently moved back to Nepal?</h3>
-            <p className="mt-2 max-w-2xl leading-7 text-stone-600">
-              Readjusting after years abroad — reverse culture shock, family pressure, or uncertainty about what&apos;s next — is its own kind of difficult. See dedicated guidance for returnees.
-            </p>
+            <p className="mt-2 max-w-2xl leading-7 text-stone-600"> Readjusting after years abroad (reverse culture shock, family pressure, or uncertainty about what&apos;s next) is its own kind of difficult. See dedicated guidance for returnees. </p>
           </div>
           <Link
             href="/returning-to-nepal-after-abroad/"
