@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import CalmShell from "../../components/calm/CalmShell";
 import GuidedSteps, { type Step } from "../../components/calm/GuidedSteps";
+import { hreflangAlternates } from "../../data/translationPairs";
 import { metaFor } from "../../lib/seoText";
 
 const path = "/calm-now/muscle-relaxation/";
@@ -12,7 +13,7 @@ const meta = metaFor(path, {
 export const metadata: Metadata = {
   title: meta.title,
   description: meta.description,
-  alternates: { canonical: path },
+  alternates: { canonical: path, languages: hreflangAlternates(path) },
 };
 
 const how = ["Tense gently for about 5 seconds, then let go and rest for the rest of the timer.", "Press Start timer when you are ready."];

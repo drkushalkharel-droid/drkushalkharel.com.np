@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import CalmShell from "../../components/calm/CalmShell";
 import BreathingTool from "../../components/calm/BreathingTool";
+import { hreflangAlternates } from "../../data/translationPairs";
 import { metaFor } from "../../lib/seoText";
 
 const path = "/calm-now/breathing-exercise/";
@@ -12,7 +13,7 @@ const meta = metaFor(path, {
 export const metadata: Metadata = {
   title: meta.title,
   description: meta.description,
-  alternates: { canonical: path },
+  alternates: { canonical: path, languages: hreflangAlternates(path) },
 };
 
 export default function Page() {

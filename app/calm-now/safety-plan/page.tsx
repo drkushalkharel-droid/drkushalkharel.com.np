@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import CalmShell from "../../components/calm/CalmShell";
 import SafetyPlan from "../../components/calm/SafetyPlan";
+import { hreflangAlternates } from "../../data/translationPairs";
 import { metaFor } from "../../lib/seoText";
 
 const path = "/calm-now/safety-plan/";
@@ -13,7 +14,7 @@ const meta = metaFor(path, {
 export const metadata: Metadata = {
   title: meta.title,
   description: meta.description,
-  alternates: { canonical: path },
+  alternates: { canonical: path, languages: hreflangAlternates(path) },
 };
 
 export default function Page() {

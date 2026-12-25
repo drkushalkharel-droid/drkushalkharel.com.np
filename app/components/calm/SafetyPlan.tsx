@@ -13,15 +13,27 @@ const sections = [
   { id: "reason", title: "One reason for living", ne: "बाँच्नुका लागि एउटा कारण", help: "Something or someone that matters to me.", ph: "", def: "" },
 ];
 
-export default function SafetyPlan() {
-  const [v, setV] = useState<Record<string, string>>(() => Object.fromEntries(sections.map((s) => [s.id, s.def])));
+const sectionsNe = [
+  { id: "signs", title: "१. मेरा चेतावनीका सङ्केत", help: "संकट सुरु हुन लागेको जनाउ दिने विचार, मनस्थिति वा परिस्थिति।", ph: "जस्तै: निद्रा नलाग्नु, एक्लै बस्नु, म बोझ हुँ भन्ने सोच", def: "" },
+  { id: "coping", title: "२. शान्त हुन आफैं गर्न सकिने कुरा", help: "कसैलाई सम्पर्क नगरी सामना गर्न मद्दत गर्ने कुरा।", ph: "जस्तै: सास फेर्ने अभ्यास, हिँड्न जाने, सङ्गीत, पूजा", def: "" },
+  { id: "places", title: "३. साथ दिने मान्छे र ठाउँ", help: "संकटबारे नबोले पनि साथमा बस्न सकिने मान्छे वा ठाउँ।", ph: "नाम, फोन, ठाउँ", def: "" },
+  { id: "people", title: "४. मदत माग्न सकिने मान्छे", help: "विश्वासिला दुई-तीन जना। पहिले नै तयार छन् कि सोध्नुहोस्।", ph: "नाम र फोन नम्बर", def: "" },
+  { id: "pros", title: "५. सम्पर्क गर्ने डाक्टर र सेवा", help: "मेरो डाक्टर वा क्लिनिक, र आपत्कालीन विकल्प।", ph: "", def: "राष्ट्रिय आत्महत्या रोकथाम हेल्पलाइन: 1166 (निःशुल्क)\nनजिकको अस्पतालको आकस्मिक कक्ष: " },
+  { id: "safe", title: "६. वरिपरि सुरक्षित बनाउने", help: "आफूलाई हानि गर्न प्रयोग हुन सक्ने कुरा टाढा राख्ने उपाय, जस्तै औषधि वा विषादी विश्वासिलो मान्छेलाई राख्न दिने।", ph: "जस्तै: मेरा चक्की दाइलाई राख्न भन्ने", def: "" },
+  { id: "reason", title: "बाँच्नुका लागि एउटा कारण", help: "मेरा लागि महत्त्वपूर्ण कुनै कुरा वा मान्छे।", ph: "", def: "" },
+];
+
+export default function SafetyPlan({ lang = "en" }: { lang?: "en" | "ne" }) {
+  const isNe = lang === "ne";
+  const list = isNe ? sectionsNe : sections;
+  const [v, setV] = useState<Record<string, string>>(() => Object.fromEntries(sections.map((s) => [s.id, isNe ? sectionsNe.find((n) => n.id === s.id)!.def : s.def])));
   return (
     <>
       <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
-        {sections.map((s) => (
+        {list.map((s) => (
           <div key={s.id} className="rounded-2xl border border-stone-200 bg-white p-5 shadow-sm">
             <label htmlFor={`sp-${s.id}`} className="block text-lg font-bold">{s.title}</label>
-            <span lang="ne" className="block text-sage-800">{s.ne}</span>
+            {!isNe && <span lang="ne" className="block text-sage-800">{(s as (typeof sections)[number]).ne}</span>}
             <span className="mt-1 block text-sm text-stone-600">{s.help}</span>
             <textarea
               id={`sp-${s.id}`}
@@ -35,9 +47,10 @@ export default function SafetyPlan() {
         ))}
       </form>
       <PlanOutput
-        heading="My safety plan"
+        heading={isNe ? "मेरो सुरक्षा योजना" : "My safety plan"}
         filename="my-safety-plan"
-        lines={sections.map((s) => ({ label: s.title, value: v[s.id] }))}
+        lang={lang}
+        lines={list.map((s) => ({ label: s.title, value: v[s.id] }))}
       />
     </>
   );
