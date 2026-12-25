@@ -1092,7 +1092,7 @@ export const conditions: Condition[] = [
       {
         question: "Do specific phobias run in families?",
         answer:
-          "There is a genetic component to anxiety-proneness generally, and blood-injection-injury phobia in particular shows a notably strong family pattern, but observational learning from a fearful parent also plays a significant role.",
+          "There is a genetic component to anxiety-proneness generally, and blood-injection-injury phobia in particular shows a strong family pattern, but observational learning from a fearful parent also plays a significant role.",
       },
     ],
     mythsVsFacts: [
@@ -1496,7 +1496,7 @@ export const conditions: Condition[] = [
       "Reduce time spent on appearance-focused social media, especially photo comparison or editing apps",
     ],
     prognosis:
-      "BDD tends to be chronic without treatment and carries a notably elevated risk of severe depression and suicide, making timely treatment especially important. With SSRIs and specialized CBT, most people experience significant and lasting improvement in preoccupation, distress, and associated behaviors.",
+      "BDD tends to be chronic without treatment and carries a elevated risk of severe depression and suicide, making timely treatment especially important. With SSRIs and specialized CBT, most people experience significant and lasting improvement in preoccupation, distress, and associated behaviors.",
     prevention: [
       "Addressing excessive appearance-related teasing or bullying in childhood and adolescence promptly",
       "Building healthy body image and self-esteem independent of appearance",
@@ -2288,7 +2288,7 @@ export const conditions: Condition[] = [
       {
         question: "How is dysthymia different from just having a naturally pessimistic personality?",
         answer:
-          "Persistent Depressive Disorder involves specific, persistent symptoms (appetite and sleep changes, low energy, poor concentration, hopelessness) that go well beyond a general outlook or temperament, and importantly, it responds to treatment the way an illness does.",
+          "Persistent Depressive Disorder involves specific, persistent symptoms (appetite and sleep changes, low energy, poor concentration, hopelessness) that go well beyond a general outlook or temperament, and it responds to treatment the way an illness does.",
       },
       {
         question: "Can persistent depressive disorder turn into a major depressive episode?",
@@ -2666,7 +2666,7 @@ export const conditions: Condition[] = [
     shortDescription:
       "Defined by at least one full manic episode (a sustained period of elevated or irritable mood, high energy, and impaired judgment) usually alongside episodes of depression.",
     overview:
-      "Bipolar I Disorder is defined by the occurrence of at least one manic episode: a distinct period of abnormally elevated, expansive, or irritable mood combined with a marked increase in energy and activity, severe enough to cause significant impairment, require hospitalization, or involve psychotic features. While most people with Bipolar I also experience major depressive episodes over their lifetime, depression is not required for the diagnosis, a single manic episode is sufficient. Between episodes, many people return to their usual level of functioning, though the illness carries a substantial risk of relapse and, notably, one of the highest suicide risks of any psychiatric condition.",
+      "Bipolar I Disorder is defined by the occurrence of at least one manic episode: a distinct period of abnormally elevated, expansive, or irritable mood combined with a marked increase in energy and activity, severe enough to cause significant impairment, require hospitalization, or involve psychotic features. While most people with Bipolar I also experience major depressive episodes over their lifetime, depression is not required for the diagnosis, a single manic episode is sufficient. Between episodes, many people return to their usual level of functioning, though the illness carries a substantial risk of relapse and, one of the highest suicide risks of any psychiatric condition.",
     definition:
       "Bipolar I Disorder requires at least one manic episode: a distinct period lasting at least one week (or any duration if hospitalization is required) of abnormally and persistently elevated, expansive, or irritable mood and increased goal-directed activity or energy, accompanied by three or more (four if the mood is only irritable) characteristic symptoms, causing marked impairment in functioning, necessitating hospitalization, or including psychotic features.",
     causes:
@@ -2971,7 +2971,7 @@ export const conditions: Condition[] = [
       "A temperamentally cyclothymic disposition (naturally fluctuating energy and mood even before formal diagnosis)",
     ],
     brainMechanisms:
-      "Cyclothymic Disorder is thought to involve similar, but less severe and less sustained, dysregulation of the circadian and limbic mood-regulating circuits implicated in full bipolar disorder, reflecting a milder form of the same underlying neurobiological vulnerability rather than a fundamentally different mechanism.",
+      "Cyclothymic Disorder is thought to involve similar, but less severe and less sustained, dysregulation of the circadian and limbic mood-regulating circuits implicated in full bipolar disorder, reflecting a milder form of the same underlying neurobiological vulnerability rather than a different mechanism.",
     symptoms: [
       "Numerous periods resembling hypomania (elevated mood, increased energy, decreased need for sleep) but not lasting the full four days or reaching full severity",
       "Numerous periods resembling depression (low mood, low energy) but not lasting the full two weeks or reaching full severity",
@@ -4769,7 +4769,7 @@ export const conditions: Condition[] = [
       "Risk assessment for violence or harm to others where clinically relevant",
     ],
     treatmentOverview:
-      "ASPD is notably challenging to treat given limited motivation for change and low engagement with traditional therapy; treatment is more often mandated through legal or correctional systems than voluntarily sought. Approaches generally focus on reducing specific harmful behaviors and treating co-occurring conditions, such as substance use, rather than expecting fundamental personality change. Earlier intervention during childhood Conduct Disorder shows considerably more promise than treatment attempted in adulthood.",
+      "ASPD is challenging to treat given limited motivation for change and low engagement with traditional therapy; treatment is more often mandated through legal or correctional systems than voluntarily sought. Approaches generally focus on reducing specific harmful behaviors and treating co-occurring conditions, such as substance use, rather than expecting fundamental personality change. Earlier intervention during childhood Conduct Disorder shows considerably more promise than treatment attempted in adulthood.",
     medications: [
       { name: "No medication treats ASPD itself", note: "Medications may address co-occurring conditions such as substance use disorders, ADHD, or mood symptoms." },
     ],
@@ -5128,7 +5128,7 @@ export const conditions: Condition[] = [
     shortDescription:
       "A group of sleep disorders involving abnormal behaviors or experiences during sleep, sleep transitions, or arousal, including sleepwalking, sleep terrors, and REM Sleep Behavior Disorder.",
     overview:
-      "Parasomnias are a group of sleep disorders involving abnormal, undesired physical events or experiences occurring during sleep, sleep transitions, or arousal from sleep. They differ fundamentally from insomnia in that the primary problem is not difficulty sleeping but rather abnormal behaviors or experiences during sleep itself. Key types include NREM sleep arousal disorders (sleepwalking, sleep terrors) and REM-related disorders (REM Sleep Behavior Disorder, Nightmare Disorder), each with distinct mechanisms, timing, and clinical significance.",
+      "Parasomnias are a group of sleep disorders involving abnormal, undesired physical events or experiences occurring during sleep, sleep transitions, or arousal from sleep. They differ from insomnia in that the primary problem is not difficulty sleeping but rather abnormal behaviors or experiences during sleep itself. Key types include NREM sleep arousal disorders (sleepwalking, sleep terrors) and REM-related disorders (REM Sleep Behavior Disorder, Nightmare Disorder), each with distinct mechanisms, timing, and clinical significance.",
     definition:
       "Parasomnias are grouped broadly into NREM sleep arousal disorders (recurrent episodes of incomplete awakening, usually during the first third of the major sleep period, involving either sleepwalking or sleep terrors, with little dream recall and typically amnesia for the episode) and REM-related parasomnias, including REM Sleep Behavior Disorder (physically acting out dreams due to loss of normal sleep paralysis) and Nightmare Disorder (repeated, well-remembered, distressing dreams). Diagnosis requires the episodes to cause distress or impairment and not be attributable to a substance or another medical condition.",
     causes:
@@ -5189,7 +5189,7 @@ export const conditions: Condition[] = [
       "For REM Sleep Behavior Disorder, pad sharp furniture edges near the bed and consider a bed-partner safety plan given injury risk",
     ],
     prognosis:
-      "NREM parasomnias in children are usually benign and typically resolve with age as sleep-wake transitions mature, though they can occasionally persist into or first appear in adulthood. REM Sleep Behavior Disorder carries a notably different prognosis given its strong association with later development of Parkinson's disease or related neurodegenerative conditions in a substantial proportion of cases over years to decades, making ongoing neurological follow-up valuable. Nightmare Disorder responds well to Image Rehearsal Therapy in most cases.",
+      "NREM parasomnias in children are usually benign and typically resolve with age as sleep-wake transitions mature, though they can occasionally persist into or first appear in adulthood. REM Sleep Behavior Disorder carries a different prognosis given its strong association with later development of Parkinson's disease or related neurodegenerative conditions in a substantial proportion of cases over years to decades, making ongoing neurological follow-up valuable. Nightmare Disorder responds well to Image Rehearsal Therapy in most cases.",
     prevention: [
       "Maintaining good, consistent sleep habits and adequate sleep duration to reduce triggers for NREM parasomnias",
       "Treating underlying sleep apnea",
@@ -5527,7 +5527,7 @@ export const conditions: Condition[] = [
     riskFactors: [
       "Early age of first use, particularly during adolescence",
       "Family history of nicotine dependence",
-      "Co-occurring mental health conditions, smoking rates are notably higher in depression, schizophrenia, and other psychiatric conditions",
+      "Co-occurring mental health conditions, smoking rates are higher in depression, schizophrenia, and other psychiatric conditions",
       "Peer or family smoking",
       "Lower socioeconomic status",
       "Genetic variants affecting nicotine metabolism",
@@ -5634,7 +5634,7 @@ export const conditions: Condition[] = [
       {
         question: "Can nicotine dependence affect mental health?",
         answer:
-          "Yes. Nicotine withdrawal can worsen anxiety and low mood, and smoking rates are notably higher among people with depression, schizophrenia, and other psychiatric conditions, so cessation support often needs to address both together.",
+          "Yes. Nicotine withdrawal can worsen anxiety and low mood, and smoking rates are higher among people with depression, schizophrenia, and other psychiatric conditions, so cessation support often needs to address both together.",
       },
       {
         question: "Are e-cigarettes an effective way to quit smoking?",
@@ -5823,7 +5823,7 @@ export const conditions: Condition[] = [
     overview:
       "Opioid Use Disorder is a problematic pattern of opioid use, encompassing prescription pain medications, illicit opioids like heroin, and increasingly dangerous synthetic opioids like fentanyl, leading to clinically significant impairment or distress. It is one of the most medically dangerous substance use disorders given its high overdose risk, and represents a major public health crisis in many parts of the world.",
     definition:
-      "Opioid Use Disorder is a problematic pattern of opioid use leading to clinically significant impairment or distress, manifested by two or more of eleven criteria within a 12-month period. Notably, tolerance and withdrawal are not counted toward the diagnosis when opioids are taken solely under appropriate medical supervision as prescribed, to avoid pathologizing expected physiological adaptation during legitimate pain treatment.",
+      "Opioid Use Disorder is a problematic pattern of opioid use leading to clinically significant impairment or distress, manifested by two or more of eleven criteria within a 12-month period. Tolerance and withdrawal are not counted toward the diagnosis when opioids are taken solely under appropriate medical supervision as prescribed, to avoid pathologizing expected physiological adaptation during legitimate pain treatment.",
     causes:
       "Opioids act on mu-opioid receptors, producing powerful analgesic and euphoric effects with a high potential for both physical dependence and psychological addiction. The disorder often begins with a legitimate prescription for pain management that progresses to misuse, or with illicit use directly. The opioid crisis in many countries has been significantly driven by historical aggressive marketing and overprescription of prescription opioids, alongside the emergence of highly potent, dangerous illicit synthetic opioids like fentanyl.",
     riskFactors: [
@@ -6508,7 +6508,7 @@ export const conditions: Condition[] = [
     definition:
       "Anorexia Nervosa is defined by restriction of energy intake relative to requirements, leading to a significantly low body weight in the context of age, sex, developmental trajectory, and physical health; an intense fear of gaining weight or persistent behavior that interferes with weight gain, even at a significantly low weight; and a disturbance in the way body weight or shape is experienced, undue influence of weight or shape on self-evaluation, or a persistent lack of recognition of the seriousness of the current low body weight. It is specified as restricting type or binge-eating/purging type, with severity graded from mild to extreme.",
     causes:
-      "Anorexia has one of the highest heritability estimates among psychiatric disorders, around 50–60%. It commonly arises in individuals with a perfectionistic or anxious temperament, often triggered by a period of dieting in a vulnerable person. Sociocultural pressures around thinness interact with this underlying biological vulnerability rather than acting as a sole cause. Importantly, prolonged restriction itself changes brain function in ways that help perpetuate the illness once established, which is part of why it can become so difficult to interrupt without structured treatment.",
+      "Anorexia has one of the highest heritability estimates among psychiatric disorders, around 50–60%. It commonly arises in individuals with a perfectionistic or anxious temperament, often triggered by a period of dieting in a vulnerable person. Sociocultural pressures around thinness interact with this underlying biological vulnerability rather than acting as a sole cause. Prolonged restriction itself changes brain function in ways that help perpetuate the illness once established, which is part of why it can become so difficult to interrupt without structured treatment.",
     riskFactors: [
       "Family history of eating disorders, depression, anxiety, or OCD",
       "A perfectionistic or anxious temperament",
@@ -6900,7 +6900,7 @@ export const conditions: Condition[] = [
       "Nutritional deficiencies from limited dietary variety",
       "Avoidance of eating situations (school lunches, restaurants, social eating) due to anxiety about available foods",
       "Physical symptoms of poor nutrition: fatigue, poor growth, and in severe cases needing nutritional supplementation",
-      "Notably, without body image disturbance or fear of weight gain",
+      "Without body image disturbance or fear of weight gain",
     ],
     diagnosticCriteria: [
       "Persistent failure to meet nutritional or energy needs via avoidant or restrictive eating",
@@ -6995,7 +6995,7 @@ export const conditions: Condition[] = [
     shortDescription:
       "One or more distressing physical symptoms accompanied by excessive thoughts, feelings, or behaviors about those symptoms, regardless of whether a medical cause is found.",
     overview:
-      "Somatic Symptom Disorder involves one or more physical symptoms that are distressing or significantly disrupt daily life, accompanied by excessive thoughts, feelings, or behaviors related to those symptoms, such as persistent, high anxiety about their seriousness, or disproportionate time and energy devoted to health concerns. Importantly, the diagnosis does not require symptoms to be medically unexplained: a person can have a genuine medical condition alongside a disproportionate psychological response to it.",
+      "Somatic Symptom Disorder involves one or more physical symptoms that are distressing or significantly disrupt daily life, accompanied by excessive thoughts, feelings, or behaviors related to those symptoms, such as persistent, high anxiety about their seriousness, or disproportionate time and energy devoted to health concerns. The diagnosis does not require symptoms to be medically unexplained: a person can have a genuine medical condition alongside a disproportionate psychological response to it.",
     definition:
       "Somatic Symptom Disorder is defined by one or more somatic symptoms that are distressing or disrupt daily life, together with excessive thoughts, feelings, or behaviors related to the symptoms or associated health concerns, evidenced by disproportionate and persistent thoughts about their seriousness, persistently high health-related anxiety, or excessive time and energy devoted to symptoms or health concerns. Although any single symptom may not be continuously present, the symptomatic state itself is typically persistent, usually more than six months.",
     causes:
@@ -7349,7 +7349,7 @@ export const conditions: Condition[] = [
     overview:
       "Factitious Disorder involves the intentional falsification, exaggeration, or induction of physical or psychological symptoms or injury, associated with identified deception, in the absence of obvious external rewards such as financial gain or avoiding work, which would instead suggest malingering. It can be imposed on oneself, or, in a distinct and particularly serious form, imposed on another person, such as a child or dependent adult, which raises significant safety and child protection concerns.",
     definition:
-      "Factitious Disorder Imposed on Self involves falsification of physical or psychological signs or symptoms, or induction of injury or disease, associated with identified deception, with the individual presenting themselves as ill, impaired, or injured, evident even without obvious external rewards. Factitious Disorder Imposed on Another involves the same pattern of falsification directed at another person, importantly, it is the perpetrator, not the victim, who receives this diagnosis.",
+      "Factitious Disorder Imposed on Self involves falsification of physical or psychological signs or symptoms, or induction of injury or disease, associated with identified deception, with the individual presenting themselves as ill, impaired, or injured, evident even without obvious external rewards. Factitious Disorder Imposed on Another involves the same pattern of falsification directed at another person, it is the perpetrator, not the victim, who receives this diagnosis.",
     causes:
       "The causes of Factitious Disorder are not fully understood. Proposed contributing factors include a history of childhood illness (one's own or witnessing a family member's) that shaped an association between being ill and receiving care or attention, and an underlying need to occupy the 'sick role' for psychological reasons unrelated to external material gain. In Factitious Disorder Imposed on Another, complex psychological dynamics in the perpetrator often involve a need for attention or sympathy through the identified role of caring for a sick dependent.",
     riskFactors: [
@@ -7388,7 +7388,7 @@ export const conditions: Condition[] = [
       "In suspected cases of Factitious Disorder Imposed on Another, involvement of child protection or adult protective services given the safety risk to the victim",
     ],
     treatmentOverview:
-      "Treatment is notably challenging given the inherent difficulty of engaging someone in a process that requires acknowledging deceptive behavior. A non-confrontational, supportive approach that avoids direct accusation while addressing underlying psychological needs is generally recommended. For Factitious Disorder Imposed on Another, the immediate priority is ensuring the safety of the victim, which may require protective services involvement, separate from any psychiatric treatment offered to the perpetrator.",
+      "Treatment is challenging given the inherent difficulty of engaging someone in a process that requires acknowledging deceptive behavior. A non-confrontational, supportive approach that avoids direct accusation while addressing underlying psychological needs is generally recommended. For Factitious Disorder Imposed on Another, the immediate priority is ensuring the safety of the victim, which may require protective services involvement, separate from any psychiatric treatment offered to the perpetrator.",
     medications: [
       { name: "No medication treats Factitious Disorder directly", note: "Medications may be used for any co-occurring genuine psychiatric conditions identified, where the person is willing to engage in treatment." },
     ],
@@ -8709,7 +8709,7 @@ export const conditions: Condition[] = [
       {
         question: "Does depersonalization mean I'm developing psychosis or schizophrenia?",
         answer:
-          "No. A key feature of depersonalization-derealization disorder is that reality testing stays fully intact throughout. You know the experience is a feeling, not an actual change in reality. This is fundamentally different from psychosis, where that awareness is lost.",
+          "No. A key feature of depersonalization-derealization disorder is that reality testing stays fully intact throughout. You know the experience is a feeling, not an actual change in reality. This is different from psychosis, where that awareness is lost.",
       },
       {
         question: "Am I going crazy or losing my mind?",
@@ -8760,7 +8760,7 @@ export const conditions: Condition[] = [
     mythsVsFacts: [
       {
         myth: "Feeling detached from yourself or your surroundings means you're psychotic.",
-        fact: "In depersonalization-derealization disorder, reality testing remains fully intact. You know the experience is a feeling, not an actual change in reality. This is fundamentally different from psychosis.",
+        fact: "In depersonalization-derealization disorder, reality testing remains fully intact. You know the experience is a feeling, not an actual change in reality. This is different from psychosis.",
       },
       {
         myth: "This is a sign of serious, permanent brain damage.",
@@ -9009,7 +9009,7 @@ export const conditions: Condition[] = [
       "Functional assessment of activities of daily living to establish severity and care needs",
     ],
     treatmentOverview:
-      "Treatment begins with identifying and addressing any reversible contributors, then focuses on slowing symptom progression where medication is appropriate, managing behavioural and psychological symptoms, and (just as importantly) structured support for the person and family to maintain safety, dignity and quality of life. There is currently no cure for the neurodegenerative dementias, so treatment goals are realistically framed around function, comfort and safety rather than reversal, and this framing is discussed openly and compassionately with the family from the outset. A care plan typically combines medication where indicated, structured daily routines, environmental adaptations for safety, and family psychoeducation, with periodic review as needs change over time.",
+      "Treatment begins with identifying and addressing any reversible contributors, then focuses on slowing symptom progression where medication is appropriate, managing behavioural and psychological symptoms, and structured support for the person and family to maintain safety, dignity and quality of life. There is currently no cure for the neurodegenerative dementias, so treatment goals are realistically framed around function, comfort and safety rather than reversal, and this framing is discussed openly and compassionately with the family from the outset. A care plan typically combines medication where indicated, structured daily routines, environmental adaptations for safety, and family psychoeducation, with periodic review as needs change over time.",
     medications: [
       { name: "Cholinesterase inhibitors (donepezil, rivastigmine, galantamine)", note: "First-line for mild-to-moderate Alzheimer's disease and often used in Lewy body and Parkinson's disease dementia; can modestly slow symptom progression, with gastrointestinal side effects being the most common limiting factor." },
       { name: "Memantine", note: "Used for moderate-to-severe Alzheimer's disease, sometimes combined with a cholinesterase inhibitor; works through a different mechanism (NMDA receptor modulation) and is generally well tolerated." },

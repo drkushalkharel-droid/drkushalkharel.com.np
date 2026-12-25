@@ -66,8 +66,8 @@ export default function Footer() {
 
           <p className="mt-6 text-gray-400 leading-8">
             Psychiatry clinic in Kalanki, Kathmandu.
-            Providing compassionate, confidential and evidence-based
-            psychiatric care for children, adolescents and adults.
+            Psychiatric care for children, adolescents and adults,
+            in person and online.
           </p>
 
         </div>

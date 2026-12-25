@@ -68,8 +68,8 @@ export default function About() {
               for patients across Nepal and Nepalese communities abroad. Dr. Kushal
               does online video consultation for mental health conditions, so
               patients can be seen from home in Nepal or from overseas. As an
-              NMC-licensed Specialist Psychiatrist, he is committed to
-              confidential, compassionate and evidence-based mental health
+              NMC-licensed Specialist Psychiatrist, he provides
+              confidential, evidence-based mental health
               care. Book an appointment online or call to schedule a visit.
             </p>
 
