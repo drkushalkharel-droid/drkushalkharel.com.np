@@ -221,7 +221,8 @@ for (const url of pages) {
   }
 
   // articles: authorship + freshness
-  const isArticlePage = /^\/(blog|knowledge)\/[^/]+\/$/.test(url);
+  // The glossary is a term list (DefinedTermSet), not an article, and carries no medical-review claim.
+  const isArticlePage = /^\/(blog|knowledge)\/[^/]+\/$/.test(url) && url !== "/knowledge/mental-health-terms-in-nepali/";
   if (isArticlePage) {
     const mwp = nodes.find((n) => typesOf(n).includes("MedicalWebPage"));
     if (!mwp) errors.push("article page has no MedicalWebPage node");
