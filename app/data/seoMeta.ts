@@ -14,9 +14,9 @@ export type SeoEntry = { title?: string; description: string };
 
 export const seoMeta: Record<string, SeoEntry> = {
   "/": {
-    title: "Psychiatrist in Kathmandu, Nepal | Dr. Kushal Kharel",
+    title: "Psychiatrist in Kathmandu & Online | Dr. Kushal Kharel, MD",
     description:
-      "Consultant psychiatrist Dr. Kushal Kharel, MD in Kalanki, Kathmandu. Anxiety, depression, OCD, ADHD and addiction care, in clinic or online. Book now.",
+      "Consultant psychiatrist Dr. Kushal Kharel in Kalanki, Kathmandu. Anxiety, depression, OCD, ADHD and addiction care, in clinic or online, also for Nepalis abroad.",
   },
   "/about/": {
     title: "About Dr. Kushal Kharel, Psychiatrist in Kathmandu",

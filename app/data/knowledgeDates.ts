@@ -129,7 +129,7 @@ export const knowledgeDates: Record<string, { published: string; modified: strin
   "after-suicide-attempt-recovery-follow-up-care-nepal": { published: "2026-08-06", modified: "2026-12-19" },
   "alcohol-dependence-syndrome": { published: "2026-07-06", modified: "2026-12-18" },
   "alcohol-substance-use-suicide-risk-nepal": { published: "2026-08-06", modified: "2026-12-19" },
-  "autism-spectrum-disorder": { published: "2026-07-06", modified: "2026-07-06" },
+  "autism-spectrum-disorder": { published: "2026-07-06", modified: "2026-12-25" },
   "bipolar-disorder": { published: "2026-08-05", modified: "2026-08-05" },
   "boost-mental-health": { published: "2026-07-18", modified: "2026-12-19" },
   "building-resilience": { published: "2026-08-02", modified: "2026-12-19" },

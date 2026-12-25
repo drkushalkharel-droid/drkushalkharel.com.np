@@ -973,7 +973,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/autism-spectrum-disorder/": {
     "published": "2026-07-06",
-    "modified": "2026-07-06"
+    "modified": "2026-12-25"
   },
   "/knowledge/best-psychiatrist-anxiety-depression-nepal/": {
     "published": "2026-09-23",
