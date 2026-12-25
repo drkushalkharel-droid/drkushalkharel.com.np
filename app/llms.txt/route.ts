@@ -35,6 +35,7 @@ const body = `# Dr. Kushal Kharel
 - Lifetime Member, Nepal Medical Association
 - Lifetime Member, Psychiatrists' Association of Nepal (PAN)
 - Therapist at TherapyMantra, an online mental-health platform
+- Psychiatrist and CBT therapist on Therapy O'Clock, an online therapy platform (profile: https://therapyoclock.com/therapists/dr-kushal-k-psychiatrist-400/)
 - Conducts free telepsychiatry service through Kathmandu Mental Health Clinic
 - Certified CBT therapist; also conducts crisis-management and stress-management programs for schools and colleges (see Community Mental Health Programs page)
 - Other profiles: https://kathmandumentalhealth.com.np/doctors/dr-kushal-kharel/ , https://therapists.therapymantra.co/list/therapist/268690/dr-kushal-kharel , https://mymedisage.com/profile/dr-kushal-kharel-psychiatry , https://www.whatclinic.com/psychiatrists/nepal/dr-kushal-kharel-psychiatrist , https://nepal.zmedhealth.com/d-26806998/Dr.-Kushal-Kharel , https://www.youtube.com/@dr.kushalkharelpsychiatrist , ORCID https://orcid.org/0009-0003-3107-4985

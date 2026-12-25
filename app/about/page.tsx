@@ -35,6 +35,7 @@ const credentials = [
   { credential: "Lifetime Member", institution: "Psychiatrists' Association of Nepal (PAN)", year: "Active" },
   { credential: "Listed as a Registered Psychiatrist in Nepal", institution: "Psychiatrists' Association of Nepal (PAN) register", year: "Active" },
   { credential: "Therapist", institution: "TherapyMantra (online mental-health platform)", year: "Active" },
+  { credential: "Psychiatrist and CBT therapist", institution: "Therapy O'Clock (online therapy platform)", year: "Active" },
   { credential: "Free telepsychiatry service", institution: "Kathmandu Mental Health Clinic", year: "Ongoing" },
   { credential: "Psychiatric clinic, Kalanki-14", institution: "Private practice", year: "Ongoing" },
 ];
@@ -42,6 +43,7 @@ const credentials = [
 const verifiedProfiles = [
   { label: "Nagarik News — author profile", href: "https://nagariknews.nagariknetwork.com/author/dr.kushal-kharel" },
   { label: "TherapyMantra — therapist profile", href: "https://therapists.therapymantra.co/list/therapist/268690/dr-kushal-kharel" },
+  { label: "Therapy O'Clock — psychiatrist and CBT therapist profile", href: "https://therapyoclock.com/therapists/dr-kushal-k-psychiatrist-400/" },
   { label: "UpchaarNepal — doctor profile", href: "https://www.upchaarnepal.com/find/doctors/CjxZEz8BmbNtVtVl3kz38wbCRAv1" },
   { label: "Kathmandu Mental Health Clinic — doctor profile", href: "https://kathmandumentalhealth.com.np/doctors/dr-kushal-kharel/" },
   { label: "about.me profile", href: "https://about.me/dr.kushalkharelpsychiatrist" },

@@ -221,6 +221,11 @@ export default function About() {
                     <td className="px-5 py-3">TherapyMantra (online mental-health platform)</td>
                     <td className="px-5 py-3">Active</td>
                   </tr>
+                  <tr className="border-t border-gray-200">
+                    <td className="px-5 py-3 font-semibold">Psychiatrist and CBT therapist</td>
+                    <td className="px-5 py-3">Therapy O&apos;Clock (online therapy platform)</td>
+                    <td className="px-5 py-3">Active</td>
+                  </tr>
                   <tr className="border-t border-gray-200 bg-gray-50">
                     <td className="px-5 py-3 font-semibold">Free telepsychiatry service</td>
                     <td className="px-5 py-3">Kathmandu Mental Health Clinic</td>
