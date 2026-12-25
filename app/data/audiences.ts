@@ -36,13 +36,13 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "expatriates-in-nepal",
     doctorsApproach:
-      "When an expatriate comes to see me, I don't assume the usual cultural context applies — I ask more, not less, about what's normal for them, their support system back home, and what's actually changed since moving to Nepal. Sessions run fully in English, and I'm just as direct about medication side effects and alternatives as I would be with any patient, so you're not guessing at what I'm not saying.",
+      "When an expatriate comes to see me, I don't assume the usual cultural context applies. I ask more, not less, about what's normal for them, their support system back home, and what's actually changed since moving to Nepal. Sessions run fully in English, and I'm just as direct about medication side effects and alternatives as I would be with any patient, so you're not guessing at what I'm not saying.",
     title: "Psychiatrist for Expatriates in Nepal",
     headline: "Psychiatric care for expatriates living in Nepal",
     shortDescription:
       "Confidential, English-language psychiatric assessment and treatment for expatriates, foreign workers and international staff living in Nepal.",
     intro:
-      "Expatriates living in Nepal — NGO and INGO staff, embassy and diplomatic staff, teachers, volunteers, foreign employees and spouses of Nepali citizens — often face the same mental health conditions seen anywhere, alongside added stress from being away from familiar support systems. Dr. Kushal Kharel provides confidential, English-language psychiatric consultation, in person at the Kalanki clinic in Kathmandu or online, for expatriates who want evidence-based care without a language barrier.",
+      "Expatriates living in Nepal (NGO and INGO staff, embassy and diplomatic staff, teachers, volunteers, foreign employees and spouses of Nepali citizens) often face the same mental health conditions seen anywhere, alongside added stress from being away from familiar support systems. Dr. Kushal Kharel provides confidential, English-language psychiatric consultation, in person at the Kalanki clinic in Kathmandu or online, for expatriates who want evidence-based care without a language barrier.",
     whoThisIsFor: [
       "NGO, INGO and development sector staff based in Nepal",
       "Embassy, diplomatic and international organization staff",
@@ -103,20 +103,20 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Where can foreigners obtain psychiatric care in Nepal?",
         answer:
-          "Foreigners in Nepal — expatriates, tourists and international staff — can get English-language psychiatric care from Dr. Kushal Kharel at his clinic in Kalanki, Kathmandu, or via online consultation, with assessment, diagnosis and prescriptions all conducted in English.",
+          "Foreigners in Nepal (expatriates, tourists and international staff) can get English-language psychiatric care from Dr. Kushal Kharel at his clinic in Kalanki, Kathmandu, or via online consultation, with assessment, diagnosis and prescriptions all conducted in English.",
       },
     ],
   },
   {
     slug: "english-speaking-psychiatrist",
     doctorsApproach:
-      "I run the whole consultation in English if that's what puts you at ease — history, diagnosis, medication explanation, all of it — rather than switching to Nepali partway and losing precision on the details that matter. If a term doesn't have a natural English equivalent for how you're feeling, I'd rather you describe it in your own words than force it into clinical language.",
+      "I run the whole consultation in English if that's what puts you at ease (history, diagnosis, medication explanation, all of it) rather than switching to Nepali partway and losing precision on the details that matter. If a term doesn't have a natural English equivalent for how you're feeling, I'd rather you describe it in your own words than force it into clinical language.",
     title: "English Speaking Psychiatrist in Nepal",
     headline: "English-speaking psychiatric care in Kathmandu, Nepal",
     shortDescription:
       "Psychiatric assessment, diagnosis and treatment conducted fully in English, for expatriates, tourists, international students and Nepalese who prefer English-language consultation.",
     intro:
-      "Explaining symptoms accurately matters for getting the right diagnosis and treatment. Dr. Kushal Kharel, a Consultant Psychiatrist in Kathmandu, conducts consultations fully in English on request — no translator needed, no language barrier between you and your psychiatrist, whether you're a foreign resident, a tourist, an international student, or a Nepali speaker who is simply more comfortable discussing mental health in English.",
+      "Explaining symptoms accurately matters for getting the right diagnosis and treatment. Dr. Kushal Kharel, a Consultant Psychiatrist in Kathmandu, conducts consultations fully in English on request, no translator needed, no language barrier between you and your psychiatrist, whether you're a foreign resident, a tourist, an international student, or a Nepali speaker who is simply more comfortable discussing mental health in English.",
     whoThisIsFor: [
       "Expatriates and foreign residents living in Nepal",
       "Tourists and short-term visitors",
@@ -143,7 +143,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Is the entire consultation conducted in English?",
         answer:
-          "Yes, on request the full consultation — history-taking, discussion of diagnosis and treatment options, and any follow-up — is conducted in English.",
+          "Yes, on request the full consultation (history-taking, discussion of diagnosis and treatment options, and any follow-up) is conducted in English.",
       },
       {
         question: "Do I need to bring a translator?",
@@ -170,13 +170,13 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "tourists-in-nepal",
     doctorsApproach:
-      "With a tourist or trekker, my first question is practical: how long are you actually in Nepal for, and what do you need before you leave. That shapes everything — whether we can do a short course of therapy, whether medication makes sense given the timeline, and what I write down for you to hand to a doctor back home if follow-up is needed.",
+      "With a tourist or trekker, my first question is practical: how long are you actually in Nepal for, and what do you need before you leave. That shapes everything, whether we can do a short course of therapy, whether medication makes sense given the timeline, and what I write down for you to hand to a doctor back home if follow-up is needed.",
     title: "Mental Health Support for Tourists in Nepal",
     headline: "Mental health support for tourists and trekkers in Nepal",
     shortDescription:
       "Confidential, English-language psychiatric support for tourists and trekkers in Nepal experiencing anxiety, panic, sleep problems or needing to continue existing psychiatric medication while traveling.",
     intro:
-      "Travel can bring unexpected stress — an unfamiliar environment, altitude, disrupted sleep and routine, or a mental health condition that flares up far from your usual doctor. Dr. Kushal Kharel provides confidential, English-language psychiatric consultation for tourists and trekkers in Nepal, in person in Kathmandu or online, including continuity support for travelers already taking psychiatric medication.",
+      "Travel can bring unexpected stress, an unfamiliar environment, altitude, disrupted sleep and routine, or a mental health condition that flares up far from your usual doctor. Dr. Kushal Kharel provides confidential, English-language psychiatric consultation for tourists and trekkers in Nepal, in person in Kathmandu or online, including continuity support for travelers already taking psychiatric medication.",
     whoThisIsFor: [
       "Tourists experiencing anxiety, panic or low mood while traveling",
       "Trekkers with sleep or mood changes during a trek",
@@ -193,7 +193,7 @@ export const audiencePages: AudiencePage[] = [
       "Needing an urgent psychiatric opinion far from your regular doctor",
     ],
     practicalNote:
-      "This service addresses mental health symptoms — it is not a substitute for altitude sickness (acute mountain sickness) management, which is a separate medical emergency requiring immediate descent and physical evaluation. If you or a travel companion has confusion, severe breathlessness or loss of coordination at altitude, seek emergency medical evacuation immediately rather than a psychiatric consultation.",
+      "This service addresses mental health symptoms. It is not a substitute for altitude sickness (acute mountain sickness) management, which is a separate medical emergency requiring immediate descent and physical evaluation. If you or a travel companion has confusion, severe breathlessness or loss of coordination at altitude, seek emergency medical evacuation immediately rather than a psychiatric consultation.",
     searchTerms: [
       "Mental health support for tourists in Nepal",
       "Psychiatrist for tourists Kathmandu",
@@ -209,12 +209,12 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "What should I do if I run out of my psychiatric medication while traveling in Nepal?",
         answer:
-          "Contact us as soon as possible with the medication name, dose and your prescribing history — many common psychiatric medications are available in Kathmandu pharmacies, and a consultation can help arrange safe continuation.",
+          "Contact us as soon as possible with the medication name, dose and your prescribing history, many common psychiatric medications are available in Kathmandu pharmacies, and a consultation can help arrange safe continuation.",
       },
       {
         question: "Can altitude and trekking affect mental health?",
         answer:
-          "Sleep disruption, low mood and anxiety can occur during high-altitude trekking. This is distinct from acute mountain sickness, a physical medical emergency needing immediate descent — always prioritize emergency evacuation for physical altitude symptoms.",
+          "Sleep disruption, low mood and anxiety can occur during high-altitude trekking. This is distinct from acute mountain sickness, a physical medical emergency needing immediate descent, always prioritize emergency evacuation for physical altitude symptoms.",
       },
       {
         question: "Is this an emergency service for tourists in crisis?",
@@ -231,7 +231,7 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "couple-relationship-counseling",
     doctorsApproach:
-      "I see both partners together for most of the session, but I also make space for a few minutes one-on-one with each person, because some things are easier to say without the other person in the room. I'm not there to decide who's right — I'm there to help you both hear what's actually being said underneath the argument.",
+      "I see both partners together for most of the session, but I also make space for a few minutes one-on-one with each person, because some things are easier to say without the other person in the room. I'm not there to decide who's right, I'm there to help you both hear what's actually being said underneath the argument.",
     title: "Couple and Relationship Counseling in Kathmandu, Nepal",
     headline: "Couple and relationship counseling in Kathmandu, Nepal",
     shortDescription:
@@ -271,7 +271,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Is relationship counseling different from individual therapy?",
         answer:
-          "Yes. Relationship counseling focuses on the dynamic between partners — communication, trust and conflict patterns — rather than one person's individual diagnosis or treatment, though individual sessions can be part of the process when useful.",
+          "Yes. Relationship counseling focuses on the dynamic between partners (communication, trust and conflict patterns) rather than one person's individual diagnosis or treatment, though individual sessions can be part of the process when useful.",
       },
       {
         question: "Do both partners need to attend every session?",
@@ -301,7 +301,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "How many sessions does couple counseling typically take?",
         answer:
-          "This varies by situation — some couples benefit from a handful of sessions focused on a specific issue, while others engage in longer-term work; this is discussed and reviewed as counseling progresses.",
+          "This varies by situation, some couples benefit from a handful of sessions focused on a specific issue, while others engage in longer-term work; this is discussed and reviewed as counseling progresses.",
       },
     ],
   },
@@ -314,7 +314,7 @@ export const audiencePages: AudiencePage[] = [
     shortDescription:
       "General psychiatric assessment for children and adolescents with ADHD, autism spectrum concerns, learning difficulties, anxiety, depression, behavioral problems and the effects of childhood trauma, in Kathmandu or online.",
     intro:
-      "Children and adolescents can experience the same range of mental health conditions as adults, but assessment and treatment need to be developmentally appropriate and involve parents or caregivers throughout. Dr. Kushal Kharel is a Consultant Psychiatrist who assesses and treats children and adolescents as part of general psychiatric practice — this is general psychiatric care for younger patients, not a distinct child and adolescent psychiatry subspecialty, and more complex or severe presentations may be referred to a specialist when that's a better fit. Within general practice, this covers conditions such as ADHD, autism spectrum concerns, learning difficulties, anxiety and depression, behavioral problems, and support for children affected by trauma or adverse childhood experiences. Detailed guides on ADHD, autism spectrum disorder and specific learning disorder are available elsewhere on this site for parents wanting to read more about a specific condition.",
+      "Children and adolescents can experience the same range of mental health conditions as adults, but assessment and treatment need to be developmentally appropriate and involve parents or caregivers throughout. Dr. Kushal Kharel is a Consultant Psychiatrist who assesses and treats children and adolescents as part of general psychiatric practice. This is general psychiatric care for younger patients, not a distinct child and adolescent psychiatry subspecialty, and more complex or severe presentations may be referred to a specialist when that's a better fit. Within general practice, this covers conditions such as ADHD, autism spectrum concerns, learning difficulties, anxiety and depression, behavioral problems, and support for children affected by trauma or adverse childhood experiences. Detailed guides on ADHD, autism spectrum disorder and specific learning disorder are available elsewhere on this site for parents wanting to read more about a specific condition.",
     whoThisIsFor: [
       "Parents concerned about a child's attention, hyperactivity or impulsivity",
       "Parents noticing possible autism spectrum traits in a young child",
@@ -386,7 +386,7 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "iq-psychological-testing",
     doctorsApproach:
-      "Before I arrange any testing, I want to know what the result is actually going to be used for — school placement, a work requirement, your own curiosity — because that changes which test is appropriate. I sit down afterward and go through what the numbers actually mean in plain terms, since a score sheet on its own tells you very little.",
+      "Before I arrange any testing, I want to know what the result is actually going to be used for (school placement, a work requirement, your own curiosity) because that changes which test is appropriate. I sit down afterward and go through what the numbers actually mean in plain terms, since a score sheet on its own tells you very little.",
     title: "IQ and Psychological Testing in Kathmandu, Nepal",
     headline: "IQ and psychological testing in Kathmandu, Nepal",
     shortDescription:
@@ -459,13 +459,13 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "medical-fitness-certificate",
     doctorsApproach:
-      "A fitness certificate isn't a rubber stamp for me — I do a proper assessment first, because signing off on someone's fitness for work, travel or a licence is a real medical judgment. If I have any doubt, I'll tell you directly what needs to be sorted out first rather than issue something I'm not confident in.",
+      "A fitness certificate isn't a rubber stamp for me. I do a proper assessment first, because signing off on someone's fitness for work, travel or a licence is a real medical judgment. If I have any doubt, I'll tell you directly what needs to be sorted out first rather than issue something I'm not confident in.",
     title: "Medical and Fitness-to-Work Certificates in Kathmandu, Nepal",
     headline: "Psychiatric medical and fitness-to-work certificates in Kathmandu, Nepal",
     shortDescription:
       "Psychiatric medical certificates for employment, study or travel abroad, insurance or legal purposes, and return-to-work assessments, issued after a genuine clinical assessment in Kathmandu.",
     intro:
-      "Employers, schools, insurers and government offices sometimes require a formal medical certificate confirming psychiatric fitness, or documenting a period of unfitness for work or study. Dr. Kushal Kharel provides psychiatric medical certificates in Kathmandu following a genuine clinical assessment — certificates are not issued without an appropriate evaluation, in line with professional and ethical standards. This includes fitness-to-work and unfit-to-work certificates, documentation for study or travel abroad requirements, insurance or legal purposes, and return-to-work assessments after a mental health-related leave.",
+      "Employers, schools, insurers and government offices sometimes require a formal medical certificate confirming psychiatric fitness, or documenting a period of unfitness for work or study. Dr. Kushal Kharel provides psychiatric medical certificates in Kathmandu following a genuine clinical assessment, certificates are not issued without an appropriate evaluation, in line with professional and ethical standards. This includes fitness-to-work and unfit-to-work certificates, documentation for study or travel abroad requirements, insurance or legal purposes, and return-to-work assessments after a mental health-related leave.",
     whoThisIsFor: [
       "Employees needing a fitness-to-work or unfit-to-work certificate",
       "Employers requesting a formal psychiatric fitness assessment for an employee",
@@ -500,7 +500,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Can I get a fitness-to-work certificate without a consultation?",
         answer:
-          "No. A certificate is only issued after a genuine clinical assessment appropriate to what is being certified — this protects both the accuracy of the document and its acceptance by the requesting organization.",
+          "No. A certificate is only issued after a genuine clinical assessment appropriate to what is being certified. This protects both the accuracy of the document and its acceptance by the requesting organization.",
       },
       {
         question: "How long does it take to get a medical certificate?",
@@ -532,13 +532,13 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "female-counselor-kathmandu",
     doctorsApproach:
-      "I'm upfront that I'm male, so if you'd feel more comfortable speaking with a woman about what's going on, say so when you book and I'll help arrange a qualified female counsellor as part of your care — alongside my own psychiatric assessment where that's still useful, not instead of it. There's no need to explain or justify the preference.",
+      "I'm upfront that I'm male, so if you'd feel more comfortable speaking with a woman about what's going on, say so when you book and I'll help arrange a qualified female counsellor as part of your care, alongside my own psychiatric assessment where that's still useful, not instead of it. There's no need to explain or justify the preference.",
     title: "Female Counselor in Kathmandu, Nepal",
     headline: "Female counselor in Kathmandu, Nepal",
     shortDescription:
       "For patients who prefer to speak with a female clinician, a qualified female counselor is arranged as part of your care, based on individual need and preference.",
     intro:
-      "Some patients feel more comfortable discussing certain concerns — sensitive topics like sexual health, trauma history, domestic issues, or simply a personal preference — with a female clinician. Rather than a single fixed female staff member, this practice arranges a qualified female counselor based on each patient's individual need and preference as part of their overall treatment plan. If this matters to you, simply let us know when booking, and we will arrange your care accordingly, alongside Dr. Kushal Kharel's psychiatric assessment and treatment where relevant.",
+      "Some patients feel more comfortable discussing certain concerns (sensitive topics like sexual health, trauma history, domestic issues, or simply a personal preference) with a female clinician. Rather than a single fixed female staff member, this practice arranges a qualified female counselor based on each patient's individual need and preference as part of their overall treatment plan. If this matters to you, simply let us know when booking, and we will arrange your care accordingly, alongside Dr. Kushal Kharel's psychiatric assessment and treatment where relevant.",
     whoThisIsFor: [
       "Patients who feel more comfortable discussing personal concerns with a woman",
       "Women wanting to discuss sexual health or reproductive mental health with a female counselor",
@@ -572,7 +572,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Is there a specific female psychiatrist or counselor I will always see?",
         answer:
-          "There isn't one fixed female staff member — instead, a qualified female counselor is arranged based on your individual need and preference, as part of coordinated care alongside Dr. Kushal Kharel's psychiatric assessment.",
+          "There isn't one fixed female staff member, instead, a qualified female counselor is arranged based on your individual need and preference, as part of coordinated care alongside Dr. Kushal Kharel's psychiatric assessment.",
       },
       {
         question: "How do I request a female counselor?",
@@ -609,7 +609,7 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "cbt-therapist-kathmandu",
     doctorsApproach:
-      "I run CBT as structured, between-session work, not just a conversation once a week — you'll leave most sessions with something specific to practice, and we review what happened with it next time. Where medication would speed things up or CBT alone genuinely isn't enough, I say so plainly rather than pushing therapy as the only answer.",
+      "I run CBT as structured, between-session work, not just a conversation once a week, you'll leave most sessions with something specific to practice, and we review what happened with it next time. Where medication would speed things up or CBT alone genuinely isn't enough, I say so plainly rather than pushing therapy as the only answer.",
     title: "CBT Therapist in Kathmandu, Nepal",
     headline: "CBT therapist in Kathmandu, Nepal",
     shortDescription:
@@ -655,7 +655,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "What is CBT and how does it work?",
         answer:
-          "CBT is a structured talk therapy based on the idea that thoughts, feelings and behaviors are connected — by identifying and changing unhelpful thought patterns and behaviors, symptoms of anxiety, depression and other conditions can improve.",
+          "CBT is a structured talk therapy based on the idea that thoughts, feelings and behaviors are connected, by identifying and changing unhelpful thought patterns and behaviors, symptoms of anxiety, depression and other conditions can improve.",
       },
       {
         question: "How long does a course of CBT usually take?",
@@ -665,7 +665,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Do I need to do anything between sessions?",
         answer:
-          "Yes, between-session practice — such as monitoring thoughts, trying new behaviors or practicing skills learned in session — is a core part of CBT and helps translate what's discussed into real change.",
+          "Yes, between-session practice (such as monitoring thoughts, trying new behaviors or practicing skills learned in session) is a core part of CBT and helps translate what's discussed into real change.",
       },
       {
         question: "Is CBT effective for OCD?",
@@ -673,7 +673,7 @@ export const audiencePages: AudiencePage[] = [
           "Yes, CBT, and specifically a variant called Exposure and Response Prevention (ERP), is considered a first-line, evidence-based treatment for OCD.",
       },
       {
-        question: "I've never done therapy before — is CBT a good place to start?",
+        question: "I've never done therapy before, is CBT a good place to start?",
         answer:
           "Yes, many people find CBT approachable as a first experience of therapy, since it is concrete, goal-focused and explained step by step rather than relying on abstract or open-ended discussion.",
       },
@@ -692,13 +692,13 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "erp-therapy-ocd",
     doctorsApproach:
-      "ERP only works if it's paced right, so I build the hierarchy of triggers together with the patient, starting with something genuinely manageable rather than the worst fear on the list — going too fast just teaches someone to avoid the process. I check in on what happened between sessions in detail, because the between-session practice matters as much as anything we do together in the room.",
+      "ERP only works if it's paced right, so I build the hierarchy of triggers together with the patient, starting with something genuinely manageable rather than the worst fear on the list, going too fast just teaches someone to avoid the process. I check in on what happened between sessions in detail, because the between-session practice matters as much as anything we do together in the room.",
     title: "OCD Treatment in Kathmandu: ERP Therapy and Medication",
     headline: "OCD treatment in Kathmandu, Nepal: ERP therapy and medication",
     shortDescription:
       "Structured, clinician-guided Exposure and Response Prevention (ERP) therapy for OCD and related conditions, offered gradually and collaboratively in Kathmandu or online.",
     intro:
-      "Exposure and Response Prevention (ERP) is a specialized form of Cognitive Behavioral Therapy and the first-line, evidence-based treatment for Obsessive-Compulsive Disorder (OCD), also used for certain phobias and body dysmorphic disorder. ERP works by gradually and collaboratively helping you face feared triggers while resisting the compulsive or ritual response that normally follows, allowing anxiety to reduce naturally over time rather than being controlled through rituals. This is always a structured, paced, clinician-guided process — exposures are planned together and built up gradually, never forced or done all at once, and never something you're asked to do alone without support. A separate, more detailed guide to OCD is available elsewhere on this site for readers wanting to understand the condition itself.",
+      "Exposure and Response Prevention (ERP) is a specialized form of Cognitive Behavioral Therapy and the first-line, evidence-based treatment for Obsessive-Compulsive Disorder (OCD), also used for certain phobias and body dysmorphic disorder. ERP works by gradually and collaboratively helping you face feared triggers while resisting the compulsive or ritual response that normally follows, allowing anxiety to reduce naturally over time rather than being controlled through rituals. This is always a structured, paced, clinician-guided process, exposures are planned together and built up gradually, never forced or done all at once, and never something you're asked to do alone without support. A separate, more detailed guide to OCD is available elsewhere on this site for readers wanting to understand the condition itself.",
     whoThisIsFor: [
       "People diagnosed with or suspected to have OCD",
       "People experiencing intrusive thoughts and compulsive rituals",
@@ -743,7 +743,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Will I be forced to face my worst fear right away?",
         answer:
-          "No. ERP is built around a gradual, paced hierarchy — starting with less distressing situations and working up collaboratively, never forcing an overwhelming exposure before you're ready.",
+          "No. ERP is built around a gradual, paced hierarchy, starting with less distressing situations and working up collaboratively, never forcing an overwhelming exposure before you're ready.",
       },
       {
         question: "Is ERP only for OCD?",
@@ -773,20 +773,20 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Is there more information about OCD itself on this website?",
         answer:
-          "Yes, a separate, detailed guide to OCD — covering symptoms, diagnosis and treatment options — is available elsewhere on this site.",
+          "Yes, a separate, detailed guide to OCD (covering symptoms, diagnosis and treatment options) is available elsewhere on this site.",
       },
     ],
   },
   {
     slug: "addiction-treatment-kathmandu",
     doctorsApproach:
-      "I don't start an addiction consultation with a lecture — I start by understanding what the substance is actually doing for the person, because that's usually where the real treatment plan begins. Withdrawal from alcohol or sedatives can be medically dangerous, so I'm direct about when that needs to be managed safely rather than attempted alone, and family involvement is offered, never forced.",
+      "I don't start an addiction consultation with a lecture. I start by understanding what the substance is actually doing for the person, because that's usually where the real treatment plan begins. Withdrawal from alcohol or sedatives can be medically dangerous, so I'm direct about when that needs to be managed safely rather than attempted alone, and family involvement is offered, never forced.",
     title: "Best Addiction Treatment in Kathmandu, Nepal",
     headline: "Best addiction treatment and alcohol counselling in Kathmandu",
     shortDescription:
       "Evidence-based addiction psychiatry and counselling in Kathmandu for alcohol, nicotine, cannabis, gambling and internet/gaming use, with medication, therapy, family support and rehab referral when needed.",
     intro:
-      "There is no official ranking for \"best addiction treatment\" in Kathmandu — it's a search phrase people use when comparing options, not a clinical credential. A reasonable way to judge addiction care is a Nepal Medical Council-registered psychiatrist with genuine addiction psychiatry experience, an approach that combines medical treatment with counselling rather than one alone, and a plan that includes the family, not just the individual. Dr. Kushal Kharel is a Consultant Psychiatrist (MD Psychiatry, registration #27199) practicing in Kalanki, Kathmandu, providing assessment, withdrawal management guidance, medication where appropriate, structured counselling, and referral to residential rehabilitation when a higher level of care is needed — for alcohol, nicotine, cannabis, opioid, gambling and internet or gaming use.",
+      "There is no official ranking for \"best addiction treatment\" in Kathmandu, it's a search phrase people use when comparing options, not a clinical credential. A reasonable way to judge addiction care is a Nepal Medical Council-registered psychiatrist with genuine addiction psychiatry experience, an approach that combines medical treatment with counselling rather than one alone, and a plan that includes the family, not just the individual. Dr. Kushal Kharel is a Consultant Psychiatrist (MD Psychiatry, registration #27199) practicing in Kalanki, Kathmandu, providing assessment, withdrawal management guidance, medication where appropriate, structured counselling, and referral to residential rehabilitation when a higher level of care is needed, for alcohol, nicotine, cannabis, opioid, gambling and internet or gaming use.",
     whoThisIsFor: [
       "Anyone concerned about their own drinking or alcohol use, or looking for alcohol counselling",
       "Family members worried about a loved one's alcohol or substance use",
@@ -808,7 +808,7 @@ export const audiencePages: AudiencePage[] = [
       "Family conflict, denial or enabling around a loved one's substance use",
     ],
     practicalNote:
-      "The first step is usually an assessment to understand the pattern of use, any withdrawal risk, and what level of care fits — outpatient counselling and medication management, or referral to residential rehabilitation for more severe dependence. Family involvement is welcomed and often genuinely improves outcomes. Sessions are available in person at the Kalanki clinic in Kathmandu or online, and can be booked by phone or WhatsApp.",
+      "The first step is usually an assessment to understand the pattern of use, any withdrawal risk, and what level of care fits, outpatient counselling and medication management, or referral to residential rehabilitation for more severe dependence. Family involvement is welcomed and often genuinely improves outcomes. Sessions are available in person at the Kalanki clinic in Kathmandu or online, and can be booked by phone or WhatsApp.",
     searchTerms: [
       "Best addiction treatment in Kathmandu",
       "Best counselling for alcohol use in Kathmandu",
@@ -847,7 +847,7 @@ export const audiencePages: AudiencePage[] = [
     diagram: {
       src: "/images/diagrams/addiction-craving-cycle.webp",
       alt: "Diagram of the addiction craving and reward cycle: use, dopamine spike, tolerance, withdrawal, and craving looping back to use",
-      caption: "The addiction craving/reward cycle — use, dopamine spike, tolerance, withdrawal and craving reinforce each other, which is why treatment and support are needed to break it.",
+      caption: "The addiction craving/reward cycle, use, dopamine spike, tolerance, withdrawal and craving reinforce each other, which is why treatment and support are needed to break it.",
     },
     faqs: [
       {
@@ -858,7 +858,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Is there good counselling for alcohol use in Kathmandu?",
         answer:
-          "Yes. Dr. Kushal Kharel provides alcohol counselling alongside medical assessment at his Kalanki clinic, covering the pattern of drinking, withdrawal risk, triggers, relapse-prevention planning and, where useful, family sessions — available in person or online.",
+          "Yes. Dr. Kushal Kharel provides alcohol counselling alongside medical assessment at his Kalanki clinic, covering the pattern of drinking, withdrawal risk, triggers, relapse-prevention planning and, where useful, family sessions, available in person or online.",
       },
       {
         question: "Do I need to go to a rehabilitation center, or can outpatient treatment work?",
@@ -933,7 +933,7 @@ export const audiencePages: AudiencePage[] = [
       },
     ],
     doctorsApproach:
-      "I'd rather you know the cost before you sit down than be surprised afterward — call or message and the clinic will confirm the fee for your specific appointment type up front. An initial assessment costs more than a follow-up because it takes longer, and that's the only reason for the difference.",
+      "I'd rather you know the cost before you sit down than be surprised afterward, call or message and the clinic will confirm the fee for your specific appointment type up front. An initial assessment costs more than a follow-up because it takes longer, and that's the only reason for the difference.",
     title: "Psychiatrist Consultation Fees in Kathmandu, Nepal",
     headline: "What does a psychiatrist consultation cost in Kathmandu?",
     shortDescription:
@@ -957,7 +957,7 @@ export const audiencePages: AudiencePage[] = [
       "Whether reduced-cost options exist for those who need them",
     ],
     practicalNote:
-      "In practice: the initial assessment is NPR 800–1,500 depending on complexity; if you come back within a week for a quick follow-up, that visit is free, once; after that, repeat consultations are NPR 800 each. A medical certificate is NPR 2,000 (only when needed, after an evaluation) and a home visit is NPR 5,000 per visit. Pricing for psychometric testing or unusual situations is confirmed directly with the clinic before booking. If cost is a genuine barrier, mention this when you call — it's worth asking rather than avoiding care altogether.",
+      "In practice: the initial assessment is NPR 800–1,500 depending on complexity; if you come back within a week for a quick follow-up, that visit is free, once; after that, repeat consultations are NPR 800 each. A medical certificate is NPR 2,000 (only when needed, after an evaluation) and a home visit is NPR 5,000 per visit. Pricing for psychometric testing or unusual situations is confirmed directly with the clinic before booking. If cost is a genuine barrier, mention this when you call, it's worth asking rather than avoiding care altogether.",
     searchTerms: [
       "Psychiatrist fee Nepal",
       "Psychiatrist consultation cost Kathmandu",
@@ -1025,9 +1025,9 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "psychiatric-hospital-vs-clinic-kathmandu",
     doctorsApproach:
-      "If what you're describing needs a hospital — safety risk, severe confusion, a level of care my clinic can't provide — I'll tell you that directly and help point you toward appropriate emergency or inpatient care rather than try to manage it here. Most ongoing psychiatric care doesn't need a hospital setting, and that's the judgment I make with you at the first assessment, not a default either way.",
+      "If what you're describing needs a hospital (safety risk, severe confusion, a level of care my clinic can't provide) I'll tell you that directly and help point you toward appropriate emergency or inpatient care rather than try to manage it here. Most ongoing psychiatric care doesn't need a hospital setting, and that's the judgment I make with you at the first assessment, not a default either way.",
     title: "Psychiatric Hospital vs. Clinic in Kathmandu: What's the Difference?",
-    headline: "Psychiatric hospital or psychiatric clinic — which do you need?",
+    headline: "Psychiatric hospital or psychiatric clinic, which do you need?",
     shortDescription:
       "The difference between a psychiatric hospital and a psychiatric clinic in Kathmandu, when each is appropriate, and how to know whether you need emergency hospital care or an outpatient consultation.",
     intro:
@@ -1047,7 +1047,7 @@ export const audiencePages: AudiencePage[] = [
       "Uncertainty about where to go for a first psychiatric assessment",
     ],
     practicalNote:
-      "If there is an immediate risk of self-harm or harm to others, severe confusion, an overdose, dangerous withdrawal symptoms, or an inability to stay safe, go to the nearest hospital emergency department immediately rather than booking an outpatient appointment. For the great majority of concerns — persistent low mood, anxiety, sleep problems, ADHD, OCD, addiction follow-up, and routine medication management — an outpatient psychiatric clinic is the appropriate and usually faster starting point. Dr. Kushal Kharel's clinic in Kalanki, Kathmandu provides outpatient consultation in person or online, and can help coordinate hospital referral when a higher level of care is genuinely needed.",
+      "If there is an immediate risk of self-harm or harm to others, severe confusion, an overdose, dangerous withdrawal symptoms, or an inability to stay safe, go to the nearest hospital emergency department immediately rather than booking an outpatient appointment. For the great majority of concerns (persistent low mood, anxiety, sleep problems, ADHD, OCD, addiction follow-up, and routine medication management) an outpatient psychiatric clinic is the appropriate and usually faster starting point. Dr. Kushal Kharel's clinic in Kalanki, Kathmandu provides outpatient consultation in person or online, and can help coordinate hospital referral when a higher level of care is genuinely needed.",
     searchTerms: [
       "Psychiatric hospital Kathmandu",
       "Psychiatric hospital vs clinic Nepal",
@@ -1059,17 +1059,17 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "What's the difference between a psychiatric hospital and a psychiatric clinic?",
         answer:
-          "A psychiatric hospital provides inpatient admission and 24-hour monitoring for emergencies, severe psychosis, or complex withdrawal. A psychiatric clinic provides outpatient assessment, diagnosis, medication management, and therapy — appropriate for the majority of mental health concerns that don't need admission.",
+          "A psychiatric hospital provides inpatient admission and 24-hour monitoring for emergencies, severe psychosis, or complex withdrawal. A psychiatric clinic provides outpatient assessment, diagnosis, medication management, and therapy, appropriate for the majority of mental health concerns that don't need admission.",
       },
       {
         question: "How do I know if I need hospital care instead of an outpatient consultation?",
         answer:
-          "If there is immediate risk of self-harm or harm to others, severe confusion, an overdose, dangerous withdrawal, or inability to stay safe, go to the nearest hospital emergency department immediately. Most other concerns — mood, anxiety, sleep, addiction follow-up — are appropriately managed on an outpatient basis.",
+          "If there is immediate risk of self-harm or harm to others, severe confusion, an overdose, dangerous withdrawal, or inability to stay safe, go to the nearest hospital emergency department immediately. Most other concerns (mood, anxiety, sleep, addiction follow-up) are appropriately managed on an outpatient basis.",
       },
       {
         question: "Can an outpatient clinic help after I'm discharged from hospital?",
         answer:
-          "Yes. Outpatient follow-up after a hospital admission — for ongoing medication management, therapy, and monitoring — is a common and important part of continued recovery, and Dr. Kushal Kharel's clinic provides this kind of follow-up care.",
+          "Yes. Outpatient follow-up after a hospital admission (for ongoing medication management, therapy, and monitoring) is a common and important part of continued recovery, and Dr. Kushal Kharel's clinic provides this kind of follow-up care.",
       },
       {
         question: "Is Dr. Kushal Kharel's clinic a hospital?",
@@ -1092,12 +1092,12 @@ export const audiencePages: AudiencePage[] = [
     shortDescription:
       "What relationship counselling (RC) actually is, premarital counselling before marriage, how to find a counsellor who's a good fit, and when relationship issues call for individual psychiatric care instead.",
     intro:
-      "Relationship counselling is structured support — usually with both partners together, sometimes individually — for working through communication breakdown, conflict, trust issues or a major transition like marriage or parenthood, with a trained counsellor or psychiatrist facilitating rather than taking sides. It's different from individual therapy, which focuses on one person's own diagnosis or treatment. Dr. Kushal Kharel provides relationship and premarital counselling in Kalanki, Kathmandu, in person or online, and can also address an individual mental-health condition — depression, anxiety, or substance use — affecting the relationship when that's part of the picture.",
+      "Relationship counselling is structured support (usually with both partners together, sometimes individually) for working through communication breakdown, conflict, trust issues or a major transition like marriage or parenthood, with a trained counsellor or psychiatrist facilitating rather than taking sides. It's different from individual therapy, which focuses on one person's own diagnosis or treatment. Dr. Kushal Kharel provides relationship and premarital counselling in Kalanki, Kathmandu, in person or online, and can also address an individual mental-health condition (depression, anxiety, or substance use) affecting the relationship when that's part of the picture.",
     whoThisIsFor: [
       "Couples with frequent conflict, communication breakdown or growing distance",
       "Couples preparing for marriage who want premarital counselling",
       "Partners rebuilding trust after a breach of trust",
-      "Couples navigating a major transition — marriage, new parenthood, migration",
+      "Couples navigating a major transition, marriage, new parenthood, migration",
       "Anyone unsure how to find a relationship counsellor who's actually a good fit",
       "Couples where one partner's mental health or substance use is affecting the relationship",
     ],
@@ -1110,7 +1110,7 @@ export const audiencePages: AudiencePage[] = [
       "Impact of a partner's depression, anxiety or substance use on the relationship",
     ],
     practicalNote:
-      "Sessions can include both partners together or individually as needed, in person at the Kalanki clinic or online. There's no fixed number of sessions — some couples benefit from a few focused on one issue, others engage in longer-term work, reviewed as you go. Book by phone or WhatsApp.",
+      "Sessions can include both partners together or individually as needed, in person at the Kalanki clinic or online. There's no fixed number of sessions, some couples benefit from a few focused on one issue, others engage in longer-term work, reviewed as you go. Book by phone or WhatsApp.",
     searchTerms: [
       "Relationship counselling Kathmandu",
       "Relationship counselling Nepal",
@@ -1122,22 +1122,22 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "What is relationship counselling (RC)?",
         answer:
-          "Relationship counselling is structured support for a relationship — most often a couple, sometimes family members — focused on communication, conflict and trust, facilitated by a trained counsellor or psychiatrist. It's different from individual therapy, which centres on one person's own diagnosis or treatment, though the two can run alongside each other.",
+          "Relationship counselling is structured support for a relationship (most often a couple, sometimes family members) focused on communication, conflict and trust, facilitated by a trained counsellor or psychiatrist. It's different from individual therapy, which centres on one person's own diagnosis or treatment, though the two can run alongside each other.",
       },
       {
         question: "What does premarital counselling cover?",
         answer:
-          "Premarital counselling gives couples a structured space to discuss expectations before marriage — communication style, finances, family and in-law dynamics, roles and responsibilities, values, and conflict resolution — surfacing potential friction points while they're still easy to talk through, rather than after they've become entrenched.",
+          "Premarital counselling gives couples a structured space to discuss expectations before marriage (communication style, finances, family and in-law dynamics, roles and responsibilities, values, and conflict resolution) surfacing potential friction points while they're still easy to talk through, rather than after they've become entrenched.",
       },
       {
         question: "How do I find the best relationship counsellor?",
         answer:
-          "There's no official ranking of relationship counsellors. Look for genuine relevant qualifications and experience, a style you and your partner both feel comfortable with, and — if a mental health condition is part of what's affecting the relationship — someone who can address that clinically too, not only the relationship dynamic. A first session is a reasonable way to judge fit before committing further.",
+          "There's no official ranking of relationship counsellors. Look for genuine relevant qualifications and experience, a style you and your partner both feel comfortable with, and (if a mental health condition is part of what's affecting the relationship) someone who can address that clinically too, not only the relationship dynamic. A first session is a reasonable way to judge fit before committing further.",
       },
       {
         question: "Is online relationship counselling actually effective?",
         answer:
-          "Yes, for many couples, particularly for ongoing sessions once the initial dynamic is understood, and it works well for long-distance or migration-separated couples who can't attend in person together. Some situations — significant conflict, safety concerns — are better started in person.",
+          "Yes, for many couples, particularly for ongoing sessions once the initial dynamic is understood, and it works well for long-distance or migration-separated couples who can't attend in person together. Some situations (significant conflict, safety concerns) are better started in person.",
       },
       {
         question: "Do both partners have to attend every session?",
@@ -1147,38 +1147,38 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "What if one partner has a mental health condition affecting the relationship?",
         answer:
-          "This is common and can be addressed on both fronts at once — the relationship dynamic through counselling, and the underlying condition (depression, anxiety, substance use) through individual psychiatric assessment and treatment, coordinated together rather than treated as separate problems.",
+          "This is common and can be addressed on both fronts at once, the relationship dynamic through counselling, and the underlying condition (depression, anxiety, substance use) through individual psychiatric assessment and treatment, coordinated together rather than treated as separate problems.",
       },
     ],
   },
   {
     slug: "stress-anger-management-kathmandu",
     doctorsApproach:
-      "I look for the pattern behind the anger or the stress — what's actually feeding it, and what's already been tried — rather than just handing over generic coping tips. If it turns out sleep, alcohol use or an underlying mood problem is driving it, we treat that directly instead of only working on the anger itself.",
+      "I look for the pattern behind the anger or the stress (what's actually feeding it, and what's already been tried) rather than just handing over generic coping tips. If it turns out sleep, alcohol use or an underlying mood problem is driving it, we treat that directly instead of only working on the anger itself.",
     title: "Stress and Anger Management in Kathmandu, Nepal",
     headline: "Stress and anger management in Kathmandu, Nepal",
     shortDescription:
-      "Structured support for chronic stress, burnout and difficulty managing anger or irritability in Kathmandu — practical skills, and when it's worth a psychiatric assessment rather than coping alone.",
+      "Structured support for chronic stress, burnout and difficulty managing anger or irritability in Kathmandu, practical skills, and when it's worth a psychiatric assessment rather than coping alone.",
     intro:
-      "Stress is a normal response to pressure, but when it becomes constant, it shows up as irritability, poor sleep, headaches, low motivation and difficulty concentrating — and for some people, that pressure comes out as anger that feels hard to control. Dr. Kushal Kharel provides stress and anger management support in Kalanki, Kathmandu, in person or online, ranging from practical counselling for everyday pressure to full psychiatric assessment when stress or anger is severe, persistent, or tied to an underlying condition like depression, anxiety or intermittent explosive disorder.",
+      "Stress is a normal response to pressure, but when it becomes constant, it shows up as irritability, poor sleep, headaches, low motivation and difficulty concentrating, and for some people, that pressure comes out as anger that feels hard to control. Dr. Kushal Kharel provides stress and anger management support in Kalanki, Kathmandu, in person or online, ranging from practical counselling for everyday pressure to full psychiatric assessment when stress or anger is severe, persistent, or tied to an underlying condition like depression, anxiety or intermittent explosive disorder.",
     whoThisIsFor: [
       "People with chronic work, family or academic stress affecting daily life",
-      "People experiencing burnout — exhaustion, cynicism, reduced ability to function",
+      "People experiencing burnout, exhaustion, cynicism, reduced ability to function",
       "People struggling with anger or irritability that feels hard to control",
       "Families concerned about a member's angry outbursts affecting relationships",
-      "People whose stress shows up physically — headaches, poor sleep, muscle tension",
+      "People whose stress shows up physically, headaches, poor sleep, muscle tension",
       "Anyone wanting practical coping skills before stress escalates further",
     ],
     commonConcerns: [
       "Chronic stress and burnout from work, family or academic pressure",
       "Anger or irritability that feels disproportionate or hard to control",
-      "Physical symptoms of stress — headaches, poor sleep, muscle tension, fatigue",
+      "Physical symptoms of stress, headaches, poor sleep, muscle tension, fatigue",
       "Impact of anger outbursts on relationships or work",
       "Distinguishing everyday stress from an underlying anxiety or mood disorder",
       "Building practical, sustainable coping strategies rather than quick fixes",
     ],
     practicalNote:
-      "Not every case of stress or anger needs a psychiatric label — many people benefit from counselling focused on triggers, communication and coping skills. A fuller psychiatric assessment is useful when stress or anger is severe, persistent, affecting safety, or possibly linked to depression, anxiety or another condition. Available in person at the Kalanki clinic or online; book by phone or WhatsApp.",
+      "Not every case of stress or anger needs a psychiatric label, many people benefit from counselling focused on triggers, communication and coping skills. A fuller psychiatric assessment is useful when stress or anger is severe, persistent, affecting safety, or possibly linked to depression, anxiety or another condition. Available in person at the Kalanki clinic or online; book by phone or WhatsApp.",
     searchTerms: [
       "Stress management Kathmandu",
       "Anger management Kathmandu",
@@ -1192,7 +1192,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "When does stress need professional help rather than just coping alone?",
         answer:
-          "Consider an assessment when stress is accompanied by persistent low mood, anxiety, heavy alcohol or substance use, significant sleep disturbance, thoughts of self-harm, or an inability to function at work or in relationships — not just difficult days, but a pattern that isn't easing.",
+          "Consider an assessment when stress is accompanied by persistent low mood, anxiety, heavy alcohol or substance use, significant sleep disturbance, thoughts of self-harm, or an inability to function at work or in relationships, not just difficult days, but a pattern that isn't easing.",
       },
       {
         question: "Is anger management therapy or medical treatment?",
@@ -1202,30 +1202,30 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Can stress cause physical symptoms like headaches or stomach problems?",
         answer:
-          "Yes. Chronic stress commonly produces physical symptoms — headaches, muscle tension, stomach discomfort, fatigue — through its effect on the body's stress-response system, alongside the more expected emotional symptoms like irritability and poor concentration.",
+          "Yes. Chronic stress commonly produces physical symptoms (headaches, muscle tension, stomach discomfort, fatigue) through its effect on the body's stress-response system, alongside the more expected emotional symptoms like irritability and poor concentration.",
       },
       {
         question: "What's the difference between normal anger and a problem that needs treatment?",
         answer:
-          "Occasional frustration is normal. It becomes worth addressing when anger is frequent, disproportionate to the situation, damages relationships or work, or is followed by regret you can't seem to act on differently next time — a pattern rather than an isolated bad day.",
+          "Occasional frustration is normal. It becomes worth addressing when anger is frequent, disproportionate to the situation, damages relationships or work, or is followed by regret you can't seem to act on differently next time, a pattern rather than an isolated bad day.",
       },
       {
         question: "Is burnout the same as depression?",
         answer:
-          "They overlap but aren't identical. Burnout is specifically tied to chronic, unmanaged workplace or role-related stress and often improves with changes to that specific situation alongside support; depression is a broader mood disorder that can occur with or without a burnout trigger. Assessment helps clarify which — or both — is present.",
+          "They overlap but aren't identical. Burnout is specifically tied to chronic, unmanaged workplace or role-related stress and often improves with changes to that specific situation alongside support; depression is a broader mood disorder that can occur with or without a burnout trigger. Assessment helps clarify which (or both) is present.",
       },
     ],
   },
   {
     slug: "how-to-control-your-mind-nepal",
     doctorsApproach:
-      "\"Controlling your mind\" usually isn't really the goal I end up working on with someone — it's understanding why a thought pattern keeps recurring and building specific skills to respond to it differently. I'll tell you plainly if what you're describing sounds like it needs a proper assessment rather than a technique, because sometimes it does.",
+      "\"Controlling your mind\" usually isn't really the goal I end up working on with someone, it's understanding why a thought pattern keeps recurring and building specific skills to respond to it differently. I'll tell you plainly if what you're describing sounds like it needs a proper assessment rather than a technique, because sometimes it does.",
     title: "How to Control Your Mind: Practical Techniques in Nepal",
     headline: "How to control your mind: practical techniques that actually work",
     shortDescription:
-      "Realistic, evidence-based techniques for managing intrusive thoughts, racing thoughts, overthinking and difficult emotions — and when persistent difficulty controlling your thoughts is worth a psychiatric assessment.",
+      "Realistic, evidence-based techniques for managing intrusive thoughts, racing thoughts, overthinking and difficult emotions, and when persistent difficulty controlling your thoughts is worth a psychiatric assessment.",
     intro:
-      "\"How to control your mind\" is one of the most common ways people search for help with racing thoughts, overthinking, intrusive thoughts, or difficulty managing emotions — and the honest starting point is that you can't fully control which thoughts show up, but you can change how you respond to them, which is where real, lasting relief comes from. Techniques like grounding, structured worry time, and cognitive behavioural approaches are genuinely effective and teachable. When overthinking, intrusive thoughts or emotional overwhelm are persistent and disrupting daily life, that's usually a sign worth a proper assessment rather than continuing to manage it alone.",
+      "\"How to control your mind\" is one of the most common ways people search for help with racing thoughts, overthinking, intrusive thoughts, or difficulty managing emotions, and the honest starting point is that you can't fully control which thoughts show up, but you can change how you respond to them, which is where real, lasting relief comes from. Techniques like grounding, structured worry time, and cognitive behavioural approaches are genuinely effective and teachable. When overthinking, intrusive thoughts or emotional overwhelm are persistent and disrupting daily life, that's usually a sign worth a proper assessment rather than continuing to manage it alone.",
     whoThisIsFor: [
       "People experiencing racing thoughts or constant overthinking",
       "People with unwanted, intrusive thoughts that feel hard to switch off",
@@ -1243,7 +1243,7 @@ export const audiencePages: AudiencePage[] = [
       "Wanting practical, teachable techniques rather than vague advice",
     ],
     practicalNote:
-      "Techniques like grounding (bringing attention back to the present through the senses), scheduled 'worry time' (containing worry to a set period rather than letting it run all day), and cognitive restructuring (examining and challenging unhelpful thought patterns) are taught and practised collaboratively, not just handed over as a leaflet. When these alone aren't enough — because an underlying condition like GAD, OCD or depression is driving the pattern — that's assessed and treated directly. Available in person at the Kalanki clinic in Kathmandu or online; book by phone or WhatsApp.",
+      "Techniques like grounding (bringing attention back to the present through the senses), scheduled 'worry time' (containing worry to a set period rather than letting it run all day), and cognitive restructuring (examining and challenging unhelpful thought patterns) are taught and practised collaboratively, not just handed over as a leaflet. When these alone aren't enough (because an underlying condition like GAD, OCD or depression is driving the pattern) that's assessed and treated directly. Available in person at the Kalanki clinic in Kathmandu or online; book by phone or WhatsApp.",
     searchTerms: [
       "How to control your mind Nepal",
       "How to control overthinking Kathmandu",
@@ -1255,22 +1255,22 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Is it actually possible to fully control your thoughts?",
         answer:
-          "Not entirely, and that's an important starting point — everyone has unwanted or unhelpful thoughts sometimes, and trying to forcibly suppress them often backfires and makes them more persistent. What genuinely works is changing your relationship to the thoughts (not fighting them) and building skills that reduce how much they drive your emotions and behaviour.",
+          "Not entirely, and that's an important starting point, everyone has unwanted or unhelpful thoughts sometimes, and trying to forcibly suppress them often backfires and makes them more persistent. What genuinely works is changing your relationship to the thoughts (not fighting them) and building skills that reduce how much they drive your emotions and behaviour.",
       },
       {
         question: "What's a technique I can try right now for racing thoughts?",
         answer:
-          "Grounding techniques — such as naming five things you can see, four you can hear, three you can touch — bring attention back to the present moment and can interrupt a spiral of racing thoughts within a few minutes. This is a short-term tool, most useful alongside, not instead of, addressing what's driving the pattern.",
+          "Grounding techniques (such as naming five things you can see, four you can hear, three you can touch) bring attention back to the present moment and can interrupt a spiral of racing thoughts within a few minutes. This is a short-term tool, most useful alongside, not instead of, addressing what's driving the pattern.",
       },
       {
         question: "Does constant overthinking mean I have an anxiety disorder?",
         answer:
-          "Not necessarily — everyone overthinks sometimes, especially under stress. It's worth an assessment when overthinking is persistent (most days for six months or more), hard to control, and accompanied by physical symptoms like restlessness or poor sleep, since that pattern is consistent with generalized anxiety disorder.",
+          "Not necessarily, everyone overthinks sometimes, especially under stress. It's worth an assessment when overthinking is persistent (most days for six months or more), hard to control, and accompanied by physical symptoms like restlessness or poor sleep, since that pattern is consistent with generalized anxiety disorder.",
       },
       {
         question: "Are intrusive thoughts a sign of something seriously wrong with me?",
         answer:
-          "No. Intrusive thoughts — unwanted, sometimes disturbing thoughts that pop up uninvited — are extremely common and experienced by most people at some point. They become a clinical concern when they're frequent, highly distressing, and drive compulsive behaviours to neutralise them, which is a pattern associated with OCD and treatable.",
+          "No. Intrusive thoughts (unwanted, sometimes disturbing thoughts that pop up uninvited) are extremely common and experienced by most people at some point. They become a clinical concern when they're frequent, highly distressing, and drive compulsive behaviours to neutralise them, which is a pattern associated with OCD and treatable.",
       },
       {
         question: "Can breathing exercises really help control my mind?",
@@ -1375,13 +1375,13 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "psychiatry-clinic-kathmandu",
     doctorsApproach:
-      "This is my own clinic in Kalanki, not a franchise or a rotating roster of doctors — you see me, and I'm the one reviewing your file at every follow-up, so the plan actually builds on what we discussed last time instead of starting over. I run it the same way whether you're there in person or joining by Google Meet.",
+      "This is my own clinic in Kalanki, not a franchise or a rotating roster of doctors. You see me, and I'm the one reviewing your file at every follow-up, so the plan actually builds on what we discussed last time instead of starting over. I run it the same way whether you're there in person or joining by Google Meet.",
     title: "Psychiatrist in Kathmandu",
     headline: "Psychiatrist in Kathmandu: Dr. Kushal Kharel's clinic in Kalanki",
     shortDescription:
       "Location, hours, what to expect on your first visit, and how to reach Dr. Kushal Kharel's outpatient psychiatry clinic in Kalanki, Kathmandu, in person or online.",
     intro:
-      "Looking for a psychiatrist in Kathmandu? Dr. Kushal Kharel's psychiatry clinic is an outpatient practice in Kalanki, Kathmandu — near Malpot Road and Kalanki Bhatbhateni Supermarket — offering psychiatric assessment, diagnosis, medication management and psychotherapy for children, adolescents, adults and older adults. It is a clinic, not a hospital: there's no inpatient admission or 24-hour emergency service, so it suits scheduled assessment and ongoing care rather than emergencies. Online consultation is available for patients elsewhere in Nepal or abroad who can't visit in person.",
+      "Looking for a psychiatrist in Kathmandu? Dr. Kushal Kharel's psychiatry clinic is an outpatient practice in Kalanki, Kathmandu (near Malpot Road and Kalanki Bhatbhateni Supermarket) offering psychiatric assessment, diagnosis, medication management and psychotherapy for children, adolescents, adults and older adults. It is a clinic, not a hospital: there's no inpatient admission or 24-hour emergency service, so it suits scheduled assessment and ongoing care rather than emergencies. Online consultation is available for patients elsewhere in Nepal or abroad who can't visit in person.",
     whoThisIsFor: [
       "Anyone looking for a psychiatry clinic they can visit in person in Kathmandu",
       "Patients wanting to know exactly where the clinic is and how to get there",
@@ -1428,7 +1428,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Is this a hospital or an outpatient clinic?",
         answer:
-          "It's an outpatient psychiatry clinic — assessment, diagnosis, medication management and psychotherapy by appointment, with no inpatient admission or emergency department. For a psychiatric emergency, go to the nearest hospital instead.",
+          "It's an outpatient psychiatry clinic, assessment, diagnosis, medication management and psychotherapy by appointment, with no inpatient admission or emergency department. For a psychiatric emergency, go to the nearest hospital instead.",
       },
       {
         question: "What happens during a first visit to the clinic?",
@@ -1443,20 +1443,20 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Is online consultation available instead of visiting the clinic?",
         answer:
-          "Yes, for patients elsewhere in Nepal or abroad, or anyone who prefers it for follow-up visits. Some situations — a first complex assessment, safety concerns, or anything needing physical examination — are better suited to an in-person visit.",
+          "Yes, for patients elsewhere in Nepal or abroad, or anyone who prefers it for follow-up visits. Some situations (a first complex assessment, safety concerns, or anything needing physical examination) are better suited to an in-person visit.",
       },
     ],
   },
   {
     slug: "medication-review-second-opinion-nepal",
     doctorsApproach:
-      "For a second opinion, I want to see what you're actually taking and why, not just hear a summary — bring the medicines or the prescription. I'll tell you honestly if I agree with the current plan; a second opinion isn't obligated to disagree just to justify the visit, and I won't change anything without a full assessment first.",
+      "For a second opinion, I want to see what you're actually taking and why, not just hear a summary, bring the medicines or the prescription. I'll tell you honestly if I agree with the current plan; a second opinion isn't obligated to disagree just to justify the visit, and I won't change anything without a full assessment first.",
     title: "Medication Review & Second Opinion in Nepal",
     headline: "A second opinion on medication you're already taking",
     shortDescription:
       "Already on psychiatric medication and want an independent review? Dr. Kushal Kharel offers medication review and second-opinion consultations in Kathmandu and online across Nepal.",
     intro:
-      "If you're already taking psychiatric medication — started by another doctor in Nepal, a physician abroad, or a previous prescriber — and want an independent review, Dr. Kushal Kharel offers medication review and second-opinion consultations. This isn't about automatically changing what's working; it's a fresh, structured look at your diagnosis, current medications, doses and response, so you and your doctor can decide together whether to continue, adjust or taper anything.",
+      "If you're already taking psychiatric medication (started by another doctor in Nepal, a physician abroad, or a previous prescriber) and want an independent review, Dr. Kushal Kharel offers medication review and second-opinion consultations. This isn't about automatically changing what's working; it's a fresh, structured look at your diagnosis, current medications, doses and response, so you and your doctor can decide together whether to continue, adjust or taper anything.",
     whoThisIsFor: [
       "Patients already on psychiatric medication who want an independent review",
       "People whose medication was started abroad or by a non-specialist and want specialist confirmation",
@@ -1474,7 +1474,7 @@ export const audiencePages: AudiencePage[] = [
       "Wanting to reduce or safely stop a medication",
     ],
     practicalNote:
-      "Bring (or send in advance) your current prescriptions, past reports and a note of when each medication was started and any doses that have changed. A medication review usually takes longer than a routine follow-up, since it involves going through your full history rather than a quick check-in. Never stop or change a psychiatric medication on your own before this review — some medications, particularly benzodiazepines and antidepressants taken regularly, need to be adjusted gradually under medical supervision to avoid withdrawal or relapse.",
+      "Bring (or send in advance) your current prescriptions, past reports and a note of when each medication was started and any doses that have changed. A medication review usually takes longer than a routine follow-up, since it involves going through your full history rather than a quick check-in. Never stop or change a psychiatric medication on your own before this review, some medications, particularly benzodiazepines and antidepressants taken regularly, need to be adjusted gradually under medical supervision to avoid withdrawal or relapse.",
     searchTerms: [
       "Second opinion psychiatrist Nepal",
       "Medication review Kathmandu",
@@ -1491,7 +1491,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Will Dr. Kharel automatically change my medication?",
         answer:
-          "No. Many patients are already on a reasonable treatment plan, and a second opinion may simply confirm that. Changes are only suggested when there's a clear clinical reason — such as inadequate response, troublesome side effects, an outdated diagnosis, or a safer alternative — and are discussed with you rather than made unilaterally.",
+          "No. Many patients are already on a reasonable treatment plan, and a second opinion may simply confirm that. Changes are only suggested when there's a clear clinical reason (such as inadequate response, troublesome side effects, an outdated diagnosis, or a safer alternative) and are discussed with you rather than made unilaterally.",
       },
       {
         question: "What should I bring to a medication review appointment?",
@@ -1518,13 +1518,13 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "psychiatric-medication-side-effects",
     doctorsApproach:
-      "Before I prescribe anything, I go through the realistic side effects — not the worst-case list, the actually likely ones — and what to do if they show up, so you're not caught off guard or tempted to just stop taking it. If a side effect is genuinely hard to live with, tell me; there's almost always another option worth trying rather than pushing through it silently.",
+      "Before I prescribe anything, I go through the realistic side effects (not the worst-case list, the actually likely ones) and what to do if they show up, so you're not caught off guard or tempted to just stop taking it. If a side effect is genuinely hard to live with, tell me; there's almost always another option worth trying rather than pushing through it silently.",
     title: "Common Side Effects of Psychiatric Medications (FAQ)",
     headline: "Common side effects of psychiatric medications, explained",
     shortDescription:
       "Plain-language FAQ on common side effects of sertraline, escitalopram, fluoxetine, amitriptyline, olanzapine, clonazepam, lorazepam and propranolol.",
     intro:
-      "Side effects vary from person to person, and most people tolerate these medications reasonably well, but knowing what's common and what needs urgent attention helps you use them safely. This is general education about widely prescribed medications, not personal medical advice — your own experience should always be discussed with the doctor who prescribed it, and no psychiatric medication should be stopped or changed on your own.",
+      "Side effects vary from person to person, and most people tolerate these medications reasonably well, but knowing what's common and what needs urgent attention helps you use them safely. This is general education about widely prescribed medications, not personal medical advice. Your own experience should always be discussed with the doctor who prescribed it, and no psychiatric medication should be stopped or changed on your own.",
     whoThisIsFor: [
       "Patients starting one of these medications who want to know what to expect",
       "Patients already taking one of these medications who've noticed a new symptom",
@@ -1542,7 +1542,7 @@ export const audiencePages: AudiencePage[] = [
       "Propranolol side effects",
     ],
     practicalNote:
-      "Contact your prescriber promptly for severe, worsening or allergic-type reactions (such as rash, swelling, severe dizziness, fainting or chest pain), rather than waiting for a routine follow-up. Don't stop antidepressants, antipsychotics, benzodiazepines or propranolol abruptly on your own — several of these need a gradual taper to avoid withdrawal or rebound symptoms, and this page is not a substitute for that conversation with your own doctor.",
+      "Contact your prescriber promptly for severe, worsening or allergic-type reactions (such as rash, swelling, severe dizziness, fainting or chest pain), rather than waiting for a routine follow-up. Don't stop antidepressants, antipsychotics, benzodiazepines or propranolol abruptly on your own, several of these need a gradual taper to avoid withdrawal or rebound symptoms, and this page is not a substitute for that conversation with your own doctor.",
     searchTerms: [
       "Sertraline side effects Nepal",
       "Escitalopram side effects",
@@ -1565,7 +1565,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "What are the common side effects of fluoxetine?",
         answer:
-          "Nausea, reduced appetite, headache, sexual side effects, and — compared with some other SSRIs — a somewhat more 'activating' effect that can cause initial restlessness, agitation or insomnia in some people. Its long half-life means missed doses cause milder effects, but it also stays in the body longer after stopping.",
+          "Nausea, reduced appetite, headache, sexual side effects, and (compared with some other SSRIs) a somewhat more 'activating' effect that can cause initial restlessness, agitation or insomnia in some people. Its long half-life means missed doses cause milder effects, but it also stays in the body longer after stopping.",
       },
       {
         question: "What are the common side effects of amitriptyline?",
@@ -1580,12 +1580,12 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "What are the common side effects of clonazepam?",
         answer:
-          "Drowsiness, dizziness, unsteadiness and fall risk (particularly in older adults), and memory or concentration difficulties. Regular use carries a real risk of tolerance and dependence, which is why it's typically prescribed short-term or reviewed regularly. Stopping abruptly after regular use can cause withdrawal, including seizures in significant dependence — any reduction should be gradual and medically supervised.",
+          "Drowsiness, dizziness, unsteadiness and fall risk (particularly in older adults), and memory or concentration difficulties. Regular use carries a real risk of tolerance and dependence, which is why it's typically prescribed short-term or reviewed regularly. Stopping abruptly after regular use can cause withdrawal, including seizures in significant dependence, any reduction should be gradual and medically supervised.",
       },
       {
         question: "What are the common side effects of lorazepam?",
         answer:
-          "Similar to clonazepam: sedation, dizziness, unsteadiness and memory effects, with a real risk of dependence if used regularly over time. It acts for a shorter duration than clonazepam, so it's sometimes used for more short-term or acute anxiety. The same warning applies — never stop regular use abruptly without medical guidance.",
+          "Similar to clonazepam: sedation, dizziness, unsteadiness and memory effects, with a real risk of dependence if used regularly over time. It acts for a shorter duration than clonazepam, so it's sometimes used for more short-term or acute anxiety. The same warning applies, never stop regular use abruptly without medical guidance.",
       },
       {
         question: "What are the common side effects of propranolol?",
@@ -1597,13 +1597,13 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "returning-to-nepal-after-abroad",
     doctorsApproach:
-      "Reverse culture shock is something I take as seriously as any other adjustment difficulty, even though people often minimise it themselves. I spend time on the specific friction — family expectations, pace of life, a sense of not fitting back into a place that's supposed to feel like home — rather than treating it as something you should just get over quickly.",
+      "Reverse culture shock is something I take as seriously as any other adjustment difficulty, even though people often minimise it themselves. I spend time on the specific friction (family expectations, pace of life, a sense of not fitting back into a place that's supposed to feel like home) rather than treating it as something you should just get over quickly.",
     title: "Mental Health Support for Nepalis Returning from Abroad",
     headline: "Readjusting to life in Nepal after years abroad",
     shortDescription:
       "Support for reverse culture shock, reintegration stress and family pressure after returning to Nepal from a labour contract, degree or long stay abroad.",
     intro:
-      "Coming home after years in the Gulf, Malaysia, Korea, Japan, Europe or the West is often expected to feel like relief, but for many it brings its own quiet strain: feeling like a stranger in your own country, struggling to fit back into family roles built around your absence, or facing pressure to show that the years away were 'worth it.' Dr. Kushal Kharel provides psychiatric support in Kathmandu, in person or online, for the specific stress of readjusting to life in Nepal after an extended period abroad — whether that means processing difficult working conditions that were endured quietly, adjusting to a slower or less structured routine, or simply feeling unexpectedly low despite finally being home.",
+      "Coming home after years in the Gulf, Malaysia, Korea, Japan, Europe or the West is often expected to feel like relief, but for many it brings its own quiet strain: feeling like a stranger in your own country, struggling to fit back into family roles built around your absence, or facing pressure to show that the years away were 'worth it.' Dr. Kushal Kharel provides psychiatric support in Kathmandu, in person or online, for the specific stress of readjusting to life in Nepal after an extended period abroad, whether that means processing difficult working conditions that were endured quietly, adjusting to a slower or less structured routine, or simply feeling unexpectedly low despite finally being home.",
     whoThisIsFor: [
       "Migrant workers returning after multi-year labour contracts in the Gulf, Malaysia or elsewhere",
       "Students returning to Nepal after completing a degree abroad",
@@ -1665,13 +1665,13 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "corporate-mental-health-partner-nepal",
     doctorsApproach:
-      "When I work with an organisation, individual employee consultations stay completely confidential from the employer — I'll discuss aggregate themes for a workshop or screening program, never a specific person's details. That boundary is what makes it safe for staff to actually use the service rather than avoid it.",
+      "When I work with an organisation, individual employee consultations stay completely confidential from the employer, I'll discuss aggregate themes for a workshop or screening program, never a specific person's details. That boundary is what makes it safe for staff to actually use the service rather than avoid it.",
     title: "Corporate, School & College Mental Health Partner in Nepal",
     headline: "A confidential psychiatric referral partner for workplaces, schools and colleges",
     shortDescription:
       "For HR teams, company leadership, and school or college administrations in Nepal wanting a confidential referral option, crisis-management support, or a stress-management workshop for employees or students.",
     intro:
-      "Organisations increasingly want a straightforward, confidential way to point employees or students toward professional mental health support rather than leaving them to manage alone. Dr. Kushal Kharel, a Consultant Psychiatrist in Kalanki, Kathmandu, is available as a referral point for companies wanting to offer employees confidential access to psychiatric assessment and treatment, and has also run crisis-management and stress-management programs directly with schools and colleges, including suicide-prevention awareness sessions and student stress-management workshops (see the Community Mental Health Programs page for documented examples). This is not a fixed package with predetermined terms — HR teams, school administrations or leadership are welcome to get in touch directly to discuss what an arrangement could look like.",
+      "Organisations increasingly want a straightforward, confidential way to point employees or students toward professional mental health support rather than leaving them to manage alone. Dr. Kushal Kharel, a Consultant Psychiatrist in Kalanki, Kathmandu, is available as a referral point for companies wanting to offer employees confidential access to psychiatric assessment and treatment, and has also run crisis-management and stress-management programs directly with schools and colleges, including suicide-prevention awareness sessions and student stress-management workshops (see the Community Mental Health Programs page for documented examples). This is not a fixed package with predetermined terms, HR teams, school administrations or leadership are welcome to get in touch directly to discuss what an arrangement could look like.",
     whoThisIsFor: [
       "HR teams and company leadership wanting a confidential referral option for employee mental health",
       "School and college administrations wanting a stress-management or crisis-management program for students",
@@ -1714,7 +1714,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Is there a specific corporate package or pricing?",
         answer:
-          "There's no fixed package advertised here — organisations interested in a referral arrangement, ongoing partnership, or a workplace talk are welcome to call or message directly to discuss what would suit your company and team size.",
+          "There's no fixed package advertised here, organisations interested in a referral arrangement, ongoing partnership, or a workplace talk are welcome to call or message directly to discuss what would suit your company and team size.",
       },
       {
         question: "How should a manager raise a concern about a struggling employee?",
@@ -1786,12 +1786,12 @@ export const audiencePages: AudiencePage[] = [
       {
         heading: "डिप्रेसनका लक्षणहरू के के हुन्?",
         body:
-          "उदासी, शून्यता वा निराशा महसुस हुनु, पहिले मन पर्ने कुरामा रुचि नरहनु, ऊर्जा कम हुनु, सोच्न वा निर्णय गर्न गाह्रो हुनु, आफूलाई दोषी वा बेकम्मा ठान्नु, चाल वा बोली सुस्त हुनु, निद्रा वा भोकमा परिवर्तन हुनु, मानिसबाट टाढा हुँदै जानु, र जीवन बाँच्न लायक छैन जस्तो सोच आउनु डिप्रेसनका सामान्य लक्षण हुन्।\n\nसबैमा डिप्रेसन उस्तै तरिकाले देखिँदैन — कसैलाई उदासी लाग्छ भने कसैलाई मुख्यतया थकान, शरीर दुखाइ, रिस वा ध्यान केन्द्रित गर्न गाह्रो हुने समस्या हुन्छ। डिप्रेसन चिन्ता, शोक, आघात (trauma), रक्सी वा लागुऔषध सेवन र अन्य शारीरिक रोगसँगै पनि देखिन सक्छ।",
+          "उदासी, शून्यता वा निराशा महसुस हुनु, पहिले मन पर्ने कुरामा रुचि नरहनु, ऊर्जा कम हुनु, सोच्न वा निर्णय गर्न गाह्रो हुनु, आफूलाई दोषी वा बेकम्मा ठान्नु, चाल वा बोली सुस्त हुनु, निद्रा वा भोकमा परिवर्तन हुनु, मानिसबाट टाढा हुँदै जानु, र जीवन बाँच्न लायक छैन जस्तो सोच आउनु डिप्रेसनका सामान्य लक्षण हुन्।\n\nसबैमा डिप्रेसन उस्तै तरिकाले देखिँदैन, कसैलाई उदासी लाग्छ भने कसैलाई मुख्यतया थकान, शरीर दुखाइ, रिस वा ध्यान केन्द्रित गर्न गाह्रो हुने समस्या हुन्छ। डिप्रेसन चिन्ता, शोक, आघात (trauma), रक्सी वा लागुऔषध सेवन र अन्य शारीरिक रोगसँगै पनि देखिन सक्छ।",
       },
       {
         heading: "डिप्रेसनको निदान कसरी हुन्छ?",
         body:
-          "डिप्रेसन छ कि छैन भनेर पत्ता लगाउने कुनै एउटै रगत जाँच वा स्क्यान हुँदैन। निदान लक्षणको अवधि, दैनिक कामकाजमा परेको असर, स्वास्थ्य इतिहास, हालका औषधि, निद्रा, लागुऔषध सेवन, पारिवारिक इतिहास र सुरक्षाबारे विस्तृत कुराकानीमा आधारित हुन्छ। थाइरोइड समस्या, रक्तअल्पता वा पोषणको कमी जस्ता कारणले पनि यस्तै लक्षण देखा पर्न सक्ने भएकाले आवश्यक परेमा थप जाँच सिफारिस गरिन्छ।\n\nमूल्याङ्कन कसैलाई लेबल लगाउनका लागि होइन — यो के भइरहेको छ भन्ने बुझ्न, महत्त्वपूर्ण कारण पहिचान गर्न र व्यक्तिको जीवनसँग मिल्ने योजना बनाउनका लागि हो। सजिलो होस् भनेर विश्वासिलो परिवारको सदस्य वा लक्षणको टिपोट साथमा ल्याउन सक्नुहुन्छ।",
+          "डिप्रेसन छ कि छैन भनेर पत्ता लगाउने कुनै एउटै रगत जाँच वा स्क्यान हुँदैन। निदान लक्षणको अवधि, दैनिक कामकाजमा परेको असर, स्वास्थ्य इतिहास, हालका औषधि, निद्रा, लागुऔषध सेवन, पारिवारिक इतिहास र सुरक्षाबारे विस्तृत कुराकानीमा आधारित हुन्छ। थाइरोइड समस्या, रक्तअल्पता वा पोषणको कमी जस्ता कारणले पनि यस्तै लक्षण देखा पर्न सक्ने भएकाले आवश्यक परेमा थप जाँच सिफारिस गरिन्छ।\n\nमूल्याङ्कन कसैलाई लेबल लगाउनका लागि होइन, यो के भइरहेको छ भन्ने बुझ्न, महत्त्वपूर्ण कारण पहिचान गर्न र व्यक्तिको जीवनसँग मिल्ने योजना बनाउनका लागि हो। सजिलो होस् भनेर विश्वासिलो परिवारको सदस्य वा लक्षणको टिपोट साथमा ल्याउन सक्नुहुन्छ।",
       },
       {
         heading: "डिप्रेसनको उपचारमा के के समावेश हुन्छ?",
@@ -1801,7 +1801,7 @@ export const audiencePages: AudiencePage[] = [
       {
         heading: "डिप्रेसनमा तत्काल सहयोग कहिले लिने?",
         body:
-          "आत्महत्या वा आफूलाई हानि पुर्‍याउने सोच आइरहेको छ, योजना वा प्रयास भइसकेको छ, आफू सुरक्षित रहन सक्दिन जस्तो लाग्छ, गम्भीर भ्रम छ, वा खान, पिउन वा आफ्नो हेरचाह गर्न सकिरहनुभएको छैन भने तुरुन्त सहयोग लिनुहोस्। विश्वासिलो व्यक्तिलाई बताउनुहोस्, नजिकको अस्पतालको आकस्मिक सेवामा जानुहोस् वा आकस्मिक सेवामा सम्पर्क गर्नुहोस्। तत्काल जोखिम भएमा एक्लै नबस्नुहोस्।\n\nअरू कसैको बारेमा चिन्तित हुनुहुन्छ भने सीधै तर शान्त भएर सोध्नुहोस् — के उनी आफूलाई हानि पुर्‍याउने सोचमा छन्? कुनै पूर्वाग्रह नराखी सुन्नुहोस्, सुरक्षित भएसम्म तत्काल खतरा हुने वस्तु हटाउनुहोस्, र आकस्मिक वा पेशेवर सहयोगसम्म पुर्‍याउन मद्दत गर्नुहोस्। आत्महत्याबारे सोध्नु हानिकारक होइन — यसले सहयोगको बाटो खोल्न सक्छ।",
+          "आत्महत्या वा आफूलाई हानि पुर्‍याउने सोच आइरहेको छ, योजना वा प्रयास भइसकेको छ, आफू सुरक्षित रहन सक्दिन जस्तो लाग्छ, गम्भीर भ्रम छ, वा खान, पिउन वा आफ्नो हेरचाह गर्न सकिरहनुभएको छैन भने तुरुन्त सहयोग लिनुहोस्। विश्वासिलो व्यक्तिलाई बताउनुहोस्, नजिकको अस्पतालको आकस्मिक सेवामा जानुहोस् वा आकस्मिक सेवामा सम्पर्क गर्नुहोस्। तत्काल जोखिम भएमा एक्लै नबस्नुहोस्।\n\nअरू कसैको बारेमा चिन्तित हुनुहुन्छ भने सीधै तर शान्त भएर सोध्नुहोस् (के उनी आफूलाई हानि पुर्‍याउने सोचमा छन्? कुनै पूर्वाग्रह नराखी सुन्नुहोस्, सुरक्षित भएसम्म तत्काल खतरा हुने वस्तु हटाउनुहोस्, र आकस्मिक वा पेशेवर सहयोगसम्म पुर्‍याउन मद्दत गर्नुहोस्। आत्महत्याबारे सोध्नु हानिकारक होइन) यसले सहयोगको बाटो खोल्न सक्छ।",
       },
       {
         heading: "डिप्रेसनबारे छोटो जानकारी",
@@ -1810,13 +1810,13 @@ export const audiencePages: AudiencePage[] = [
       },
     ],
     doctorsApproach:
-      "My first priority with depression is always a safety check, done gently and without alarm, before anything else. From there I look at what's realistic for that person specifically — sometimes therapy alone is enough, sometimes medication helps someone get to a place where therapy can actually work — and I review that at every follow-up rather than deciding it once and leaving it.\n\nWhen someone describes feeling empty, exhausted or unmotivated, I spend the first consultation understanding how long this has lasted and what parts of daily life it is affecting, rather than jumping straight to a prescription. For many patients, counselling and structured approaches like behavioural activation help rebuild routine and connection; when depression is moderate to severe or long-lasting, I add antidepressant medication, explaining clearly what to expect and when we will review it together. Recovery is rarely a straight line, so I stay closely involved through follow-up rather than treating one appointment as the whole plan.",
+      "My first priority with depression is always a safety check, done gently and without alarm, before anything else. From there I look at what's realistic for that person specifically (sometimes therapy alone is enough, sometimes medication helps someone get to a place where therapy can actually work) and I review that at every follow-up rather than deciding it once and leaving it.\n\nWhen someone describes feeling empty, exhausted or unmotivated, I spend the first consultation understanding how long this has lasted and what parts of daily life it is affecting, rather than jumping straight to a prescription. For many patients, counselling and structured approaches like behavioural activation help rebuild routine and connection; when depression is moderate to severe or long-lasting, I add antidepressant medication, explaining clearly what to expect and when we will review it together. Recovery is rarely a straight line, so I stay closely involved through follow-up rather than treating one appointment as the whole plan.",
     title: "Depression Treatment in Kathmandu, Nepal",
     headline: "Depression treatment in Kathmandu, Nepal",
     shortDescription:
-      "Evidence-based depression treatment in Kathmandu — psychiatric assessment, antidepressant medication where appropriate, and structured therapy such as CBT — from Dr. Kushal Kharel, Consultant Psychiatrist.",
+      "Evidence-based depression treatment in Kathmandu (psychiatric assessment, antidepressant medication where appropriate, and structured therapy such as CBT) from Dr. Kushal Kharel, Consultant Psychiatrist.",
     intro:
-      "Depression is more than ordinary sadness — it's a persistent low mood, loss of interest or energy, and changes in sleep, appetite or concentration that last most of the day, most days, for two weeks or more, and it is genuinely treatable. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, registration #27199) in Kalanki, Kathmandu, provides a full psychiatric assessment to confirm the diagnosis and its severity, followed by an individualised treatment plan — which may include antidepressant medication, structured therapy such as CBT, or both — available in person or online.",
+      "Depression is more than ordinary sadness, it's a persistent low mood, loss of interest or energy, and changes in sleep, appetite or concentration that last most of the day, most days, for two weeks or more, and it is genuinely treatable. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, registration #27199) in Kalanki, Kathmandu, provides a full psychiatric assessment to confirm the diagnosis and its severity, followed by an individualised treatment plan (which may include antidepressant medication, structured therapy such as CBT, or both) available in person or online.",
     whoThisIsFor: [
       "Anyone with persistent low mood, loss of interest or low energy lasting two weeks or more",
       "People whose sleep, appetite or concentration has changed alongside a low mood",
@@ -1830,7 +1830,7 @@ export const audiencePages: AudiencePage[] = [
       "Persistent low mood, tearfulness or emptiness",
       "Loss of interest or pleasure in previously enjoyed activities",
       "Low energy, fatigue and reduced motivation",
-      "Sleep disturbance — insomnia or oversleeping",
+      "Sleep disturbance, insomnia or oversleeping",
       "Appetite and weight changes",
       "Difficulty concentrating or making decisions",
       "Feelings of worthlessness, guilt or hopelessness",
@@ -1875,17 +1875,17 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "What if I've tried an antidepressant before and it didn't help?",
         answer:
-          "This is common and doesn't mean depression is untreatable — it often means the medication, dose or diagnosis needs re-evaluating. A fresh assessment can review what was tried before and adjust the approach accordingly.",
+          "This is common and doesn't mean depression is untreatable. It often means the medication, dose or diagnosis needs re-evaluating. A fresh assessment can review what was tried before and adjust the approach accordingly.",
       },
       {
         question: "Is postpartum or adolescent depression treated differently?",
         answer:
-          "Yes, treatment is adapted for the specific context — postpartum depression involves considerations around breastfeeding and the baby, while adolescent depression involves family involvement and developmentally appropriate therapy, both handled as part of general psychiatric practice.",
+          "Yes, treatment is adapted for the specific context, postpartum depression involves considerations around breastfeeding and the baby, while adolescent depression involves family involvement and developmentally appropriate therapy, both handled as part of general psychiatric practice.",
       },
       {
         question: "What should I do if depression includes thoughts of self-harm?",
         answer:
-          "Seek an urgent assessment or go to the nearest emergency department immediately rather than waiting for a scheduled appointment — this is treated as a safety priority, not routine follow-up.",
+          "Seek an urgent assessment or go to the nearest emergency department immediately rather than waiting for a scheduled appointment. This is treated as a safety priority, not routine follow-up.",
       },
     ],
   },
@@ -1920,13 +1920,13 @@ export const audiencePages: AudiencePage[] = [
       },
     ],
     doctorsApproach:
-      "For a first severe panic attack I'd rather rule out a physical cause properly before we call it panic, especially if the chest symptoms were new. Once that's settled, most people do well with CBT built around the specific triggers and bodily sensations they fear — I only bring in medication when attacks are frequent or severe enough that therapy alone is a slow start.",
+      "For a first severe panic attack I'd rather rule out a physical cause properly before we call it panic, especially if the chest symptoms were new. Once that's settled, most people do well with CBT built around the specific triggers and bodily sensations they fear. I only bring in medication when attacks are frequent or severe enough that therapy alone is a slow start.",
     title: "Panic Attack Treatment in Kathmandu, Nepal",
     headline: "Panic attack treatment in Kathmandu, Nepal",
     shortDescription:
       "Assessment and evidence-based treatment for panic attacks and panic disorder in Kathmandu, including CBT-based techniques and medication where appropriate, from Dr. Kushal Kharel, Consultant Psychiatrist.",
     intro:
-      "A panic attack — a sudden surge of intense fear with a racing heart, breathlessness, chest tightness and a feeling of losing control — is frightening enough that many people first go to an emergency room believing it's a heart attack. Once a medical cause has been ruled out, panic attacks are highly treatable. Dr. Kushal Kharel provides psychiatric assessment and treatment for panic attacks and panic disorder in Kathmandu, in person at the Kalanki clinic or online, combining CBT-based techniques with medication when needed.",
+      "A panic attack (a sudden surge of intense fear with a racing heart, breathlessness, chest tightness and a feeling of losing control) is frightening enough that many people first go to an emergency room believing it's a heart attack. Once a medical cause has been ruled out, panic attacks are highly treatable. Dr. Kushal Kharel provides psychiatric assessment and treatment for panic attacks and panic disorder in Kathmandu, in person at the Kalanki clinic or online, combining CBT-based techniques with medication when needed.",
     whoThisIsFor: [
       "Anyone who has had one or more sudden episodes of intense fear with physical symptoms",
       "People who've been to an emergency room for panic symptoms and been told their heart is fine",
@@ -1945,7 +1945,7 @@ export const audiencePages: AudiencePage[] = [
       "Panic attacks occurring alongside generalized anxiety or social anxiety",
     ],
     practicalNote:
-      "Treatment typically combines CBT-based techniques — including breathing retraining and gradual exposure to avoided situations — with short-term or longer-term medication where appropriate, depending on frequency and severity. A first-ever panic attack, new or unexplained chest pain, or any symptoms you cannot confidently attribute to panic should be evaluated urgently as a possible medical emergency before being treated as psychiatric.",
+      "Treatment typically combines CBT-based techniques (including breathing retraining and gradual exposure to avoided situations) with short-term or longer-term medication where appropriate, depending on frequency and severity. A first-ever panic attack, new or unexplained chest pain, or any symptoms you cannot confidently attribute to panic should be evaluated urgently as a possible medical emergency before being treated as psychiatric.",
     searchTerms: [
       "Panic attack treatment Kathmandu",
       "Panic attack doctor Nepal",
@@ -1962,7 +1962,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "How are panic attacks treated in Kathmandu?",
         answer:
-          "After ruling out a medical cause where relevant, treatment combines CBT-based techniques — such as breathing retraining, understanding the panic cycle, and gradual exposure to avoided situations — with medication where the frequency or severity of attacks warrants it.",
+          "After ruling out a medical cause where relevant, treatment combines CBT-based techniques (such as breathing retraining, understanding the panic cycle, and gradual exposure to avoided situations) with medication where the frequency or severity of attacks warrants it.",
       },
       {
         question: "How can I tell if it's a panic attack or a heart attack?",
@@ -1977,10 +1977,10 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Why do I feel like I'm going to die during a panic attack?",
         answer:
-          "The physical symptoms of panic — racing heart, breathlessness, chest tightness — genuinely mimic a life-threatening event, which is the body's alarm system firing when there is no actual danger. Understanding this pattern is a core part of treatment.",
+          "The physical symptoms of panic (racing heart, breathlessness, chest tightness) genuinely mimic a life-threatening event, which is the body's alarm system firing when there is no actual danger. Understanding this pattern is a core part of treatment.",
       },
       {
-        question: "I've started avoiding places where I've had attacks before — is this a problem?",
+        question: "I've started avoiding places where I've had attacks before, is this a problem?",
         answer:
           "Yes, avoidance tends to reinforce panic over time and can narrow your daily life considerably. Gradual, structured exposure to avoided situations, done at a manageable pace, is a core part of effective treatment.",
       },
@@ -2059,7 +2059,7 @@ export const audiencePages: AudiencePage[] = [
       {
         heading: "What ADHD assessment patients say",
         body:
-          "Feedback from ADHD assessment patients, shared anonymously with their consent and quoted in their own words. It is a selection, not a rating.\n\n“I had been struggling with concentration and procrastination for years. I always thought I was lazy. The ADHD assessment helped me understand my difficulties much better.” — Anonymous patient\n\n“Very professional assessment. Dr. Kushal Kharel listened patiently to my concerns and explained the symptoms of adult ADHD in a way I could understand.” — Anonymous patient\n\n“I appreciated the detailed evaluation. Instead of immediately labelling my symptoms as ADHD, the doctor explored my history and other possible explanations.” — Anonymous patient\n\n“The doctor explained the difference between ADHD symptoms, anxiety and concentration difficulties. This helped me understand my situation better.” — Anonymous patient\n\n“Professional and understanding approach. I particularly appreciated that the assessment considered my sleep, emotional health and concentration problems.” — Anonymous patient\n\n“I had suspected ADHD for a long time but didn’t know where to seek help in Kathmandu. The consultation was informative and reassuring.” — Anonymous patient\n\n“The assessment was comprehensive. I learned that concentration problems can have several causes and require proper clinical evaluation.” — Anonymous patient\n\n“I had been experiencing difficulties with organisation and completing everyday responsibilities. I appreciated the systematic assessment.” — Anonymous patient",
+          "Feedback from ADHD assessment patients, shared anonymously with their consent and quoted in their own words. It is a selection, not a rating.\n\n“I had been struggling with concentration and procrastination for years. I always thought I was lazy. The ADHD assessment helped me understand my difficulties much better.”, Anonymous patient\n\n“Very professional assessment. Dr. Kushal Kharel listened patiently to my concerns and explained the symptoms of adult ADHD in a way I could understand.”, Anonymous patient\n\n“I appreciated the detailed evaluation. Instead of immediately labelling my symptoms as ADHD, the doctor explored my history and other possible explanations.”, Anonymous patient\n\n“The doctor explained the difference between ADHD symptoms, anxiety and concentration difficulties. This helped me understand my situation better.”, Anonymous patient\n\n“Professional and understanding approach. I particularly appreciated that the assessment considered my sleep, emotional health and concentration problems.”, Anonymous patient\n\n“I had suspected ADHD for a long time but didn’t know where to seek help in Kathmandu. The consultation was informative and reassuring.”, Anonymous patient\n\n“The assessment was comprehensive. I learned that concentration problems can have several causes and require proper clinical evaluation.”, Anonymous patient\n\n“I had been experiencing difficulties with organisation and completing everyday responsibilities. I appreciated the systematic assessment.”, Anonymous patient",
       },
       {
         heading: "ADHD care for Nepalis anywhere in the world, online",
@@ -2079,13 +2079,13 @@ export const audiencePages: AudiencePage[] = [
       },
     ],
     doctorsApproach:
-      "With adult ADHD especially, I spend real time on the childhood history, because the diagnosis needs that pattern to have been there early even if it was never named at the time. Treatment is rarely medication alone in my practice — practical strategies for work or study routines usually go alongside it, and I adjust based on what's actually helping at follow-up.",
+      "With adult ADHD especially, I spend real time on the childhood history, because the diagnosis needs that pattern to have been there early even if it was never named at the time. Treatment is rarely medication alone in my practice, practical strategies for work or study routines usually go alongside it, and I adjust based on what's actually helping at follow-up.",
     title: "ADHD Assessment & Treatment in Kathmandu, Nepal",
     headline: "ADHD assessment and treatment in Kathmandu, Nepal",
     shortDescription:
       "Psychiatric assessment and treatment for ADHD in children, adolescents and adults in Kathmandu, including stimulant and non-stimulant medication options and behavioral strategies.",
     intro:
-      "ADHD (Attention-Deficit/Hyperactivity Disorder) affects children, adolescents and adults, and often goes unrecognised in adults who were never assessed as children, showing up instead as chronic disorganisation, procrastination or underachievement relative to ability. Dr. Kushal Kharel, an ADHD psychiatrist in Kathmandu, provides adult ADHD assessment and ADHD evaluation for students, as well as ADHD consultation and ADHD treatment in Nepal, in clinic or online — a full clinical evaluation, followed by an individualised plan that may include stimulant or non-stimulant medication, behavioral strategies, or, where testing would clarify the picture further, referral for formal psychometric assessment.",
+      "ADHD (Attention-Deficit/Hyperactivity Disorder) affects children, adolescents and adults, and often goes unrecognised in adults who were never assessed as children, showing up instead as chronic disorganisation, procrastination or underachievement relative to ability. Dr. Kushal Kharel, an ADHD psychiatrist in Kathmandu, provides adult ADHD assessment and ADHD evaluation for students, as well as ADHD consultation and ADHD treatment in Nepal, in clinic or online, a full clinical evaluation, followed by an individualised plan that may include stimulant or non-stimulant medication, behavioral strategies, or, where testing would clarify the picture further, referral for formal psychometric assessment.",
     whoThisIsFor: [
       "Parents concerned about a child's inattention, hyperactivity or impulsivity",
       "Adults who suspect they have ADHD but were never assessed as children",
@@ -2106,7 +2106,7 @@ export const audiencePages: AudiencePage[] = [
       "Concerns about starting stimulant medication",
     ],
     practicalNote:
-      "Assessment includes a detailed developmental and symptom history — for children, this involves parents and, where useful, school input — and, where the clinical picture is unclear, referral for formal psychometric testing to clarify the diagnosis. Medication is not automatic: treatment is individualised and may combine stimulant or non-stimulant medication with behavioral strategies and, for children, parent guidance and school-based support.",
+      "Assessment includes a detailed developmental and symptom history (for children, this involves parents and, where useful, school input) and, where the clinical picture is unclear, referral for formal psychometric testing to clarify the diagnosis. Medication is not automatic: treatment is individualised and may combine stimulant or non-stimulant medication with behavioral strategies and, for children, parent guidance and school-based support.",
     searchTerms: [
       "ADHD assessment Kathmandu",
       "ADHD treatment Nepal",
@@ -2125,7 +2125,7 @@ export const audiencePages: AudiencePage[] = [
     diagram: {
       src: "/images/diagrams/adhd-executive-function.webp",
       alt: "Diagram of ADHD executive function difficulties affecting attention, organization and impulse control",
-      caption: "ADHD affects the brain's executive function system — attention, organization, and impulse control — not just \"focus.\"",
+      caption: "ADHD affects the brain's executive function system (attention, organization, and impulse control) not just \"focus.\"",
     },
     faqs: [
       {
@@ -2171,12 +2171,12 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Is medication always needed for ADHD?",
         answer:
-          "No. Treatment is individualised and may include stimulant or non-stimulant medication, behavioral strategies, or both, depending on symptom severity, age and personal preference — medication is discussed as one option, not a default.",
+          "No. Treatment is individualised and may include stimulant or non-stimulant medication, behavioral strategies, or both, depending on symptom severity, age and personal preference, medication is discussed as one option, not a default.",
       },
       {
         question: "What's the difference between ADHD and anxiety, since both affect concentration?",
         answer:
-          "Both can cause difficulty concentrating, but the underlying pattern differs — ADHD involves a longstanding, cross-situational pattern of inattention or hyperactivity typically present since childhood, while anxiety-related concentration difficulty is usually tied to worry and can have a later onset. Distinguishing between them, or identifying both together, is part of the assessment.",
+          "Both can cause difficulty concentrating, but the underlying pattern differs, ADHD involves a longstanding, cross-situational pattern of inattention or hyperactivity typically present since childhood, while anxiety-related concentration difficulty is usually tied to worry and can have a later onset. Distinguishing between them, or identifying both together, is part of the assessment.",
       },
       {
         question: "Are stimulant medications for ADHD available in Nepal?",
@@ -2218,13 +2218,13 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "bipolar-disorder-treatment-kathmandu",
     doctorsApproach:
-      "Getting the diagnosis right matters more here than almost anywhere else in psychiatry, because treating bipolar depression like ordinary depression can make things worse rather than better — so I ask carefully about past periods of unusually high energy or reduced need for sleep, not just the low periods. Medication is usually central, and I explain clearly why stopping it suddenly is risky rather than just telling you not to.",
+      "Getting the diagnosis right matters more here than almost anywhere else in psychiatry, because treating bipolar depression like ordinary depression can make things worse rather than better, so I ask carefully about past periods of unusually high energy or reduced need for sleep, not just the low periods. Medication is usually central, and I explain clearly why stopping it suddenly is risky rather than just telling you not to.",
     title: "Bipolar Disorder Treatment in Kathmandu, Nepal",
     headline: "Bipolar disorder treatment in Kathmandu, Nepal",
     shortDescription:
       "Diagnosis and long-term management of Bipolar I and Bipolar II disorder in Kathmandu, including mood stabilizer medication, relapse prevention, and family psychoeducation.",
     intro:
-      "Bipolar disorder involves episodes of depression alongside episodes of mania or hypomania — elevated, expansive or irritable mood with a marked increase in energy — and is frequently misdiagnosed as depression alone for years before the bipolar pattern is recognised, since hypomania can feel productive rather than problematic. Dr. Kushal Kharel provides assessment and long-term management of Bipolar I and Bipolar II disorder in Kathmandu, centred on mood stabilizer medication, relapse prevention, and helping both patients and families understand the illness and its early warning signs.",
+      "Bipolar disorder involves episodes of depression alongside episodes of mania or hypomania (elevated, expansive or irritable mood with a marked increase in energy) and is frequently misdiagnosed as depression alone for years before the bipolar pattern is recognised, since hypomania can feel productive rather than problematic. Dr. Kushal Kharel provides assessment and long-term management of Bipolar I and Bipolar II disorder in Kathmandu, centred on mood stabilizer medication, relapse prevention, and helping both patients and families understand the illness and its early warning signs.",
     whoThisIsFor: [
       "Anyone diagnosed with, or suspected to have, Bipolar I or Bipolar II disorder",
       "People treated for depression who've never fully responded to antidepressants alone",
@@ -2238,7 +2238,7 @@ export const audiencePages: AudiencePage[] = [
       "Distinguishing a manic or hypomanic episode from ordinary high energy or good mood",
       "Depressive episodes that haven't responded to antidepressants alone",
       "Reduced need for sleep, racing thoughts or rapid speech during high periods",
-      "Impulsive or risky behaviour during elevated mood — spending, driving, relationships",
+      "Impulsive or risky behaviour during elevated mood, spending, driving, relationships",
       "Understanding the difference between Bipolar I and Bipolar II",
       "Starting and staying on mood stabilizer medication long-term",
       "Recognising early warning signs of an emerging episode",
@@ -2268,10 +2268,10 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "How is bipolar disorder different from ordinary mood swings or just depression?",
         answer:
-          "Bipolar disorder involves distinct episodes of mania or hypomania — a clear change in mood and energy lasting days or longer, noticeable to others, and going beyond ordinary ups and downs — not simply variable mood day to day.",
+          "Bipolar disorder involves distinct episodes of mania or hypomania (a clear change in mood and energy lasting days or longer, noticeable to others, and going beyond ordinary ups and downs) not simply variable mood day to day.",
       },
       {
-        question: "I've been treated for depression for years without full improvement — could it be bipolar?",
+        question: "I've been treated for depression for years without full improvement, could it be bipolar?",
         answer:
           "This is worth assessing. A history of unrecognised hypomanic or manic periods is a common reason depression treatment doesn't fully work, since bipolar depression is managed differently from unipolar depression.",
       },
@@ -2288,7 +2288,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "What is the difference between Bipolar I and Bipolar II?",
         answer:
-          "Bipolar I requires at least one full manic episode, which can be severe enough to need hospitalization. Bipolar II involves hypomania — a milder, shorter form — together with major depressive episodes, without ever a full manic episode.",
+          "Bipolar I requires at least one full manic episode, which can be severe enough to need hospitalization. Bipolar II involves hypomania (a milder, shorter form) together with major depressive episodes, without ever a full manic episode.",
       },
       {
         question: "Can family members be involved in ongoing management?",
@@ -2306,7 +2306,7 @@ export const audiencePages: AudiencePage[] = [
     shortDescription:
       "Diagnosis and ongoing management of schizophrenia in Kathmandu, including antipsychotic medication, relapse prevention, and family psychoeducation, from Dr. Kushal Kharel, Consultant Psychiatrist.",
     intro:
-      "Schizophrenia is a serious but treatable psychiatric condition involving hallucinations, delusions, disorganised thinking or speech, and a decline in functioning, typically emerging in late adolescence or early adulthood. With consistent, appropriate treatment, many people achieve meaningful symptom control and stability. Dr. Kushal Kharel provides assessment and long-term management of schizophrenia in Kathmandu — antipsychotic medication, monitoring for side effects, relapse prevention, and psychoeducation for families, coordinating with hospital-based care for acute episodes when inpatient treatment is needed.",
+      "Schizophrenia is a serious but treatable psychiatric condition involving hallucinations, delusions, disorganised thinking or speech, and a decline in functioning, typically emerging in late adolescence or early adulthood. With consistent, appropriate treatment, many people achieve meaningful symptom control and stability. Dr. Kushal Kharel provides assessment and long-term management of schizophrenia in Kathmandu, antipsychotic medication, monitoring for side effects, relapse prevention, and psychoeducation for families, coordinating with hospital-based care for acute episodes when inpatient treatment is needed.",
     whoThisIsFor: [
       "Anyone experiencing hallucinations, delusions or disorganised thinking for the first time",
       "People diagnosed with schizophrenia needing ongoing outpatient management",
@@ -2317,8 +2317,8 @@ export const audiencePages: AudiencePage[] = [
       "Patients whose current antipsychotic medication is causing troublesome side effects",
     ],
     commonConcerns: [
-      "Hallucinations — hearing, seeing or sensing things that aren't there",
-      "Delusions — fixed, false beliefs not shared by others",
+      "Hallucinations, hearing, seeing or sensing things that aren't there",
+      "Delusions, fixed, false beliefs not shared by others",
       "Disorganised thinking, speech or behaviour",
       "Reduced motivation, social withdrawal and flattened emotional expression",
       "Starting, tolerating and staying consistent with antipsychotic medication",
@@ -2327,7 +2327,7 @@ export const audiencePages: AudiencePage[] = [
       "Recognising early warning signs of relapse before a full crisis develops",
     ],
     practicalNote:
-      "Antipsychotic medication is the cornerstone of treatment for both acute symptoms and long-term relapse prevention, with dosing adjusted to balance symptom control against side effects, and long-acting injectable options considered when adherence to daily tablets is difficult. Family psychoeducation and involvement meaningfully improve outcomes. Seek emergency psychiatric care immediately for an acute psychotic crisis involving risk to self or others, command hallucinations, severe self-neglect, or any suicidal ideation — a first episode of psychosis in particular warrants prompt assessment, since early treatment improves long-term outcomes.",
+      "Antipsychotic medication is the cornerstone of treatment for both acute symptoms and long-term relapse prevention, with dosing adjusted to balance symptom control against side effects, and long-acting injectable options considered when adherence to daily tablets is difficult. Family psychoeducation and involvement meaningfully improve outcomes. Seek emergency psychiatric care immediately for an acute psychotic crisis involving risk to self or others, command hallucinations, severe self-neglect, or any suicidal ideation, a first episode of psychosis in particular warrants prompt assessment, since early treatment improves long-term outcomes.",
     searchTerms: [
       "Schizophrenia treatment Kathmandu",
       "Schizophrenia doctor Nepal",
@@ -2338,13 +2338,13 @@ export const audiencePages: AudiencePage[] = [
     diagram: {
       src: "/images/diagrams/schizophrenia-relapse-pathway.webp",
       alt: "Diagram of the schizophrenia relapse pathway showing early warning signs, stress and reduced medication adherence",
-      caption: "Relapse in schizophrenia usually follows a recognizable pathway — which is why family education on early warning signs matters.",
+      caption: "Relapse in schizophrenia usually follows a recognizable pathway, which is why family education on early warning signs matters.",
     },
     faqs: [
       {
         question: "Is schizophrenia treatable?",
         answer:
-          "Yes. While not curable in the sense of being permanently eliminated, schizophrenia is highly treatable — with consistent antipsychotic medication and ongoing support, many people achieve meaningful symptom control, stability and a functional daily life.",
+          "Yes. While not curable in the sense of being permanently eliminated, schizophrenia is highly treatable, with consistent antipsychotic medication and ongoing support, many people achieve meaningful symptom control, stability and a functional daily life.",
       },
       {
         question: "How is schizophrenia treated in Kathmandu?",
@@ -2359,7 +2359,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "What should I do if a loved one is having a first psychotic episode?",
         answer:
-          "Seek prompt psychiatric assessment — a first episode of psychosis responds especially well to early treatment, and delaying assessment is associated with worse long-term outcomes. If there is any risk to safety, go to the nearest emergency department immediately.",
+          "Seek prompt psychiatric assessment, a first episode of psychosis responds especially well to early treatment, and delaying assessment is associated with worse long-term outcomes. If there is any risk to safety, go to the nearest emergency department immediately.",
       },
       {
         question: "Are long-acting injectable antipsychotics available in Nepal?",
@@ -2381,13 +2381,13 @@ export const audiencePages: AudiencePage[] = [
   {
     slug: "psychosis-treatment-kathmandu",
     doctorsApproach:
-      "A first episode of psychosis needs a careful look at physical causes too — substance use, sleep deprivation, medical illness can all produce something that looks similar — so I don't assume the diagnosis before that's been considered. Once a plan is in place, family education on early warning signs is something I actively offer, because catching a relapse early changes the whole course.",
+      "A first episode of psychosis needs a careful look at physical causes too (substance use, sleep deprivation, medical illness can all produce something that looks similar) so I don't assume the diagnosis before that's been considered. Once a plan is in place, family education on early warning signs is something I actively offer, because catching a relapse early changes the whole course.",
     title: "Psychosis Treatment in Kathmandu: When to Seek Help",
-    headline: "Psychosis treatment in Kathmandu — when to seek help",
+    headline: "Psychosis treatment in Kathmandu. When to seek help",
     shortDescription:
-      "Urgent assessment and treatment for a first or recurring episode of psychosis in Kathmandu — hallucinations, delusions or disorganised thinking — with guidance on when hospital-level care is needed.",
+      "Urgent assessment and treatment for a first or recurring episode of psychosis in Kathmandu (hallucinations, delusions or disorganised thinking) with guidance on when hospital-level care is needed.",
     intro:
-      "Psychosis — losing touch with reality through hallucinations, delusions or severely disorganised thinking — can be a one-off episode triggered by extreme stress, substance use or a medical condition, or the first sign of an underlying condition such as schizophrenia or bipolar disorder. It is always worth taking seriously and assessing promptly. Dr. Kushal Kharel provides urgent psychiatric assessment for psychosis in Kathmandu, clarifying the likely cause, starting treatment, and coordinating with hospital-based inpatient care when the situation calls for it.",
+      "Psychosis (losing touch with reality through hallucinations, delusions or severely disorganised thinking) can be a one-off episode triggered by extreme stress, substance use or a medical condition, or the first sign of an underlying condition such as schizophrenia or bipolar disorder. It is always worth taking seriously and assessing promptly. Dr. Kushal Kharel provides urgent psychiatric assessment for psychosis in Kathmandu, clarifying the likely cause, starting treatment, and coordinating with hospital-based inpatient care when the situation calls for it.",
     whoThisIsFor: [
       "Anyone experiencing hallucinations, delusions or a sudden change in thinking for the first time",
       "Family members noticing a loved one acting confused, suspicious or out of touch with reality",
@@ -2407,7 +2407,7 @@ export const audiencePages: AudiencePage[] = [
       "Fear and stigma around what a psychotic episode means for the future",
     ],
     practicalNote:
-      "Psychosis with any risk to safety — command hallucinations instructing self-harm or harm to others, severe agitation, or an inability to keep oneself safe — is a psychiatric emergency requiring immediate hospital evaluation, not a scheduled outpatient visit; go to the nearest emergency department or call for urgent help. Once safety is confirmed, a full psychiatric assessment clarifies the likely cause and appropriate treatment, typically antipsychotic medication, with close early follow-up given how much early treatment improves long-term outcomes.",
+      "Psychosis with any risk to safety (command hallucinations instructing self-harm or harm to others, severe agitation, or an inability to keep oneself safe) is a psychiatric emergency requiring immediate hospital evaluation, not a scheduled outpatient visit; go to the nearest emergency department or call for urgent help. Once safety is confirmed, a full psychiatric assessment clarifies the likely cause and appropriate treatment, typically antipsychotic medication, with close early follow-up given how much early treatment improves long-term outcomes.",
     searchTerms: [
       "Psychosis treatment Kathmandu",
       "Psychosis doctor Nepal",
@@ -2419,22 +2419,22 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "What are the warning signs of psychosis?",
         answer:
-          "Warning signs include hallucinations (hearing, seeing or sensing things that aren't there), delusions (fixed false beliefs), disorganised or hard-to-follow speech, sudden suspiciousness, and a noticeable decline in functioning or self-care — any of these warrant prompt assessment.",
+          "Warning signs include hallucinations (hearing, seeing or sensing things that aren't there), delusions (fixed false beliefs), disorganised or hard-to-follow speech, sudden suspiciousness, and a noticeable decline in functioning or self-care, any of these warrant prompt assessment.",
       },
       {
         question: "Is psychosis always a sign of schizophrenia?",
         answer:
-          "No. Psychosis can occur as a one-off episode from extreme stress, sleep deprivation, substance use or a medical condition, or as part of conditions including schizophrenia, bipolar disorder, severe depression or postpartum psychosis — assessment is needed to clarify the cause.",
+          "No. Psychosis can occur as a one-off episode from extreme stress, sleep deprivation, substance use or a medical condition, or as part of conditions including schizophrenia, bipolar disorder, severe depression or postpartum psychosis, assessment is needed to clarify the cause.",
       },
       {
         question: "When is psychosis a medical emergency versus something that can wait for an appointment?",
         answer:
-          "Any risk to safety — command hallucinations to harm oneself or others, severe agitation, or an inability to keep oneself safe — is an emergency requiring immediate hospital care. Without an immediate safety risk, prompt (same-day or next-day) psychiatric assessment is still important, since early treatment of a first episode significantly improves outcomes.",
+          "Any risk to safety (command hallucinations to harm oneself or others, severe agitation, or an inability to keep oneself safe) is an emergency requiring immediate hospital care. Without an immediate safety risk, prompt (same-day or next-day) psychiatric assessment is still important, since early treatment of a first episode significantly improves outcomes.",
       },
       {
         question: "Can cannabis or other substances cause psychosis?",
         answer:
-          "Yes, cannabis and certain other substances can trigger a psychotic episode, particularly with heavy or early use, and can also worsen an existing psychotic condition — assessment includes a careful review of substance use as part of identifying the cause.",
+          "Yes, cannabis and certain other substances can trigger a psychotic episode, particularly with heavy or early use, and can also worsen an existing psychotic condition, assessment includes a careful review of substance use as part of identifying the cause.",
       },
       {
         question: "Is postpartum psychosis different from postpartum depression?",
@@ -2444,12 +2444,12 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "How is a first episode of psychosis treated?",
         answer:
-          "Treatment typically begins with antipsychotic medication alongside a safe environment, sometimes requiring initial hospital admission depending on severity, followed by close outpatient follow-up — early, consistent treatment of a first episode is associated with substantially better long-term outcomes.",
+          "Treatment typically begins with antipsychotic medication alongside a safe environment, sometimes requiring initial hospital admission depending on severity, followed by close outpatient follow-up, early, consistent treatment of a first episode is associated with substantially better long-term outcomes.",
       },
       {
         question: "Will someone who has had a psychotic episode need lifelong treatment?",
         answer:
-          "This depends on the underlying cause. A single substance-induced or stress-triggered episode may not require indefinite medication, while psychosis linked to an underlying condition such as schizophrenia usually needs longer-term management — this is clarified through assessment and follow-up over time.",
+          "This depends on the underlying cause. A single substance-induced or stress-triggered episode may not require indefinite medication, while psychosis linked to an underlying condition such as schizophrenia usually needs longer-term management. This is clarified through assessment and follow-up over time.",
       },
     ],
   },
@@ -2465,12 +2465,12 @@ export const audiencePages: AudiencePage[] = [
       {
         heading: "When sleep problems need more than self-help",
         body:
-          "See a doctor sooner, not later, if poor sleep has lasted more than a month, if you're loudly snoring or someone has noticed you stop breathing briefly during sleep, if you feel excessively sleepy during the day despite enough time in bed, if worry or racing thoughts are what's keeping you awake, or if low mood, alcohol use or a physical health condition might be contributing. Sleep problems are rarely just about sleep itself — they're often connected to anxiety, depression, physical health or a specific sleep disorder that needs its own diagnosis.",
+          "See a doctor sooner, not later, if poor sleep has lasted more than a month, if you're loudly snoring or someone has noticed you stop breathing briefly during sleep, if you feel excessively sleepy during the day despite enough time in bed, if worry or racing thoughts are what's keeping you awake, or if low mood, alcohol use or a physical health condition might be contributing. Sleep problems are rarely just about sleep itself, they're often connected to anxiety, depression, physical health or a specific sleep disorder that needs its own diagnosis.",
       },
       {
         heading: "Which doctor should I actually see in Kathmandu?",
         body:
-          "If your sleep problem seems connected to stress, worry, low mood, racing thoughts, or you're not sure what's causing it, a psychiatrist is the right starting point — this is by far the most common underlying picture behind ongoing insomnia. If you or someone else has noticed loud snoring with breathing pauses (suggesting possible sleep apnea), an ENT specialist or a sleep-study referral may be needed first. Restless, uncomfortable legs at night that improve with movement point toward a specific neurological pattern worth mentioning to whichever doctor you see first, since it changes the approach. When in doubt, a psychiatric assessment can help clarify which direction is right rather than guessing which specialist to book first.",
+          "If your sleep problem seems connected to stress, worry, low mood, racing thoughts, or you're not sure what's causing it, a psychiatrist is the right starting point. This is by far the most common underlying picture behind ongoing insomnia. If you or someone else has noticed loud snoring with breathing pauses (suggesting possible sleep apnea), an ENT specialist or a sleep-study referral may be needed first. Restless, uncomfortable legs at night that improve with movement point toward a specific neurological pattern worth mentioning to whichever doctor you see first, since it changes the approach. When in doubt, a psychiatric assessment can help clarify which direction is right rather than guessing which specialist to book first.",
       },
       {
         heading: "What happens at a sleep-focused psychiatric consultation",
@@ -2497,17 +2497,17 @@ export const audiencePages: AudiencePage[] = [
       {
         heading: "कहिले निद्रा समस्या स्व-सहयोगभन्दा बढी चाहिन्छ?",
         body:
-          "निद्रा समस्या एक महिनाभन्दा बढी रहेको छ, ठूलो घुर्ने आवाज आउने वा सुतिरहँदा केही समय सास रोकिएको कसैले याद गरेको छ, ओछ्यानमा पर्याप्त समय बिताउँदा पनि दिनभरि अत्यधिक निद्रा लाग्छ, चिन्ता वा दौडिरहेको सोचाइले निदाउन दिइरहेको छैन, वा उदासी, रक्सी सेवन वा शारीरिक स्वास्थ्य समस्याले योगदान गरिरहेको हुन सक्छ भने ढिलो नगरी डाक्टरलाई भेट्नुहोस्। निद्रा समस्या प्रायः निद्राको मात्र विषय हुँदैन — यो प्रायः चिन्ता, डिप्रेसन, शारीरिक स्वास्थ्य वा छुट्टै निदान चाहिने निद्रा विकारसँग जोडिएको हुन्छ।",
+          "निद्रा समस्या एक महिनाभन्दा बढी रहेको छ, ठूलो घुर्ने आवाज आउने वा सुतिरहँदा केही समय सास रोकिएको कसैले याद गरेको छ, ओछ्यानमा पर्याप्त समय बिताउँदा पनि दिनभरि अत्यधिक निद्रा लाग्छ, चिन्ता वा दौडिरहेको सोचाइले निदाउन दिइरहेको छैन, वा उदासी, रक्सी सेवन वा शारीरिक स्वास्थ्य समस्याले योगदान गरिरहेको हुन सक्छ भने ढिलो नगरी डाक्टरलाई भेट्नुहोस्। निद्रा समस्या प्रायः निद्राको मात्र विषय हुँदैन, यो प्रायः चिन्ता, डिप्रेसन, शारीरिक स्वास्थ्य वा छुट्टै निदान चाहिने निद्रा विकारसँग जोडिएको हुन्छ।",
       },
       {
         heading: "काठमाडौंमा वास्तवमा कुन डाक्टरलाई देखाउने?",
         body:
-          "तपाईंको निद्रा समस्या तनाव, चिन्ता, उदासी, दौडिरहेको सोचाइसँग जोडिएको जस्तो लाग्छ भने, वा कारण थाहा छैन भने, मनोचिकित्सक नै सही सुरुवात बिन्दु हो — लगातार अनिद्राको पछाडि प्रायः यही सबैभन्दा सामान्य कारण हुन्छ। तपाईं वा कसैले सास रोकिने खालको ठूलो घुर्ने आवाज याद गर्नुभएको छ (सम्भावित स्लिप एप्निया संकेत गर्दै) भने, पहिले ENT विशेषज्ञ वा स्लिप-स्टडी रेफरल चाहिन सक्छ। राति खुट्टा बेचैन र असजिलो हुने तर हल्लाउँदा सजिलो हुने लक्षणले एउटा विशिष्ट स्नायु सम्बन्धी ढाँचा संकेत गर्छ, जुन जुनसुकै डाक्टरलाई पहिले भेटे पनि उल्लेख गर्नुपर्छ किनकि यसले उपचारको दृष्टिकोण बदल्छ। अन्योल भएमा, कुन विशेषज्ञलाई पहिले भेट्ने भनेर अड्कल गर्नुभन्दा मनोचिकित्सकीय मूल्याङ्कनले सही दिशा छुट्याउन मद्दत गर्न सक्छ।",
+          "तपाईंको निद्रा समस्या तनाव, चिन्ता, उदासी, दौडिरहेको सोचाइसँग जोडिएको जस्तो लाग्छ भने, वा कारण थाहा छैन भने, मनोचिकित्सक नै सही सुरुवात बिन्दु हो, लगातार अनिद्राको पछाडि प्रायः यही सबैभन्दा सामान्य कारण हुन्छ। तपाईं वा कसैले सास रोकिने खालको ठूलो घुर्ने आवाज याद गर्नुभएको छ (सम्भावित स्लिप एप्निया संकेत गर्दै) भने, पहिले ENT विशेषज्ञ वा स्लिप-स्टडी रेफरल चाहिन सक्छ। राति खुट्टा बेचैन र असजिलो हुने तर हल्लाउँदा सजिलो हुने लक्षणले एउटा विशिष्ट स्नायु सम्बन्धी ढाँचा संकेत गर्छ, जुन जुनसुकै डाक्टरलाई पहिले भेटे पनि उल्लेख गर्नुपर्छ किनकि यसले उपचारको दृष्टिकोण बदल्छ। अन्योल भएमा, कुन विशेषज्ञलाई पहिले भेट्ने भनेर अड्कल गर्नुभन्दा मनोचिकित्सकीय मूल्याङ्कनले सही दिशा छुट्याउन मद्दत गर्न सक्छ।",
       },
       {
         heading: "निद्रा समस्याका लागि मनोचिकित्सकीय परामर्शमा के हुन्छ?",
         body:
-          "निद्राकेन्द्रित परामर्शमा तपाईंको निद्राको ढाँचा (समय, गुणस्तर, राति ब्युँझँदा के हुन्छ), दिनको कामकाज, क्याफिन र रक्सी सेवन, मुड र चिन्ताका लक्षण, शारीरिक स्वास्थ्य, र हालका औषधिबारे विस्तृत कुराकानी हुन्छ, किनभने धेरै सामान्य औषधि र स्वास्थ्य समस्याले निद्रामा बाधा पुर्‍याउन सक्छन्। उपचारमा संरचित निद्राकेन्द्रित CBT (दीर्घकालीन अनिद्राको लागि सबैभन्दा प्रमाणित विधि), अन्तर्निहित मुड वा चिन्ता समस्याको उपचार, वा अन्य विधिले काम गर्दासम्म छोटो समयका लागि औषधि समावेश हुन सक्छ — दीर्घकालीन निद्राको औषधि पहिलो विकल्पका रूपमा होइन।",
+          "निद्राकेन्द्रित परामर्शमा तपाईंको निद्राको ढाँचा (समय, गुणस्तर, राति ब्युँझँदा के हुन्छ), दिनको कामकाज, क्याफिन र रक्सी सेवन, मुड र चिन्ताका लक्षण, शारीरिक स्वास्थ्य, र हालका औषधिबारे विस्तृत कुराकानी हुन्छ, किनभने धेरै सामान्य औषधि र स्वास्थ्य समस्याले निद्रामा बाधा पुर्‍याउन सक्छन्। उपचारमा संरचित निद्राकेन्द्रित CBT (दीर्घकालीन अनिद्राको लागि सबैभन्दा प्रमाणित विधि), अन्तर्निहित मुड वा चिन्ता समस्याको उपचार, वा अन्य विधिले काम गर्दासम्म छोटो समयका लागि औषधि समावेश हुन सक्छ, दीर्घकालीन निद्राको औषधि पहिलो विकल्पका रूपमा होइन।",
       },
       {
         heading: "काठमाडौंमा निद्रा परामर्शका लागि बुक गर्ने, प्रत्यक्ष वा अनलाइन",
@@ -2516,13 +2516,13 @@ export const audiencePages: AudiencePage[] = [
       },
     ],
     doctorsApproach:
-      "I ask about sleep in detail before reaching for a sleeping tablet — habits, screen use, caffeine timing, and whether an underlying anxiety or low mood is actually what's keeping you up. Medication has a place for some people, but it's rarely my starting point, since fixing the underlying driver usually holds up better over time.\n\nWhen someone comes to me unsure whether poor sleep is 'just stress' or something else, I start by asking about the pattern in detail -- timing, snoring, racing thoughts, mood -- rather than reaching straight for a sleeping pill. If it looks connected to anxiety or low mood, which is the most common picture I see, I treat it as part of general psychiatric care; if snoring with breathing pauses suggests sleep apnea, I refer to an ENT specialist first. Either way, I review progress at follow-up rather than leaving someone on medication indefinitely.",
+      "I ask about sleep in detail before reaching for a sleeping tablet, habits, screen use, caffeine timing, and whether an underlying anxiety or low mood is actually what's keeping you up. Medication has a place for some people, but it's rarely my starting point, since fixing the underlying driver usually holds up better over time.\n\nWhen someone comes to me unsure whether poor sleep is 'just stress' or something else, I start by asking about the pattern in detail -- timing, snoring, racing thoughts, mood -- rather than reaching straight for a sleeping pill. If it looks connected to anxiety or low mood, which is the most common picture I see, I treat it as part of general psychiatric care; if snoring with breathing pauses suggests sleep apnea, I refer to an ENT specialist first. Either way, I review progress at follow-up rather than leaving someone on medication indefinitely.",
     title: "Sleep Problems & Insomnia Treatment in Nepal",
     headline: "Sleep problems and insomnia treatment in Nepal, and online",
     shortDescription:
       "Help for sleep problems and insomnia: trouble falling asleep, waking at night or too early. Dr. Kushal Kharel, in Kathmandu or by Google Meet from anywhere.",
     intro:
-      "Sleep problems — trouble falling asleep, waking in the night, waking too early or not feeling rested — are common and treatable. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, registration #27199), looks for why your sleep is disturbed — stress, anxiety, low mood, shift work, alcohol, medicines or a separate sleep disorder — and treats it with CBT for insomnia (CBT-I) and, when appropriate, medication. Consultations are in person at the Kalanki clinic in Kathmandu, or by Google Meet video consultation for people elsewhere in Nepal and Nepalis living abroad, in Nepali or English.",
+      "Sleep problems (trouble falling asleep, waking in the night, waking too early or not feeling rested) are common and treatable. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, registration #27199), looks for why your sleep is disturbed (stress, anxiety, low mood, shift work, alcohol, medicines or a separate sleep disorder) and treats it with CBT for insomnia (CBT-I) and, when appropriate, medication. Consultations are in person at the Kalanki clinic in Kathmandu, or by Google Meet video consultation for people elsewhere in Nepal and Nepalis living abroad, in Nepali or English.",
     whoThisIsFor: [
       "People who struggle to fall asleep, or lie awake with racing thoughts at bedtime",
       "People who wake during the night, or very early, and cannot get back to sleep",
@@ -2545,7 +2545,7 @@ export const audiencePages: AudiencePage[] = [
       "Relying on sleeping tablets or alcohol to fall asleep",
     ],
     practicalNote:
-      "Video consultations for sleep problems are held on Google Meet, and sessions are arranged in your own time zone. Before the first call, note roughly when you go to bed and wake up, how long it takes to fall asleep, how often you wake, and your caffeine, alcohol and any medicines. If you snore loudly, stop breathing in your sleep or fall asleep without meaning to in the day, mention it — that may need a separate physical sleep assessment. If poor sleep comes with thoughts of self-harm, confusion or hallucinations, seek urgent help rather than waiting for a scheduled appointment.",
+      "Video consultations for sleep problems are held on Google Meet, and sessions are arranged in your own time zone. Before the first call, note roughly when you go to bed and wake up, how long it takes to fall asleep, how often you wake, and your caffeine, alcohol and any medicines. If you snore loudly, stop breathing in your sleep or fall asleep without meaning to in the day, mention it. That may need a separate physical sleep assessment. If poor sleep comes with thoughts of self-harm, confusion or hallucinations, seek urgent help rather than waiting for a scheduled appointment.",
     searchTerms: [
       "Sleep clinic in Kathmandu",
       "Sleep clinic Nepal",
@@ -2561,7 +2561,7 @@ export const audiencePages: AudiencePage[] = [
     diagram: {
       src: "/images/diagrams/circadian-sleep-cycle.webp",
       alt: "Diagram of the circadian sleep-wake cycle showing how light, routine and body clock timing affect sleep",
-      caption: "Sleep follows the body's circadian rhythm — which is why consistent timing and habits are central to treating insomnia, alongside CBT-I.",
+      caption: "Sleep follows the body's circadian rhythm, which is why consistent timing and habits are central to treating insomnia, alongside CBT-I.",
     },
     faqs: [
       {"question": "Is there a sleep clinic in Kathmandu?", "answer": "Yes. Dr. Kushal Kharel offers sleep consultations for insomnia and other sleep problems at his psychiatry clinic in Kalanki, Kathmandu, and by online video. If you need an overnight sleep study, for example for suspected sleep apnea, you will be referred for it."},
@@ -2573,7 +2573,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Can sleep problems be treated online?",
         answer:
-          "Yes. Dr. Kushal Kharel treats sleep problems by Google Meet video consultation — assessment, CBT for insomnia (CBT-I) and, when appropriate, medication — for people in Nepal and Nepalis living abroad.",
+          "Yes. Dr. Kushal Kharel treats sleep problems by Google Meet video consultation, assessment, CBT for insomnia (CBT-I) and, when appropriate, medication, for people in Nepal and Nepalis living abroad.",
       },
       {
         question: "Will I need sleeping pills?",
@@ -2593,7 +2593,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Is it safe to use alcohol or sleeping tablets to fall asleep?",
         answer:
-          "Alcohol and sleeping tablets can make sleep worse over time and can become habit-forming. Please do not stop a prescribed sleeping medicine suddenly — talk to the prescriber about a gradual, safe plan.",
+          "Alcohol and sleeping tablets can make sleep worse over time and can become habit-forming. Please do not stop a prescribed sleeping medicine suddenly, talk to the prescriber about a gradual, safe plan.",
       },
       {
         question: "What if I snore loudly or stop breathing during sleep?",
