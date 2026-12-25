@@ -111,6 +111,9 @@ export default function KnowledgePage() {
             Practical, evidence-based mental health education from Dr. Kushal
             Kharel for patients, families and caregivers in Nepal.
           </p>
+          <p className="mt-3 text-stone-600">
+            New to a word? See the <Link href="/knowledge/mental-health-terms-in-nepali/" className="font-semibold text-sage-700 underline">mental health glossary in Nepali</Link>.
+          </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
               href="tel:+9779861800547"

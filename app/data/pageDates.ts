@@ -933,7 +933,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/adhd/": {
     "published": "2026-07-06",
-    "modified": "2026-07-06"
+    "modified": "2026-12-25"
   },
   "/knowledge/adjustment-disorder/": {
     "published": "2026-08-05",
@@ -1029,11 +1029,11 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/delirium/": {
     "published": "2026-07-06",
-    "modified": "2026-07-06"
+    "modified": "2026-12-25"
   },
   "/knowledge/dementia/": {
     "published": "2026-07-06",
-    "modified": "2026-07-06"
+    "modified": "2026-12-25"
   },
   "/knowledge/depression-lakshan-upchar-nepali-guide/": {
     "published": "2026-10-28",
@@ -1085,7 +1085,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/intellectual-development-disorder/": {
     "published": "2026-07-06",
-    "modified": "2026-07-06"
+    "modified": "2026-12-25"
   },
   "/knowledge/internet-ma-lakshan-search-garne-nepal/": {
     "published": "2026-09-02",
@@ -1101,7 +1101,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/mania/": {
     "published": "2026-07-06",
-    "modified": "2026-07-06"
+    "modified": "2026-12-25"
   },
   "/knowledge/means-restriction-lethal-means-safety-nepal/": {
     "published": "2026-08-06",
@@ -1157,7 +1157,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/motor-disorder/": {
     "published": "2026-07-06",
-    "modified": "2026-07-06"
+    "modified": "2026-12-25"
   },
   "/knowledge/non-restorative-sleep-nepal/": {
     "published": "2026-09-02",
@@ -1217,7 +1217,7 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   },
   "/knowledge/schizophrenia/": {
     "published": "2026-07-06",
-    "modified": "2026-07-06"
+    "modified": "2026-12-25"
   },
   "/knowledge/self-care-caregivers/": {
     "published": "2026-08-02",
