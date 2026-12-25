@@ -6,11 +6,8 @@ export default function WhyDrKharel({ topic }: { topic?: string }) {
   return (
     <section id="why-dr-kharel" className="rounded-lg border border-sage-200 bg-sage-50 p-6 leading-7 shadow-sm md:p-8">
       <h2 className="text-2xl font-bold text-sage-950">
-        What makes Dr. Kushal Kharel different{topic ? ` for ${topic}` : ""}?
+        Your psychiatrist{topic ? ` for ${topic}` : ""}: Dr. Kushal Kharel
       </h2>
-      <p className="mt-3 text-stone-700">
-        Dr. Kharel is a psychiatrist with a strong interest in therapy, so your care is not only about medicine.
-      </p>
       <ul className="mt-4 list-disc space-y-2 pl-5 text-stone-700">
         <li><strong>Psychiatrist and certified CBT therapist:</strong> diagnosis, therapy and, when needed, medicine from the same doctor.</li>
         <li><strong>Active clinician:</strong> MD Psychiatry, registered with the Nepal Medical Council (No. 27199), seeing patients seven days a week.</li>

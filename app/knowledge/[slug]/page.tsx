@@ -369,16 +369,22 @@ export default async function KnowledgeArticlePage({
 
         <div className="space-y-6">
           <div className="rounded-lg border border-amber-200 bg-amber-50 p-5 leading-7 text-amber-950">
-            This guide supports general mental-health education and does not replace
-            a personal diagnosis or treatment plan. व्यक्तिगत निदान वा औषधि निर्णयका
-            लागि मनोचिकित्सकसँग प्रत्यक्ष परामर्श गर्नुहोस्।
+            {pageLang === "ne" ? (
+              "यो गाइड सामान्य मानसिक स्वास्थ्य शिक्षाका लागि हो। यसले व्यक्तिगत निदान वा उपचार योजनाको विकल्प दिँदैन। निदान वा औषधिको निर्णयका लागि मनोचिकित्सकसँग परामर्श गर्नुहोस्।"
+            ) : (
+              <>
+                This guide supports general mental-health education and does not replace
+                a personal diagnosis or treatment plan. <span lang="ne">व्यक्तिगत निदान वा औषधि निर्णयका
+                लागि मनोचिकित्सकसँग प्रत्यक्ष परामर्श गर्नुहोस्।</span>
+              </>
+            )}
           </div>
 
           {dates ? (
             <ArticleReviewCard dates={dates} lang={pageLang} />
           ) : (
             <div className="rounded-lg border border-sage-200 bg-sage-50 p-5 text-sm leading-7 text-sage-950">
-              <p className="font-bold">Medically reviewed by Dr. Kushal Kharel, MD Psychiatry</p>
+              <p className="font-bold">{pageLang === "ne" ? "चिकित्सकीय समीक्षा: डा. कुशल खरेल, MD Psychiatry" : "Medically reviewed by Dr. Kushal Kharel, MD Psychiatry"}</p>
             </div>
           )}
 
@@ -462,11 +468,11 @@ export default async function KnowledgeArticlePage({
           />
 
           <section className="rounded-lg bg-sage-950 p-8 text-white">
-            <h2 className="text-3xl font-bold">Need professional help?</h2>
+            <h2 className="text-3xl font-bold">{pageLang === "ne" ? "मनोचिकित्सकसँग कुरा गर्ने बेला" : "Need professional help?"}</h2>
             <p className="mt-4 max-w-3xl leading-8 text-sage-100">
-              If symptoms are affecting sleep, study, work, relationships,
-              safety or daily functioning, a psychiatric assessment can help
-              clarify the diagnosis and treatment plan.
+              {pageLang === "ne"
+                ? "लक्षणले निद्रा, पढाइ, काम, सम्बन्ध वा दैनिक जीवनमा असर गरिरहेको छ भने मनोचिकित्सकको जाँचले निदान र उपचार योजना स्पष्ट गर्न मद्दत गर्छ।"
+                : "If symptoms are affecting sleep, study, work, relationships, safety or daily functioning, a psychiatric assessment can help clarify the diagnosis and treatment plan."}
             </p>
             <div className="mt-6 flex flex-wrap gap-4">
               <a
@@ -479,7 +485,7 @@ export default async function KnowledgeArticlePage({
                 href="/knowledge/"
                 className="rounded-lg border border-white/50 px-6 py-3 font-semibold text-white"
               >
-                More articles
+                {pageLang === "ne" ? "थप लेख" : "More articles"}
               </Link>
             </div>
           </section>
