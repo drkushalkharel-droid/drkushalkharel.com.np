@@ -156,6 +156,11 @@ ${regions.map((region) => `- [Nepalis in ${region.shortName}](https://drkushalkh
 - [Knowledge / patient guides](https://drkushalkharel.com.np/knowledge/): bilingual (Nepali/English) condition and wellness guides
 - [Downloadable patient resources](https://drkushalkharel.com.np/resources/): printable leaflets per condition
 - [Mental health screening tools](https://drkushalkharel.com.np/screening/): free self-assessment questionnaires (PHQ-9, GAD-7 and similar, adapted for Nepal)
+- [Calm Now: guided breathing, grounding and coping exercises](https://drkushalkharel.com.np/calm-now/): free tools for panic, anxiety and intense emotion (Nepali version: https://drkushalkharel.com.np/ne/calm-now/)
+- [Mental health terms in Nepali](https://drkushalkharel.com.np/knowledge/mental-health-terms-in-nepali/): English-Nepali glossary linking each term to its patient guide
+- [How to reach the clinic](https://drkushalkharel.com.np/how-to-reach-dr-kharel-clinic/): directions to the Kalanki clinic
+- [Talks, training and media requests](https://drkushalkharel.com.np/media/): school, college and workplace talks; questions from journalists
+- Nepali-language hubs: [conditions](https://drkushalkharel.com.np/ne/conditions/), [services](https://drkushalkharel.com.np/ne/services/), [screening tools](https://drkushalkharel.com.np/ne/screening/), [resources](https://drkushalkharel.com.np/ne/resources/)
 - [Medications explained](https://drkushalkharel.com.np/medications/): plain-language guides to common psychiatric medication classes
 - [Appointment booking](https://drkushalkharel.com.np/appointment/): how to book a consultation
 - [Contact](https://drkushalkharel.com.np/contact/): clinic address, phone, hours
