@@ -9,6 +9,7 @@ import { languageMetadata, ogLocaleFor } from "../../../lib/language";
 import { buildSpeakableSpec, serializeJsonLd } from "../../../lib/schema";
 import BreadcrumbJsonLd from "../../../components/BreadcrumbJsonLd";
 import PrintButton from "../../../resources/PrintButton";
+import { englishMedicationPage } from "../../../data/medicationNepaliLinks";
 
 // Nepali text reviewed by Dr. Kushal Kharel.
 const siteUrl = "https://drkushalkharel.com.np";
@@ -94,6 +95,9 @@ export default async function NepaliResourcePage({ params }: { params: Promise<{
         <div className="mt-6 flex flex-wrap items-center gap-4 print:hidden">
           <PrintButton label="यो पृष्ठ छाप्नुहोस् / PDF सेभ गर्नुहोस्" />
           <Link href={`/resources/${r.enSlug}/`} lang="en" hrefLang="en" className="font-semibold text-sage-700 hover:underline">English version</Link>
+          {englishMedicationPage[r.slug] && (
+            <Link href={`/medications/${englishMedicationPage[r.slug]}/`} lang="en" hrefLang="en" className="font-semibold text-sage-700 hover:underline">Detailed medication guide (English)</Link>
+          )}
         </div>
 
         <div className="mt-10 space-y-8 border-t border-stone-200 pt-8 print:border-stone-300">

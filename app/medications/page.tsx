@@ -54,6 +54,9 @@ export default function MedicationsIndexPage() {
             side effects, precautions, and safe discontinuation. This is education, not an individual prescription;
             what's right for you is decided in a personal consultation.
           </p>
+          <p className="mt-4">
+            <Link href="/ne/resources/" lang="ne" hrefLang="ne" className="font-semibold text-sage-700 hover:underline">औषधि मार्गदर्शन नेपालीमा पढ्नुहोस् &rarr;</Link>
+          </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="tel:+9779861800547" className="rounded-lg bg-sage-700 px-6 py-3 font-semibold text-white transition hover:bg-sage-800">
               Book Appointment
