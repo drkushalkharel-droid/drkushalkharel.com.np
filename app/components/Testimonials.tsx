@@ -29,11 +29,10 @@ export default function Testimonials() {
             Patient Experience
           </span>
           <h2 className="mt-4 text-4xl font-bold text-stone-950 md:text-5xl">
-            Trusted Mental Health Care
+            What patients say
           </h2>
           <p className="mt-6 text-lg leading-8 text-stone-600">
-            Compassionate, confidential and evidence-based psychiatric care,
-            built on long-term therapeutic relationships with every patient.
+            Comments from patients. Names are withheld.
           </p>
         </div>
 

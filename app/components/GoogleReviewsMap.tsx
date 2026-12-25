@@ -1,4 +1,4 @@
-import { ExternalLink, MessageCircle, Phone, Star } from "lucide-react";
+import { ExternalLink, Star } from "lucide-react";
 
 const googleMapsUrl = "https://maps.app.goo.gl/2t5B2EqgDKYMRLE48";
 const embedUrl =
@@ -18,10 +18,8 @@ export default function GoogleReviewsMap() {
               Read what patients say on Google Maps
             </h2>
             <p className="mt-6 text-lg leading-8 text-stone-600">
-              Patient reviews are best viewed directly on Google Maps so they
-              remain verified, complete and up to date. Open the Google profile
-              to read all public feedback, get directions, call the clinic or
-              leave your own review after consultation.
+              Open the Google Maps profile to read all public reviews, get
+              directions or leave your own review.
             </p>
 
             <div className="mt-8">
@@ -35,42 +33,10 @@ export default function GoogleReviewsMap() {
                 Read All Google Reviews
               </a>
             </div>
-
-            <div className="mt-6 flex flex-wrap gap-4">
-              <a
-                href="tel:+9779861800547"
-                className="inline-flex items-center gap-3 rounded-lg bg-sage-950 px-5 py-3 font-bold text-white transition hover:bg-stone-800"
-              >
-                <Phone size={18} aria-hidden="true" />
-                +977 9861800547
-              </a>
-              <a
-                href="https://wa.me/9779861800547"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-3 rounded-lg border border-green-600 px-5 py-3 font-bold text-green-700 transition hover:bg-green-600 hover:text-white"
-              >
-                <MessageCircle size={18} aria-hidden="true" />
-                WhatsApp
-              </a>
-            </div>
           </div>
 
           <div className="rounded-lg border border-stone-200 bg-[#ebe9e1]/60 p-6 shadow-sm">
-            <div className="grid gap-4 md:grid-cols-3">
-              {[
-                ["Verified source", "Reviews open on the official Google Maps profile."],
-                ["Live directions", "Use Google Maps for route, hours and location details."],
-                ["Patient choice", "Call or message when you need psychiatric guidance."],
-              ].map(([title, text]) => (
-                <div key={title} className="rounded-lg bg-white p-5">
-                  <h3 className="font-bold text-sage-950">{title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-stone-600">{text}</p>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-6 overflow-hidden rounded-lg border border-stone-200 bg-white">
+            <div className="overflow-hidden rounded-lg border border-stone-200 bg-white">
               <iframe
                 src={embedUrl}
                 title="Google Map for Dr. Kushal Kharel"

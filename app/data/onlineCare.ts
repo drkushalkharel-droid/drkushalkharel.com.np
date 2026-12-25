@@ -107,7 +107,7 @@ export const careCoordination: CareCoordinationItem[] = [
     id: "medicine-by-courier",
     title: "Medicine sent by parcel or courier, as per country rules",
     detail:
-      "Where your country's rules allow it, the clinic arranges for your medicines to be sent from Nepal by parcel or courier, with the documents that country requires, so you do not have to worry about it. Where a medicine is restricted, a local prescriber is arranged instead.",
+      "The clinic can send your medicines from Nepal by courier to any country, with the documents that country requires, so you do not have to arrange it yourself. A few medicines, such as controlled ones, are restricted in some countries; for those, a local prescriber is arranged instead.",
   },
 ];
 
@@ -152,7 +152,7 @@ function buildAllCoordinationFaqs(country?: string): OnlineFaq[] {
     },
     {
       question: `Can my medicine be sent to ${here}?`,
-      answer: `Where the rules in ${here} allow it, yes. The clinic arranges for medicines to be sent from Nepal by parcel or courier as per the rules there, with the documents required, so you do not have to worry about it. If a medicine is restricted there, the clinic arranges local prescribing through your GP or a local psychiatrist instead.`,
+      answer: `Yes. The clinic can send medicines from Nepal to ${here} by courier, with the documents required there, so you do not have to arrange it yourself. If a particular medicine is restricted in ${here}, the clinic arranges local prescribing through your GP or a local psychiatrist instead.`,
     },
     {
       question: "Is every medicine allowed to be sent by courier?",

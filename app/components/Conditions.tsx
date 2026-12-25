@@ -95,13 +95,12 @@ export default function Conditions() {
           </span>
 
           <h2 className="text-5xl font-bold text-gray-900 mt-4">
-            Comprehensive Mental Health Care
+            Conditions treated
           </h2>
 
           <p className="mt-6 text-lg text-gray-600 max-w-3xl mx-auto">
-            We provide comprehensive psychiatric assessment, diagnosis and
-            evidence-based treatment for a wide range of mental health
-            conditions in children, adolescents, adults and older adults.
+            Assessment, diagnosis and treatment, with a plain-language patient
+            guide for each condition.
           </p>
 
         </div>

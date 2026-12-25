@@ -1,4 +1,4 @@
-import { Brain, Building2, ClipboardCheck, HeartHandshake, HeartPulse, Laptop, Leaf, MessageSquareText, Pill, Users } from "lucide-react";
+import { Brain, Building2, ClipboardCheck, HeartPulse, Laptop, Leaf, MessageSquareText, Pill, Users } from "lucide-react";
 
 export default function Services() {
   const services = [
@@ -42,19 +42,13 @@ export default function Services() {
       icon: ClipboardCheck,
       title: "Mental Health Screening",
       description:
-        "Comprehensive psychiatric evaluations, psychological screening and early detection of mental health disorders.",
+        "Structured screening questionnaires and a psychiatric evaluation to spot a problem early.",
     },
     {
       icon: HeartPulse,
       title: "Geriatric Psychiatry",
       description:
         "Assessment and management of dementia, memory disorders, depression and anxiety in older adults.",
-    },
-    {
-      icon: HeartHandshake,
-      title: "Personalized Treatment Plans",
-      description:
-        "Every treatment plan is tailored to the patient's symptoms, lifestyle, family circumstances and recovery goals.",
     },
     {
       icon: Building2,
@@ -78,13 +72,12 @@ export default function Services() {
           </span>
 
           <h2 className="text-5xl font-bold text-stone-900 mt-4">
-            Comprehensive Psychiatric Services
+            What the clinic offers
           </h2>
 
           <p className="mt-6 text-lg text-gray-600 leading-8">
-            We provide compassionate, confidential and evidence-based
-            psychiatric care for children, adolescents, adults and older
-            adults through in-person and online consultations.
+            Psychiatric care for children, adolescents, adults and older
+            adults, in person at the Kalanki clinic or by video.
           </p>
 
         </div>
