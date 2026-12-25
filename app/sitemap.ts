@@ -96,6 +96,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     { url: `${siteUrl}/psychiatric-care-for-family-in-nepal`, lastModified: new Date("2026-08-19"), changeFrequency: "monthly", priority: 0.85 },
     { url: `${siteUrl}/help-relative-abroad-see-psychiatrist`, lastModified: new Date("2026-08-27"), changeFrequency: "monthly", priority: 0.85 },
+    { url: `${siteUrl}/media`, lastModified: new Date("2026-12-25"), changeFrequency: "monthly", priority: 0.5 },
     { url: `${siteUrl}/knowledge/mental-health-terms-in-nepali`, lastModified: new Date("2026-12-25"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${siteUrl}/calm-now`, lastModified: new Date("2026-10-31"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${siteUrl}/calm-now/breathing-exercise`, lastModified: new Date("2026-10-31"), changeFrequency: "monthly", priority: 0.7 },
