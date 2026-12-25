@@ -100,7 +100,7 @@ export const clusters: Cluster[] = [
       ...k("panic-attacks-what-to-do", "panic-attack-nepali-guide"), ...s("panic-disorder"), ...r("panic-disorder-leaflet", "panic-attacks-guide"),
     ],
     reference: c("generalized-anxiety-disorder", "panic-disorder", "panic-attacks", "social-anxiety-disorder", "illness-anxiety-disorder", "separation-anxiety"),
-    nepali: k("panic-attack-nepali-guide", "overthinking-kasari-niko-parne-nepal", "internet-ma-lakshan-search-garne-nepal"),
+    nepali: k("panic-attack-nepali-guide", "dherai-sochne-overthinking-upchar-nepal", "internet-ma-lakshan-search-garne-nepal"),
     subtopics: [
       ...b("generalized-anxiety-disorder-nepal", "panic-disorder-vs-generalized-anxiety-nepal", "panic-attack-vs-heart-attack"),
       ...k("panic-attacks-what-to-do"),

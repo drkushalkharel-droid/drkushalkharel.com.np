@@ -1,6 +1,6 @@
 import Image from "./OptimizedImage";
 import Link from "next/link";
-import { Brain, Globe, HeartHandshake, Lock } from "lucide-react";
+import { Globe, Lock } from "lucide-react";
 
 export default function About() {
   return (
@@ -50,11 +50,7 @@ export default function About() {
             </span>
 
             <h2 className="mt-4 text-4xl lg:text-5xl text-gray-900 leading-tight">
-              Compassionate Psychiatry.
-              <br />
-              Evidence-Based Care.
-              <br />
-              Personalized Treatment.
+              Consultant psychiatrist in Kalanki, Kathmandu
             </h2>
 
             <p className="mt-8 text-lg text-gray-600 leading-8">
@@ -108,31 +104,6 @@ export default function About() {
             {/* Features */}
 
             <div className="grid grid-cols-2 gap-6 mt-12">
-
-              <div className="bg-gray-50 rounded-2xl p-6 shadow">
-
-                <h3 className="font-bold text-sage-700 text-xl">
-                  <Brain size={20} className="mr-2 inline align-[-3px]" aria-hidden="true" />Evidence-Based Psychiatry
-                </h3>
-
-                <p className="mt-3 text-gray-600">
-                  Modern psychiatric care following international treatment
-                  guidelines.
-                </p>
-
-              </div>
-
-              <div className="bg-gray-50 rounded-2xl p-6 shadow">
-
-                <h3 className="font-bold text-sage-700 text-xl">
-                  <HeartHandshake size={20} className="mr-2 inline align-[-3px]" aria-hidden="true" />Personalized Care
-                </h3>
-
-                <p className="mt-3 text-gray-600">
-                  Every patient receives an individualized treatment plan.
-                </p>
-
-              </div>
 
               <div className="bg-gray-50 rounded-2xl p-6 shadow">
 

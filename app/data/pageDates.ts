@@ -1183,10 +1183,6 @@ export const pageDates: Record<string, { published: string; modified: string }> 
     "published": "2026-10-28",
     "modified": "2026-10-28"
   },
-  "/knowledge/overthinking-kasari-niko-parne-nepal/": {
-    "published": "2026-09-02",
-    "modified": "2026-09-02"
-  },
   "/knowledge/panic-attack-nepali-guide/": {
     "published": "2026-09-02",
     "modified": "2026-09-02"

@@ -75,7 +75,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
     {
       question: `What time can I book from ${place}?`,
       answer: `The published clinic hours are ${publishedClinicHours}. ${
-        timeDifference ? `${guide.country} is ${timeDifference.toLowerCase()}. ` : "Your local time depends on which part of the country you are in. "
+        timeDifference ? `${timeDifference} ` : "Your local time depends on which part of the country you are in. "
       }Send two or three times that suit you in your own local time and the clinic will convert them to Nepal time and confirm. Availability is confirmed individually.`,
     },
     {
@@ -156,7 +156,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
             {[
               [Video, "Google Meet or WhatsApp video"],
               [Languages, "Nepali, English, Hindi, Bangla"],
-              [Globe2, timeDifference ? `${guide.country} is ${timeDifference.toLowerCase()}` : "Booked in your local time"],
+              [Globe2, timeDifference ? timeDifference.replace(/\.$/, "") : "Booked in your local time"],
               [ShieldCheck, "Confidential, no contact with employer"],
             ].map(([Icon, text]) => {
               const I = Icon as typeof Video;
@@ -195,7 +195,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
         <div className="mx-auto max-w-5xl px-6">
           <h2 className="text-3xl md:text-4xl">How an online session works from {place}</h2>
           <p className="mt-5 max-w-3xl leading-8 text-[#3d4743]">
-            Book on the website or WhatsApp the clinic two or three times that suit you in {guide.country} time. The clinic converts them to Nepal time and
+            Book on the website or WhatsApp the clinic two or three times that suit you in your local time. The clinic converts them to Nepal time and
             confirms, then sends a Google Meet or WhatsApp video link. Dr. Kharel explains the assessment and next steps in Nepali or English.
           </p>
 
@@ -206,7 +206,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
           </p>
           <div className="mt-6 overflow-x-auto border border-[#d6d8d2] bg-white">
             <table className="w-full min-w-[560px] text-left text-sm">
-              <caption className="sr-only">Suggested session windows in {guide.country} time and the matching Nepal time</caption>
+              <caption className="sr-only">Suggested session windows in local time in {guide.country} and the matching Nepal time</caption>
               <thead className="bg-[#ebe9e1]">
                 <tr>
                   <th className="px-4 py-3 font-bold">Time zone</th>
@@ -339,7 +339,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
       <section className="mx-auto max-w-4xl px-6 py-14">
         <div className="bg-sage-900 p-9 text-center text-white">
           <h2 className="text-3xl">Book an online session from {place}</h2>
-          <p className="mt-3 text-sage-100">Choose a time in {guide.country} time and send your request. The clinic replies to confirm.</p>
+          <p className="mt-3 text-sage-100">Choose a time in your local time and send your request. The clinic replies to confirm.</p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <Link href="/book/" className="bg-clay-700 px-6 py-3.5 text-sm font-semibold text-white hover:bg-clay-800">Book an online session</Link>
             <a href="tel:+9779861800547" className="bg-white px-6 py-3.5 text-sm font-semibold text-sage-950">+977 9861800547</a>
