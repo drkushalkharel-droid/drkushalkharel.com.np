@@ -4,6 +4,7 @@ import { hreflangAlternates } from "../data/translationPairs";
 import { conditions, getConditionsByCategory } from "../data/conditions";
 import { metaFor } from "../lib/seoText";
 import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
+import ConditionFinder from "../components/ConditionFinder";
 
 const siteUrl = "https://drkushalkharel.com.np";
 
@@ -64,6 +65,10 @@ export default function ConditionsLibraryPage() {
           </div>
         </div>
       </section>
+
+      <ConditionFinder
+        items={conditions.map((c) => ({ slug: c.slug, title: c.title, category: c.category, blurb: c.shortDescription.length > 150 ? c.shortDescription.slice(0, 147).trimEnd() + "..." : c.shortDescription, symptoms: c.symptoms.slice(0, 8) }))}
+      />
 
       <section className="border-t border-stone-200 bg-white">
         <div className="mx-auto max-w-7xl px-6 py-14 lg:px-8">
