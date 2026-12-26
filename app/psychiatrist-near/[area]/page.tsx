@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BreadcrumbJsonLd from "../../components/BreadcrumbJsonLd";
-import { areaFaqs, clinicAddress, clinicHours, getLocalArea, localAreas, mapsUrl } from "../../data/localAreas";
+import { areaFaqs, clinicAddress, clinicHours, getLocalArea, localAreas, mapsUrl, travelSummary } from "../../data/localAreas";
 import { buildSpeakableSpec, serializeJsonLd } from "../../lib/schema";
 
 const siteUrl = "https://drkushalkharel.com.np";
@@ -83,7 +83,8 @@ export default async function LocalAreaPage({ params }: { params: Promise<{ area
       <div className="mx-auto max-w-3xl space-y-10 px-6 py-10 lg:px-8">
         <section>
           <h2 className="text-2xl font-bold text-stone-950">Clinic location and hours</h2>
-          <p className="mt-3 leading-8 text-stone-700">{clinicAddress}. Roadside parking is available nearby.</p>
+          <p className="mt-3 leading-8 text-stone-700"><strong>Distance from {a.name}:</strong> {travelSummary(a)} These are map-based estimates, so check live traffic on Google Maps before you leave.</p>
+          <p className="mt-2 leading-8 text-stone-700">{clinicAddress}. Roadside parking is available nearby.</p>
           <p className="mt-2 leading-8 text-stone-700">{clinicHours}. The clinic is an outpatient clinic, not an emergency or 24-hour service.</p>
           <p className="mt-3"><a href={mapsUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-sage-700 underline">Get directions from {a.name} on Google Maps</a></p>
           <p className="mt-2"><Link href="/how-to-reach-dr-kharel-clinic/" className="font-semibold text-sage-700 underline">How to reach the clinic</Link></p>
