@@ -67,6 +67,17 @@ export default function Page() {
         </section>
 
         <section>
+          <h2 className="text-2xl font-bold">In the news</h2>
+          <p className="mt-3 leading-8 text-stone-700">
+            <a href="https://www.souryaonline.com/2026/12/754837.html" target="_blank" rel="noopener noreferrer" lang="ne" className="font-semibold text-sage-800 underline underline-offset-4">लागुऔषधको लत : क्षणिक सन्तुष्टिले जीवन बर्बाद</a>
+          </p>
+          <p className="mt-1 text-sm text-stone-500">Sourya Online, 27 December 2026, by Chamina Bhattarai. In Nepali.</p>
+          <p className="mt-2 leading-8 text-stone-700">
+            A report on drug addiction in Nepal, in which Dr. Kushal explains why force and confinement do not cure addiction, and why family and community support matter in recovery.
+          </p>
+        </section>
+
+        <section>
           <h2 className="text-2xl font-bold">For journalists</h2>
           <p className="mt-3 leading-8 text-stone-700">
             If you are writing about mental health, Dr. Kushal can explain a topic in plain words or check the facts in a story. Please send your questions and your deadline in your first message. For stories that mention suicide, the national helpline 1166 and the guidance on <Link href="/knowledge/suicide-safety-plan-nepal/" className="text-sage-800 underline underline-offset-4">safety plans</Link> can be included.
