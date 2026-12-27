@@ -3,7 +3,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
 import { ChevronDown, Menu, Phone, X } from "lucide-react";
-import { FaFacebook, FaInstagram, FaTwitter, FaTiktok, FaThreads, FaYoutube } from "react-icons/fa6";
+import { FaFacebook, FaInstagram, FaTwitter, FaTiktok, FaThreads, FaYoutube, FaLinkedin } from "react-icons/fa6";
 
 type NavLink = { href: string; label: string };
 
@@ -122,6 +122,11 @@ export default function Navbar() {
       name: "YouTube",
       icon: FaYoutube,
       url: "https://www.youtube.com/@dr.kushalkharelpsychiatrist",
+    },
+    {
+      name: "LinkedIn",
+      icon: FaLinkedin,
+      url: "https://www.linkedin.com/in/dr-kushal-kharel-62b93b29a/",
     },
     {
       name: "Twitter",
