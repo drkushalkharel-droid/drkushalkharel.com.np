@@ -1,7 +1,6 @@
 # NOTE (2026-08-26): drkushalkharel.com.np is currently served live by GitHub
-# Pages (Cloudflare only proxies DNS in front of it) — the Cloudflare Pages
-# deploy step has no CLOUDFLARE_API_TOKEN/CLOUDFLARE_ACCOUNT_ID secrets set and
-# silently skips itself, so this file has no effect on production today. It's
+# Pages (Cloudflare only proxies DNS in front of it). There is no Cloudflare
+# Pages deploy workflow, so this file has no effect on production today. It's
 # kept so these redirects work immediately if Cloudflare Pages is ever made
 # the live origin. The routes below also have real static "moved" pages under
 # app/ (RedirectNotice) that work on the actual live host right now.
