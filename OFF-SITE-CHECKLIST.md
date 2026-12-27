@@ -110,7 +110,8 @@ bio, with a link to the website.
       answer common questions (in Nepali) also rank in Google.
 - [ ] **Facebook** (cooshal.kharel), **Instagram** (cusalnova), **X/Twitter** (Drkushalpsych), **TikTok**
       (drkushalkharel), **Threads** (cusalnova): same photo, same name, same bio line, link to the site.
-- [ ] **LinkedIn:** not currently listed. If you create one, tell me the address and I will add it to the site.
+- [ ] **LinkedIn** (dr-kushal-kharel-62b93b29a): listed on the site. Use the same photo, name and bio line, and add a link to
+      the website.
 - [ ] Tell me about any other profile you own (a hospital page, a podcast, a conference bio) so I can add it.
 
 ## 6. Nepali media: expert quotes and op-eds

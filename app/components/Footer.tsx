@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Laptop, Mail, MapPin, Phone, Star } from "lucide-react";
 import { googleReviewUrl } from "../data/googleReview";
-import { FaFacebook, FaInstagram, FaTwitter, FaTiktok, FaThreads, FaYoutube } from "react-icons/fa6";
+import { FaFacebook, FaInstagram, FaTwitter, FaTiktok, FaThreads, FaYoutube, FaLinkedin } from "react-icons/fa6";
 
 const googleMapsUrl = "https://maps.app.goo.gl/2t5B2EqgDKYMRLE48";
 
@@ -24,6 +24,12 @@ export default function Footer() {
       icon: FaYoutube,
       url: "https://www.youtube.com/@dr.kushalkharelpsychiatrist",
       color: "hover:text-red-600",
+    },
+    {
+      name: "LinkedIn",
+      icon: FaLinkedin,
+      url: "https://www.linkedin.com/in/dr-kushal-kharel-62b93b29a/",
+      color: "hover:text-sky-400",
     },
     {
       name: "Twitter",
