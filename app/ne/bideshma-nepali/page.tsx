@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/ne/bideshma-nepali/", languages: hreflangAlternates("/ne/bideshma-nepali/") },
   ...languageMetadata("ne"),
   keywords: ["विदेशमा नेपाली मनोचिकित्सक", "अनलाइन मनोचिकित्सक नेपाली", "विदेशमा चिन्ता उपचार", "विदेशमा डिप्रेसन उपचार", "नेपाली CBT थेरापिस्ट", "नेपालीका लागि अनलाइन काउन्सेलिङ"],
-  openGraph: { title, description, url, siteName: "Dr. Kushal Kharel", locale: "ne_NP", type: "website", images: [{ url: "/images/doctor.png", width: 1200, height: 630, alt: "डा. कुशल खरेल, कन्सल्टेन्ट साइकाइट्रिस्ट" }] },
+  openGraph: { title, description, url, siteName: "Dr. Kushal Kharel Psychiatrist Clinic", locale: "ne_NP", type: "website", images: [{ url: "/images/doctor.png", width: 1200, height: 630, alt: "डा. कुशल खरेल, कन्सल्टेन्ट साइकाइट्रिस्ट" }] },
   twitter: { card: "summary_large_image", title, description, images: ["/images/doctor.png"] },
 };
 

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     title: "Psychiatric Medication Information | Dr. Kushal Kharel",
     description: "Educational information on psychiatric medications, by category, for patients in Nepal.",
     url: `${siteUrl}/medications`,
-    siteName: "Dr. Kushal Kharel",
+    siteName: "Dr. Kushal Kharel Psychiatrist Clinic",
     images: [{ url: "/images/doctor.png", width: 1200, height: 630 }],
     type: "website",
   },

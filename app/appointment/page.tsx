@@ -4,6 +4,7 @@ import Link from "next/link";
 import { CalendarCheck, Clock3, MapPin, MessageCircle, Phone, ShieldCheck, Video } from "lucide-react";
 import { metaFor } from "../lib/seoText";
 import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
+import PageJsonLd from "../components/PageJsonLd";
 
 const meta = metaFor("/appointment/", { title: "Book a Psychiatric Consultation", description: "Book an in-person psychiatric consultation in Kathmandu or ask about online consultation with Dr. Kushal Kharel." });
 
@@ -21,6 +22,7 @@ export default function AppointmentPage() {
   return (
     <main className="min-h-screen bg-stone-50 pb-20 pt-28 text-stone-900">
       <BreadcrumbJsonLd trail={[["Appointment", "/appointment/"]]} />
+      <PageJsonLd type="WebPage" path="/appointment/" name={meta.title} description={meta.description} />
       <section className="bg-sage-950 text-white">
         <div className="mx-auto max-w-6xl px-6 py-16 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-[3px] text-clay-200">Appointments</p>

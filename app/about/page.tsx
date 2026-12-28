@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     title,
     description,
     url: `${siteUrl}/about`,
-    siteName: "Dr. Kushal Kharel",
+    siteName: "Dr. Kushal Kharel Psychiatrist Clinic",
     images: [{ url: "/images/doctor.png", width: 1200, height: 630 }],
     type: "profile",
   },

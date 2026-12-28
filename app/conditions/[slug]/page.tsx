@@ -108,7 +108,7 @@ export async function generateMetadata({
       title,
       description,
       url: `${siteUrl}/conditions/${condition.slug}`,
-      siteName: "Dr. Kushal Kharel",
+      siteName: "Dr. Kushal Kharel Psychiatrist Clinic",
       images: [
         {
           url: "/images/doctor.png",

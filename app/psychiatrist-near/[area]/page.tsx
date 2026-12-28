@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ area: str
     description,
     alternates: { canonical: path },
     keywords: [`psychiatrist near ${a.name}`, `psychiatrist in ${a.name}`, `${a.name} psychiatrist`, "psychiatrist Kalanki", "Dr Kushal Kharel"],
-    openGraph: { title, description, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel", images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "article" },
+    openGraph: { title, description, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel Psychiatrist Clinic", images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "article" },
   };
 }
 

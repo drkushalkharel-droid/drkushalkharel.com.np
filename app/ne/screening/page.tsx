@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   alternates: { canonical: path, languages: hreflangAlternates(path) },
   ...languageMetadata("ne"),
   keywords: ["मानसिक स्वास्थ्य जाँच नेपाली", "डिप्रेसन जाँच", "चिन्ता जाँच", "डा. कुशल खरेल"],
-  openGraph: { title, description, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel", locale: ogLocaleFor.ne, images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "website" },
+  openGraph: { title, description, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel Psychiatrist Clinic", locale: ogLocaleFor.ne, images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "website" },
   twitter: { card: "summary_large_image", title, description },
 };
 

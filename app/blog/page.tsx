@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     title: meta.title,
     description: "Browse mental health articles by topic, from Dr. Kushal Kharel, Consultant Psychiatrist in Kathmandu, Nepal.",
     url: `${siteUrl}/blog`,
-    siteName: "Dr. Kushal Kharel",
+    siteName: "Dr. Kushal Kharel Psychiatrist Clinic",
     images: [{ url: "/images/doctor.png", width: 1200, height: 630 }],
     type: "website",
   },

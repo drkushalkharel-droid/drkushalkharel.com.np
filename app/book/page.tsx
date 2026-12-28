@@ -6,6 +6,7 @@ import BookingForm from "../components/BookingForm";
 import { CalmArt, StepChooseArt, StepSendArt, StepTimeArt } from "../components/BookArt";
 import { metaFor } from "../lib/seoText";
 import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
+import PageJsonLd from "../components/PageJsonLd";
 
 
 const meta = metaFor("/book/", {
@@ -69,6 +70,7 @@ export default function BookPage() {
   return (
     <main id="main" className={`min-h-screen bg-[#f5f4ef] text-[#1f2927]`} style={{ fontFamily: "var(--font-sans-site), system-ui, sans-serif" }}>
       <BreadcrumbJsonLd trail={[["Book an appointment", "/book/"]]} />
+      <PageJsonLd type="WebPage" path="/book/" name={meta.title} description={meta.description} />
       <header className="mx-auto flex max-w-[1240px] items-center justify-between px-6 py-6 lg:px-8">
         <Link href="/" className="flex items-center gap-3">
           <span className="flex h-6 rotate-[30deg] gap-0.5" aria-hidden="true">

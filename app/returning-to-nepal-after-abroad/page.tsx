@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: meta.title,
     description: meta.description,
     url: `${siteUrl}/returning-to-nepal-after-abroad`,
-    siteName: "Dr. Kushal Kharel",
+    siteName: "Dr. Kushal Kharel Psychiatrist Clinic",
     images: [{ url: "/images/doctor.png", width: 1200, height: 630 }],
     type: "article",
   },

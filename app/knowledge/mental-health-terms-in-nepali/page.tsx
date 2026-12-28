@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: path },
-  openGraph: { title, description, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel", images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "website" },
+  openGraph: { title, description, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel Psychiatrist Clinic", images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "website" },
 };
 
 const entries = Object.entries(nepaliMeanings).sort((a, b) => a[1].term.localeCompare(b[1].term));

@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     alternates: { canonical: path, languages: hreflangAlternates(path) },
     ...languageMetadata("ne"),
     keywords: [c.title, "लक्षण", "उपचार", "मनोचिकित्सक काठमाडौँ", "डा. कुशल खरेल"],
-    openGraph: { title, description, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel", locale: ogLocaleFor.ne, images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "article" },
+    openGraph: { title, description, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel Psychiatrist Clinic", locale: ogLocaleFor.ne, images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "article" },
     twitter: { card: "summary_large_image", title, description },
   };
 }

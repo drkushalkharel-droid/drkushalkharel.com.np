@@ -9,6 +9,7 @@ import {
 import { docArticles } from "../data/docArticles";
 import { metaFor } from "../lib/seoText";
 import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
+import PageJsonLd from "../components/PageJsonLd";
 
 const meta = metaFor("/knowledge/", { title: "Mental Health Articles & Patient Guides | Dr. Kushal Kharel", description: "Mental health articles and patient guides by Dr. Kushal Kharel on anxiety, depression, addiction, sleep, teen mental health and evidence-based psychiatric care in Nepal." });
 
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
     description:
       "Trusted psychiatric education for patients and families in Nepal.",
     url: "https://drkushalkharel.com.np/knowledge",
-    siteName: "Dr. Kushal Kharel",
+    siteName: "Dr. Kushal Kharel Psychiatrist Clinic",
     images: [{ url: "/images/doctor.png", width: 1200, height: 630, alt: "Dr. Kushal Kharel - Consultant Psychiatrist" }],
     type: "website",
   },
@@ -99,6 +100,7 @@ export default function KnowledgePage() {
   return (
     <main className="min-h-screen bg-stone-50 text-stone-900">
       <BreadcrumbJsonLd trail={[["Knowledge", "/knowledge/"]]} />
+      <PageJsonLd type="CollectionPage" path="/knowledge/" items={[...featuredArticles, ...docArticleLinks].map((a) => ({ name: a.title, path: a.isExternal || a.href.endsWith("/") ? a.href : `${a.href}/` }))} name={meta.title} description={meta.description} />
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-6 pb-16 pt-28 lg:px-8 lg:pt-32">
           <p className="text-sm font-semibold uppercase tracking-[3px] text-sage-700">

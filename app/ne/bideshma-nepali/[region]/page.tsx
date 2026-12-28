@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ region: s
     alternates: { canonical: path, languages: hreflangAlternates(path) },
     ...languageMetadata("ne"),
     keywords: [region.nepaliHeading, "विदेशमा नेपाली मनोचिकित्सक", "नेपाली अनलाइन CBT", "नेपाली अनलाइन मानसिक स्वास्थ्य परामर्श"],
-    openGraph: { title, description, url: `https://drkushalkharel.com.np${path.slice(0, -1)}`, siteName: "Dr. Kushal Kharel", locale: "ne_NP", type: "website", images: [{ url: "/images/doctor.png", width: 1200, height: 630, alt: "डा. कुशल खरेल" }] },
+    openGraph: { title, description, url: `https://drkushalkharel.com.np${path.slice(0, -1)}`, siteName: "Dr. Kushal Kharel Psychiatrist Clinic", locale: "ne_NP", type: "website", images: [{ url: "/images/doctor.png", width: 1200, height: 630, alt: "डा. कुशल खरेल" }] },
   };
 }
 

@@ -46,7 +46,7 @@ export async function generateMetadata({
       title,
       description,
       url: `${siteUrl}/resources/${resource.slug}`,
-      siteName: "Dr. Kushal Kharel",
+      siteName: "Dr. Kushal Kharel Psychiatrist Clinic",
       images: [{ url: "/images/doctor.png", width: 1200, height: 630 }],
       type: "article",
     },

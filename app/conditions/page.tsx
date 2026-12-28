@@ -4,6 +4,7 @@ import { hreflangAlternates } from "../data/translationPairs";
 import { conditions, getConditionsByCategory } from "../data/conditions";
 import { metaFor } from "../lib/seoText";
 import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
+import PageJsonLd from "../components/PageJsonLd";
 import ConditionFinder from "../components/ConditionFinder";
 
 const siteUrl = "https://drkushalkharel.com.np";
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     description:
       "Evidence-based, patient-friendly guides to psychiatric disorders, causes, symptoms, diagnosis and treatment.",
     url: `${siteUrl}/conditions`,
-    siteName: "Dr. Kushal Kharel",
+    siteName: "Dr. Kushal Kharel Psychiatrist Clinic",
     images: [{ url: "/images/doctor.png", width: 1200, height: 630 }],
     type: "website",
   },
@@ -43,6 +44,7 @@ export default function ConditionsLibraryPage() {
   return (
     <main className="min-h-screen bg-stone-50 text-stone-900">
       <BreadcrumbJsonLd trail={[["Conditions", "/conditions/"]]} />
+      <PageJsonLd type="CollectionPage" path="/conditions/" items={conditions.map((c) => ({ name: c.title, path: `/conditions/${c.slug}/` }))} name={meta.title} description={meta.description} />
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-6 pb-16 pt-28 lg:px-8 lg:pt-32">
           <p className="text-sm font-semibold uppercase tracking-[3px] text-sage-700">

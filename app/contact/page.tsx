@@ -5,6 +5,7 @@ import Link from "next/link";
 import { MapPin, Phone } from "lucide-react";
 import { metaFor } from "../lib/seoText";
 import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
+import PageJsonLd from "../components/PageJsonLd";
 
 const meta = metaFor("/contact/", { title: "Contact Dr. Kushal Kharel", description: "Book a psychiatric consultation with Dr. Kushal Kharel in Kathmandu or ask about online consultation in Nepal." });
 
@@ -19,6 +20,7 @@ export default function ContactPage() {
   return (
     <main className="min-h-screen bg-stone-50 px-6 pb-16 pt-32 text-stone-900">
       <BreadcrumbJsonLd trail={[["Contact", "/contact/"]]} />
+      <PageJsonLd type="ContactPage" path="/contact/" name={meta.title} description={meta.description} />
       <section className="mx-auto max-w-3xl rounded-xl bg-white p-8 shadow-sm">
         <p className="text-sm font-semibold uppercase tracking-[3px] text-sage-700">Appointments</p>
         <h1 className="mt-4 text-4xl font-bold">Contact Dr. Kushal Kharel</h1>

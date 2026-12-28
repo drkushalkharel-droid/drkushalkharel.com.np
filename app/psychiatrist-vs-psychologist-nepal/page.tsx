@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: path },
-  openGraph: { title, description, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel", images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "article" },
+  openGraph: { title, description, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel Psychiatrist Clinic", images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "article" },
 };
 
 const rows: [string, string, string, string][] = [

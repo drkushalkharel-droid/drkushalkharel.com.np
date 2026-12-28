@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     alternates: { canonical: path, languages: hreflangAlternates(path) },
     ...languageMetadata("ne"),
     keywords: [ne.q, ne.title, "निःशुल्क आत्म-जाँच", "डा. कुशल खरेल"],
-    openGraph: { title: ne.metaTitle, description: seo, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel", locale: ogLocaleFor.ne, images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "article" },
+    openGraph: { title: ne.metaTitle, description: seo, url: `${siteUrl}${path}`, siteName: "Dr. Kushal Kharel Psychiatrist Clinic", locale: ogLocaleFor.ne, images: [{ url: "/images/doctor.png", width: 1200, height: 630 }], type: "article" },
     twitter: { card: "summary_large_image", title: ne.metaTitle, description: seo },
   };
 }

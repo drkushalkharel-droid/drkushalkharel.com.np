@@ -54,13 +54,18 @@ const hasMap = "https://maps.app.goo.gl/2t5B2EqgDKYMRLE48";
 const doctorDescription =
   "Dr. Kushal Kharel is a Consultant Psychiatrist and certified CBT therapist based in Kalanki, Kathmandu. He provides evidence-based psychiatric assessment, diagnosis, and treatment for children, adolescents, adults, and older adults, including care for anxiety disorders, depression, mood disorders, psychotic disorders, and substance addiction. Counselling is included in every case; medication and structured psychotherapy, including CBT-based approaches, are incorporated when clinically appropriate. In addition to in-person consultations at the Kalanki clinic, Dr. Kharel offers telepsychiatry and online psychiatric consultation for patients across Nepal and Nepali communities abroad. As an NMC-licensed Specialist Psychiatrist, he provides confidential, evidence-based mental health care.";
 
+// Opens with the same sentence as the homepage meta description, so search engines
+// read one account of the practice.
+const clinicDescription =
+  "See a psychiatrist in Kathmandu or online. Dr. Kushal Kharel Psychiatrist Clinic in Kalanki offers psychiatric assessment, counselling, CBT-based therapy and medication when needed, for children, adolescents, adults and older adults. Open every day, 8 AM to 10 PM.";
+
 export function buildClinicJsonLd() {
   return {
     "@type": ["MedicalBusiness", "MedicalClinic"],
     "@id": ids.clinic,
     name: "Dr. Kushal Kharel Psychiatrist Clinic",
     alternateName: "Dr. Kushal Kharel - Consultant Psychiatrist",
-    description: doctorDescription,
+    description: clinicDescription,
     url: siteUrl,
     telephone: "+9779861800547",
     email: "drkushalkharel@gmail.com",
