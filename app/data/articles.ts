@@ -92,14 +92,3 @@ export const publishedArticles: ArticleLink[] = [
     language: "Bilingual",
   },
 ];
-
-export const plannedTopics: ArticleLink[] = [
-  {
-    title: "Panic Attack: What to Do During an Episode",
-    description:
-      "Simple guidance for panic symptoms, breathing, safety checks and when panic attacks need professional care.",
-    href: "/anxiety#faq",
-    category: "Anxiety",
-    language: "English",
-  },
-];
