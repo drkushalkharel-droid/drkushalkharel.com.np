@@ -24,7 +24,7 @@ const whatsapp = "https://wa.me/9779861800547";
 
 const headingFont = { fontFamily: "var(--font-serif-site), Georgia, serif" };
 
-const marquee = ["In-person in Kathmandu", "Online video worldwide", "Nepali · English · Hindi · Bangla", "Confidential care", "Evening appointments"];
+const marquee = ["In-person in Kathmandu", "Online video worldwide", "Nepali · English · Hindi · Bengali", "Confidential care", "Evening appointments"];
 
 const stats = [
   { n: "2 min", l: "to send a request" },
@@ -43,7 +43,7 @@ const reasons = [
   { Icon: ShieldCheck, title: "Private and confidential", text: "Your details are used only to arrange your appointment." },
   { Icon: Video, title: "Online from anywhere", text: "Secure video sessions across Nepal and abroad." },
   { Icon: Clock3, title: "Evening and weekend slots", text: "Sunday to Friday until 10 PM, and Saturday daytime." },
-  { Icon: Languages, title: "Your language", text: "Consultations in Nepali, English, Hindi, Bangla or Singlish." },
+  { Icon: Languages, title: "Your language", text: "Consultations in Nepali, English, Hindi or Bengali." },
   { Icon: Globe2, title: "Time-zone aware", text: "Times are in Nepal time, so there is no confusion." },
   { Icon: CalendarCheck, title: "Confirmed by the clinic", text: "You send a request; the clinic confirms the final time." },
 ];

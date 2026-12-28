@@ -24,8 +24,8 @@ export default function AbroadSeoSection() {
                 A Nepali living abroad and looking for support?
               </h2>
               <p className="mt-2 max-w-2xl leading-7 text-stone-600">
-                Online therapy for Nepalis abroad with Dr. Kushal Kharel,
-                Consultant Psychiatrist, for students, workers and families
+                Yes, you can have online therapy in Nepali from abroad. It is
+                for students, workers and families
                 dealing with constant worry, anxiety, intrusive thoughts, sleep
                 problems, loneliness or visa and work stress, at a time that
                 suits your time zone, with country-specific guidance for each

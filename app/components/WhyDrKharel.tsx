@@ -12,7 +12,7 @@ export default function WhyDrKharel({ topic }: { topic?: string }) {
         <li><strong>Psychiatrist and certified CBT therapist:</strong> diagnosis, therapy and, when needed, medicine from the same doctor.</li>
         <li><strong>Active clinician:</strong> MD Psychiatry, registered with the Nepal Medical Council (No. 27199), seeing patients seven days a week.</li>
         <li><strong>Experience across borders:</strong> {onlinePatientReachStatement} This includes Nepalis living abroad.</li>
-        <li><strong>Clinic founder:</strong> founder of Kathmandu Mental Health Clinic, with care in person and online in Nepali and English.</li>
+        <li><strong>Clinic founder:</strong> founder of Kathmandu Mental Health Clinic, with care in person and online in Nepali, English, Hindi and Bengali.</li>
       </ul>
       <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2 font-semibold text-sage-700">
         <Link href="/about/" className="underline">About Dr. Kharel</Link>

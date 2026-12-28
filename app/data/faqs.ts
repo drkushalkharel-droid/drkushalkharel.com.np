@@ -19,7 +19,7 @@ export const faqs: Faq[] = [
   {
     question: "Can Nepalis living abroad consult Dr. Kushal Kharel online?",
     answer:
-      "Yes. Dr. Kushal Kharel provides online psychiatric consultation, in Nepali and English, for Nepalis living abroad and for their family members still in Nepal. The site publishes dedicated guides for 41 countries with a significant Nepali diaspora.",
+      "Yes. Dr. Kushal Kharel provides online psychiatric consultation, in Nepali, English, Hindi or Bengali, for Nepalis living abroad and for their family members still in Nepal. The site publishes dedicated guides for 41 countries with a significant Nepali diaspora.",
   },
   {
     question: "What is Dr. Kushal Kharel's NMC registration number?",

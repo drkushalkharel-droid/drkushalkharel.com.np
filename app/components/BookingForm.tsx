@@ -40,7 +40,7 @@ const concerns = [
   "Not sure yet",
 ];
 
-const languages = ["Nepali", "English", "Hindi", "Bangla", "Singlish"];
+const languages = ["Nepali", "English", "Hindi", "Bengali"];
 
 // Clinic hours (Nepal time): Sunday–Friday 8:00–22:00, Saturday 10:00–16:00.
 const hoursFor = (day: number) => (day === 6 ? { start: 10, end: 16 } : { start: 8, end: 22 });

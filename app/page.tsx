@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import KeyFacts from "./components/KeyFacts";
 import About from "./components/About";
 import Experience from "./components/Experience";
 import Awards from "./components/Awards";
@@ -18,7 +19,7 @@ import SiteEntitySchema from "./components/SiteEntitySchema";
 import { buildSpeakableSpec } from "./lib/schema";
 import { metaFor } from "./lib/seoText";
 
-const meta = metaFor("/", { title: "Psychiatrist in Kathmandu & Online | Dr. Kushal Kharel, MD", description: "Consultant psychiatrist Dr. Kushal Kharel in Kalanki, Kathmandu. Anxiety, depression, OCD, ADHD and addiction care, in clinic or online, also for Nepalis abroad." });
+const meta = metaFor("/", { title: "Psychiatrist in Kathmandu & Online | Dr. Kushal Kharel, MD", description: "See a psychiatrist in Kathmandu or online. Dr. Kushal Kharel treats anxiety, depression, OCD, ADHD and addiction. Book by phone or WhatsApp." });
 
 export const metadata: Metadata = {
   title: { absolute: meta.title },
@@ -84,6 +85,7 @@ export default function Home() {
       <Navbar />
       <main id="main">
       <Hero />
+      <KeyFacts />
       <ScreeningTeaser />
       <AbroadSeoSection />
       <About />

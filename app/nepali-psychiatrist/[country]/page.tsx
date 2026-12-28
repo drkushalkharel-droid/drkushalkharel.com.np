@@ -155,7 +155,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
           <ul className="mt-10 grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-4">
             {[
               [Video, "Google Meet or WhatsApp video"],
-              [Languages, "Nepali, English, Hindi, Bangla"],
+              [Languages, "Nepali, English, Hindi, Bengali"],
               [Globe2, timeDifference ? timeDifference.replace(/\.$/, "") : "Booked in your local time"],
               [ShieldCheck, "Confidential, no contact with employer"],
             ].map(([Icon, text]) => {

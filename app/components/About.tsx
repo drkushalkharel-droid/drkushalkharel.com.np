@@ -65,12 +65,9 @@ export default function About() {
             <p className="mt-6 text-lg text-gray-600 leading-8">
               In addition to in-person consultations at the Kalanki clinic, Dr.
               Kharel offers telepsychiatry and online psychiatric consultation
-              for patients across Nepal and Nepalese communities abroad. Dr. Kushal
-              does online video consultation for mental health conditions, so
-              patients can be seen from home in Nepal or from overseas. As an
-              NMC-licensed Specialist Psychiatrist, he provides
-              confidential, evidence-based mental health
-              care. Book an appointment online or call to schedule a visit.
+              for patients across Nepal and Nepalese communities abroad. Care is
+              confidential and evidence-based. Book an appointment online or
+              call to schedule a visit.
             </p>
 
             <p className="mt-6 text-lg text-gray-600 leading-8">

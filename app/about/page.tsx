@@ -181,7 +181,7 @@ export default function AboutPage() {
             <p className="leading-8 text-stone-600">
               Dr. Kharel sees patients in person at his clinic in Kalanki-14, Kathmandu, near Malpot Road and the
               Kalanki Bhatbhateni Supermarket, and by video consultation for patients elsewhere in Nepal and for
-              Nepalis living abroad. Consultations are in Nepali or English. He treats children, adolescents,
+              Nepalis living abroad. Consultations are in Nepali, English, Hindi or Bengali. He treats children, adolescents,
               adults and older adults.
             </p>
             <p className="leading-8 text-stone-600">

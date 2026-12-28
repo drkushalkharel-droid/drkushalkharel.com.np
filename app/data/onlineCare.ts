@@ -210,7 +210,7 @@ function buildAllAbroadFaqs(country?: string): OnlineFaq[] {
     },
     {
       question: "What language are the sessions in?",
-      answer: "Nepali or English, whichever you prefer. You can switch between the two during a session.",
+      answer: "Nepali, English, Hindi or Bengali, whichever you prefer. You can switch between them during a session.",
     },
     {
       question: "Can I have the consultation over WhatsApp video call instead of Google Meet?",

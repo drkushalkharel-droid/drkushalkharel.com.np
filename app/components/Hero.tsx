@@ -6,7 +6,7 @@ const facts = [
   { n: "MD", l: "Psychiatry" },
   { n: "Online", l: "Video consultation" },
   { n: "#27199", l: "NMC registered" },
-  { n: "5", l: "Languages" },
+  { n: "4", l: "Languages" },
 ];
 
 export default function Hero() {
@@ -30,9 +30,9 @@ export default function Hero() {
           </h2>
 
           <p id="hero-quick-answer" className="mt-4 max-w-[480px] text-base leading-7 text-[#5a635e]">
-            Dr. Kharel sees patients in person at <Link href="/psychiatrist-kalanki-nagarjun-kathmandu/" className="underline">Kalanki, Kathmandu</Link>, and
-            <Link href="/online-psychiatrist-nepal/" className="underline">online across Nepal and abroad</Link>, offering confidential assessment, psychotherapy, medication management, addiction
-            treatment and secure video consultation.
+            Psychiatric care for people of all ages with anxiety, depression, OCD, ADHD or addiction. Dr. Kharel sees
+            patients at <Link href="/psychiatrist-kalanki-nagarjun-kathmandu/" className="underline">Kalanki, Kathmandu</Link>, and{" "}
+            <Link href="/online-psychiatrist-nepal/" className="underline">online across Nepal and abroad</Link>.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-6">

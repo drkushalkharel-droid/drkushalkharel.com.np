@@ -16,7 +16,7 @@ export const seoMeta: Record<string, SeoEntry> = {
   "/": {
     title: "Psychiatrist in Kathmandu & Online | Dr. Kushal Kharel, MD",
     description:
-      "Consultant psychiatrist Dr. Kushal Kharel in Kalanki, Kathmandu. Anxiety, depression, OCD, ADHD and addiction care, in clinic or online, also for Nepalis abroad.",
+      "See a psychiatrist in Kathmandu or online. Dr. Kushal Kharel treats anxiety, depression, OCD, ADHD and addiction. Book by phone or WhatsApp.",
   },
   "/about/": {
     title: "About Dr. Kushal Kharel, Psychiatrist in Kathmandu",

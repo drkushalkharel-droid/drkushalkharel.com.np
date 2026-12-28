@@ -64,6 +64,7 @@ export function buildClinicJsonLd() {
     url: siteUrl,
     telephone: "+9779861800547",
     email: "drkushalkharel@gmail.com",
+    logo: `${siteUrl}/icon-512.png`,
     address,
     geo,
     hasMap,

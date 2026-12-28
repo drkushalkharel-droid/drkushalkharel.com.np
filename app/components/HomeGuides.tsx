@@ -19,6 +19,7 @@ export default function HomeGuides() {
     <section id="guides" className="bg-[#f5f4ef] py-14 md:py-16">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <h2 className="text-3xl font-bold text-stone-950 md:text-4xl">Helpful guides before you book</h2>
+        <p className="mt-4 leading-7 text-stone-700">These guides explain how to choose a psychiatrist and what to expect.</p>
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {guides.map((guide) => (
             <Link

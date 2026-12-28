@@ -110,6 +110,8 @@ export function buildOnlineServiceJsonLd(params: {
         availableLanguage: [
           { "@type": "Language", name: "Nepali" },
           { "@type": "Language", name: "English" },
+          { "@type": "Language", name: "Hindi" },
+          { "@type": "Language", name: "Bengali" },
         ],
       },
       {
@@ -119,6 +121,8 @@ export function buildOnlineServiceJsonLd(params: {
         availableLanguage: [
           { "@type": "Language", name: "Nepali" },
           { "@type": "Language", name: "English" },
+          { "@type": "Language", name: "Hindi" },
+          { "@type": "Language", name: "Bengali" },
         ],
       },
     ],

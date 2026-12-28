@@ -63,7 +63,9 @@ export default function OptimizedImage({ src, alt, width, height, fill, sizes, p
         sizes={slot}
         alt={alt}
         // Intrinsic size reserves space (no layout shift) even when CSS scales the image.
-        {...(fill ? {} : { width: width ?? entry.width, height: height ?? entry.height })}
+        // With `fill`, the inline 100% width and height override these.
+        width={width ?? entry.width}
+        height={height ?? entry.height}
         loading={loading ?? (priority ? "eager" : "lazy")}
         fetchPriority={priority ? "high" : undefined}
         decoding="async"

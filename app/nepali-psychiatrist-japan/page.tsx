@@ -203,7 +203,7 @@ export default function NepaliPsychiatristJapanPage() {
           <ul className="mt-8 grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-4">
             {[
               [Video, "Google Meet or WhatsApp video"],
-              [Languages, "Nepali, English, Hindi, Bangla"],
+              [Languages, "Nepali, English, Hindi, Bengali"],
               [Globe2, "Japan is 3 h 15 min ahead of Nepal"],
               [ShieldCheck, "Confidential, no contact with employer"],
             ].map(([Icon, text]) => {

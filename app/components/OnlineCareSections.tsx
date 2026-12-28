@@ -36,7 +36,7 @@ export function TreatedList() {
 export function OnlineFactsRow() {
   const facts = [
     { icon: Video, label: "Google Meet or WhatsApp video call" },
-    { icon: Languages, label: "Nepali or English" },
+    { icon: Languages, label: "Nepali, English, Hindi, Bengali" },
     { icon: Clock3, label: "Arranged around your time zone and work shift" },
     { icon: Zap, label: "Same-day consultation for urgent needs" },
     { icon: ShieldCheck, label: "Private and confidential" },

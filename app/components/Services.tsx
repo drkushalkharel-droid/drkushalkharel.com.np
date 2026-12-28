@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Brain, Building2, ClipboardCheck, HeartPulse, Laptop, Leaf, MessageSquareText, Pill, Users } from "lucide-react";
 
 export default function Services() {
@@ -5,54 +6,63 @@ export default function Services() {
     {
       icon: Brain,
       title: "General Adult Psychiatry",
+      href: "/conditions/",
       description:
         "Comprehensive psychiatric assessment, diagnosis and evidence-based treatment for adults experiencing mental health concerns.",
     },
     {
       icon: Users,
       title: "Child & Adolescent Mental Health",
+      href: "/child-adolescent-psychiatry/",
       description:
         "General psychiatric evaluation and treatment of ADHD, autism spectrum disorder, behavioural difficulties, emotional problems and developmental concerns.",
     },
     {
       icon: Pill,
       title: "Medication Management",
+      href: "/medications/",
       description:
         "Safe, individualized medication treatment with regular monitoring and long-term follow-up.",
     },
     {
       icon: MessageSquareText,
       title: "Psychotherapy & Counselling",
+      href: "/cbt-therapist-kathmandu/",
       description:
         "Supportive counselling, cognitive behavioural therapy (CBT)-based interventions, psychoeducation and family counselling.",
     },
     {
       icon: Leaf,
       title: "De-addiction Services",
+      href: "/addiction-treatment-kathmandu/",
       description:
         "Assessment and treatment of alcohol, nicotine and substance use disorders with relapse prevention strategies.",
     },
     {
       icon: Laptop,
       title: "Online Consultation",
+      href: "/online-psychiatrist-nepal/",
       description:
         "Secure telepsychiatry consultations for patients throughout Nepal and internationally.",
     },
     {
       icon: ClipboardCheck,
       title: "Mental Health Screening",
+      href: "/screening/",
       description:
         "Structured screening questionnaires and a psychiatric evaluation to spot a problem early.",
     },
     {
       icon: HeartPulse,
       title: "Geriatric Psychiatry",
+      href: "/knowledge/dementia/",
       description:
         "Assessment and management of dementia, memory disorders, depression and anxiety in older adults.",
     },
     {
       icon: Building2,
       title: "Corporate Mental Health Screening",
+      href: "/corporate-mental-health-partner-nepal/",
       description:
         "On-site mental health screening and stress management workshops for schools, offices, banks and corporate organizations to support employee and student wellbeing.",
     },
@@ -95,7 +105,9 @@ export default function Services() {
 
               <h3 className="text-xl font-bold text-sage-900">
 
-                {service.title}
+                <Link href={service.href} className="underline decoration-sage-300 underline-offset-4 hover:decoration-sage-700">
+                  {service.title}
+                </Link>
 
               </h3>
 
@@ -117,7 +129,7 @@ export default function Services() {
 
           <h3 className="text-3xl font-bold">Book a consultation</h3>
 
-          <p className="mt-4 text-lg text-sage-100 max-w-2xl mx-auto">In person at the Kalanki clinic or by video, in Nepali or English.</p>
+          <p className="mt-4 text-lg text-sage-100 max-w-2xl mx-auto">In person at the Kalanki clinic or by video, in Nepali, English, Hindi or Bengali.</p>
 
           <div className="flex flex-wrap justify-center gap-5 mt-10">
 

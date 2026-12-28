@@ -175,7 +175,7 @@ export default function OnlinePsychiatristNepalPage() {
             <li>Nepal Medical Council-registered Consultant Psychiatrist, MD Psychiatry (#27199), and certified CBT therapist.</li>
             <li>Listed among the <a href="https://psychiatrynepal.org.np/register-psychiatrist/" target="_blank" rel="noopener noreferrer" className="underline">registered psychiatrists on the Psychiatrists&apos; Association of Nepal website</a>.</li>
             <li>5.0 Google rating from {reviewStats.reviewCount} patient reviews, and Top Rated 2026 (#1 in Nagarjun, Kathmandu) on the independent Top-Rated.online directory. Neither is an official ranking.</li>
-            <li>Consultations in Nepali and English, by phone, WhatsApp or Google Meet, for people anywhere in Nepal and for Nepalis abroad.</li>
+            <li>Consultations in Nepali, English, Hindi and Bengali, by phone, WhatsApp or Google Meet, for people anywhere in Nepal and for Nepalis abroad.</li>
             <li>Online <Link href="/adhd-treatment-kathmandu/" className="underline">ADHD assessment</Link> and <Link href="/blog/online-addiction-treatment-consultation-abroad-nepal/" className="underline">addiction treatment from abroad</Link>, with a clinic in Kalanki, Kathmandu if you later want to be seen in person.</li>
           </ul>
         </Section>

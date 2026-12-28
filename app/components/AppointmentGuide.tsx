@@ -99,6 +99,9 @@ export default function AppointmentGuide() {
           <h2 className="mt-5 text-4xl font-bold leading-tight text-stone-950 md:text-5xl">
             How to book and prepare for your visit
           </h2>
+          <p className="mt-6 text-lg leading-8 text-stone-600">
+            Book online, by phone or on WhatsApp, for a clinic or video visit.
+          </p>
         </div>
 
         <div className="mt-10 grid gap-6 md:grid-cols-2 lg:gap-10">
