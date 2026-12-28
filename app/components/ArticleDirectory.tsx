@@ -13,7 +13,7 @@ export type DirectoryArticle = {
   isExternal?: boolean;
 };
 
-type Topic = { id: string; label: string };
+type Topic = { id: string; label: string; href?: string };
 
 // Titles that are mostly Devanagari are marked as Nepali for screen readers and search.
 const titleLang = (title: string) =>
@@ -57,8 +57,8 @@ export default function ArticleDirectory({ articles, topics }: { articles: Direc
         </div>
       </div>
 
-      <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="Topic">
-        {[{ id: "all", label: "All topics" }, ...topics].map((t) => (
+      <div className="mt-4 flex flex-wrap gap-2 empty:hidden" role="group" aria-label="Topic">
+        {topics.length > 1 && [{ id: "all", label: "All topics" }, ...topics].map((t) => (
           <button key={t.id} type="button" aria-pressed={topic === t.id} onClick={() => setTopic(t.id)} className={chip(topic === t.id)}>
             {t.label}
           </button>
@@ -75,6 +75,11 @@ export default function ArticleDirectory({ articles, topics }: { articles: Direc
         return (
           <section key={t.id} aria-labelledby={`topic-${t.id}`} className="mt-10">
             <h3 id={`topic-${t.id}`} className="border-b border-stone-200 pb-2 text-2xl font-bold text-stone-950">{t.label}</h3>
+            {t.href && (
+              <Link href={t.href} className="mt-2 inline-block text-sm font-semibold text-sage-700 underline">
+                About {t.label.toLowerCase().replace("ocd", "OCD")}
+              </Link>
+            )}
             <ul className="mt-4 grid gap-x-8 gap-y-3 md:grid-cols-2 lg:grid-cols-3">
               {items.map((a) => (
                 <li key={a.href}>

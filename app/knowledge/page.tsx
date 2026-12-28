@@ -1,16 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import {
-  internalArticles,
-  publishedArticles,
-  type ArticleLink,
-} from "../data/articles";
-import { docArticles } from "../data/docArticles";
+import { directoryArticles, knowledgeArticles as all } from "../data/knowledgeArticles";
 import { metaFor } from "../lib/seoText";
 import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
 import PageJsonLd from "../components/PageJsonLd";
 import ArticleDirectory from "../components/ArticleDirectory";
-import { knowledgeTopics, topicFor } from "../data/knowledgeTopics";
+import { knowledgeTopics } from "../data/knowledgeTopics";
+import { knowledgeTopicPages } from "../data/knowledgeTopicPages";
 
 const meta = metaFor("/knowledge/", { title: "Mental Health Articles & Patient Guides | Dr. Kushal Kharel", description: "Mental health articles and patient guides by Dr. Kushal Kharel on anxiety, depression, addiction, sleep, teen mental health and evidence-based psychiatric care in Nepal." });
 
@@ -58,32 +54,8 @@ const startHere = [
   "/knowledge/manasik-rog-ka-aushadhi-mith-ra-tathya-nepal/",
 ];
 
-const withSlash = (href: string) => (href.startsWith("http") || href.endsWith("/") ? href : `${href}/`);
-
 export default function KnowledgePage() {
-  const docArticleLinks: ArticleLink[] = docArticles.map((article) => ({
-    title: article.title,
-    description: article.description,
-    href: `/knowledge/${article.slug}`,
-    category: article.category,
-    language: article.language,
-  }));
-  // Some articles appear in more than one list; keep one of each, preferring the article's own data.
-  const all = Array.from(
-    new Map(
-      [...internalArticles, ...publishedArticles, ...docArticleLinks].map((a) => [withSlash(a.href), { ...a, href: withSlash(a.href) }]),
-    ).values(),
-  );
   const picks = startHere.flatMap((href) => all.filter((a) => a.href === href));
-  const directory = all.map((a) => ({
-    href: a.href,
-    title: a.title,
-    search: `${a.title} ${a.description} ${a.category}`.toLowerCase(),
-    category: a.category,
-    language: a.language,
-    topic: topicFor(a.href, a.category),
-    isExternal: a.isExternal,
-  }));
 
   return (
     <main className="min-h-screen bg-stone-50 text-stone-900">
@@ -147,7 +119,14 @@ export default function KnowledgePage() {
       <section aria-labelledby="all-articles" className="border-t border-stone-200 bg-white">
         <div className="mx-auto max-w-7xl px-6 py-14 lg:px-8">
           <h2 id="all-articles" className="mb-6 text-3xl font-bold">All articles</h2>
-          <ArticleDirectory articles={directory} topics={knowledgeTopics.map(({ id, label }) => ({ id, label }))} />
+          <ArticleDirectory
+            articles={directoryArticles}
+            topics={knowledgeTopics.map(({ id, label }) => ({
+              id,
+              label,
+              href: knowledgeTopicPages.some((page) => page.id === id) ? `/knowledge/topics/${id}/` : undefined,
+            }))}
+          />
         </div>
       </section>
     </main>

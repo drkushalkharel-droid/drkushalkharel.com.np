@@ -2,6 +2,7 @@ import { MetadataRoute } from "next";
 import { regions } from "./data/abroadRegions";
 import { conditions } from "./data/conditions";
 import { docArticles } from "./data/docArticles";
+import { knowledgeTopicPages } from "./data/knowledgeTopicPages";
 import { abroadGuides } from "./data/abroad";
 import { countryExtras } from "./data/countryPages";
 import { knowledgeDates } from "./data/knowledgeDates";
@@ -80,6 +81,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.9,
     },
+
+    ...knowledgeTopicPages.map((page) => ({
+      url: `${siteUrl}/knowledge/topics/${page.id}`,
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
 
     {
       url: `${siteUrl}/best-psychiatrist-nepal`,
