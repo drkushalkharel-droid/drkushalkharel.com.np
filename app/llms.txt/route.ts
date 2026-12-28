@@ -43,7 +43,7 @@ const body = `# Dr. Kushal Kharel
 - Psychiatrist near Kirtipur, Balkhu, Sitapaila, Swoyambhu, Kuleshwor, Kalimati and other west Kathmandu areas: https://drkushalkharel.com.np/psychiatrist-near/
 - How to reach the clinic in Kalanki: https://drkushalkharel.com.np/how-to-reach-dr-kharel-clinic/
 - Clinic: Kalanki-14, Near Malpot Road, near Kalanki Bhatbhateni Supermarket, Kathmandu 44600, Nepal
-- Hours: Sunday-Friday 8:00 AM-10:00 PM, Saturday 10:00 AM-4:00 PM (not an emergency/24-hour service)
+- Hours: Every day, 8:00 AM–10:00 PM (not an emergency/24-hour service)
 - Contact: +977 9861800547 (call/WhatsApp), drkushalkharel@gmail.com
 - Typical response time: ${responseTimeClaim}
 - Languages spoken: Nepali, English, Hindi, Bengali

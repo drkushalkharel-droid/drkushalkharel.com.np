@@ -48,7 +48,7 @@ export default function NepaliServicesPage() {
           <h1 className="text-3xl font-bold leading-tight text-stone-950 md:text-4xl">{title}</h1>
           <aside id="services-quick-answer" className="mt-5 rounded-lg border border-sage-200 bg-sage-50 p-5 leading-8 text-stone-800">
             <p className="text-sm font-bold text-sage-800">संक्षिप्तमा</p>
-            <p className="mt-1">डा. कुशल खरेल कलंकी, काठमाडौँका कन्सल्टेन्ट मनोचिकित्सक हुन्। क्लिनिकमा वा अनलाइन परामर्श लिन +977 9861800547 मा सम्पर्क गर्नुहोस्। आइतबार–शुक्रबार बिहान ८–राति १०, शनिबार बिहान १०–दिउँसो ४।</p>
+            <p className="mt-1">डा. कुशल खरेल कलंकी, काठमाडौँका कन्सल्टेन्ट मनोचिकित्सक हुन्। क्लिनिकमा वा अनलाइन परामर्श लिन +977 9861800547 मा सम्पर्क गर्नुहोस्। हरेक दिन बिहान ८–राति १०।</p>
           </aside>
           <p className="mt-3 text-sm text-stone-600"><Link href="/" lang="en" hrefLang="en" className="font-semibold text-sage-700 hover:underline">English site</Link></p>
         </div>

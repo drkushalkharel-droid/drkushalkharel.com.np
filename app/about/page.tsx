@@ -185,8 +185,7 @@ export default function AboutPage() {
               adults and older adults.
             </p>
             <p className="leading-8 text-stone-600">
-              The clinic is open Sunday to Friday from 8:00 AM to 10:00 PM and on Saturday from 10:00 AM to
-              4:00 PM. It is not an emergency or 24-hour service: if there is immediate risk of harm, go to the
+              The clinic is open every day from 8:00 AM to 10:00 PM. It is not an emergency or 24-hour service: if there is immediate risk of harm, go to the
               nearest hospital. See the{" "}
               <Link href="/psychiatry-clinic-kathmandu/" className="font-semibold text-sage-800 underline">
                 psychiatry clinic page

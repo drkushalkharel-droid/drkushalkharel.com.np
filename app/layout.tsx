@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 
   authors: [{ name: "Dr. Kushal Kharel" }],
 
-  applicationName: "Dr. Kushal Kharel Psychiatry",
+  applicationName: "Dr. Kushal Kharel Psychiatrist Clinic",
   creator: "Dr. Kushal Kharel",
   publisher: "Dr. Kushal Kharel",
   category: "healthcare",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     description:
       "Consultant Psychiatrist in Kalanki, Kathmandu. NMC-licensed, offering in-person and online psychiatric consultation. Call +977 9861800547",
     url: siteUrl,
-    siteName: "Dr. Kushal Kharel - Consultant Psychiatrist",
+    siteName: "Dr. Kushal Kharel Psychiatrist Clinic",
     images: [
       {
         url: doctorImage,

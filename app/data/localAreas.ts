@@ -14,7 +14,7 @@ export type LocalArea = {
 };
 
 export const clinicAddress = "Kalanki-14, Near Malpot Road, near Kalanki Bhatbhateni Supermarket, Kathmandu 44600, Nepal";
-export const clinicHours = "Sunday–Friday 8:00 AM–10:00 PM, Saturday 10:00 AM–4:00 PM";
+export const clinicHours = "Every day, 8:00 AM–10:00 PM";
 export const mapsUrl = "https://maps.app.goo.gl/2t5B2EqgDKYMRLE48";
 
 export const localAreas: LocalArea[] = [

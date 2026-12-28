@@ -51,7 +51,7 @@ export const paymentStatement =
   "By card, bank transfer, or by having a family member in Nepal pay locally on your behalf, whichever is easiest from your country. The clinic confirms the fee and the payment options when you book.";
 
 export const publishedClinicHours =
-  "Sunday–Friday, 8:00 AM–10:00 PM; Saturday, 10:00 AM–4:00 PM Nepal time";
+  "Every day, 8:00 AM–10:00 PM Nepal time";
 
 export const timeZoneBookingStatement =
   `To arrange an online session, send the clinic your country or city, time zone, rotating-shift details if relevant, and two or three preferred times in your own local time. The clinic converts those times to Nepal time and confirms a mutually workable available slot. Published hours are ${publishedClinicHours}; an appointment outside those hours must be confirmed individually and is not guaranteed.`;

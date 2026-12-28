@@ -50,7 +50,7 @@ export default function ContactPage() {
             </p>
             <p className="mt-3 flex items-center gap-2 text-stone-600">
               <Phone size={16} className="text-sage-700" aria-hidden="true" />
-              Sunday–Friday 8:00 AM–10:00 PM, Saturday 10:00 AM–4:00 PM
+              Every day, 8:00 AM–10:00 PM
             </p>
             <p className="mt-3 text-stone-600">
               <Link href="/how-to-reach-dr-kharel-clinic/" className="font-semibold text-sage-700 underline">How to reach the clinic</Link>

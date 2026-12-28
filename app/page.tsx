@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     description:
       "Consultant psychiatric care in Kathmandu and online for anxiety, depression, OCD, ADHD, addiction and more.",
     url: "/",
-    siteName: "Dr. Kushal Kharel - Consultant Psychiatrist",
+    siteName: "Dr. Kushal Kharel Psychiatrist Clinic",
     images: [
       {
         url: "/images/doctor.png",

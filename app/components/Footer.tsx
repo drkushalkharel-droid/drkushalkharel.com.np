@@ -538,7 +538,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-6 pt-8 pb-28 md:pb-8 flex flex-col md:flex-row justify-between items-center">
 
           <p className="text-gray-400 text-sm">
-            © 2026 Dr. Kushal Kharel. All Rights Reserved.
+            © 2026 Dr. Kushal Kharel Psychiatrist Clinic. All Rights Reserved.
           </p>
 
           <div className="flex flex-wrap gap-x-8 text-gray-300 text-sm mt-4 md:mt-0 md:pr-24 [&>a]:py-2.5">

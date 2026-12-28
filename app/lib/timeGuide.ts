@@ -4,7 +4,7 @@
 // changes are handled correctly) at build time; nothing here is hand-typed.
 //
 // Published clinic hours (Nepal time), from the site's llms.txt / contact info:
-//   Sunday-Friday 8:00 AM-10:00 PM, Saturday 10:00 AM-4:00 PM.
+//   Every day 8:00 AM-10:00 PM.
 // Update `isClinicOpen` if those hours change. Sessions arranged outside these
 // hours are possible only if the clinic agrees, so the guide says "ask" rather
 // than "unavailable".
@@ -38,8 +38,7 @@ export type ZoneGuide = {
   bestFit: string[];
 };
 
-function isClinicOpen(nepalWeekday: number, minuteOfDay: number): boolean {
-  if (nepalWeekday === 6) return minuteOfDay >= 10 * 60 && minuteOfDay < 16 * 60;
+function isClinicOpen(minuteOfDay: number): boolean {
   return minuteOfDay >= 8 * 60 && minuteOfDay < 22 * 60;
 }
 
@@ -160,7 +159,7 @@ function evaluateWindow(w: Window, season: "jan" | "jul", tz: string): { nepal: 
   for (let t = start; t < end; t += 5 * 60000) {
     const p = nepalParts(t);
     total += 5;
-    if (isClinicOpen(p.weekday, p.minute)) openMinutes += 5;
+    if (isClinicOpen(p.minute)) openMinutes += 5;
   }
   const status: SlotStatus = openMinutes === total ? "open" : openMinutes === 0 ? "closed" : "partial";
 

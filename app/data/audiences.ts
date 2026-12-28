@@ -1310,7 +1310,7 @@ export const audiencePages: AudiencePage[] = [
       "Alcohol, clonazepam, alprazolam, tramadol or other addiction, treated first as an outpatient",
     ],
     practicalNote:
-      "The clinic is at Kalanki-14, Near Malpot Road, near Kalanki Bhatbhateni Supermarket, Kathmandu 44600, with roadside parking available nearby. Hours are Sunday–Friday 8:00 AM–10:00 PM and Saturday 10:00 AM–4:00 PM. Call or WhatsApp +977 9861800547 to book.",
+      "The clinic is at Kalanki-14, Near Malpot Road, near Kalanki Bhatbhateni Supermarket, Kathmandu 44600, with roadside parking available nearby. Hours are every day, 8:00 AM–10:00 PM. Call or WhatsApp +977 9861800547 to book.",
     guideSections: [
       {
         heading: "Clinic location in Kalanki",
@@ -1354,7 +1354,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "What are the clinic hours?",
         answer:
-          "Sunday to Friday, 8:00 AM to 10:00 PM, and Saturday, 10:00 AM to 4:00 PM. It is an appointment-based outpatient clinic, not an emergency service, so call or WhatsApp +977 9861800547 first.",
+          "Every day, 8:00 AM to 10:00 PM. It is an appointment-based outpatient clinic, not an emergency service, so call or WhatsApp +977 9861800547 first.",
       },
       {
         question: "Is the clinic ranked first in Nagarjun?",
@@ -1399,7 +1399,7 @@ export const audiencePages: AudiencePage[] = [
       "Choosing between an in-person visit and online consultation",
     ],
     practicalNote:
-      "The clinic is at Kalanki-14, Near Malpot Road, near Kalanki Bhatbhateni Supermarket, Kathmandu 44600, with roadside parking available nearby. Hours are Sunday–Friday 8:00 AM–10:00 PM and Saturday 10:00 AM–4:00 PM. Call or WhatsApp +977 9861800547 to book; for a psychiatric or medical emergency, go to the nearest hospital emergency department rather than waiting for a clinic appointment.",
+      "The clinic is at Kalanki-14, Near Malpot Road, near Kalanki Bhatbhateni Supermarket, Kathmandu 44600, with roadside parking available nearby. Hours are every day, 8:00 AM–10:00 PM. Call or WhatsApp +977 9861800547 to book; for a psychiatric or medical emergency, go to the nearest hospital emergency department rather than waiting for a clinic appointment.",
     guideSections: [
       {
         heading: "Clinic location",
@@ -1424,7 +1424,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "What are the clinic's opening hours?",
         answer:
-          "Sunday to Friday, 8:00 AM to 10:00 PM, and Saturday, 10:00 AM to 4:00 PM. The clinic is not a 24-hour or emergency service.",
+          "Every day, 8:00 AM to 10:00 PM. The clinic is not a 24-hour or emergency service.",
       },
       {
         question: "Is this a hospital or an outpatient clinic?",

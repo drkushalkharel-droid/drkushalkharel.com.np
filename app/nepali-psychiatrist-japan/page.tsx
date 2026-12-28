@@ -58,7 +58,7 @@ const faqs = [
   {
     question: "What time can I book from Japan?",
     answer:
-      "Japan is 3 hours 15 minutes ahead of Nepal all year. The published clinic hours are Sunday to Friday 8:00 AM to 10:00 PM and Saturday 10:00 AM to 4:00 PM Nepal time, which is about 11:15 AM to 1:15 AM Japan time Sunday to Friday and 1:15 PM to 7:15 PM Japan time on Saturday. After-work sessions at 6 to 9 PM Japan time fall in the Nepal afternoon. Availability is confirmed individually.",
+      "Japan is 3 hours 15 minutes ahead of Nepal all year. The published clinic hours are every day, 8:00 AM to 10:00 PM Nepal time, which is about 11:15 AM to 1:15 AM Japan time. After-work sessions at 6 to 9 PM Japan time fall in the Nepal afternoon. Availability is confirmed individually.",
   },
   {
     question: "I am an international student working part-time. Can I book?",
@@ -319,8 +319,8 @@ export default function NepaliPsychiatristJapanPage() {
           <h3 className="mt-12 text-2xl">Japan time and Nepal time</h3>
           <p className="mt-3 max-w-3xl leading-8 text-[#3d4743]">
             Japan (JST) is 3 hours 15 minutes ahead of Nepal all year, because neither
-            country uses daylight saving time. Published clinic hours are Sunday to Friday 8:00 AM to 10:00 PM and Saturday 10:00 AM to 4:00 PM Nepal time,
-            which is roughly <strong>11:15 AM to 1:15 AM Japan time</strong> (Sunday to Friday) and <strong>1:15 PM to 7:15 PM Japan time</strong> (Saturday).
+            country uses daylight saving time. Published clinic hours are every day, 8:00 AM to 10:00 PM Nepal time,
+            which is roughly <strong>11:15 AM to 1:15 AM Japan time</strong>.
           </p>
           <div className="mt-6 overflow-x-auto border border-[#d6d8d2] bg-white">
             <table className="w-full min-w-[520px] text-left text-sm">
@@ -494,8 +494,8 @@ export default function NepaliPsychiatristJapanPage() {
           काठमाडौँका कन्सल्टेन्ट मनोचिकित्सक डा. कुशल खरेल (NMC दर्ता नं. २७१९९) सँग Google Meet वा WhatsApp भिडियोमार्फत नेपाली वा अंग्रेजी भाषामा परामर्श लिन सकिन्छ।
         </p>
         <p className="mt-4 max-w-3xl leading-8 text-[#3d4743]">
-          जापानको समय नेपालभन्दा ३ घण्टा १५ मिनेट अगाडि छ। नेपालको क्लिनिक समय आइतबारदेखि शुक्रबार बिहान ८ देखि राति १० बजेसम्म र शनिबार बिहान १० देखि दिउँसो ४ बजेसम्म हो;
-          जापानको समयमा यो करिब बिहान ११:१५ देखि राति १:१५ (शनिबार दिउँसो १:१५ देखि बेलुका ७:१५) बराबर हुन्छ। काम र पढाइपछि बेलुकीको समय प्रायः मिल्छ।
+          जापानको समय नेपालभन्दा ३ घण्टा १५ मिनेट अगाडि छ। नेपालको क्लिनिक समय हरेक दिन बिहान ८ देखि राति १० बजेसम्म हो;
+          जापानको समयमा यो करिब बिहान ११:१५ देखि राति १:१५ बराबर हुन्छ। काम र पढाइपछि बेलुकीको समय प्रायः मिल्छ।
         </p>
         <p className="mt-4 max-w-3xl leading-8 text-[#3d4743]">
           औषधि चाहिने अवस्थामा नेपालको प्रिस्क्रिप्सन जापानका फार्मेसीमा चल्दैन, र जापानमा औषधि जापानको लाइसेन्स भएका डाक्टरले मात्र लेख्न सक्छन्। यसबारे परामर्शमा इमानदार रूपमा छलफल गरिन्छ।
@@ -515,7 +515,7 @@ export default function NepaliPsychiatristJapanPage() {
             Google Meet または WhatsApp のビデオ通話でオンライン相談を行っています。ネパール語と英語で相談でき、不安、うつ、不眠、パニック発作、強迫症、ストレスなどに対応します。
           </p>
           <p className="mt-4 max-w-3xl leading-8 text-[#3d4743]">
-            診療時間(ネパール時間)は日曜〜金曜 8:00〜22:00、土曜 10:00〜16:00 で、日本時間では日曜〜金曜 約11:15〜翌1:15、土曜 約13:15〜19:15 にあたります。
+            診療時間(ネパール時間)は毎日 8:00〜22:00 で、日本時間では毎日 約11:15〜翌1:15 にあたります。
             日本語学校・大学・企業の担当者の方が、ネパール語で相談できる窓口をお探しの学生・従業員を案内する場合にもご利用いただけます。
           </p>
           <p className="mt-4 max-w-3xl leading-8 text-[#3d4743]">

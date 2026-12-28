@@ -6,8 +6,8 @@ import { MessageCircle } from "lucide-react";
 // Japan is UTC+9 and Nepal UTC+5:45, neither with daylight saving, so the gap is always 195 minutes.
 const GAP = 195;
 const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
-// Published clinic hours in Nepal time, in minutes from midnight: Sunday to Friday 8:00 to 22:00, Saturday 10:00 to 16:00.
-const hoursFor = (day: number): [number, number] => (day === 6 ? [600, 960] : [480, 1320]);
+// Published clinic hours in Nepal time, in minutes from midnight: every day 8:00 to 22:00.
+const [OPEN, CLOSE] = [480, 1320];
 
 const fmt = (mins: number) => {
   const h24 = Math.floor(mins / 60) % 24;
@@ -32,8 +32,7 @@ export default function JapanTimeFinder() {
     nepal += 1440;
     nepalDay = (day + 6) % 7;
   }
-  const [open, close] = hoursFor(nepalDay);
-  const inside = nepal >= open && nepal < close;
+  const inside = nepal >= OPEN && nepal < CLOSE;
   const jp = `${DAYS[day]} ${fmt(time)} Japan time`;
   const np = `${DAYS[nepalDay]} ${fmt(nepal)} Nepal time`;
   const msg = `Hello Dr. Kharel, I live in Japan and would like to book an online consultation. A time that suits me is ${jp} (${np}).`;

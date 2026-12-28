@@ -195,8 +195,7 @@ export default function RegionHubPage({ region }: { region: Region }) {
         <h2 className="text-3xl font-bold text-stone-950">Session times for Nepalis in {region.shortName}</h2>
         <p className="mt-4 max-w-3xl leading-8 text-stone-600">
           Sessions are booked at a time that suits your time zone. The table shows each country&apos;s time
-          difference and which of your everyday windows fit the clinic&apos;s published hours (Sunday to Friday
-          8 AM to 10 PM, Saturday 10 AM to 4 PM, Nepal time). If none of the easy windows suits you, message anyway:
+          difference and which of your everyday windows fit the clinic&apos;s published hours (every day, 8 AM to 10 PM, Nepal time). If none of the easy windows suits you, message anyway:
           what can be arranged is worked out with you directly.
         </p>
         <div className="mt-8 overflow-x-auto rounded-lg border border-stone-200 bg-white shadow-sm">

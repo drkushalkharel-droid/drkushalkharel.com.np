@@ -42,11 +42,10 @@ const concerns = [
 
 const languages = ["Nepali", "English", "Hindi", "Bengali"];
 
-// Clinic hours (Nepal time): Sunday–Friday 8:00–22:00, Saturday 10:00–16:00.
-const hoursFor = (day: number) => (day === 6 ? { start: 10, end: 16 } : { start: 8, end: 22 });
-
-const slotsFor = (day: number) => {
-  const { start, end } = hoursFor(day);
+// Clinic hours (Nepal time): every day 8:00–22:00.
+const slotsFor = () => {
+  const start = 8;
+  const end = 22;
   const out: string[] = [];
   for (let h = start; h < end; h++) {
     out.push(`${h}:00`, `${h}:30`);
@@ -92,7 +91,7 @@ export default function BookingForm() {
   }, []);
 
   const chosenDate = dateIdx === null ? null : days[dateIdx];
-  const slots = chosenDate ? slotsFor(chosenDate.getDay()) : [];
+  const slots = chosenDate ? slotsFor() : [];
   const visitInfo = visitTypes.find((v) => v.id === visit);
 
   const detailsValid = name.trim().length > 1 && phone.replace(/\D/g, "").length >= 7 && concern !== "";
@@ -167,7 +166,7 @@ export default function BookingForm() {
         {step === 1 && (
           <div>
             <h2 className="text-3xl font-medium text-[#1f2927]" style={{ fontFamily: "var(--font-serif-site), Georgia, serif" }}>Pick a day and time</h2>
-            <p className="mt-2 text-sm text-stone-600">Times are in Nepal time (NPT, UTC+5:45). Clinic hours: Sunday–Friday 8 AM–10 PM, Saturday 10 AM–4 PM. This is a request; the clinic confirms on WhatsApp.</p>
+            <p className="mt-2 text-sm text-stone-600">Times are in Nepal time (NPT, UTC+5:45). Clinic hours: every day, 8 AM–10 PM. This is a request; the clinic confirms on WhatsApp.</p>
             <div className="mt-6 flex gap-3 overflow-x-auto pb-3" role="radiogroup" aria-label="Preferred date">
               {days.map((d, i) => {
                 const l = dayLabel(d);

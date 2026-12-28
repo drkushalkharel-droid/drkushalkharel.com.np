@@ -58,7 +58,7 @@ export function buildClinicJsonLd() {
   return {
     "@type": ["MedicalBusiness", "MedicalClinic"],
     "@id": ids.clinic,
-    name: "Dr. Kushal Kharel Psychiatrist",
+    name: "Dr. Kushal Kharel Psychiatrist Clinic",
     alternateName: "Dr. Kushal Kharel - Consultant Psychiatrist",
     description: doctorDescription,
     url: siteUrl,
@@ -122,15 +122,9 @@ export function buildClinicJsonLd() {
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        dayOfWeek: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
         opens: "08:00",
         closes: "22:00",
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: "Saturday",
-        opens: "10:00",
-        closes: "16:00",
       },
     ],
     contactPoint: {
@@ -248,7 +242,7 @@ export function buildWebSiteJsonLd() {
   return {
     "@type": "WebSite",
     "@id": ids.website,
-    name: "Dr. Kushal Kharel Psychiatry",
+    name: "Dr. Kushal Kharel Psychiatrist Clinic",
     alternateName: "Dr. Kushal Kharel",
     url: siteUrl,
     inLanguage: ["en", "ne"],
