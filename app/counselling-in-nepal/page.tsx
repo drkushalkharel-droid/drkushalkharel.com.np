@@ -167,7 +167,7 @@ const faqs = [
   {
     question: "How many sessions are required?",
     answer:
-      "This varies by person and concern, some people benefit from just a few sessions of support during a stressful period, while others with a diagnosed condition may need a longer, structured course of treatment.",
+      "This varies by person and concern. Some people benefit from just a few sessions of support during a stressful period, while others with a diagnosed condition may need a longer, structured course of treatment.",
   },
   {
     question: "Can counselling be done online?",

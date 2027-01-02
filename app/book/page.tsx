@@ -30,7 +30,7 @@ const marquee = ["In-person in Kathmandu", "Online video worldwide", "Nepali · 
 const stats = [
   { n: "2 min", l: "to send a request" },
   { n: "14 days", l: "of times to choose" },
-  { n: "5", l: "languages" },
+  { n: "4", l: "languages" },
   { n: "NMC", l: "registered #27199" },
 ];
 

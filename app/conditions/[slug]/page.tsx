@@ -382,7 +382,7 @@ export default async function ConditionPage({
               <p className="mt-3 text-stone-700">
                 Dr. Kushal Kharel, MD Psychiatry (Nepal Medical Council No. 27199), assesses and
                 treats {shortName} at the clinic in Kalanki, Kathmandu, near Kalanki Bhatbhateni.
-                Online video consultation in Nepali or English is available for people elsewhere in
+                Online video consultation in Nepali, English, Hindi or Bengali is available for people elsewhere in
                 Nepal and for Nepalis living abroad.
               </p>
               <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 font-semibold text-sage-700">

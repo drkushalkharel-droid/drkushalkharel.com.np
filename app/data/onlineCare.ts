@@ -21,7 +21,7 @@ export const onlinePatientReachStatement =
 
 // One-line statement reused as the lead sentence wherever the service is described.
 export const googleMeetStatement =
-  `${onlineTreatmentStatement} He offers online psychiatric assessment and follow-up through Google Meet or WhatsApp video call, in Nepali or English, for Nepalis abroad and patients across Nepal, at a time arranged around your time zone and work shift. ${onlinePatientReachStatement}`;
+  `${onlineTreatmentStatement} He offers online psychiatric assessment and follow-up through Google Meet or WhatsApp video call, in Nepali, English, Hindi or Bengali, for Nepalis abroad and patients across Nepal, at a time arranged around your time zone and work shift. ${onlinePatientReachStatement}`;
 
 // Plain-language list of what is treated, worded the way people search for it
 // (constant worry, repetitive thoughts, sleep problems). Shown in the intro of

@@ -18,7 +18,7 @@ const phone = "+977 9861800547";
 const meta = metaFor(path, {
   title: "Nepali Psychiatrist in Japan, Online in Nepali",
   description:
-    "Online psychiatrist for Nepalis in Japan: students, workers and families. Consult in Nepali or English by video, at a time that suits Japan time. Book online.",
+    "Online psychiatrist for Nepalis in Japan: students, workers and families. Consult in Nepali, English, Hindi or Bengali by video, at a time that suits Japan time. Book online.",
 });
 
 export const metadata: Metadata = {
@@ -53,7 +53,7 @@ const faqs = [
   {
     question: "Is there a Nepali psychiatrist I can see from Japan?",
     answer:
-      "Yes. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu (registration #27199), sees patients living in Japan by online video consultation, in Nepali or English. You do not need to travel to Nepal.",
+      "Yes. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu (registration #27199), sees patients living in Japan by online video consultation, in Nepali, English, Hindi or Bengali. You do not need to travel to Nepal.",
   },
   {
     question: "What time can I book from Japan?",
@@ -156,7 +156,7 @@ export default function NepaliPsychiatristJapanPage() {
   const serviceJsonLd = buildOnlineServiceJsonLd({
     id: `${url}#service`,
     name: "Online psychiatrist for Nepalis in Japan",
-    description: "Online video consultation in Nepali or English with a Kathmandu-based Consultant Psychiatrist for Nepalis living in Japan.",
+    description: "Online video consultation in Nepali, English, Hindi or Bengali with a Kathmandu-based Consultant Psychiatrist for Nepalis living in Japan.",
     url,
     audienceType: "Nepalis living in Japan",
     areaServed: ["Japan"],
@@ -180,7 +180,7 @@ export default function NepaliPsychiatristJapanPage() {
           </h1>
           <p id="japan-quick-answer" className="mt-6 max-w-3xl text-lg leading-8 text-sage-100">
             Nepalis living in Japan can see Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, by online video
-            consultation in Nepali or English, at a time that suits Japan time. Students, part-time and shift workers, skilled workers and families use it for
+            consultation in Nepali, English, Hindi or Bengali, at a time that suits Japan time. Students, part-time and shift workers, skilled workers and families use it for
             anxiety, panic attacks, depression, sleep problems, OCD, overthinking, stress and adjustment difficulties.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
@@ -306,7 +306,7 @@ export default function NepaliPsychiatristJapanPage() {
               ["Send your times", "Book on the website or WhatsApp the clinic two or three times that suit you in Japan time."],
               ["Clinic confirms", "The clinic converts the time to Nepal time, checks the schedule and confirms. Fee and payment are explained then."],
               ["Join by video", "Open the Google Meet or WhatsApp video link on your phone or laptop from a quiet, private spot."],
-              ["Plan and follow-up", "Dr. Kharel explains the assessment, options and next steps in plain Nepali or English, with follow-up as needed."],
+              ["Plan and follow-up", "Dr. Kharel explains the assessment, options and next steps in plain Nepali, English, Hindi or Bengali, with follow-up as needed."],
             ].map(([title, text], i) => (
               <li key={title} className="bg-white p-6">
                 <span className="flex h-9 w-9 items-center justify-center rounded-full bg-clay-700 font-bold text-white">{i + 1}</span>
@@ -370,7 +370,7 @@ export default function NepaliPsychiatristJapanPage() {
           <article className="border border-[#d6d8d2] bg-white p-6">
             <h3 className="text-xl">What the first session is for</h3>
             <p className="mt-3 leading-7 text-[#3d4743]">
-              To listen, understand what is happening and explain it in plain Nepali or English. You will leave with a clear picture of what may be going on, options for
+              To listen, understand what is happening and explain it in plain Nepali, English, Hindi or Bengali. You will leave with a clear picture of what may be going on, options for
               what could help, and an idea of what local care in Japan to arrange, if any. You never have to share more than you want to.
             </p>
           </article>
@@ -491,7 +491,7 @@ export default function NepaliPsychiatristJapanPage() {
         <h2 className="text-3xl md:text-4xl">जापानमा बस्ने नेपालीका लागि नेपाली मनोचिकित्सक</h2>
         <p className="mt-5 max-w-3xl leading-8 text-[#3d4743]">
           जापानमा पढ्दै वा काम गर्दै हुनुहुन्छ भने चिन्ता, डर, पैनिक, डिप्रेसन, निद्रा नलाग्ने समस्या, OCD वा धेरै सोच्ने बानीका लागि नेपाल फर्कनु पर्दैन।
-          काठमाडौँका कन्सल्टेन्ट मनोचिकित्सक डा. कुशल खरेल (NMC दर्ता नं. २७१९९) सँग Google Meet वा WhatsApp भिडियोमार्फत नेपाली वा अंग्रेजी भाषामा परामर्श लिन सकिन्छ।
+          काठमाडौँका कन्सल्टेन्ट मनोचिकित्सक डा. कुशल खरेल (NMC दर्ता नं. २७१९९) सँग Google Meet वा WhatsApp भिडियोमार्फत नेपाली, अंग्रेजी, हिन्दी वा बंगाली भाषामा परामर्श लिन सकिन्छ।
         </p>
         <p className="mt-4 max-w-3xl leading-8 text-[#3d4743]">
           जापानको समय नेपालभन्दा ३ घण्टा १५ मिनेट अगाडि छ। नेपालको क्लिनिक समय हरेक दिन बिहान ८ देखि राति १० बजेसम्म हो;

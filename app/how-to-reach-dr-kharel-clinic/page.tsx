@@ -13,7 +13,7 @@ const faqs = [
   { question: "Where is Dr. Kushal Kharel's clinic?", answer: `${clinicAddress}.` },
   { question: "What are the clinic hours?", answer: `${clinicHours}. It is not a 24-hour or emergency service.` },
   { question: "Is there parking near the clinic?", answer: "Roadside parking is available nearby." },
-  { question: "What if I cannot travel to Kalanki?", answer: "Use online consultation by Google Meet or WhatsApp video, in Nepali or English." },
+  { question: "What if I cannot travel to Kalanki?", answer: "Use online consultation by Google Meet or WhatsApp video, in Nepali, English, Hindi or Bengali." },
   { question: "Who do I call if I get lost?", answer: "Call or WhatsApp +977 9861800547 and the clinic will guide you." },
 ];
 

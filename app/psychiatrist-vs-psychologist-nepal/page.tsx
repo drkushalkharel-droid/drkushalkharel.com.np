@@ -92,7 +92,7 @@ export default function Page() {
         <section className="space-y-3 leading-8 text-stone-700">
           <h2 className="text-2xl font-bold text-stone-900">Seeing Dr. Kushal Kharel</h2>
           <p>
-            Dr. Kushal Kharel is a consultant psychiatrist (MD Psychiatry, Nepal Medical Council No. 27199) and a certified CBT therapist. He sees patients at the clinic in Kalanki, Kathmandu, and by video in Nepali or English. See <Link href="/psychiatrist-and-therapist-kathmandu/" className="underline underline-offset-4">psychiatrist and therapist in Kathmandu</Link>, <Link href="/appointment/" className="underline underline-offset-4">how to book</Link> and <Link href="/blog/first-psychiatric-appointment-what-to-expect-nepal/" className="underline underline-offset-4">what to expect at a first appointment</Link>.
+            Dr. Kushal Kharel is a consultant psychiatrist (MD Psychiatry, Nepal Medical Council No. 27199) and a certified CBT therapist. He sees patients at the clinic in Kalanki, Kathmandu, and by video in Nepali, English, Hindi or Bengali. See <Link href="/psychiatrist-and-therapist-kathmandu/" className="underline underline-offset-4">psychiatrist and therapist in Kathmandu</Link>, <Link href="/appointment/" className="underline underline-offset-4">how to book</Link> and <Link href="/blog/first-psychiatric-appointment-what-to-expect-nepal/" className="underline underline-offset-4">what to expect at a first appointment</Link>.
           </p>
         </section>
 

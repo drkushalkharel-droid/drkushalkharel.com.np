@@ -53,7 +53,7 @@ export function areaFaqs(a: LocalArea): { question: string; answer: string }[] {
     },
     {
       question: `Can I have a consultation from ${a.name} without travelling?`,
-      answer: `Yes. Online consultation by Google Meet or WhatsApp video is available in Nepali or English, so you can see Dr. Kharel from home. Many people start online and visit the clinic later, or the other way round.`,
+      answer: `Yes. Online consultation by Google Meet or WhatsApp video is available in Nepali, English, Hindi or Bengali, so you can see Dr. Kharel from home. Many people start online and visit the clinic later, or the other way round.`,
     },
   ];
 }

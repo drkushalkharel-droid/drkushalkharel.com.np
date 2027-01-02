@@ -28,9 +28,9 @@ function seoFor(slug: string) {
   const place = withArticle(guide.country);
   const title = fitTitle(`Nepali Psychiatrist in ${guide.country}, Online`, `Nepali Psychiatrist in ${guide.country}`);
   const description = pickDescription([
-    `Online psychiatrist for Nepalis in ${place}: workers, students and families. Consult in Nepali or English by video at a time that suits you. Book online.`,
-    `Nepali psychiatrist online for Nepalis in ${place}. Video consultation in Nepali or English, arranged around your time zone and shifts. Book online.`,
-    `Nepali psychiatrist for Nepalis in ${place}: video consultation in Nepali or English at a time that suits you. Book online.`,
+    `Online psychiatrist for Nepalis in ${place}: workers, students and families. Consult in Nepali, English, Hindi or Bengali by video at a time that suits you. Book online.`,
+    `Nepali psychiatrist online for Nepalis in ${place}. Video consultation in Nepali, English, Hindi or Bengali, arranged around your time zone and shifts. Book online.`,
+    `Nepali psychiatrist for Nepalis in ${place}: video consultation in Nepali, English, Hindi or Bengali at a time that suits you. Book online.`,
   ]);
   return { guide, place, title, description, path: `/nepali-psychiatrist/${slug}/` };
 }
@@ -115,7 +115,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
   const serviceJsonLd = buildOnlineServiceJsonLd({
     id: `${url}#service`,
     name: `Online psychiatrist for Nepalis in ${guide.country}`,
-    description: `Online video consultation in Nepali or English with a Kathmandu-based Consultant Psychiatrist for Nepalis living in ${place}.`,
+    description: `Online video consultation in Nepali, English, Hindi or Bengali with a Kathmandu-based Consultant Psychiatrist for Nepalis living in ${place}.`,
     url,
     audienceType: `Nepalis living in ${place}`,
     areaServed: [guide.country],
@@ -141,7 +141,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
           </h1>
           <p id="country-quick-answer" className="mt-6 max-w-3xl text-lg leading-8 text-sage-100">
             Nepalis living in {place} can see Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist in Kathmandu, by online video
-            consultation in Nepali or English, at a time that suits your local time zone and work or study schedule. People use it for anxiety, panic attacks,
+            consultation in Nepali, English, Hindi or Bengali, at a time that suits your local time zone and work or study schedule. People use it for anxiety, panic attacks,
             depression, sleep problems, OCD, overthinking, stress, and adjustment difficulties after moving abroad. Sessions are confidential, including from employers.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
@@ -196,7 +196,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
           <h2 className="text-3xl md:text-4xl">How an online session works from {place}</h2>
           <p className="mt-5 max-w-3xl leading-8 text-[#3d4743]">
             Book on the website or WhatsApp the clinic two or three times that suit you in your local time. The clinic converts them to Nepal time and
-            confirms, then sends a Google Meet or WhatsApp video link. Dr. Kharel explains the assessment and next steps in Nepali or English.
+            confirms, then sends a Google Meet or WhatsApp video link. Dr. Kharel explains the assessment and next steps in Nepali, English, Hindi or Bengali.
           </p>
 
           <h3 className="mt-12 text-2xl">{guide.country} time and Nepal time</h3>
@@ -324,7 +324,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
 
       <NepaliBlock
         heading={`${meta.nepaliName}मा बस्ने नेपालीका लागि नेपाली मनोचिकित्सक`}
-        text={`${meta.nepaliName}मा पढ्दै वा काम गर्दै हुनुहुन्छ भने चिन्ता, डर, पैनिक, डिप्रेसन, निद्रा नलाग्ने समस्या, OCD वा धेरै सोच्ने बानीका लागि नेपाल फर्कनु पर्दैन। काठमाडौँका कन्सल्टेन्ट मनोचिकित्सक डा. कुशल खरेल (NMC दर्ता नं. २७१९९) सँग Google Meet वा WhatsApp भिडियोमार्फत नेपाली वा अंग्रेजी भाषामा परामर्श लिन सकिन्छ। आफ्नो काम वा पढाइको समयअनुसार समय मिलाइन्छ, र परामर्श गोप्य हुन्छ। नेपालको प्रिस्क्रिप्सन विदेशका फार्मेसीमा चल्छ भन्ने ग्यारेन्टी हुँदैन, त्यसैले तपाईंको देशको नियमअनुसार औषधि पार्सल/कुरियरबाट पठाउने व्यवस्था मिलाइन्छ, र आवश्यक परे तपाईंको GP वा स्थानीय मनोचिकित्सकसँग समन्वय गरी विस्तृत मनोचिकित्सकीय मूल्याङ्कन लेखिन्छ। परामर्शअघि १५ मिनेटको निःशुल्क ब्रिफिङ कल पनि मिलाइन्छ; आवश्यक परे नेपाल र विदेशमा रहेका परिवारसँग पनि समन्वय गरिन्छ। आपत्कालीन अवस्थामा स्थानीय आपत्कालीन नम्बरमा फोन गर्नुहोस् वा नजिकको अस्पताल जानुहोस्। समय मिलाउन +977 9861800547 मा WhatsApp गर्नुहोस्।`}
+        text={`${meta.nepaliName}मा पढ्दै वा काम गर्दै हुनुहुन्छ भने चिन्ता, डर, पैनिक, डिप्रेसन, निद्रा नलाग्ने समस्या, OCD वा धेरै सोच्ने बानीका लागि नेपाल फर्कनु पर्दैन। काठमाडौँका कन्सल्टेन्ट मनोचिकित्सक डा. कुशल खरेल (NMC दर्ता नं. २७१९९) सँग Google Meet वा WhatsApp भिडियोमार्फत नेपाली, अंग्रेजी, हिन्दी वा बंगाली भाषामा परामर्श लिन सकिन्छ। आफ्नो काम वा पढाइको समयअनुसार समय मिलाइन्छ, र परामर्श गोप्य हुन्छ। नेपालको प्रिस्क्रिप्सन विदेशका फार्मेसीमा चल्छ भन्ने ग्यारेन्टी हुँदैन, त्यसैले तपाईंको देशको नियमअनुसार औषधि पार्सल/कुरियरबाट पठाउने व्यवस्था मिलाइन्छ, र आवश्यक परे तपाईंको GP वा स्थानीय मनोचिकित्सकसँग समन्वय गरी विस्तृत मनोचिकित्सकीय मूल्याङ्कन लेखिन्छ। परामर्शअघि १५ मिनेटको निःशुल्क ब्रिफिङ कल पनि मिलाइन्छ; आवश्यक परे नेपाल र विदेशमा रहेका परिवारसँग पनि समन्वय गरिन्छ। आपत्कालीन अवस्थामा स्थानीय आपत्कालीन नम्बरमा फोन गर्नुहोस् वा नजिकको अस्पताल जानुहोस्। समय मिलाउन +977 9861800547 मा WhatsApp गर्नुहोस्।`}
       />
 
       <CareCoordination compact place={place} className="mx-auto max-w-5xl px-6 py-14" />

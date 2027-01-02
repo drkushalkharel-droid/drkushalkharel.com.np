@@ -58,7 +58,7 @@ const faqs = [
   {
     question: "My relative lives abroad, can Dr. Kushal Kharel actually help them from Nepal?",
     answer:
-      "It depends on what's needed. An initial online consultation in Nepali or English can be genuinely useful for psychoeducation, an initial assessment, and helping your relative and family understand what's going on and what to do next, especially when a shared language and cultural context makes it easier to open up. For ongoing prescribing, monitoring or urgent care, your relative may need a locally licensed clinician in their own country; Dr. Kharel will discuss this honestly rather than promising more than is safe or appropriate across borders.",
+      "It depends on what's needed. An initial online consultation in Nepali, English, Hindi or Bengali can be genuinely useful for psychoeducation, an initial assessment, and helping your relative and family understand what's going on and what to do next, especially when a shared language and cultural context makes it easier to open up. For ongoing prescribing, monitoring or urgent care, your relative may need a locally licensed clinician in their own country; Dr. Kharel will discuss this honestly rather than promising more than is safe or appropriate across borders.",
   },
   {
     question: "Can I contact the clinic myself before my relative is willing to talk to anyone?",
@@ -284,7 +284,7 @@ export default function HelpRelativeAbroadPage() {
               <Link href="/nepalese-abroad/" className="font-semibold text-sage-700 underline">
                 online consultation
               </Link>{" "}
-              with Dr. Kharel, in Nepali or English, can be a genuinely
+              with Dr. Kharel, in Nepali, English, Hindi or Bengali, can be a genuinely
               useful first step for psychoeducation and initial assessment.
               Depending on what's needed, ongoing prescribing, monitoring or
               urgent care may require a locally licensed clinician in your

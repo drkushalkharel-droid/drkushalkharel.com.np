@@ -19,7 +19,7 @@ export default function PatientWords() {
           </li>
         ))}
       </ul>
-      <p className="mt-6 leading-7 text-stone-700">You do not need the right words. Start with whatever you are feeling, in Nepali or English.</p>
+      <p className="mt-6 leading-7 text-stone-700">You do not need the right words. Start with whatever you are feeling, in Nepali, English, Hindi or Bengali.</p>
       <div className="mt-6 rounded-lg border border-amber-300 bg-amber-50 p-5 leading-7 text-stone-800">
         <p>
           <strong>Thinking of suicide? Do not wait for an appointment.</strong> Call the national helpline{" "}

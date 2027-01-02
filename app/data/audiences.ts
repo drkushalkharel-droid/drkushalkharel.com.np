@@ -237,7 +237,7 @@ export const audiencePages: AudiencePage[] = [
     shortDescription:
       "Confidential counseling for couples facing communication breakdown, trust issues, conflict or life-transition stress, offered in-person in Kathmandu or online.",
     intro:
-      "Dr. Kushal Kharel, consultant psychiatrist in Kalanki, Kathmandu, offers CBT-based couple and relationship therapy, in person or online, and has completed a 24-hour certification course in TEAM-CBT for Relationships. Every relationship goes through periods of strain, but persistent communication breakdown, unresolved conflict or a loss of trust can leave both partners feeling stuck. Dr. Kushal Kharel provides couple and relationship counseling in Kathmandu, working with both partners together and, when useful, individually, to address the specific issues affecting your relationship. Sessions are confidential and available in person at the Kalanki clinic or online, and this is relationship-focused work, distinct from individual therapy for one partner alone.",
+      "Dr. Kushal Kharel, consultant psychiatrist in Kalanki, Kathmandu, offers CBT-based couple and relationship therapy, in person or online, and has completed a 24-hour certification course in TEAM-CBT for Relationships. Every relationship goes through periods of strain, but persistent communication breakdown, unresolved conflict or a loss of trust can leave both partners feeling stuck. Counseling works with both partners together and, when useful, individually, on the specific issues affecting your relationship. Sessions are confidential, and this is relationship-focused work, distinct from individual therapy for one partner alone.",
     whoThisIsFor: [
       "Couples experiencing frequent conflict or communication breakdown",
       "Partners rebuilding trust after infidelity or a breach of trust",
@@ -301,7 +301,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "How many sessions does couple counseling typically take?",
         answer:
-          "This varies by situation, some couples benefit from a handful of sessions focused on a specific issue, while others engage in longer-term work; this is discussed and reviewed as counseling progresses.",
+          "This varies by situation. Some couples benefit from a handful of sessions focused on a specific issue, while others engage in longer-term work; this is discussed and reviewed as counseling progresses.",
       },
       {
         question: "What is TEAM-CBT for Relationships?",
@@ -1006,7 +1006,7 @@ export const audiencePages: AudiencePage[] = [
       {
         heading: "Online consultations and paying from abroad",
         body:
-          "Online consultations are held by Google Meet or WhatsApp video call, in Nepali or English. " + paymentStatement,
+          "Online consultations are held by Google Meet or WhatsApp video call, in Nepali, English, Hindi or Bengali. " + paymentStatement,
         link: { href: "/online-psychiatrist-nepal/", label: "How online psychiatric consultation works" },
       },
     ],
@@ -1426,7 +1426,7 @@ export const audiencePages: AudiencePage[] = [
       },
       {
         heading: "In person or online?",
-        body: "A first visit in person works well for a full assessment. Follow-up visits, or a first visit if you cannot travel, can be by phone, WhatsApp or Google Meet, in Nepali or English. Treatment for addiction and ADHD also begins with a consultation and can be done online.",
+        body: "A first visit in person works well for a full assessment. Follow-up visits, or a first visit if you cannot travel, can be by phone, WhatsApp or Google Meet, in Nepali, English, Hindi or Bengali. Treatment for addiction and ADHD also begins with a consultation and can be done online.",
         links: [
           { href: "/online-psychiatrist-nepal/", label: "Online psychiatrist in Nepal" },
           { href: "/adhd-treatment-kathmandu/", label: "ADHD assessment and treatment" },
@@ -1462,7 +1462,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Can I see the psychiatrist online instead of travelling?",
         answer:
-          "Yes. Consultations by phone, WhatsApp or Google Meet are available in Nepali and English, for people in Nepal and Nepalis abroad. Some situations, such as a first complex assessment or a safety concern, are better seen in person.",
+          "Yes. Consultations by phone, WhatsApp or Google Meet are available in Nepali, English, Hindi or Bengali, for people in Nepal and Nepalis abroad. Some situations, such as a first complex assessment or a safety concern, are better seen in person.",
       },
       {
         question: "Does the clinic treat ADHD and addiction?",
@@ -2183,7 +2183,7 @@ export const audiencePages: AudiencePage[] = [
       {
         heading: "ADHD care for Nepalis anywhere in the world, online",
         body:
-          "ADHD assessment and follow-up can be done fully online, in Nepali or English, so you do not need to be in Kathmandu. Nepalis in the Gulf, Malaysia, Japan, Australia, the UK, the USA and Europe, and families whose child or young adult is studying abroad, can book a video or phone consultation. Please check before the first visit whether any medicine can be prescribed or posted to the country where you live, because rules differ between countries. If formal psychometric testing is needed, that part is done in person with a psychologist at the Kalanki clinic.",
+          "ADHD assessment and follow-up can be done fully online, in Nepali, English, Hindi or Bengali, so you do not need to be in Kathmandu. Nepalis in the Gulf, Malaysia, Japan, Australia, the UK, the USA and Europe, and families whose child or young adult is studying abroad, can book a video or phone consultation. Please check before the first visit whether any medicine can be prescribed or posted to the country where you live, because rules differ between countries. If formal psychometric testing is needed, that part is done in person with a psychologist at the Kalanki clinic.",
         link: { href: "/nepalese-abroad/", label: "Psychiatrist for Nepalis abroad" },
       },
       {
@@ -2641,7 +2641,7 @@ export const audiencePages: AudiencePage[] = [
     shortDescription:
       "Help for sleep problems and insomnia: trouble falling asleep, waking at night or too early. Dr. Kushal Kharel, in Kathmandu or by Google Meet from anywhere.",
     intro:
-      "Sleep problems (trouble falling asleep, waking in the night, waking too early or not feeling rested) are common and treatable. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, registration #27199), looks for why your sleep is disturbed (stress, anxiety, low mood, shift work, alcohol, medicines or a separate sleep disorder) and treats it with CBT for insomnia (CBT-I) and, when appropriate, medication. Consultations are in person at the Kalanki clinic in Kathmandu, or by Google Meet video consultation for people elsewhere in Nepal and Nepalis living abroad, in Nepali or English.",
+      "Sleep problems (trouble falling asleep, waking in the night, waking too early or not feeling rested) are common and treatable. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, registration #27199), looks for why your sleep is disturbed (stress, anxiety, low mood, shift work, alcohol, medicines or a separate sleep disorder) and treats it with CBT for insomnia (CBT-I) and, when appropriate, medication. Consultations are in person at the Kalanki clinic in Kathmandu, or by Google Meet video consultation for people elsewhere in Nepal and Nepalis living abroad, in Nepali, English, Hindi or Bengali.",
     whoThisIsFor: [
       "People who struggle to fall asleep, or lie awake with racing thoughts at bedtime",
       "People who wake during the night, or very early, and cannot get back to sleep",
@@ -2739,7 +2739,7 @@ export const audiencePages: AudiencePage[] = [
       "People coping with bereavement or loss",
       "Families affected by a relative's mental illness or addiction",
       "Couples facing conflict, mistrust or distance",
-      "Nepalis abroad who want treatment in Nepali or English by video",
+      "Nepalis abroad who want treatment in Nepali, English, Hindi or Bengali by video",
     ],
     commonConcerns: [
       "Which is better for me: medication, therapy or both?",
@@ -2752,7 +2752,7 @@ export const audiencePages: AudiencePage[] = [
       "Relationship problems, including during long separations abroad",
     ],
     practicalNote:
-      "The first consultation is an assessment and an agreed plan. Therapy is usually weekly or fortnightly over a number of weeks, and the length depends on the problem and your response. Sessions are available in person at the Kalanki clinic or online by Google Meet or WhatsApp video, in Nepali or English. Book by phone or WhatsApp on +977 9861800547. This is not an emergency service: for immediate danger, go to the nearest emergency department.",
+      "The first consultation is an assessment and an agreed plan. Therapy is usually weekly or fortnightly over a number of weeks, and the length depends on the problem and your response. Sessions are available in person at the Kalanki clinic or online by Google Meet or WhatsApp video, in Nepali, English, Hindi or Bengali. Book by phone or WhatsApp on +977 9861800547. This is not an emergency service: for immediate danger, go to the nearest emergency department.",
     searchTerms: [
       "Psychiatrist and therapist Kathmandu",
       "Psychotherapy Kathmandu",
@@ -2828,7 +2828,7 @@ export const audiencePages: AudiencePage[] = [
       {
         question: "Can I have therapy online?",
         answer:
-          "Yes. Sessions are available by Google Meet or WhatsApp video, in Nepali or English, for people in Nepal and abroad. Only in-person care can handle emergencies, and prescribing rules differ by country.",
+          "Yes. Sessions are available by Google Meet or WhatsApp video, in Nepali, English, Hindi or Bengali, for people in Nepal and abroad. Only in-person care can handle emergencies, and prescribing rules differ by country.",
       },
       {
         question: "How many sessions will I need?",

@@ -109,7 +109,7 @@ export const faqs: Faq[] = [
   {
     question: "How do online psychiatric consultations work?",
     answer:
-      "Online consultations take place by Google Meet video call (or by phone) after booking through a call or WhatsApp message, in Nepali or English. Dr. Kushal Kharel reviews your symptoms, history, and current medications, then discusses a diagnosis and treatment plan, the same as an in-person visit.",
+      "Online consultations take place by Google Meet video call (or by phone) after booking through a call or WhatsApp message, in Nepali, English, Hindi or Bengali. Dr. Kushal Kharel reviews your symptoms, history, and current medications, then discusses a diagnosis and treatment plan, the same as an in-person visit.",
   },
   {
     question: "Can prescriptions be provided after an online consultation?",

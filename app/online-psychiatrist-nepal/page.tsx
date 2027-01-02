@@ -62,7 +62,7 @@ const conditions: [label: string, href: string][] = [
 const faqs = [
   {
     question: "Is there a psychiatrist in Nepal who sees patients by video call?",
-    answer: "Yes. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, registration #27199) in Kalanki, Kathmandu, sees patients by video call on Google Meet or WhatsApp, in Nepali or English.",
+    answer: "Yes. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, registration #27199) in Kalanki, Kathmandu, sees patients by video call on Google Meet or WhatsApp, in Nepali, English, Hindi or Bengali.",
   },
   {
     question: "Can I see a Nepali psychiatrist by video call from abroad?",
@@ -78,7 +78,7 @@ const faqs = [
   },
   {
     question: "Who is a good online psychiatrist in Nepal?",
-    answer: "There is no official ranking of psychiatrists in Nepal, so check facts you can verify. Dr. Kushal Kharel is a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, #27199), is listed among the registered psychiatrists on the Psychiatrists' Association of Nepal website, has a 5.0 Google rating from " + reviewStats.reviewCount + " reviews, and consults by video in Nepali and English for people in Nepal and abroad.",
+    answer: "There is no official ranking of psychiatrists in Nepal, so check facts you can verify. Dr. Kushal Kharel is a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, #27199), is listed among the registered psychiatrists on the Psychiatrists' Association of Nepal website, has a 5.0 Google rating from " + reviewStats.reviewCount + " reviews, and consults by video in Nepali, English, Hindi or Bengali for people in Nepal and abroad.",
   },
   {
     question: "Can I get ADHD or addiction treatment online?",
@@ -182,7 +182,7 @@ export default function OnlinePsychiatristNepalPage() {
 
         <Section title="Who online consultation is for">
           <p><strong>People in Nepal</strong> who need a psychiatric opinion but cannot easily visit the clinic in Kalanki, Kathmandu. There is no clinic in Pokhara or Chitwan, so care there is online only.</p>
-          <p><strong>Nepalis living abroad</strong> who prefer to speak in Nepali or English with a psychiatrist who understands family, migration, work and study pressures. See <Link href="/nepalese-abroad/" className="underline">psychiatrist for Nepalis living abroad</Link> or <Link href="/nepalese-abroad/" className="underline">find your country</Link>.</p>
+          <p><strong>Nepalis living abroad</strong> who prefer to speak in Nepali, English, Hindi or Bengali with a psychiatrist who understands family, migration, work and study pressures. See <Link href="/nepalese-abroad/" className="underline">psychiatrist for Nepalis living abroad</Link> or <Link href="/nepalese-abroad/" className="underline">find your country</Link>.</p>
           <p>{onlinePatientReachStatement}</p>
         </Section>
 
