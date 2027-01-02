@@ -14,9 +14,12 @@ const siteUrl = "https://drkushalkharel.com.np";
 export default function AudienceLandingPage({
   page,
   icon: Icon,
+  extra,
 }: {
   page: AudiencePage;
   icon: LucideIcon;
+  // A page's own section, shown after the doctor's approach.
+  extra?: React.ReactNode;
 }) {
   const pageUrl = `${siteUrl}/${page.slug}`;
   const dates = page.showLastUpdated ? getPageDates(`/${page.slug}/`) : undefined;
@@ -173,6 +176,8 @@ export default function AudienceLandingPage({
           </div>
         </div>
       </section>
+
+      {extra}
 
       <section className="mx-auto max-w-7xl px-6 py-14 lg:px-8">
         <div className="grid gap-8 lg:grid-cols-[0.95fr_1.05fr]">

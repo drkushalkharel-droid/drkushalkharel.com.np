@@ -3,6 +3,7 @@ import { hreflangAlternates } from "../data/translationPairs";
 import { Stethoscope } from "lucide-react";
 import { getAudiencePage } from "../data/audiences";
 import AudienceLandingPage from "../components/AudienceLandingPage";
+import PatientWords from "../components/PatientWords";
 import SiteEntitySchema from "../components/SiteEntitySchema";
 import { metaFor } from "../lib/seoText";
 
@@ -32,7 +33,7 @@ export default function PsychiatryClinicKathmanduPage() {
   return (
     <>
       <SiteEntitySchema />
-      <AudienceLandingPage page={page} icon={Stethoscope} />
+      <AudienceLandingPage page={page} icon={Stethoscope} extra={<PatientWords />} />
     </>
   );
 }
