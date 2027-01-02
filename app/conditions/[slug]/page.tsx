@@ -17,6 +17,7 @@ import {
 } from "../../lib/schema";
 import RelatedContent from "../../components/RelatedContent";
 import ArticleReviewCard from "../../components/ArticleReviewCard";
+import { referenceLinks } from "../../data/referenceLinks";
 import { pageDates } from "../../data/pageDates";
 import { CONDITIONS_REVIEWED } from "../../data/reviewDate";
 import OnlineConsultationCTA from "../../components/consultation/OnlineConsultationCTA";
@@ -456,9 +457,19 @@ export default async function ConditionPage({
           )}
           <Section id="references" title="Guidelines and references">
             <ol className="list-decimal space-y-2 pl-5">
-              {condition.references.map((ref) => (
-                <li key={ref}>{ref}</li>
-              ))}
+              {condition.references.map((ref) => {
+                const link = referenceLinks[ref];
+                return (
+                  <li key={ref} className="break-words">
+                    {link ? (
+                      <a href={link.url} target="_blank" rel="noopener noreferrer" className="text-sage-800 underline">{link.title ?? ref}</a>
+                    ) : (
+                      ref
+                    )}
+                    {link?.date && <span className="text-stone-500"> ({link.date})</span>}
+                  </li>
+                );
+              })}
             </ol>
           </Section>
           {relatedArticles.length > 0 && (
