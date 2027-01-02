@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Image from "../../components/OptimizedImage";
 import Link from "next/link";
+import Navbar from "../../components/Navbar";
+import Footer from "../../components/Footer";
 import { counterpartOf, hreflangAlternates } from "../../data/translationPairs";
 import { notFound } from "next/navigation";
 import { conditions, getCondition } from "../../data/conditions";
@@ -11,11 +13,13 @@ import { conditionOnlineApproach } from "../../data/onlineCare";
 import {
   buildHowToJsonLd,
   buildMedicalConditionJsonLd,
-  buildQuickFacts,
   buildSpeakableSpec,
 } from "../../lib/schema";
 import RelatedContent from "../../components/RelatedContent";
-import WhyDrKharel from "../../components/WhyDrKharel";
+import ArticleReviewCard from "../../components/ArticleReviewCard";
+import { pageDates } from "../../data/pageDates";
+import { CONDITIONS_REVIEWED } from "../../data/reviewDate";
+import OnlineConsultationCTA from "../../components/consultation/OnlineConsultationCTA";
 import { conditionTitle, metaFor } from "../../lib/seoText";
 import { clusters } from "../../data/contentClusters";
 
@@ -34,36 +38,6 @@ const onlineBookingLabels: Record<string, string> = {
   adhd: "ADHD",
   ocd: "OCD",
 };
-
-const baseToc = [
-  { id: "overview", label: "Overview" },
-  { id: "doctors-approach", label: "How Dr. Kharel Approaches This" },
-  { id: "definition", label: "Definition" },
-  { id: "causes", label: "Causes" },
-  { id: "risk-factors", label: "Risk Factors" },
-  { id: "brain-mechanisms", label: "Brain Mechanisms" },
-  { id: "symptoms", label: "Symptoms" },
-  { id: "diagnostic-criteria", label: "Diagnostic Criteria" },
-  { id: "differential-diagnosis", label: "Differential Diagnosis" },
-  { id: "investigations", label: "Investigations" },
-  { id: "treatment", label: "Treatment" },
-  { id: "treatment-at-a-glance", label: "Treatment at a Glance" },
-  { id: "medications", label: "Medications" },
-  { id: "psychotherapy", label: "Psychotherapy" },
-  { id: "lifestyle-advice", label: "Lifestyle Advice" },
-  { id: "prognosis", label: "Prognosis" },
-  { id: "prevention", label: "Prevention" },
-  { id: "family-guidance", label: "Family Guidance" },
-];
-
-const howToTocItem = { id: "how-to", label: "Step-by-Step Guide" };
-
-const endToc = [
-  { id: "faqs", label: "FAQs" },
-  { id: "myth-vs-fact", label: "Myth vs Fact" },
-  { id: "urgent-care", label: "When to Seek Urgent Care" },
-  { id: "references", label: "References" },
-];
 
 export function generateStaticParams() {
   return conditions.map((condition) => ({ slug: condition.slug }));
@@ -136,6 +110,8 @@ export default async function ConditionPage({
   }
 
   const pageUrl = `${siteUrl}/conditions/${condition.slug}`;
+  const isCrisis = crisisCategories.has(condition.category);
+  const dates = pageDates[`/conditions/${condition.slug}/`];
   const shortName = condition.title.replace(/\s*\([^)]*\)\s*$/, "");
   const treatmentPage = clusters.find((cluster) =>
     cluster.reference.includes(`/conditions/${condition.slug}/`),
@@ -143,10 +119,6 @@ export default async function ConditionPage({
   const relatedConditions = conditions.filter(
     (item) => item.category === condition.category && item.slug !== condition.slug,
   );
-  const toc = condition.howTo
-    ? [...baseToc, howToTocItem, ...endToc]
-    : [...baseToc, ...endToc];
-  const quickFacts = buildQuickFacts(condition);
   const onlineApproach = conditionOnlineApproach[condition.slug];
   const screeningTool = screeningTools.find((tool) => tool.relatedConditionSlug === condition.slug);
   const relatedResources = resources.filter((resource) => resource.relatedConditionSlug === condition.slug);
@@ -165,6 +137,7 @@ export default async function ConditionPage({
     about: { "@id": `${pageUrl}#condition` },
     medicalAudience: ["Patient", "Caregiver", "MedicalAudience"],
     reviewedBy: { "@id": `${siteUrl}#psychiatrist` },
+    lastReviewed: CONDITIONS_REVIEWED,
     speakable: buildSpeakableSpec(["#cond-quick-answer"]),
     relatedLink: relatedConditions.map((item) => `${siteUrl}/conditions/${item.slug}`),
   };
@@ -203,6 +176,8 @@ export default async function ConditionPage({
     : null;
 
   return (
+    <>
+    <Navbar />
     <main className="min-h-screen bg-stone-50 text-stone-900">
       <script
         type="application/ld+json"
@@ -235,48 +210,17 @@ export default async function ConditionPage({
               <Link href={counterpartOf(`/conditions/${condition.slug}/`)!.href} lang="ne" hrefLang="ne" className="font-semibold text-sage-700 hover:underline">नेपालीमा छोटो जानकारी पढ्नुहोस् &rarr;</Link>
             </p>
           )}
-          <div className="mt-8 flex flex-wrap gap-4">
-            <a href="tel:+9779861800547" className="rounded-lg bg-sage-700 px-6 py-3 font-semibold text-white transition hover:bg-sage-800">
-              Book Appointment
-            </a>
-            <a
-              href="https://wa.me/9779861800547"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-lg border border-green-600 px-6 py-3 font-semibold text-green-700 transition hover:bg-green-600 hover:text-white"
-            >
-              WhatsApp
-            </a>
-          </div>
+          {dates && <ArticleReviewCard dates={{ ...dates, reviewed: CONDITIONS_REVIEWED }} className="mt-6" />}
         </div>
       </section>
+      <nav aria-label="Sections of this guide" className="sticky top-20 z-30 border-y border-stone-200 bg-white/95 backdrop-blur">
+        <div className="mx-auto flex max-w-5xl gap-6 whitespace-nowrap px-4 text-sm font-semibold text-sage-800 sm:px-6 sm:text-base lg:px-8">
+          <a href="#symptoms-causes" className="py-3 hover:underline">Symptoms &amp; causes</a>
+          <a href="#diagnosis-treatment" className="py-3 hover:underline">Diagnosis &amp; treatment</a>
+        </div>
+      </nav>
 
-      <article className="mx-auto grid max-w-7xl gap-10 px-6 py-14 lg:grid-cols-[280px_1fr] lg:px-8">
-        <aside className="lg:sticky lg:top-24 lg:self-start">
-          <div className="rounded-lg border border-stone-200 bg-white p-5 shadow-sm">
-            <h2 className="font-bold text-stone-950">On this page</h2>
-            <nav className="mt-4 max-h-[70vh] space-y-1 overflow-y-auto">
-              {toc.map((item) => (
-                <a
-                  key={item.id}
-                  href={`#${item.id}`}
-                  className="block rounded-md px-3 py-1.5 text-sm font-semibold text-stone-600 transition hover:bg-sage-50 hover:text-sage-700"
-                >
-                  {item.label}
-                </a>
-              ))}
-            </nav>
-          </div>
-        </aside>
-
-        <div className="space-y-6">
-          <div className="rounded-lg border border-amber-200 bg-amber-50 p-5 leading-7 text-amber-950">
-            This page is for patient and family education only. It does not replace
-            a professional psychiatric assessment. For a personal diagnosis or
-            treatment plan, please consult Dr. Kushal Kharel or a qualified
-            mental health professional directly.
-          </div>
-
+      <article className="mx-auto max-w-4xl space-y-6 px-6 py-10 lg:px-8">
           {condition.nepaliMeaning && (
             <div className="rounded-lg border border-stone-200 bg-white p-5 leading-7">
               <p className="text-sm font-semibold uppercase tracking-[2px] text-sage-700">
@@ -288,66 +232,10 @@ export default async function ConditionPage({
               <p className="mt-1 text-stone-700">{condition.nepaliMeaning.meaning}</p>
             </div>
           )}
-
-          <div className="rounded-lg border border-sage-200 bg-sage-50 p-6 md:p-8">
-            <h2 className="text-xl font-bold uppercase tracking-[2px] text-sage-800">Key Facts</h2>
-            <p className="mt-3 leading-7 text-stone-700">{quickFacts.extendedSummary}</p>
-            <div className="mt-5 grid gap-6 sm:grid-cols-2">
-              <div>
-                <h3 className="font-bold text-sage-950">Common symptoms</h3>
-                <ul className="mt-2 list-disc space-y-1 pl-5 text-stone-700">
-                  {quickFacts.keySymptoms.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <h3 className="font-bold text-sage-950">Key risk factors</h3>
-                <ul className="mt-2 list-disc space-y-1 pl-5 text-stone-700">
-                  {quickFacts.keyRiskFactors.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          {screeningTool && (
-            <div className="flex flex-col items-start gap-4 rounded-lg border border-green-200 bg-green-50 p-6 sm:flex-row sm:items-center sm:justify-between">
-              <div>
-                <p className="font-bold text-green-950">{screeningTool.searchQuestion}</p>
-                <p className="mt-1 text-green-900">
-                  Take a free, confidential self-rated screening for {condition.title.toLowerCase()}.
-                </p>
-              </div>
-              <Link
-                href={`/screening/${screeningTool.id}/`}
-                className="shrink-0 rounded-lg bg-green-700 px-5 py-3 font-semibold text-white transition hover:bg-green-800"
-              >
-                Take the screening
-              </Link>
-            </div>
-          )}
-
-          {relatedResources.length > 0 && (
-            <div className="rounded-lg border border-stone-200 bg-white p-6 shadow-sm">
-              <p className="font-bold text-sage-950">Downloadable resources</p>
-              <div className="mt-3 flex flex-wrap gap-3">
-                {relatedResources.map((resource) => (
-                  <Link
-                    key={resource.slug}
-                    href={`/resources/${resource.slug}/`}
-                    className="rounded-full border border-sage-200 bg-sage-50 px-4 py-2 text-sm font-semibold text-sage-900 transition hover:border-sage-400 hover:bg-sage-100"
-                  >
-                    {resource.title}
-                  </Link>
-                ))}
-              </div>
-            </div>
-          )}
-
-          <Section id="overview" title={`What is ${condition.title}?`}>
+          <h2 id="symptoms-causes" className="scroll-mt-36 border-b-2 border-sage-700 pb-2 pt-4 text-2xl font-bold uppercase tracking-[2px] text-sage-800">Symptoms &amp; causes</h2>
+          <Section id="overview" title="Overview">
             <p>{condition.overview}</p>
+            <p id="definition">{condition.definition}</p>
             {condition.diagram && (
               <figure className="mt-6">
                 <div className="overflow-hidden rounded-lg border border-stone-200">
@@ -366,78 +254,72 @@ export default async function ConditionPage({
               </figure>
             )}
           </Section>
-
-          <section id="doctors-approach" className="rounded-lg border border-sage-200 bg-sage-50 p-6 md:p-8">
-            <h2 className="text-xl font-bold uppercase tracking-[2px] text-sage-800">
-              How Dr. Kharel Approaches {condition.title}
-            </h2>
-            <p className="mt-3 leading-7 text-stone-700">{condition.doctorsApproach}</p>
-          </section>
-
-          {!crisisCategories.has(condition.category) && (
-            <section id="treatment-center" className="rounded-lg border border-stone-200 bg-white p-6 leading-7 shadow-sm md:p-8">
-              <h2 className="text-2xl font-bold text-sage-950">
-                {shortName} Treatment Center in Kathmandu, Nepal
-              </h2>
-              <p className="mt-3 text-stone-700">
-                Dr. Kushal Kharel, MD Psychiatry (Nepal Medical Council No. 27199), assesses and
-                treats {shortName} at the clinic in Kalanki, Kathmandu, near Kalanki Bhatbhateni.
-                Online video consultation in Nepali, English, Hindi or Bengali is available for people elsewhere in
-                Nepal and for Nepalis living abroad.
-              </p>
-              <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 font-semibold text-sage-700">
-                <Link href="/appointment/" className="underline">Book an appointment</Link>
-                {treatmentPage && (
-                  <Link href={treatmentPage.href} className="underline">{treatmentPage.anchor}</Link>
-                )}
-                <Link href="/psychiatry-clinic-kathmandu/" className="underline">Psychiatrist in Kathmandu</Link>
-                <Link href="/nepalese-abroad/" className="underline">Psychiatrist in Nepal for Nepalis abroad</Link>
-              </div>
-            </section>
-          )}
-
-          {!crisisCategories.has(condition.category) && <WhyDrKharel topic={shortName} />}
-
-          <Section id="definition" title="Definition">
-            <p>{condition.definition}</p>
-          </Section>
-
-          <Section id="causes" title={`What causes ${condition.title}?`}>
-            <p>{condition.causes}</p>
-          </Section>
-
-          <Section id="risk-factors" title={`What are the risk factors for ${condition.title}?`}>
-            <ul className="list-disc space-y-2 pl-5">
-              {condition.riskFactors.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </Section>
-
-          <Section id="brain-mechanisms" title={`What happens in the brain with ${condition.title}?`}>
-            <p>{condition.brainMechanisms}</p>
-          </Section>
-
-          <Section id="symptoms" title={`What are the symptoms of ${condition.title}?`}>
+          <Section id="symptoms" title="Symptoms">
             <ul className="list-disc space-y-2 pl-5">
               {condition.symptoms.map((item) => (
                 <li key={item}>{item}</li>
               ))}
             </ul>
           </Section>
-
-          <Section id="diagnostic-criteria" title={`How is ${condition.title} diagnosed?`}>
+          {screeningTool && (
+            <div className="flex flex-col items-start gap-4 rounded-lg border border-green-200 bg-green-50 p-6 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <p className="font-bold text-green-950">{screeningTool.searchQuestion}</p>
+                <p className="mt-1 text-green-900">
+                  Take a free, confidential self-rated screening for {condition.title.toLowerCase()}.
+                </p>
+              </div>
+              <Link
+                href={`/screening/${screeningTool.id}/`}
+                className="shrink-0 rounded-lg bg-green-700 px-5 py-3 font-semibold text-white transition hover:bg-green-800"
+              >
+                Take the screening
+              </Link>
+            </div>
+          )}
+          {!isCrisis && (
+          <Section id="when-to-see" title="When to see a psychiatrist">
+            <p>Arrange an assessment if symptoms keep going, are getting worse, or affect your sleep, work, study or relationships. Do not wait for them to become severe.</p>
+          </Section>
+          )}
+          <section id="urgent-care" className="rounded-lg border border-red-200 bg-red-50 p-6 leading-7 text-red-950 shadow-sm md:p-8">
+            <h2 className="text-2xl font-bold text-red-900">When to get urgent help</h2>
+            <p className="mt-5">{condition.urgentCare}</p>
+          </section>
+          <Section id="causes" title="Causes">
+            <p>{condition.causes}</p>
+            <h3 id="brain-mechanisms" className="text-xl font-bold text-sage-950">What happens in the brain</h3>
+            <p>{condition.brainMechanisms}</p>
+          </Section>
+          <Section id="risk-factors" title="Risk factors">
+            <ul className="list-disc space-y-2 pl-5">
+              {condition.riskFactors.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </Section>
+          <Section id="prevention" title="Prevention">
+            <ul className="list-disc space-y-2 pl-5">
+              {condition.prevention.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </Section>
+          <h2 id="diagnosis-treatment" className="scroll-mt-36 border-b-2 border-sage-700 pb-2 pt-4 text-2xl font-bold uppercase tracking-[2px] text-sage-800">Diagnosis &amp; treatment</h2>
+          <Section id="diagnosis" title="Diagnosis">
+            <h3 className="text-xl font-bold text-sage-950">Assessment and tests</h3>
+            <ul className="list-disc space-y-2 pl-5">
+              {condition.investigations.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <h3 id="diagnostic-criteria" className="text-xl font-bold text-sage-950">What the diagnosis is based on</h3>
             <ul className="list-disc space-y-2 pl-5">
               {condition.diagnosticCriteria.map((item) => (
                 <li key={item}>{item}</li>
               ))}
             </ul>
-          </Section>
-
-          <Section id="differential-diagnosis" title="Differential Diagnosis">
-            <p className="mb-4 text-base text-stone-500">
-              Conditions a psychiatrist will consider and rule out before confirming this diagnosis:
-            </p>
+            <h3 id="differential-diagnosis" className="text-xl font-bold text-sage-950">Other conditions to rule out</h3>
             <dl className="space-y-4">
               {condition.differentialDiagnosis.map((item) => (
                 <div key={item.name}>
@@ -447,24 +329,8 @@ export default async function ConditionPage({
               ))}
             </dl>
           </Section>
-
-          <Section id="investigations" title={`What tests are used to assess ${condition.title}?`}>
-            <ul className="list-disc space-y-2 pl-5">
-              {condition.investigations.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </Section>
-
-          <Section id="treatment" title={`How is ${condition.title} treated?`}>
+          <Section id="treatment" title="Treatment">
             <p>{condition.treatmentOverview}</p>
-            {onlineBookingLabels[condition.slug] && (
-              <p>
-                <Link href="/online-psychiatrist-nepal/" className="font-semibold text-sage-800 underline">
-                  Book an online consultation for {onlineBookingLabels[condition.slug]}
-                </Link>
-              </p>
-            )}
             {onlineApproach && (
               <div className="rounded-lg border border-sage-200 bg-sage-50 p-5 text-base leading-7 text-sage-950">
                 <h3 className="text-xl font-bold">{onlineApproach.heading}</h3>
@@ -474,39 +340,7 @@ export default async function ConditionPage({
                 </Link>
               </div>
             )}
-          </Section>
-
-          <Section id="treatment-at-a-glance" title="Treatment at a Glance">
-            <div className="overflow-x-auto rounded-lg border border-stone-200">
-              <table className="w-full min-w-[560px] text-left text-base">
-                <thead className="bg-stone-100 text-stone-700">
-                  <tr>
-                    <th className="px-4 py-3 font-bold">Type</th>
-                    <th className="px-4 py-3 font-bold">Approach</th>
-                    <th className="px-4 py-3 font-bold">Notes</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {condition.medications.map((item) => (
-                    <tr key={`med-${item.name}`} className="border-t border-stone-200 odd:bg-white even:bg-stone-50">
-                      <td className="px-4 py-3 font-semibold text-sage-950">Medication</td>
-                      <td className="px-4 py-3">{item.name}</td>
-                      <td className="px-4 py-3 text-stone-600">{item.note}</td>
-                    </tr>
-                  ))}
-                  {condition.psychotherapy.map((item) => (
-                    <tr key={`psy-${item.name}`} className="border-t border-stone-200 odd:bg-white even:bg-stone-50">
-                      <td className="px-4 py-3 font-semibold text-sage-950">Psychotherapy</td>
-                      <td className="px-4 py-3">{item.name}</td>
-                      <td className="px-4 py-3 text-stone-600">{item.note}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </Section>
-
-          <Section id="medications" title={`What medications are used for ${condition.title}?`}>
+            <h3 id="medications" className="text-xl font-bold text-sage-950">Medicines</h3>
             <dl className="space-y-4">
               {condition.medications.map((item) => (
                 <div key={item.name}>
@@ -515,9 +349,8 @@ export default async function ConditionPage({
                 </div>
               ))}
             </dl>
-          </Section>
-
-          <Section id="psychotherapy" title={`What therapy helps with ${condition.title}?`}>
+            <p className="text-base text-stone-500">Do not start, stop or change a medicine without talking to your doctor.</p>
+            <h3 id="psychotherapy" className="text-xl font-bold text-sage-950">Psychotherapy</h3>
             <dl className="space-y-4">
               {condition.psychotherapy.map((item) => (
                 <div key={item.name}>
@@ -527,31 +360,13 @@ export default async function ConditionPage({
               ))}
             </dl>
           </Section>
-
-          <Section id="lifestyle-advice" title={`What lifestyle changes help with ${condition.title}?`}>
+          <Section id="lifestyle-advice" title="Self-care and lifestyle">
             <ul className="list-disc space-y-2 pl-5">
               {condition.lifestyleAdvice.map((item) => (
                 <li key={item}>{item}</li>
               ))}
             </ul>
           </Section>
-
-          <Section id="prognosis" title={`What is the long-term outlook for ${condition.title}?`}>
-            <p>{condition.prognosis}</p>
-          </Section>
-
-          <Section id="prevention" title={`Can ${condition.title} be prevented?`}>
-            <ul className="list-disc space-y-2 pl-5">
-              {condition.prevention.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </Section>
-
-          <Section id="family-guidance" title={`How can family help someone with ${condition.title}?`}>
-            <p>{condition.familyGuidance}</p>
-          </Section>
-
           {condition.howTo && (
             <Section id="how-to" title={condition.howTo.name}>
               <p>{condition.howTo.description}</p>
@@ -567,7 +382,42 @@ export default async function ConditionPage({
               </ol>
             </Section>
           )}
-
+          <Section id="prognosis" title="Outlook">
+            <p>{condition.prognosis}</p>
+          </Section>
+          <Section id="family-guidance" title="Family support">
+            <p>{condition.familyGuidance}</p>
+          </Section>
+          <section id="doctors-approach" className="rounded-lg border border-sage-200 bg-sage-50 p-6 md:p-8">
+            <h2 className="text-xl font-bold uppercase tracking-[2px] text-sage-800">
+              How Dr. Kharel Approaches {condition.title}
+            </h2>
+            <p className="mt-3 leading-7 text-stone-700">{condition.doctorsApproach}</p>
+          </section>
+          {!isCrisis && (
+            <Section id="appointment" title="Preparing for your appointment">
+              <p>It helps to bring or write down:</p>
+              <ul className="list-disc space-y-2 pl-5">
+                <li>Your main problems, when they started and what makes them better or worse</li>
+                <li>All medicines and supplements you take, and any you have tried before</li>
+                <li>Past illnesses, previous mental health treatment and any family history</li>
+                <li>Old prescriptions and test reports, if you have them</li>
+                <li>Your questions, and a family member or friend if you would like support</li>
+              </ul>
+            </Section>
+          )}
+          {!isCrisis && (
+            <OnlineConsultationCTA topic={shortName}>
+              <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+                {treatmentPage && <Link href={treatmentPage.href} className="underline">{treatmentPage.anchor}</Link>}
+                <Link href="/psychiatry-clinic-kathmandu/" className="underline">Psychiatrist in Kathmandu</Link>
+                <Link href="/nepalese-abroad/" className="underline">Psychiatrist in Nepal for Nepalis abroad</Link>
+                {onlineBookingLabels[condition.slug] && (
+                  <Link href="/online-psychiatrist-nepal/" className="underline">Online consultation for {onlineBookingLabels[condition.slug]}</Link>
+                )}
+              </p>
+            </OnlineConsultationCTA>
+          )}
           <Section id="faqs" title="Frequently Asked Questions">
             <div className="space-y-5">
               {condition.faqs.map((faq) => (
@@ -578,7 +428,6 @@ export default async function ConditionPage({
               ))}
             </div>
           </Section>
-
           <Section id="myth-vs-fact" title="Myth vs Fact">
             <div className="space-y-4">
               {condition.mythsVsFacts.map((item) => (
@@ -589,20 +438,29 @@ export default async function ConditionPage({
               ))}
             </div>
           </Section>
-
-          <section id="urgent-care" className="rounded-lg border border-red-200 bg-red-50 p-6 leading-7 text-red-950 shadow-sm md:p-8">
-            <h2 className="text-3xl font-bold text-red-900">When should you seek urgent care for {condition.title}?</h2>
-            <p className="mt-5">{condition.urgentCare}</p>
-          </section>
-
-          <Section id="references" title="References">
+          {relatedResources.length > 0 && (
+            <div className="rounded-lg border border-stone-200 bg-white p-6 shadow-sm">
+              <p className="font-bold text-sage-950">Downloadable resources</p>
+              <div className="mt-3 flex flex-wrap gap-3">
+                {relatedResources.map((resource) => (
+                  <Link
+                    key={resource.slug}
+                    href={`/resources/${resource.slug}/`}
+                    className="rounded-full border border-sage-200 bg-sage-50 px-4 py-2 text-sm font-semibold text-sage-900 transition hover:border-sage-400 hover:bg-sage-100"
+                  >
+                    {resource.title}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
+          <Section id="references" title="Guidelines and references">
             <ol className="list-decimal space-y-2 pl-5">
               {condition.references.map((ref) => (
                 <li key={ref}>{ref}</li>
               ))}
             </ol>
           </Section>
-
           {relatedArticles.length > 0 && (
             <section className="rounded-lg border border-stone-200 bg-white p-6 shadow-sm md:p-8">
               <h2 className="text-3xl font-bold text-sage-950">From the Blog</h2>
@@ -657,26 +515,11 @@ export default async function ConditionPage({
           )}
 
           <RelatedContent path={`/conditions/${condition.slug}/`} heading="Patient guides and related reading" />
-
-          <section className="rounded-lg bg-sage-950 p-8 text-white">
-            <h2 className="text-3xl font-bold">Need professional help?</h2>
-            <p className="mt-4 max-w-3xl leading-8 text-sage-100">
-              If these symptoms are affecting your sleep, work, relationships or
-              daily functioning, a psychiatric assessment can help clarify the
-              diagnosis and treatment plan.
-            </p>
-            <div className="mt-6 flex flex-wrap gap-4">
-              <a href="tel:+9779861800547" className="rounded-lg bg-white px-6 py-3 font-semibold text-sage-950">
-                +977 9861800547
-              </a>
-              <Link href="/conditions/" className="rounded-lg border border-white/50 px-6 py-3 font-semibold text-white">
-                More conditions
-              </Link>
-            </div>
-          </section>
-        </div>
+          <Link href="/conditions/" className="inline-block font-semibold text-sage-700 underline">All conditions A–Z</Link>
       </article>
     </main>
+    <Footer />
+    </>
   );
 }
 
@@ -690,8 +533,8 @@ function Section({
   children: React.ReactNode;
 }) {
   return (
-    <section id={id} className="rounded-lg border border-stone-200 bg-white p-6 shadow-sm md:p-8">
-      <h2 className="text-3xl font-bold text-sage-950">{title}</h2>
+    <section id={id} className="scroll-mt-36 rounded-lg border border-stone-200 bg-white p-6 shadow-sm md:p-8">
+      <h2 className="text-2xl font-bold text-sage-950">{title}</h2>
       <div className="mt-5 space-y-4 text-lg leading-9 text-stone-700">{children}</div>
     </section>
   );

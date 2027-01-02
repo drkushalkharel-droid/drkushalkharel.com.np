@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 import { hreflangAlternates } from "../data/translationPairs";
-import { conditions, getConditionsByCategory } from "../data/conditions";
+import { conditions } from "../data/conditions";
 import { metaFor } from "../lib/seoText";
 import BreadcrumbJsonLd from "../components/BreadcrumbJsonLd";
 import PageJsonLd from "../components/PageJsonLd";
@@ -41,11 +43,11 @@ export const metadata: Metadata = {
 export default function ConditionsLibraryPage() {
   // Suicide prevention is shown in the crisis box at the top, not as one condition among many.
   const crisisSlug = "suicide-prevention";
-  const groups = getConditionsByCategory()
-    .map((g) => ({ ...g, items: g.items.filter((c) => c.slug !== crisisSlug) }))
-    .filter((g) => g.items.length > 0);
-
+  const az = conditions.filter((c) => c.slug !== crisisSlug).sort((x, y) => x.title.localeCompare(y.title));
+  const letters = Array.from(new Set(az.map((c) => c.title[0].toUpperCase())));
   return (
+    <>
+    <Navbar />
     <main className="min-h-screen bg-stone-50 text-stone-900">
       <BreadcrumbJsonLd trail={[["Conditions", "/conditions/"]]} />
       <PageJsonLd type="CollectionPage" path="/conditions/" items={conditions.map((c) => ({ name: c.title, path: `/conditions/${c.slug}/` }))} name={meta.title} description={meta.description} />
@@ -86,23 +88,31 @@ export default function ConditionsLibraryPage() {
         items={conditions.map((c) => ({ slug: c.slug, title: c.title, category: c.category, blurb: c.shortDescription.length > 150 ? c.shortDescription.slice(0, 147).trimEnd() + "..." : c.shortDescription, symptoms: c.symptoms.slice(0, 8) }))}
       />
 
-      <div className="mx-auto max-w-7xl space-y-10 px-6 py-12 lg:px-8">
-        {groups.map((group) => (
-          <section key={group.category}>
-            <h2 className="text-2xl font-bold text-stone-950">{group.category}</h2>
-            <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {group.items.map((condition) => (
+      <section aria-labelledby="az-heading" className="mx-auto max-w-5xl px-6 py-12 lg:px-8">
+        <h2 id="az-heading" className="text-3xl font-bold text-stone-950">Conditions A–Z</h2>
+        <nav aria-label="Jump to a letter" className="mt-4 flex flex-wrap gap-2">
+          {letters.map((letter) => (
+            <a key={letter} href={`#letter-${letter}`} className="flex h-10 w-10 items-center justify-center rounded-md border border-stone-300 bg-white font-bold text-sage-800 hover:border-sage-500 hover:bg-sage-50">
+              {letter}
+            </a>
+          ))}
+        </nav>
+        {letters.map((letter) => (
+          <div key={letter} id={`letter-${letter}`} className="mt-8 scroll-mt-28 border-t border-stone-200 pt-5">
+            <h3 className="text-2xl font-bold text-sage-800">{letter}</h3>
+            <ul className="mt-3 grid gap-x-8 gap-y-4 sm:grid-cols-2">
+              {az.filter((c) => c.title[0].toUpperCase() === letter).map((condition) => (
                 <li key={condition.slug}>
-                  <Link href={`/conditions/${condition.slug}/`} className="block h-full rounded-lg border border-stone-200 bg-white p-4 transition hover:border-sage-400">
-                    <h3 className="font-sans text-base font-bold leading-snug text-sage-800">{condition.title}</h3>
-                    <p className="mt-1 line-clamp-2 text-sm leading-6 text-stone-600">{condition.shortDescription}</p>
+                  <Link href={`/conditions/${condition.slug}/`} className="font-semibold text-sage-800 underline-offset-2 hover:underline">
+                    {condition.title}
                   </Link>
+                  <p className="mt-1 line-clamp-2 text-sm leading-6 text-stone-600">{condition.shortDescription}</p>
                 </li>
               ))}
             </ul>
-          </section>
+          </div>
         ))}
-      </div>
+      </section>
 
       <section className="bg-sage-950 py-16 text-white">
         <div className="mx-auto max-w-4xl px-6 text-center lg:px-8">
@@ -118,5 +128,7 @@ export default function ConditionsLibraryPage() {
         </div>
       </section>
     </main>
+    <Footer />
+    </>
   );
 }

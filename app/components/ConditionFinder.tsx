@@ -47,7 +47,11 @@ export default function ConditionFinder({ items, crisisSlug, lang = "en" }: { it
   const [category, setCategory] = useState("");
   const categories = useMemo(() => Array.from(new Set(items.map((i) => i.category))), [items]);
   const crisis = isCrisis(query);
-  const results = useMemo(() => findConditions(category ? items.filter((i) => i.category === category) : items, query), [query, category, items]);
+  const results = useMemo(() => {
+    const pool = category ? items.filter((i) => i.category === category) : items;
+    // Choosing an area with no search words lists everything in it.
+    return category && !query.trim() ? pool : findConditions(pool, query);
+  }, [query, category, items]);
 
   return (
     <section id="condition-finder" aria-labelledby="finder-heading" className="border-t border-stone-200 bg-sage-50">
@@ -89,7 +93,7 @@ export default function ConditionFinder({ items, crisisSlug, lang = "en" }: { it
         </div>
 
         <div aria-live="polite" className="mt-6">
-          {crisis ? null : query.trim() === "" ? null : results.length === 0 ? (
+          {crisis ? null : !query.trim() && !category ? null : results.length === 0 ? (
             <p className="text-stone-700">{t.none} <Link href="/book/" className="font-semibold text-sage-800 underline">{t.book}</Link>{t.end}</p>
           ) : (
             <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
