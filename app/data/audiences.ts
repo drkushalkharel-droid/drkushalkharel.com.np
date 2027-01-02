@@ -1446,6 +1446,26 @@ export const audiencePages: AudiencePage[] = [
         answer:
           "Yes, for patients elsewhere in Nepal or abroad, or anyone who prefers it for follow-up visits. Some situations (a first complex assessment, safety concerns, or anything needing physical examination) are better suited to an in-person visit.",
       },
+      {
+        question: "Do I need a referral to see the psychiatrist?",
+        answer:
+          "No. You can call or message the clinic directly. You do not need a referral or a diagnosis first.",
+      },
+      {
+        question: "What should I bring to the first visit?",
+        answer:
+          "A list of your current medicines and any earlier reports or prescriptions. You can bring a family member if that makes it easier.",
+      },
+      {
+        question: "Will I have to take medicine?",
+        answer:
+          "Not necessarily. Counselling is part of every consultation. Medication and structured psychotherapy, including CBT-based approaches, are added when clinically appropriate, and the choice is discussed with you.",
+      },
+      {
+        question: "Which languages can I speak during the consultation?",
+        answer:
+          "Nepali, English, Hindi or Bengali.",
+      },
     ],
   },
   {
