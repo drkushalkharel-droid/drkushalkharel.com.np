@@ -104,9 +104,9 @@ export const seoMeta: Record<string, SeoEntry> = {
       "Counselling, psychotherapy or psychiatric consultation? Learn the difference and how to get confidential support in Kathmandu. Book in-person or online.",
   },
   "/couple-relationship-counseling/": {
-    title: "Couple Counseling in Kathmandu, Nepal",
+    title: "Couple & Relationship Therapy in Kathmandu",
     description:
-      "Confidential counseling for couples facing communication breakdown, trust issues, conflict or life-transition stress. Book in-person or online.",
+      "CBT-based couple and relationship therapy with a psychiatrist trained in TEAM-CBT for Relationships. In Kalanki, Kathmandu or online. Book now.",
   },
   "/depression-treatment-kathmandu/": {
     title: "Depression Treatment in Kathmandu, Nepal",

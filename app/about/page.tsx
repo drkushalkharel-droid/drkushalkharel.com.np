@@ -31,6 +31,7 @@ export const metadata: Metadata = {
 const credentials = [
   { credential: "Nepal Medical Council registration (No. 27199)", institution: "Nepal Medical Council", year: "Active" },
   { credential: "MD Psychiatry", institution: "KIST Medical College Teaching Hospital", year: "Completed" },
+  { credential: "TEAM-CBT for Relationships, 24-hour certification course", institution: "Beyond Labels Psychotherapy and Training Services", year: "2026" },
   { credential: "Lifetime Member", institution: "Nepal Medical Association", year: "Active" },
   { credential: "Lifetime Member", institution: "Psychiatrists' Association of Nepal (PAN)", year: "Active" },
   { credential: "Listed as a Registered Psychiatrist in Nepal", institution: "Psychiatrists' Association of Nepal (PAN) register", year: "Active" },

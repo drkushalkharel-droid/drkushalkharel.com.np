@@ -2,6 +2,7 @@ import Image from "./OptimizedImage";
 import { Award, ChevronDown, ExternalLink, FileBadge, Newspaper } from "lucide-react";
 
 const certificates = [
+  "/certificates/cert10.JPG",
   "/certificates/cert1.JPG",
   "/certificates/cert2.JPG",
   "/certificates/cert3.JPG",
@@ -160,7 +161,11 @@ export default function Awards() {
                   <div className="relative aspect-[1.42/1]">
                     <Image
                       src={certificate}
-                      alt={`Professional certificate ${index + 1} of Dr. Kushal Kharel`}
+                      alt={
+                        certificate.endsWith("cert10.JPG")
+                          ? "Certificate of completion: Kushal Kharel, 24-hour certification course on TEAM-CBT for Relationships, Beyond Labels, August to October 2026"
+                          : `Professional certificate ${index + 1} of Dr. Kushal Kharel`
+                      }
                       fill
                       quality={85}
                       loading="lazy"

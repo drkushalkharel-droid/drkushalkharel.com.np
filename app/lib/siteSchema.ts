@@ -183,6 +183,12 @@ export function buildPhysicianJsonLd() {
         credentialCategory: "professional certificate",
         name: "Certified CBT Therapist",
       },
+      {
+        "@type": "EducationalOccupationalCredential",
+        credentialCategory: "certificate of completion",
+        name: "TEAM-CBT for Relationships, 24-hour certification course (2026)",
+        recognizedBy: { "@type": "Organization", name: "Beyond Labels Psychotherapy and Training Services" },
+      },
     ],
     memberOf: [
       {
@@ -215,6 +221,7 @@ export function buildPhysicianJsonLd() {
       "Grief and bereavement",
       "Family therapy",
       "Couple and relationship counselling",
+      "TEAM-CBT for relationships",
       "Telepsychiatry",
       "Corporate mental health screening",
       "Workplace stress management",

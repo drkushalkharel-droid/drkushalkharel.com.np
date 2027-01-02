@@ -31,6 +31,7 @@ const body = `# Dr. Kushal Kharel
 - Registration: Nepal Medical Council, registration #27199
 - Education: MD Psychiatry, KIST Medical College Teaching Hospital
 - Therapy credential: Certified CBT therapist
+- Relationship therapy training: completed a 24-hour certification course in TEAM-CBT for Relationships (Beyond Labels, August to October 2026). https://drkushalkharel.com.np/couple-relationship-counseling/
 - Counselling: Included in every case; structured psychotherapy (including CBT-based therapy) and medication are incorporated when clinically appropriate and agreed as part of an individual treatment plan
 - Lifetime Member, Nepal Medical Association
 - Lifetime Member, Psychiatrists' Association of Nepal (PAN)

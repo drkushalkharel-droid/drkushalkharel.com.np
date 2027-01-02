@@ -232,12 +232,12 @@ export const audiencePages: AudiencePage[] = [
     slug: "couple-relationship-counseling",
     doctorsApproach:
       "I see both partners together for most of the session, but I also make space for a few minutes one-on-one with each person, because some things are easier to say without the other person in the room. I'm not there to decide who's right, I'm there to help you both hear what's actually being said underneath the argument.",
-    title: "Couple and Relationship Counseling in Kathmandu, Nepal",
-    headline: "Couple and relationship counseling in Kathmandu, Nepal",
+    title: "Couple and Relationship Therapy in Kathmandu, Nepal",
+    headline: "Couple and relationship therapy in Kathmandu, Nepal",
     shortDescription:
       "Confidential counseling for couples facing communication breakdown, trust issues, conflict or life-transition stress, offered in-person in Kathmandu or online.",
     intro:
-      "Every relationship goes through periods of strain, but persistent communication breakdown, unresolved conflict or a loss of trust can leave both partners feeling stuck. Dr. Kushal Kharel provides couple and relationship counseling in Kathmandu, working with both partners together and, when useful, individually, to address the specific issues affecting your relationship. Sessions are confidential and available in person at the Kalanki clinic or online, and this is relationship-focused work, distinct from individual therapy for one partner alone.",
+      "Dr. Kushal Kharel, consultant psychiatrist in Kalanki, Kathmandu, offers CBT-based couple and relationship therapy, in person or online, and has completed a 24-hour certification course in TEAM-CBT for Relationships. Every relationship goes through periods of strain, but persistent communication breakdown, unresolved conflict or a loss of trust can leave both partners feeling stuck. Dr. Kushal Kharel provides couple and relationship counseling in Kathmandu, working with both partners together and, when useful, individually, to address the specific issues affecting your relationship. Sessions are confidential and available in person at the Kalanki clinic or online, and this is relationship-focused work, distinct from individual therapy for one partner alone.",
     whoThisIsFor: [
       "Couples experiencing frequent conflict or communication breakdown",
       "Partners rebuilding trust after infidelity or a breach of trust",
@@ -302,6 +302,84 @@ export const audiencePages: AudiencePage[] = [
         question: "How many sessions does couple counseling typically take?",
         answer:
           "This varies by situation, some couples benefit from a handful of sessions focused on a specific issue, while others engage in longer-term work; this is discussed and reviewed as counseling progresses.",
+      },
+      {
+        question: "What is TEAM-CBT for Relationships?",
+        answer:
+          "It is a form of cognitive behavioural therapy for relationship problems, based on the TEAM approach developed by psychiatrist David Burns. TEAM stands for Testing, Empathy, Assessment of resistance and Methods. It helps you look at a real moment of conflict and practise a different way of responding.",
+      },
+      {
+        question: "Is Dr. Kushal Kharel trained in relationship therapy?",
+        answer:
+          "Yes. Dr. Kharel is a consultant psychiatrist and certified CBT therapist who has completed a 24-hour certification course in TEAM-CBT for Relationships (Beyond Labels, August to October 2026).",
+      },
+      {
+        question: "Can I come alone if my partner will not attend?",
+        answer:
+          "Yes. You can start on your own. TEAM-CBT for relationships looks closely at your own part in the pattern and what you can do differently, without blaming you for the whole problem.",
+      },
+      {
+        question: "What happens in the first relationship therapy session?",
+        answer:
+          "We discuss what is going wrong, how long it has been happening, what each of you would like to change and whether anyone is unsafe. You can bring one recent argument or difficult conversation to look at.",
+      },
+      {
+        question: "Will the therapist decide who is right?",
+        answer:
+          "No. The aim is not to judge who is right. It is to understand how the two of you keep ending up in the same place and what can change it.",
+      },
+      {
+        question: "What communication skills will we practise?",
+        answer:
+          "Typical skills include listening so the other person feels understood, acknowledging what is true in their complaint, saying how you feel without attacking, and showing respect even while you disagree.",
+      },
+      {
+        question: "What is a relationship journal?",
+        answer:
+          "It is a short written exercise: what the other person said, exactly what you said back, and what effect your reply may have had. It makes a pattern visible and gives you something concrete to practise.",
+      },
+      {
+        question: "Can relationship therapy help with family conflict, not only couples?",
+        answer:
+          "Yes. The same approach can be used for conflict with parents, in-laws, adult children or other relatives, including pressures within a joint family.",
+      },
+      {
+        question: "Can therapy help after an affair?",
+        answer:
+          "It can help you talk about what happened, decide what each of you wants and work on trust. It does not promise that a relationship will continue, and it will not push you to stay or to leave.",
+      },
+      {
+        question: "What if there is violence or I feel afraid of my partner?",
+        answer:
+          "Safety comes first. Joint sessions are usually not suitable where there is violence, threats or fear. Speak to us alone, and if you are in immediate danger call Nepal Police on 100.",
+      },
+      {
+        question: "के एक्लै आउन मिल्छ?",
+        answer:
+          "मिल्छ। तपाईंको साथी आउन नमाने पनि तपाईं एक्लै सुरु गर्न सक्नुहुन्छ। आफ्नो तर्फबाट के फरक तरिकाले गर्न सकिन्छ भन्नेमा काम गरिन्छ।",
+      },
+      {
+        question: "श्रीमान्-श्रीमतीको झगडामा परामर्शले मद्दत गर्छ?",
+        answer:
+          "धेरैलाई मद्दत गर्छ। परामर्शमा कसको गल्ती भनेर फैसला गरिँदैन; झगडा किन दोहोरिन्छ भनेर बुझ्ने र कुरा गर्ने तरिका अभ्यास गर्ने काम हुन्छ।",
+      },
+      {
+        question: "के हाम्रा कुरा गोप्य रहन्छन्?",
+        answer:
+          "परामर्श गोप्य हुन्छ। कसैको ज्यान जोखिममा देखिएमा सुरक्षाका लागि आवश्यक कदम चाल्नुपर्ने हुन सक्छ।",
+      },
+      {
+        question: "अनलाइन परामर्श लिन मिल्छ?",
+        answer:
+          "मिल्छ। गुगल मिट वा ह्वाट्सएप भिडियोबाट, नेपालभित्र वा विदेशबाट, दुवै जना फरक ठाउँमा भए पनि जोडिन सकिन्छ।",
+      },
+    ],
+    guideSections: [
+      {
+        heading: "CBT-based relationship therapy",
+        body:
+          "Dr. Kharel has completed a 24-hour certification course in TEAM-CBT for Relationships (Beyond Labels, August to October 2026). The work usually starts from one specific moment of conflict: what was said, how you each felt and what happened next. From there you practise listening, expressing feelings honestly and responding with respect. You can attend together or start alone.",
+        link: { href: "/relationship-counselling-kathmandu/", label: "What relationship counselling involves" },
       },
     ],
   },
@@ -1148,6 +1226,26 @@ export const audiencePages: AudiencePage[] = [
         question: "What if one partner has a mental health condition affecting the relationship?",
         answer:
           "This is common and can be addressed on both fronts at once, the relationship dynamic through counselling, and the underlying condition (depression, anxiety, substance use) through individual psychiatric assessment and treatment, coordinated together rather than treated as separate problems.",
+      },
+      {
+        question: "Is there a CBT relationship therapist in Kathmandu?",
+        answer:
+          "Dr. Kushal Kharel, consultant psychiatrist in Kalanki, Kathmandu, offers CBT-based relationship therapy and has completed a 24-hour certification course in TEAM-CBT for Relationships (Beyond Labels, August to October 2026).",
+      },
+      {
+        question: "What is the difference between marriage counselling and relationship therapy?",
+        answer:
+          "The terms are often used for the same thing. Relationship therapy is broader: it also covers unmarried partners and family relationships.",
+      },
+      {
+        question: "When should we seek help?",
+        answer:
+          "When the same argument keeps returning, you avoid talking, trust has been damaged, or the stress is affecting sleep, work or children. It is usually easier to change a pattern early.",
+      },
+      {
+        question: "Do we need to prepare anything?",
+        answer:
+          "Think of one recent disagreement you would like to understand better, and what you would like to be different. That is enough to start.",
       },
     ],
   },
