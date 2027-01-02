@@ -100,8 +100,8 @@ export default function AnxietyGuide({ lang, extraSections }: { lang: "en" | "np
             </h1>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-200">
               {isEnglish
-                ? "Anxiety is treatable. This guide explains when normal worry becomes a disorder, what symptoms to watch for, and how professional psychiatric care can help you recover."
-                : "चिन्ता उपचार गर्न सकिने समस्या हो। यो लेखले सामान्य चिन्ता कहिले विकार बन्छ, कुन लक्षणमा ध्यान दिने र विशेषज्ञ उपचारले कसरी मद्दत गर्छ भन्ने सरल रूपमा बुझाउँछ।"}
+                ? "Anxiety disorders are treatable. Worry becomes a disorder when it is hard to control, keeps coming back and gets in the way of sleep, work or relationships. Treatment includes counselling, and CBT or medicine when needed, in person in Kathmandu or online."
+                : "चिन्ता विकार उपचार गर्न सकिने समस्या हो। जब चिन्ता नियन्त्रण गर्न गाह्रो हुन्छ, बारम्बार फर्किरहन्छ र निद्रा, काम वा सम्बन्धमा बाधा पुर्‍याउँछ, तब त्यो विकार बन्न सक्छ। उपचारमा परामर्श, र आवश्यक परे CBT वा औषधि समावेश हुन्छ, काठमाडौँको क्लिनिकमा वा अनलाइन।"}
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
