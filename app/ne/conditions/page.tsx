@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import BreadcrumbJsonLd from "../../components/BreadcrumbJsonLd";
+import ConditionFinder from "../../components/ConditionFinder";
+import { conditions } from "../../data/conditions";
 import { getNepaliConditionsByCategory, nepaliConditions } from "../../data/nepaliConditions";
 import { hreflangAlternates } from "../../data/translationPairs";
 import { languageMetadata, ogLocaleFor } from "../../lib/language";
@@ -32,6 +34,14 @@ export const metadata: Metadata = {
 
 export default function NepaliConditionsPage() {
   const groups = getNepaliConditionsByCategory();
+  // English symptoms are included so that English words also find the Nepali page.
+  const finderItems = groups.flatMap((g) =>
+    g.items.map((c) => {
+      const en = conditions.find((e) => e.slug === c.enSlug);
+      return { slug: c.slug, title: c.title, category: g.label, blurb: c.quick.length > 150 ? `${c.quick.slice(0, 147).trimEnd()}...` : c.quick, symptoms: [...c.signs, en?.title ?? "", ...(en?.symptoms.slice(0, 8) ?? [])] };
+    }),
+  );
+  const crisisSlug = nepaliConditions.find((c) => c.enSlug === "suicide-prevention")!.slug;
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -77,6 +87,8 @@ export default function NepaliConditionsPage() {
           </div>
         </div>
       </section>
+
+      <ConditionFinder lang="ne" items={finderItems} crisisSlug={crisisSlug} />
 
       <div className="mx-auto max-w-4xl space-y-10 px-6 py-10 lg:px-8">
         {groups.map((g) => (
