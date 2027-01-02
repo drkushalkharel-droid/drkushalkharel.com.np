@@ -232,7 +232,7 @@ export default function CounsellingInNepalPage() {
           <h1 className="mt-5 text-4xl font-bold leading-tight text-stone-950 md:text-6xl">
             Counselling and Psychiatric Services in Nepal
           </h1>
-          <p id="counselling-quick-answer" className="mt-6 max-w-3xl text-lg leading-8 text-stone-600"> Many people searching for a &ldquo;counselor,&rdquo; &ldquo;counselling doctor&rdquo; or &ldquo;stress counseling&rdquo; in Nepal are really looking for help with anxiety, depression or overwhelming stress, and aren&apos;t sure whether they need a counsellor, a psychologist or a psychiatrist. This guide explains what counselling is, who provides it, how it differs from psychiatric consultation, and how to get started in Kathmandu, Nepal. </p>
+          <p id="counselling-quick-answer" className="mt-6 max-w-3xl text-lg leading-8 text-stone-600"> Counselling and psychiatric care are available from Dr. Kushal Kharel in Kalanki, Kathmandu, in person or online. Counselling is a supportive, talk-based way to understand a problem and work on it. A psychiatrist can also diagnose mental health conditions and prescribe medicine when needed. If you are searching for a &ldquo;counsellor&rdquo; or &ldquo;counselling doctor&rdquo; and are not sure whom to see, this guide explains the difference and how to get started. </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
               href="tel:+9779861800547"

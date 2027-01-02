@@ -864,7 +864,7 @@ export const audiencePages: AudiencePage[] = [
     shortDescription:
       "Evidence-based addiction psychiatry and counselling in Kathmandu for alcohol, nicotine, cannabis, gambling and internet/gaming use, with medication, therapy, family support and rehab referral when needed.",
     intro:
-      "There is no official ranking for \"best addiction treatment\" in Kathmandu, it's a search phrase people use when comparing options, not a clinical credential. A reasonable way to judge addiction care is a Nepal Medical Council-registered psychiatrist with genuine addiction psychiatry experience, an approach that combines medical treatment with counselling rather than one alone, and a plan that includes the family, not just the individual. Dr. Kushal Kharel is a Consultant Psychiatrist (MD Psychiatry, registration #27199) practicing in Kalanki, Kathmandu, providing assessment, withdrawal management guidance, medication where appropriate, structured counselling, and referral to residential rehabilitation when a higher level of care is needed, for alcohol, nicotine, cannabis, opioid, gambling and internet or gaming use.",
+      "Dr. Kushal Kharel, Consultant Psychiatrist (MD Psychiatry, registration #27199) in Kalanki, Kathmandu, treats alcohol, nicotine, cannabis, opioid, gambling and internet or gaming problems. Care includes assessment, guidance on managing withdrawal, medication where appropriate, structured counselling, and referral to residential rehabilitation when a higher level of care is needed. There is no official ranking for \"best addiction treatment\" in Kathmandu. A reasonable way to judge care is to look for a registered psychiatrist with addiction experience, medical treatment combined with counselling, and a plan that includes the family.",
     whoThisIsFor: [
       "Anyone concerned about their own drinking or alcohol use, or looking for alcohol counselling",
       "Family members worried about a loved one's alcohol or substance use",
@@ -1258,7 +1258,7 @@ export const audiencePages: AudiencePage[] = [
     shortDescription:
       "Structured support for chronic stress, burnout and difficulty managing anger or irritability in Kathmandu, practical skills, and when it's worth a psychiatric assessment rather than coping alone.",
     intro:
-      "Stress is a normal response to pressure, but when it becomes constant, it shows up as irritability, poor sleep, headaches, low motivation and difficulty concentrating, and for some people, that pressure comes out as anger that feels hard to control. Dr. Kushal Kharel provides stress and anger management support in Kalanki, Kathmandu, in person or online, ranging from practical counselling for everyday pressure to full psychiatric assessment when stress or anger is severe, persistent, or tied to an underlying condition like depression, anxiety or intermittent explosive disorder.",
+      "Dr. Kushal Kharel helps people with stress and anger problems in Kalanki, Kathmandu, in person or online. Stress is a normal response to pressure. When it becomes constant, it can show up as irritability, poor sleep, headaches, low motivation and poor concentration, and for some people as anger that feels hard to control. Support ranges from practical counselling for everyday pressure to a full psychiatric assessment when stress or anger is severe, persistent, or linked to a condition such as depression, anxiety or intermittent explosive disorder.",
     whoThisIsFor: [
       "People with chronic work, family or academic stress affecting daily life",
       "People experiencing burnout, exhaustion, cynicism, reduced ability to function",
@@ -1935,7 +1935,7 @@ export const audiencePages: AudiencePage[] = [
     shortDescription:
       "Evidence-based depression treatment in Kathmandu (psychiatric assessment, antidepressant medication where appropriate, and structured therapy such as CBT) from Dr. Kushal Kharel, Consultant Psychiatrist.",
     intro:
-      "Depression is more than ordinary sadness, it's a persistent low mood, loss of interest or energy, and changes in sleep, appetite or concentration that last most of the day, most days, for two weeks or more, and it is genuinely treatable. Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, registration #27199) in Kalanki, Kathmandu, provides a full psychiatric assessment to confirm the diagnosis and its severity, followed by an individualised treatment plan (which may include antidepressant medication, structured therapy such as CBT, or both) available in person or online.",
+      "Dr. Kushal Kharel, a Nepal Medical Council-registered Consultant Psychiatrist (MD Psychiatry, registration #27199) in Kalanki, Kathmandu, assesses and treats depression, in person or online. Depression is more than ordinary sadness. It is a persistent low mood or loss of interest, often with changes in energy, sleep, appetite or concentration, lasting most of the day, most days, for two weeks or more. It is treatable. An assessment confirms the diagnosis and its severity, and the plan may include antidepressant medication, structured therapy such as CBT, or both.",
     whoThisIsFor: [
       "Anyone with persistent low mood, loss of interest or low energy lasting two weeks or more",
       "People whose sleep, appetite or concentration has changed alongside a low mood",
@@ -2343,7 +2343,7 @@ export const audiencePages: AudiencePage[] = [
     shortDescription:
       "Diagnosis and long-term management of Bipolar I and Bipolar II disorder in Kathmandu, including mood stabilizer medication, relapse prevention, and family psychoeducation.",
     intro:
-      "Bipolar disorder involves episodes of depression alongside episodes of mania or hypomania (elevated, expansive or irritable mood with a marked increase in energy) and is frequently misdiagnosed as depression alone for years before the bipolar pattern is recognised, since hypomania can feel productive rather than problematic. Dr. Kushal Kharel provides assessment and long-term management of Bipolar I and Bipolar II disorder in Kathmandu, centred on mood stabilizer medication, relapse prevention, and helping both patients and families understand the illness and its early warning signs.",
+      "Dr. Kushal Kharel assesses and provides long-term treatment for Bipolar I and Bipolar II disorder in Kathmandu. Bipolar disorder involves episodes of depression and episodes of mania or hypomania, which means an elevated or irritable mood with a marked increase in energy. It is often treated as depression alone for years, because hypomania can feel productive rather than like a problem. Treatment centres on mood stabiliser medication, preventing relapse, and helping patients and families recognise early warning signs.",
     whoThisIsFor: [
       "Anyone diagnosed with, or suspected to have, Bipolar I or Bipolar II disorder",
       "People treated for depression who've never fully responded to antidepressants alone",
@@ -2425,7 +2425,7 @@ export const audiencePages: AudiencePage[] = [
     shortDescription:
       "Diagnosis and ongoing management of schizophrenia in Kathmandu, including antipsychotic medication, relapse prevention, and family psychoeducation, from Dr. Kushal Kharel, Consultant Psychiatrist.",
     intro:
-      "Schizophrenia is a serious but treatable psychiatric condition involving hallucinations, delusions, disorganised thinking or speech, and a decline in functioning, typically emerging in late adolescence or early adulthood. With consistent, appropriate treatment, many people achieve meaningful symptom control and stability. Dr. Kushal Kharel provides assessment and long-term management of schizophrenia in Kathmandu, antipsychotic medication, monitoring for side effects, relapse prevention, and psychoeducation for families, coordinating with hospital-based care for acute episodes when inpatient treatment is needed.",
+      "Dr. Kushal Kharel provides assessment and long-term treatment of schizophrenia in Kathmandu. Schizophrenia is a serious but treatable condition involving hallucinations, delusions, disorganised thinking or speech, and a decline in daily functioning, usually starting in late adolescence or early adulthood. With consistent treatment, many people achieve meaningful control of symptoms and stability. Care includes antipsychotic medication, monitoring for side effects, preventing relapse and education for families, with hospital care for acute episodes when needed.",
     whoThisIsFor: [
       "Anyone experiencing hallucinations, delusions or disorganised thinking for the first time",
       "People diagnosed with schizophrenia needing ongoing outpatient management",
